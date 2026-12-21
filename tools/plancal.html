@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<title>Căn ảnh mặt bằng tầng với đường viền tòa (công cụ dev)</title>
+<style>
+  body { margin: 0; font: 12px/1.3 system-ui, sans-serif; background: #f1f3f5; }
+  #grid { display: grid; gap: 4px; padding: 4px; }
+  .cell { background: #fff; border: 1px solid #ced4da; overflow: hidden; }
+  .cell h3 { margin: 0; padding: 2px 6px; font-size: 12px; background: #e9ecef; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .box { position: relative; }
+  .box img { display: block; }
+  .box svg { position: absolute; left: 0; top: 0; }
+</style>
+</head>
+<body>
+<!--
+  Trang phụ trợ để căn sẵn ảnh mặt bằng tầng (thông số "cal" trong data/floorplans.json).
+  Mở bằng dev server:  /tools/plancal.html?t=S1.01,S1.02,ZR1@3&cols=3&h=400&grid=1
+    t     danh sách mã tòa; thêm @n để chọn ảnh thứ n của tòa (mặc định: ảnh phủ nhiều tầng nhất)
+  Trong console:
+    fit('S1.05', [x0,y0,x1,y1], bắc)  khớp khung bao đường viền tòa vào khung bao hình tòa trong ảnh (đơn vị 1/1000 bề ngang ảnh);
+                                      `bắc` = hướng mũi tên Bắc trên bản vẽ (độ, theo chiều kim đồng hồ từ phía trên) – tự bắt vào bội 90° gần nhất
+                                      so với trục chính của tòa; thêm {exact:true} để dùng đúng góc đã cho.
+    dump()                            in toàn bộ thông số đã khớp
+-->
+<div id="grid"></div>
+<script type="module">
+const RAD = Math.PI / 180, W = 1000, NS = 'http://www.w3.org/2000/svg';
+const q = new URLSearchParams(location.search);
+const cols = +(q.get('cols') || 3), boxH = +(q.get('h') || 400), showGrid = q.get('grid') !== '0';
+const data = await (await fetch('/data/ocp1.json')).json();
+const { initPlanImages, planImage } = await import('/src/planimg.js');
+initPlanImages(data.meta);
+const byCode = new Map(data.towers.filter((t) => t.inOCP).map((t) => [t.code, t]));
+const el = (tag, attrs = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+const ring = (t) => { const r = []; for (let i = 0; i < t.ring.length; i += 2) r.push([t.ring[i], t.ring[i + 1]]); return r; };
+const nFloors = (spec) => spec === '*' ? 999 : spec.split(',').reduce((n, p) => { const [a, b] = p.split('-').map(Number); return n + (b ? b - a + 1 : 1); }, 0);
+
+window.CAL = JSON.parse(localStorage.getItem('plancal') || '{}'); // kết quả giữ qua các lần tải trang
+const persist = () => localStorage.setItem('plancal', JSON.stringify(window.CAL));
+const cells = [];
+const toWorld = (t, cal, p) => {
+  const cs = Math.cos(cal.rot * RAD), sn = Math.sin(cal.rot * RAD), a = p[0] - t.c[0], b = -(p[1] - t.c[1]);
+  return [(cal.x + cal.s * (a * cs - b * sn)) * W, (cal.y + cal.s * (a * sn + b * cs)) * W];
+};
+/** Hướng trục chính của tòa (độ, 0..90) theo trung bình 4θ có trọng số chiều dài cạnh. */
+const axisOf = (t) => {
+  const r = ring(t); let sx = 0, sy = 0;
+  for (let i = 0; i < r.length; i++) {
+    const a = r[i], b = r[(i + 1) % r.length], dx = b[0] - a[0], dy = b[1] - a[1], len = Math.hypot(dx, dy), th = Math.atan2(dx, dy) * 4;
+    sx += len * Math.cos(th); sy += len * Math.sin(th);
+  }
+  return ((Math.atan2(sy, sx) / 4 / RAD) % 90 + 90) % 90;
+};
+
+function draw(c) {
+  const { t, svg, key } = c, cal = window.CAL[key] || window.CAL[t.code] || c.dataCal;
+  svg.querySelector('.ov')?.remove();
+  const g = el('g', { class: 'ov' });
+  if (cal) {
+    g.append(el('polygon', { points: ring(t).map((p) => toWorld(t, cal, p).map((v) => v.toFixed(1)).join(',')).join(' '), fill: 'rgba(214,51,132,.13)', stroke: '#d6336c', 'stroke-width': 3, 'vector-effect': 'non-scaling-stroke' }));
+    const n = el('g', { transform: `translate(${W - 60} 60) rotate(${cal.rot})` });
+    n.append(el('circle', { r: 42, fill: 'rgba(255,255,255,.85)', stroke: '#d6336c', 'stroke-width': 2 }), el('path', { d: 'M0-36 12 14 0 6-12 14Z', fill: '#d6336c' }));
+    g.append(n);
+  }
+  svg.append(g);
+  c.h3.textContent = `${key} · ${c.plan[0]} · ${c.plan[1].split('/').pop().slice(0, 44)}${cal ? ` · rot ${cal.rot} · ${(1 / (cal.s * W)).toFixed(3)} m/đv${c.note ? ' · ' + c.note : ''}` : ' · CHƯA CĂN'}`;
+}
+
+const grid = document.getElementById('grid');
+grid.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
+for (const item of (q.get('t') || '').split(',').filter(Boolean)) {
+  const [code, idx] = item.split('@'), t = byCode.get(code);
+  if (!t?.plans) { console.warn('không có mặt bằng:', code); continue; }
+  const i = idx != null ? +idx : t.plans.reduce((bi, p, j) => (nFloors(p[0]) > nFloors(t.plans[bi][0]) ? j : bi), 0);
+  const plan = t.plans[i], key = idx != null ? `${code}@${i}` : code;
+  const cell = document.createElement('div'); cell.className = 'cell';
+  const h3 = document.createElement('h3'), box = document.createElement('div'); box.className = 'box';
+  const img = new Image(); img.referrerPolicy = 'no-referrer';
+  const svg = el('svg');
+  box.append(img, svg); cell.append(h3, box); grid.append(cell);
+  const c = { t, key, plan, h3, svg, img, dataCal: plan[3] || t.planCal || null, note: '' };
+  cells.push(c);
+  img.onload = () => {
+    const bw = Math.floor((innerWidth - 8 - 4 * (cols - 1)) / cols) - 2, k = Math.min(bw / img.naturalWidth, boxH / img.naturalHeight), H = (W * img.naturalHeight) / img.naturalWidth;
+    img.width = img.naturalWidth * k; img.height = img.naturalHeight * k;
+    svg.setAttribute('width', img.width); svg.setAttribute('height', img.height); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    c.H = H;
+    if (showGrid) {
+      const g = el('g');
+      for (let x = 0; x <= W; x += 20) g.append(el('line', { x1: x, x2: x, y1: 0, y2: H, stroke: x % 100 ? 'rgba(220,0,0,.22)' : 'rgba(220,0,0,.8)', 'stroke-width': x % 100 ? 0.8 : 1.6 }));
+      for (let y = 0; y <= H; y += 20) g.append(el('line', { y1: y, y2: y, x1: 0, x2: W, stroke: y % 100 ? 'rgba(0,0,220,.22)' : 'rgba(0,0,220,.8)', 'stroke-width': y % 100 ? 0.8 : 1.6 }));
+      for (let x = 100; x < W; x += 100) g.append(el('text', { x: x + 3, y: 22, 'font-size': 24, 'font-weight': 700, fill: '#c00', stroke: '#fff', 'stroke-width': 4, 'paint-order': 'stroke' }, x / 100));
+      for (let y = 100; y < H; y += 100) g.append(el('text', { x: 3, y: y - 4, 'font-size': 24, 'font-weight': 700, fill: '#00c', stroke: '#fff', 'stroke-width': 4, 'paint-order': 'stroke' }, y / 100));
+      svg.append(g);
+    }
+    { // hình tòa theo hướng Bắc ở trên, để so với hình vẽ mà chọn góc xoay
+      const r = ring(t), S = 170, xs = r.map((p) => p[0]), ys = r.map((p) => p[1]);
+      const mx = (Math.min(...xs) + Math.max(...xs)) / 2, my = (Math.min(...ys) + Math.max(...ys)) / 2, kk = (S - 30) / Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
+      const g = el('g', { transform: `translate(${W - S - 4} ${H - S - 4})` });
+      g.append(el('rect', { width: S, height: S, fill: 'rgba(255,255,255,.92)', stroke: '#0b7285', 'stroke-width': 2 }),
+        el('polygon', { points: r.map((p) => `${(S / 2 + (p[0] - mx) * kk).toFixed(1)},${(S / 2 - (p[1] - my) * kk).toFixed(1)}`).join(' '), fill: 'rgba(11,114,133,.35)', stroke: '#0b7285', 'stroke-width': 2 }),
+        el('text', { x: 4, y: 20, 'font-size': 20, 'font-weight': 700, fill: '#0b7285' }, 'B↑'));
+      svg.append(g);
+    }
+    draw(c);
+  };
+  img.onerror = () => { h3.textContent = `${key} · LỖI TẢI ẢNH`; };
+  img.src = planImage(plan[1], '/');
+  h3.textContent = key;
+}
+
+window.fit = (key, bbox, north = 0, opt = {}) => {
+  const c = cells.find((c) => c.key === key) || cells.find((c) => c.t.code === key);
+  if (!c) return 'không thấy ' + key;
+  const t = c.t, ax = axisOf(t);
+  const boxOf = (rot) => {
+    const cs = Math.cos(rot * RAD), sn = Math.sin(rot * RAD);
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const p of ring(t)) { const a = p[0] - t.c[0], b = -(p[1] - t.c[1]), u = a * cs - b * sn, v = a * sn + b * cs; x0 = Math.min(x0, u); y0 = Math.min(y0, v); x1 = Math.max(x1, u); y1 = Math.max(y1, v); }
+    return [x0, y0, x1, y1];
+  };
+  let rot = north;
+  if (typeof north === 'string') {
+    // gợi ý dạng 'bl', 'tr', 't'...: phía khung bao mà khối tòa dồn về (góc chữ L, đầu chữ T) – chọn trong 4 góc xoay
+    const h = [north.includes('l') ? -1 : north.includes('r') ? 1 : 0, north.includes('t') ? -1 : north.includes('b') ? 1 : 0], hl = Math.hypot(...h) || 1;
+    let best = Infinity;
+    for (let k = 0; k < 4; k++) {
+      const cand = -ax + k * 90, [x0, y0, x1, y1] = boxOf(cand);
+      const off = [-(x0 + x1) / (x1 - x0), -(y0 + y1) / (y1 - y0)]; // tâm khối so với tâm khung bao (tâm khối ở gốc)
+      const ratio = ((bbox[2] - bbox[0]) / (x1 - x0)) / ((bbox[3] - bbox[1]) / (y1 - y0));
+      const score = -(off[0] * h[0] + off[1] * h[1]) / hl + 2 * Math.abs(Math.log(ratio));
+      if (score < best) { best = score; rot = cand; }
+    }
+  } else if (!opt.exact) { // bắt vào góc làm cho trục chính của tòa nằm ngang/dọc trên ảnh
+    let best = Infinity;
+    for (let k = -4; k <= 4; k++) { const cand = -ax + k * 90, d = Math.abs(((cand - north) % 360 + 540) % 360 - 180); if (d < best) { best = d; rot = cand; } }
+  }
+  rot = +((((rot + 180) % 360) + 360) % 360 - 180).toFixed(1);
+  const [x0, y0, x1, y1] = boxOf(rot);
+  const kx = (bbox[2] - bbox[0]) / (x1 - x0), ky = (bbox[3] - bbox[1]) / (y1 - y0), ku = opt.by === 'x' ? kx : opt.by === 'y' ? ky : (kx + ky) / 2;
+  const cal = { s: +(ku / W).toFixed(6), rot, x: +(((bbox[0] + bbox[2]) / 2 - ku * (x0 + x1) / 2) / W).toFixed(4), y: +(((bbox[1] + bbox[3]) / 2 - ku * (y0 + y1) / 2) / W).toFixed(4) };
+  window.CAL[c.key] = cal; persist();
+  c.note = `kx/ky ${(kx / ky).toFixed(2)}`;
+  draw(c);
+  return `${c.key}: rot ${rot}, ${(1 / ku).toFixed(3)} m/đv, kx/ky ${(kx / ky).toFixed(2)}`;
+};
+/** Dùng lại thông số của tòa cho một ảnh khác của chính tòa đó, hoặc dịch/co giãn tinh chỉnh. */
+window.tweak = (key, d = {}) => {
+  const c = cells.find((c) => c.key === key); if (!c) return 'không thấy ' + key;
+  const base = { ...(window.CAL[key] || window.CAL[c.t.code] || c.dataCal) };
+  if (d.dx) base.x = +(base.x + d.dx / W).toFixed(4);
+  if (d.dy) base.y = +(base.y + d.dy / W).toFixed(4);
+  if (d.k) base.s = +(base.s * d.k).toFixed(6);
+  if (d.rot != null) base.rot = d.rot;
+  window.CAL[key] = base; persist(); draw(c);
+  return JSON.stringify(base);
+};
+/** Phóng to một vùng ảnh (đơn vị 1/1000 bề ngang) vào góc trên trái của ô – để đọc mũi tên chỉ Bắc. */
+window.inset = (key, [x0, y0, x1, y1], size = 150) => {
+  const c = cells.find((c) => c.key === key); if (!c) return 'không thấy ' + key;
+  const box = c.svg.parentNode, k = size / (x1 - x0), d = document.createElement('div');
+  box.querySelector('.inset')?.remove();
+  d.className = 'inset';
+  d.style.cssText = `position:absolute;left:0;top:0;width:${size}px;height:${(y1 - y0) * k}px;border:2px solid #f08c00;background:#fff url("${planImage(c.plan[1], '/')}") no-repeat;background-size:${W * k}px auto;background-position:${-x0 * k}px ${-y0 * k}px`;
+  box.append(d);
+  return 'ok';
+};
+window.dump = () => JSON.stringify(window.CAL);
+window.redraw = () => cells.forEach(draw);
+window.ready = () => cells.every((c) => c.img.complete);
+</script>
+</body>
+</html>

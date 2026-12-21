@@ -1,0 +1,848 @@
+{
+  "_comment": "Các tòa đang xây / sắp xây trong Ocean Park 1 mà OpenStreetMap chưa vẽ. Mặt bằng được dò từ ảnh 'mặt bằng tổng thể' của dự án: mỗi dự án có một phép biến đổi (plan) từ toạ độ pixel trên ảnh sang mét cục bộ, neo vào góc lô đất trên OSM và đối chiếu với ảnh vệ tinh. Vị trí chỉ là xấp xỉ (sai số cỡ 10–15 m). 'ring' là đa giác theo pixel của ảnh mặt bằng. plan: local = origin + (px - px0)·scale·u (scale có thể là [theo u, theo v]) + (py - py0)·scale·v, với u = hướng 'bearing' (độ, tính từ Bắc), v = u quay 90° theo chiều kim đồng hồ.",
+  "projects": [
+    {
+      "group": "Masteri Lakeside",
+      "planImage": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tong-the-masteri-lakeside.jpg",
+      "planRef": {
+        "label": "masteriseland.vn – mặt bằng tổng thể Masteri Lakeside",
+        "url": "https://masteriseland.vn/masteri-lakeside/"
+      },
+      "levelsRef": {
+        "label": "masterisehomesland.vn – Masteri Lakeside",
+        "url": "https://masterisehomesland.vn/masteri-lakeside-ocean-park/"
+      },
+      "plan": {
+        "origin": [
+          243.6,
+          1011.4
+        ],
+        "px0": [
+          207,
+          262
+        ],
+        "scale": 0.3,
+        "bearing": 54
+      },
+      "towers": [
+        {
+          "code": "L1",
+          "name": "Masteri Lakeside L1 – The Liberty",
+          "levels": 34,
+          "source": "web",
+          "ring": [
+            [
+              265,
+              545
+            ],
+            [
+              345,
+              545
+            ],
+            [
+              345,
+              700
+            ],
+            [
+              305,
+              700
+            ],
+            [
+              305,
+              785
+            ],
+            [
+              240,
+              785
+            ],
+            [
+              240,
+              650
+            ],
+            [
+              265,
+              650
+            ]
+          ]
+        },
+        {
+          "code": "L2",
+          "name": "Masteri Lakeside L2 – The Harmony",
+          "levels": 38,
+          "source": "web",
+          "ring": [
+            [
+              305,
+              328
+            ],
+            [
+              500,
+              328
+            ],
+            [
+              500,
+              360
+            ],
+            [
+              598,
+              360
+            ],
+            [
+              598,
+              432
+            ],
+            [
+              450,
+              432
+            ],
+            [
+              450,
+              398
+            ],
+            [
+              368,
+              398
+            ],
+            [
+              368,
+              432
+            ],
+            [
+              218,
+              432
+            ],
+            [
+              218,
+              360
+            ],
+            [
+              305,
+              360
+            ]
+          ]
+        },
+        {
+          "code": "L3",
+          "name": "Masteri Lakeside L3 – The Majesty",
+          "levels": 38,
+          "source": "web",
+          "ring": [
+            [
+              97,
+              294
+            ],
+            [
+              296,
+              294
+            ],
+            [
+              296,
+              218
+            ],
+            [
+              661,
+              218
+            ],
+            [
+              661,
+              294
+            ],
+            [
+              901,
+              294
+            ],
+            [
+              901,
+              396
+            ],
+            [
+              854,
+              396
+            ],
+            [
+              854,
+              458
+            ],
+            [
+              593,
+              458
+            ],
+            [
+              593,
+              396
+            ],
+            [
+              419,
+              396
+            ],
+            [
+              419,
+              458
+            ],
+            [
+              148,
+              458
+            ],
+            [
+              148,
+              396
+            ],
+            [
+              97,
+              396
+            ]
+          ],
+          "plan": {
+            "origin": [
+              411.2,
+              1131.4
+            ],
+            "px0": [
+              0,
+              0
+            ],
+            "scale": 0.142,
+            "bearing": 131.5
+          },
+          "fitsFloorplan": true
+        }
+      ],
+      "planNote": "Riêng L3: hình dò lại theo ảnh mặt bằng tầng 5–19 (đơn vị 1/1000 bề ngang ảnh, 0,142 m/đơn vị như L2), giữ tâm và hướng trục theo mặt bằng tổng thể."
+    },
+    {
+      "group": "LUMIÈRE Orient Pearl",
+      "planImage": "https://vinhomesland.vn/wp-content/uploads/2025/09/mat-bang-phan-khu-the-palma-lumiere-orient-pearl.jpg",
+      "planRef": {
+        "label": "vinhomesland.vn – mặt bằng tổng thể LUMIÈRE Orient Pearl",
+        "url": "https://vinhomesland.vn/lumiere-orient-pearl/"
+      },
+      "levelsRef": {
+        "label": "vinhomeoceanpark.com.vn – LUMIÈRE Orient Pearl",
+        "url": "https://vinhomeoceanpark.com.vn/lumiere-orient-pearl"
+      },
+      "plan": {
+        "origin": [
+          80,
+          512
+        ],
+        "px0": [
+          112,
+          758
+        ],
+        "scale": 0.14,
+        "bearing": 54
+      },
+      "towers": [
+        {
+          "code": "Palma 1",
+          "name": "LUMIÈRE Orient Pearl – Palma 1",
+          "levels": 30,
+          "source": "web",
+          "ring": [
+            [
+              456,
+              126
+            ],
+            [
+              751,
+              126
+            ],
+            [
+              763,
+              134
+            ],
+            [
+              764,
+              195
+            ],
+            [
+              765,
+              215
+            ],
+            [
+              762,
+              266
+            ],
+            [
+              751,
+              287
+            ],
+            [
+              742,
+              290
+            ],
+            [
+              535,
+              289
+            ],
+            [
+              532,
+              238
+            ],
+            [
+              523,
+              236
+            ],
+            [
+              404,
+              468
+            ],
+            [
+              346,
+              580
+            ],
+            [
+              336,
+              589
+            ],
+            [
+              271,
+              557
+            ],
+            [
+              266,
+              531
+            ],
+            [
+              219,
+              492
+            ],
+            [
+              212,
+              477
+            ],
+            [
+              246,
+              417
+            ],
+            [
+              359,
+              224
+            ],
+            [
+              456,
+              164
+            ]
+          ],
+          "fitsFloorplan": true,
+          "plan": {
+            "origin": [
+              17.5,
+              529.5
+            ],
+            "px0": [
+              0,
+              0
+            ],
+            "scale": 0.122,
+            "bearing": 24
+          }
+        },
+        {
+          "code": "Palma 2",
+          "name": "LUMIÈRE Orient Pearl – Palma 2",
+          "levels": 30,
+          "source": "web",
+          "ring": [
+            [
+              197,
+              130
+            ],
+            [
+              485,
+              130
+            ],
+            [
+              488,
+              136
+            ],
+            [
+              486,
+              176
+            ],
+            [
+              612,
+              250
+            ],
+            [
+              762,
+              505
+            ],
+            [
+              759,
+              522
+            ],
+            [
+              690,
+              555
+            ],
+            [
+              657,
+              588
+            ],
+            [
+              641,
+              594
+            ],
+            [
+              613,
+              581
+            ],
+            [
+              431,
+              240
+            ],
+            [
+              430,
+              288
+            ],
+            [
+              425,
+              293
+            ],
+            [
+              211,
+              292
+            ],
+            [
+              205,
+              278
+            ],
+            [
+              197,
+              219
+            ],
+            [
+              181,
+              202
+            ],
+            [
+              181,
+              162
+            ],
+            [
+              194,
+              162
+            ]
+          ],
+          "fitsFloorplan": true,
+          "plan": {
+            "origin": [
+              67.1,
+              637.9
+            ],
+            "px0": [
+              0,
+              0
+            ],
+            "scale": 0.122,
+            "bearing": 84
+          }
+        },
+        {
+          "code": "Chưa mở bán A",
+          "name": "LUMIÈRE Orient Pearl – tòa chưa mở bán A",
+          "levels": 30,
+          "source": "estimate",
+          "planned": true,
+          "note": "Phân khu này chưa mở bán và chưa có mặt bằng chính thức. Sơ đồ vị trí của dự án vẽ ở đây 2 tòa có hình dạng giống hai tòa The Palma, nên mô hình dùng lại mặt bằng Palma 1/Palma 2 dời sang lô này; số tầng lấy theo thông tin chung '4 tòa cao 30 tầng'.",
+          "ring": [
+            [
+              456,
+              126
+            ],
+            [
+              751,
+              126
+            ],
+            [
+              763,
+              134
+            ],
+            [
+              764,
+              195
+            ],
+            [
+              765,
+              215
+            ],
+            [
+              762,
+              266
+            ],
+            [
+              751,
+              287
+            ],
+            [
+              742,
+              290
+            ],
+            [
+              535,
+              289
+            ],
+            [
+              532,
+              238
+            ],
+            [
+              523,
+              236
+            ],
+            [
+              404,
+              468
+            ],
+            [
+              346,
+              580
+            ],
+            [
+              336,
+              589
+            ],
+            [
+              271,
+              557
+            ],
+            [
+              266,
+              531
+            ],
+            [
+              219,
+              492
+            ],
+            [
+              212,
+              477
+            ],
+            [
+              246,
+              417
+            ],
+            [
+              359,
+              224
+            ],
+            [
+              456,
+              164
+            ]
+          ],
+          "plan": {
+            "origin": [
+              233.8,
+              686.7
+            ],
+            "px0": [
+              0,
+              0
+            ],
+            "scale": 0.122,
+            "bearing": 24
+          }
+        },
+        {
+          "code": "Chưa mở bán B",
+          "name": "LUMIÈRE Orient Pearl – tòa chưa mở bán B",
+          "levels": 30,
+          "source": "estimate",
+          "planned": true,
+          "note": "Phân khu này chưa mở bán và chưa có mặt bằng chính thức. Sơ đồ vị trí của dự án vẽ ở đây 2 tòa có hình dạng giống hai tòa The Palma, nên mô hình dùng lại mặt bằng Palma 1/Palma 2 dời sang lô này; số tầng lấy theo thông tin chung '4 tòa cao 30 tầng'.",
+          "ring": [
+            [
+              197,
+              130
+            ],
+            [
+              485,
+              130
+            ],
+            [
+              488,
+              136
+            ],
+            [
+              486,
+              176
+            ],
+            [
+              612,
+              250
+            ],
+            [
+              762,
+              505
+            ],
+            [
+              759,
+              522
+            ],
+            [
+              690,
+              555
+            ],
+            [
+              657,
+              588
+            ],
+            [
+              641,
+              594
+            ],
+            [
+              613,
+              581
+            ],
+            [
+              431,
+              240
+            ],
+            [
+              430,
+              288
+            ],
+            [
+              425,
+              293
+            ],
+            [
+              211,
+              292
+            ],
+            [
+              205,
+              278
+            ],
+            [
+              197,
+              219
+            ],
+            [
+              181,
+              202
+            ],
+            [
+              181,
+              162
+            ],
+            [
+              194,
+              162
+            ]
+          ],
+          "plan": {
+            "origin": [
+              283.4,
+              795.1
+            ],
+            "px0": [
+              0,
+              0
+            ],
+            "scale": 0.122,
+            "bearing": 84
+          }
+        }
+      ],
+      "planNote": "Toạ độ pixel theo bản cắt 2000×855 của ảnh mặt bằng phân khu The Palma (lô The Palma: x 112–948, y 88–758; The Foresta: x 948–1955). Lô chưa mở bán nằm ở x ≈ 2002–2877 theo ảnh mặt bằng tiện ích tổng thể. Tỉ lệ 0,14 m/pixel suy từ bề ngang lô ≈ 93 m; toàn dự án dài ≈ 387 m, đặt cân giữa lô đất OSM (dài ≈ 412 m). Riêng hình dạng từng tòa dò lại theo ảnh mặt bằng tầng điển hình (toạ độ theo đơn vị 1/1000 bề ngang ảnh, 0,122 m/đơn vị suy từ diện tích căn hộ; hướng Bắc của bản vẽ: Palma 1 lệch 66°, Palma 2 lệch 6°), đặt vào vị trí theo mặt bằng tổng thể."
+    },
+    {
+      "group": "The Senique Hanoi",
+      "planImage": "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/tong-mat-bang-the-senique-hanoi-ocean-park.jpg",
+      "planRef": {
+        "label": "vinhomeoceanpark.com.vn – tổng mặt bằng The Senique Hanoi",
+        "url": "https://vinhomeoceanpark.com.vn/the-senique-hanoi"
+      },
+      "levelsRef": {
+        "label": "vinhomeoceanpark.com.vn – The Senique Hanoi",
+        "url": "https://vinhomeoceanpark.com.vn/the-senique-hanoi"
+      },
+      "plan": {
+        "origin": [
+          582.2,
+          811.7
+        ],
+        "px0": [
+          420,
+          208
+        ],
+        "scale": 0.378,
+        "bearing": 53
+      },
+      "towers": [
+        {
+          "code": "Senique 1",
+          "name": "The Senique 1",
+          "levels": 37,
+          "source": "web",
+          "ring": [
+            [
+              462,
+              240
+            ],
+            [
+              556,
+              240
+            ],
+            [
+              556,
+              264
+            ],
+            [
+              612,
+              264
+            ],
+            [
+              612,
+              240
+            ],
+            [
+              705,
+              240
+            ],
+            [
+              705,
+              292
+            ],
+            [
+              648,
+              292
+            ],
+            [
+              648,
+              308
+            ],
+            [
+              520,
+              308
+            ],
+            [
+              520,
+              292
+            ],
+            [
+              462,
+              292
+            ]
+          ]
+        },
+        {
+          "code": "Senique 2",
+          "name": "The Senique 2",
+          "levels": 37,
+          "source": "web",
+          "ring": [
+            [
+              548,
+              372
+            ],
+            [
+              680,
+              372
+            ],
+            [
+              680,
+              392
+            ],
+            [
+              735,
+              392
+            ],
+            [
+              735,
+              440
+            ],
+            [
+              636,
+              440
+            ],
+            [
+              636,
+              418
+            ],
+            [
+              586,
+              418
+            ],
+            [
+              586,
+              440
+            ],
+            [
+              490,
+              440
+            ],
+            [
+              490,
+              392
+            ],
+            [
+              548,
+              392
+            ]
+          ]
+        },
+        {
+          "code": "Premier",
+          "name": "The Senique Premier",
+          "levels": 37,
+          "source": "web",
+          "ring": [
+            [
+              540,
+              737
+            ],
+            [
+              665,
+              737
+            ],
+            [
+              665,
+              757
+            ],
+            [
+              725,
+              757
+            ],
+            [
+              725,
+              800
+            ],
+            [
+              628,
+              800
+            ],
+            [
+              628,
+              780
+            ],
+            [
+              575,
+              780
+            ],
+            [
+              575,
+              800
+            ],
+            [
+              480,
+              800
+            ],
+            [
+              480,
+              757
+            ],
+            [
+              540,
+              757
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<title>Đánh dấu căn hộ trên ảnh mặt bằng (công cụ dev)</title>
+<style>
+  body { margin: 0; overflow: hidden; font: 11px/1.2 system-ui, sans-serif; background: #fff; }
+  #box { position: relative; display: inline-block; }
+  #box img { display: block; }
+  #box svg { position: absolute; left: 0; top: 0; }
+  #cap { position: fixed; left: 4px; bottom: 2px; background: rgba(255,255,255,.85); padding: 1px 5px; }
+</style>
+</head>
+<body>
+<!--
+  Trang phụ trợ để đọc loại căn / diện tích / vị trí từng căn trên ảnh mặt bằng (data/units.json).
+  Mở bằng dev server:  /tools/unitmark.html?t=S1.05        (thêm @n để chọn ảnh thứ n; &grid=0 để ẩn lưới; &units=0 để ẩn các căn đã ghi;
+                                                            &z=2&ox=300&oy=100 để phóng to 2 lần, góc trên trái ở toạ độ 300, 100)
+  Lưới: đơn vị 1/1000 bề ngang ảnh (cả hai trục), cùng đơn vị với "cal" trong data/floorplans.json.
+  Các căn đã có trong data/units.json được vẽ thành chấm + mã + loại, kèm vạch nối tới mặt tòa được gán.
+-->
+<div id="box"><img id="img" referrerpolicy="no-referrer" alt="" /><svg id="svg"></svg></div>
+<div id="cap"></div>
+<script type="module">
+import { unitsOf } from '/src/units.js';
+import { initPlanImages, planImage } from '/src/planimg.js';
+const RAD = Math.PI / 180, W = 1000, NS = 'http://www.w3.org/2000/svg';
+const q = new URLSearchParams(location.search);
+const [code, nth] = (q.get('t') || 'S1.05').split('@');
+const data = await (await fetch('/data/ocp1.json')).json();
+const t = data.towers.find((x) => x.inOCP && x.code === code);
+const nFloors = (spec) => spec === '*' ? 999 : spec.split(',').reduce((n, p) => { const [a, b] = p.split('-').map(Number); return n + (b ? b - a + 1 : 1); }, 0);
+const idx = nth != null ? +nth : t.plans.reduce((b, p, i) => (nFloors(p[0]) > nFloors(t.plans[b][0]) ? i : b), 0);
+const plan = t.plans[idx], cal = plan[3] || t.planCal;
+const img = document.getElementById('img'), svg = document.getElementById('svg');
+const el = (tag, attrs = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+const toWorld = (p) => {
+  const cs = Math.cos(cal.rot * RAD), sn = Math.sin(cal.rot * RAD), a = p[0] - t.c[0], b = -(p[1] - t.c[1]);
+  return [(cal.x + cal.s * (a * cs - b * sn)) * W, (cal.y + cal.s * (a * sn + b * cs)) * W];
+};
+img.onload = () => {
+  const z = +(q.get('z') || 1), k = Math.min(innerWidth / img.naturalWidth, innerHeight / img.naturalHeight) * z, fs = 10 / z;
+  const w = img.naturalWidth * k, h = img.naturalHeight * k, H = (W * h) / w;
+  img.width = w; img.height = h;
+  const box = document.getElementById('box'); box.style.marginLeft = `${-(+(q.get('ox') || 0) / W) * w}px`; box.style.marginTop = `${-(+(q.get('oy') || 0) / W) * w}px`;
+  svg.setAttribute('width', w); svg.setAttribute('height', h); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  if (q.get('grid') !== '0') {
+    for (let v = 50; v < W; v += 50) {
+      const major = v % 100 === 0;
+      svg.append(el('line', { x1: v, y1: 0, x2: v, y2: H, stroke: '#e03131', 'stroke-width': major ? 0.6 : 0.3, opacity: major ? 0.55 : 0.4 }));
+      if (major) for (let y = fs; y < H; y += 150 / z) svg.append(el('text', { x: v + 1.5 / z, y, 'font-size': fs, fill: '#e03131', 'font-weight': 700 }, v));
+    }
+    for (let v = 50; v < H; v += 50) {
+      const major = v % 100 === 0;
+      svg.append(el('line', { x1: 0, y1: v, x2: W, y2: v, stroke: '#1c7ed6', 'stroke-width': major ? 0.6 : 0.3, opacity: major ? 0.55 : 0.4 }));
+      if (major) for (let x = 1; x < W; x += 150 / z) svg.append(el('text', { x, y: v - 1.5 / z, 'font-size': fs, fill: '#1c7ed6', 'font-weight': 700 }, v));
+    }
+  }
+  if (cal) {
+    const ring = []; for (let i = 0; i < t.ring.length; i += 2) ring.push([t.ring[i], t.ring[i + 1]]);
+    svg.append(el('polygon', { points: ring.map((p) => toWorld(p).map((v) => v.toFixed(1)).join(',')).join(' '), fill: 'none', stroke: '#d6336c', 'stroke-width': 1.2, 'stroke-dasharray': '5 3' }));
+  }
+  const us = q.get('units') !== '0' ? unitsOf(t) : null;
+  if (us) for (const u of us.units) {
+    const [x, y] = [u.px, u.py], e = toWorld(u.wall);
+    svg.append(el('line', { x1: x, y1: y, x2: e[0], y2: e[1], stroke: '#2b8a3e', 'stroke-width': 1.5 }));
+    svg.append(el('circle', { cx: x, cy: y, r: 4, fill: u.corner ? '#f08c00' : '#2b8a3e', stroke: '#fff', 'stroke-width': 1 }));
+    const tx = el('text', { x: x + 5, y: y - 3, 'font-size': 9, fill: '#111', 'font-weight': 700, stroke: '#fff', 'stroke-width': 2.5, 'paint-order': 'stroke' }, `${u.code} ${u.type} ${u.area ?? ''} ${u.short}`);
+    svg.append(tx);
+  }
+  document.getElementById('cap').textContent = `${code} · ảnh ${idx} (tầng ${plan[0]}) · ${plan[1].split('/').pop()} · ${img.naturalWidth}×${img.naturalHeight}${us ? ` · ${us.units.length} căn` : ''}`;
+};
+initPlanImages(data.meta); img.src = planImage(plan[1], '/');
+</script>
+</body>
+</html>

@@ -1,0 +1,749 @@
+{
+ "_comment": "Bản lưu ảnh mặt bằng trong public/plans/ (tạo bởi scripts/fetch-plans.mjs). Khoá = URL ảnh gốc; file = đường dẫn dưới public/.",
+ "files": {
+  "https://masteriseland.vn/wp-content/uploads/2025/03/mat-bang-tang-5-19-toa-l2-masteri-lakeside.jpg": {
+   "file": "plans/ml/2025/03/mat-bang-tang-5-19-toa-l2-masteri-lakeside.jpg",
+   "bytes": 395278,
+   "sha256": "46b2a3eca0c2bb46c1b195233c0a211b23791ee030541c09698a88e1ab0d0cc4",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2025/03/mat-bang-tang-5-19-toa-l3-masteri-lakeside.jpg": {
+   "file": "plans/ml/2025/03/mat-bang-tang-5-19-toa-l3-masteri-lakeside.jpg",
+   "bytes": 414788,
+   "sha256": "9853f2bc550782dbd8594f19876f940a490098cd7ddad943249366095e1dd87e",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tong-the-masteri-lakeside.jpg": {
+   "file": "plans/ml/2025/04/mat-bang-tong-the-masteri-lakeside.jpg",
+   "bytes": 1060362,
+   "sha256": "f4262c653956fb4a382e0b37c1bce4c04d94bcb940618014c6ec95fbabbfce15",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-chu-I-sapphire-2.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-chu-I-sapphire-2.jpg",
+   "bytes": 347554,
+   "sha256": "7fede5c2da499856bb61eb1cc531a29af3f4c6c0da853f61b99d543706b958d3",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-chu-L-sapphire-2.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-chu-L-sapphire-2.jpg",
+   "bytes": 298704,
+   "sha256": "ca82cec1b054d8c752d8aca78585a4f90ba850dbd88798b34b67cc10c23576f2",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-chu-T-sapphire-2.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-chu-T-sapphire-2.jpg",
+   "bytes": 300645,
+   "sha256": "2f089bf2233c490bc48257153a50310b18bcd6bb6c95f33306370b34711f4049",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-khu-sapphire-1-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-khu-sapphire-1-vinhomes-ocean-park.jpg",
+   "bytes": 431005,
+   "sha256": "e94f266ac331cb65d2c2f3f619f7679b7addee2245e297fd3c41e29ebc918061",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-khu-sapphire-2-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-khu-sapphire-2-vinhomes-ocean-park.jpg",
+   "bytes": 322864,
+   "sha256": "795ccfc150ba939d2084ca82885bfddbca2d0cb1ef4b215f0c2b0dd7858f003d",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-toa-S1.01.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-toa-S1.01.jpg",
+   "bytes": 407404,
+   "sha256": "77c44ec7ba02dc63de2220c29f7f30b94d8a13e0a7efb5c4f267a5e003c8b5be",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-toa-S1.03.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-toa-S1.03.jpg",
+   "bytes": 327577,
+   "sha256": "fa2819e35ab735a6f00463e274122e022d8c96cd236faa044a7b2ed49f1bcfec",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-toa-S1.06.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-toa-S1.06.jpg",
+   "bytes": 689267,
+   "sha256": "b7f024f64dac5c9b77a324a971c654b426e3146f79595ba85dfc29d391a9158e",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-toa-S1.08.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-toa-S1.08.jpg",
+   "bytes": 481008,
+   "sha256": "d111c6e2b8c3e360dbb52755d7ac3c0ebf7fc6061ef567461d24e9e1d2324977",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-toa-S1.10.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-toa-S1.10.jpg",
+   "bytes": 434447,
+   "sha256": "312a1d13ab248aa30b3abe75204378c21d9e81c37694a9831e3930bbcabd3e91",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/07/mat-bang-toa-S1.11.jpg": {
+   "file": "plans/voc/2019/07/mat-bang-toa-S1.11.jpg",
+   "bytes": 367603,
+   "sha256": "fa5b3c1331627d15cb70c2571d122cdd90552f28232d0604ec15d5414c4a0d22",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/10/mat-bang-toa-s1-09-sapphire-1.jpg": {
+   "file": "plans/voc/2019/10/mat-bang-toa-s1-09-sapphire-1.jpg",
+   "bytes": 591562,
+   "sha256": "7faf342a02fae14e2dc7072d054e416edbb0b28d733145c843616438cefdaa31",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2019/10/mat-bang-toa-S1.12-final.jpg": {
+   "file": "plans/voc/2019/10/mat-bang-toa-S1.12-final.jpg",
+   "bytes": 603944,
+   "sha256": "2eeb62ed1e48aefa5395cc028dab801e63a4a6a46216a9f640e56ad8ab176ed3",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2020/02/mat-bang-toa-R105.jpg": {
+   "file": "plans/voc/2020/02/mat-bang-toa-R105.jpg",
+   "bytes": 427118,
+   "sha256": "ba4a64ca4e4e8fa39206950764b23636eefb5d461b33b87a2d52246de8e89061",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2020/06/mat-bang-toa-S1-05-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2020/06/mat-bang-toa-S1-05-vinhomes-ocean-park.jpg",
+   "bytes": 502844,
+   "sha256": "0a3031db300efe390a613c9da33cc2bef93f8053ef05338ddc8377b45614c48d",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2020/06/mat-bang-toa-s1-07-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2020/06/mat-bang-toa-s1-07-vinhomes-ocean-park.jpg",
+   "bytes": 626081,
+   "sha256": "5843c5bf2336c0c3f7fa29727ba0651c8269c647ac759781c4132effdb063d65",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2020/07/mat-bang-toa-S1-02-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2020/07/mat-bang-toa-S1-02-vinhomes-ocean-park.jpg",
+   "bytes": 675978,
+   "sha256": "39e0fc3e61a31473c9fd3993c06b90c91c497e781fb81c43b018ecb14abef5ac",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/03/mat-bang-toa-p1-pavillion-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/03/mat-bang-toa-p1-pavillion-vinhomes-ocean-park.jpg",
+   "bytes": 620377,
+   "sha256": "d6e78d7ce0b3cf1baa9c2c24bfe1414a6a62a06f9d7e771b9dbd9cbb2d2b00c1",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/03/mat-bang-toa-p2-pavillion-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/03/mat-bang-toa-p2-pavillion-vinhomes-ocean-park.jpg",
+   "bytes": 368320,
+   "sha256": "aa2e212e71af5f56f3c4664968392cd2e4e7efc526b4d4729cd4973929a63932",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/03/mat-bang-toa-p3-pavillion-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/03/mat-bang-toa-p3-pavillion-vinhomes-ocean-park.jpg",
+   "bytes": 632771,
+   "sha256": "806b10edbeffbde5086ede6952215a13fc9639b3270c539086e132d5f88ec55c",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/03/mat-bang-toa-p4-pavillion-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/03/mat-bang-toa-p4-pavillion-vinhomes-ocean-park.jpg",
+   "bytes": 581098,
+   "sha256": "cd2540a091b8b6134ee115d7951bbf49cf7a6437dbc71790daf7bc669e2eedb7",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/03/mat-bang-toa-r1-02-the-zenpark-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/03/mat-bang-toa-r1-02-the-zenpark-vinhomes-ocean-park.jpg",
+   "bytes": 447484,
+   "sha256": "2800c4e66ee6a80edafa1371adc886fa7fc21ea551c9c18e5f02c3a8205c9cd4",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/03/mat-bang-toa-r1-03-the-zenpark-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/03/mat-bang-toa-r1-03-the-zenpark-vinhomes-ocean-park.jpg",
+   "bytes": 365833,
+   "sha256": "d878244d9118d3ef6e36a5376d4c9464dc8e833ce834eeca3fc1d6557ace1b6c",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/03/tong-mat-bang-the-pavilion-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/03/tong-mat-bang-the-pavilion-vinhomes-ocean-park.jpg",
+   "bytes": 510967,
+   "sha256": "ab6a081c4c66f539e031650018602ca80588198b2b678b9acbf53e5c0cb6b7c9",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/03/tong-mat-bang-the-zenpark-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/03/tong-mat-bang-the-zenpark-vinhomes-ocean-park.jpg",
+   "bytes": 968835,
+   "sha256": "49914bdb7ce1e305dad050a4ef549c5f4078a15701331c9973ece61448990493",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-1-toa-zr1-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-1-toa-zr1-the-zurich.jpg",
+   "bytes": 422463,
+   "sha256": "289ca3d43574f47c8eba138268eab84b6399537f60e86c916b3d6fdca0b3e052",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-1-toa-zr2-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-1-toa-zr2-the-zurich.jpg",
+   "bytes": 297307,
+   "sha256": "63b6c3f2b04a7ca73dfa14a7f69d57ed5c1e51bf921fc7f15a338e74eb2f0bd7",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-10-12-va-14-30-toa-zr2-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-10-12-va-14-30-toa-zr2-the-zurich.jpg",
+   "bytes": 477076,
+   "sha256": "5e837514bc33722bba5a43852ae0e554987d6f882a6df0050d6925d9ddbfcf13",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-10-19-va-21-37-toa-zr1-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-10-19-va-21-37-toa-zr1-the-zurich.jpg",
+   "bytes": 644231,
+   "sha256": "61b32d89aa7d5847725507be31d91e0135680af4018befb9e0b4d0269e0e6095",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-2-toa-zr1-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-2-toa-zr1-the-zurich.jpg",
+   "bytes": 775578,
+   "sha256": "c8e71002bc97a38fe330dcfa90c4575b97aa03d91032e7b0f4f7b1300854bf70",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-2-toa-zr2-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-2-toa-zr2-the-zurich.jpg",
+   "bytes": 566782,
+   "sha256": "9cffcfc59bf8571247557f0437263356da61d74d515e8f0aeb2c570dba0401b2",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-20-toa-zr1-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-20-toa-zr1-the-zurich.jpg",
+   "bytes": 326818,
+   "sha256": "aa2ea7ff05b646e1f30ddb39059d520122d397b0ff0f4ede93fd52c4c47ac0df",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-3-4-toa-zr1-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-3-4-toa-zr1-the-zurich.jpg",
+   "bytes": 645445,
+   "sha256": "d197f94754243f14376e2d9b90b44060f41cd3b0b34c4b349ea16fc81c27cf86",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-3-4-toa-zr2-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-3-4-toa-zr2-the-zurich.jpg",
+   "bytes": 475738,
+   "sha256": "499f8003c6e117ae853c2513a8d31e2672469708c97808b9d64d61c85a30a80a",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-5-toa-zr1-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-5-toa-zr1-the-zurich.jpg",
+   "bytes": 644005,
+   "sha256": "cc4ff4213089d8888bcc954376313a716e4a87451002f4e349794d8e972c6964",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-5-toa-zr2-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-5-toa-zr2-the-zurich.jpg",
+   "bytes": 478067,
+   "sha256": "19a1fac00886fd860acb3725ef705b612c013672e633f3ce3948239c49f8aa55",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-6-9-toa-zr1-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-6-9-toa-zr1-the-zurich.jpg",
+   "bytes": 639536,
+   "sha256": "4ca4f6af95557588e00ef688502228a1e3151c70f1b09f28965730dbfaf55525",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-6-9-toa-zr2-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-6-9-toa-zr2-the-zurich.jpg",
+   "bytes": 474152,
+   "sha256": "f8d3af09f3af6754c387740ebea56785b709880eb7c2ddb1c29922efb66f2978",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-tang-tien-ich-13-toa-zr2-the-zurich.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-tang-tien-ich-13-toa-zr2-the-zurich.jpg",
+   "bytes": 231571,
+   "sha256": "e3d443ca6971aa34cc600664a99ccd6a6c3eec0d05d4534e04da1fec68ce0dd6",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/mat-bang-toa-chung-cu-r1-01-the-zenpark-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/11/mat-bang-toa-chung-cu-r1-01-the-zenpark-vinhomes-ocean-park.jpg",
+   "bytes": 714815,
+   "sha256": "6271ba8c6566d525cb90327d5878aae30fde4e872cc631cd951f385c7392b0d0",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2023/11/tong-mat-bang-the-zurich-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2023/11/tong-mat-bang-the-zurich-vinhomes-ocean-park.jpg",
+   "bytes": 590136,
+   "sha256": "513fd846fb23da13dbb628e51780eb2e9b8ab12ed3bd872dd5aacf601b7b8d00",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/03/mat-bang-tang-1-toa-zr3-the-zurich.jpg": {
+   "file": "plans/voc/2024/03/mat-bang-tang-1-toa-zr3-the-zurich.jpg",
+   "bytes": 305946,
+   "sha256": "94784b291e51742c53eb5edcc7bbc4c0424d83f6a6f98b7fbfb3c36db4458df6",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/03/mat-bang-tang-10-12-va-14-30-toa-zr3-the-zurich.jpg": {
+   "file": "plans/voc/2024/03/mat-bang-tang-10-12-va-14-30-toa-zr3-the-zurich.jpg",
+   "bytes": 501844,
+   "sha256": "533efaae5a1bd92010e358a452023adffc29aff4b5ad6e47f7a2d3b0a9034618",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/03/mat-bang-tang-13-toa-zr3-the-zurich.jpg": {
+   "file": "plans/voc/2024/03/mat-bang-tang-13-toa-zr3-the-zurich.jpg",
+   "bytes": 241322,
+   "sha256": "8b42f5844c7d24490c2c7ed907decf2aef628a72f11d243189c30ec3e98470d1",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/03/mat-bang-tang-2-toa-zr3-the-zurich.jpg": {
+   "file": "plans/voc/2024/03/mat-bang-tang-2-toa-zr3-the-zurich.jpg",
+   "bytes": 579883,
+   "sha256": "c89c1951ffa99a968edc4209b3c62b5fa8b0859212dbc9a9510b4bb93d08be02",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/03/mat-bang-tang-3-4-toa-zr2-the-zurich.jpg": {
+   "file": "plans/voc/2024/03/mat-bang-tang-3-4-toa-zr2-the-zurich.jpg",
+   "bytes": 501717,
+   "sha256": "ee288f6062566024a6d94634a729efcb0d3257f8043c33168b629c69c7d5b39c",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/03/mat-bang-tang-5-toa-zr3-the-zurich.jpg": {
+   "file": "plans/voc/2024/03/mat-bang-tang-5-toa-zr3-the-zurich.jpg",
+   "bytes": 502271,
+   "sha256": "d85267efbaf8b1d8683b4d38e0351e49b1fcc6c53bb0d429ce39a0146a89f615",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/03/mat-bang-tang-6-9-toa-zr3-the-zurich.jpg": {
+   "file": "plans/voc/2024/03/mat-bang-tang-6-9-toa-zr3-the-zurich.jpg",
+   "bytes": 498711,
+   "sha256": "659a8dab24e8b244a6d1f5e28b3b1d899aa8c6328d30ee373a41ce9c885b1a57",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-tang-1-toa-be2-phan-khu-the-beverly-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-tang-1-toa-be2-phan-khu-the-beverly-vinhomes-ocean-park.jpg",
+   "bytes": 323622,
+   "sha256": "408735ad807f6ecaa582df1bb5a33bc8d0dd86b7623e2ee4553a87ddfd32060c",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-tang-1-toa-be3-the-beverly-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-tang-1-toa-be3-the-beverly-vinhomes-ocean-park.jpg",
+   "bytes": 317727,
+   "sha256": "6edd3df647f6be98f84a9d45c854218bb752fc8ee7db5912ee5005e233eb91fb",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-tang-2-toa-be2-phan-khu-the-beverly-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-tang-2-toa-be2-phan-khu-the-beverly-vinhomes-ocean-park.jpg",
+   "bytes": 401692,
+   "sha256": "1f8138d6ad8a4380d432f01e23437a7b191f3801bf065b43224f9d0ee16aeed5",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-tang-2-toa-be3-the-beverly-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-tang-2-toa-be3-the-beverly-vinhomes-ocean-park.jpg",
+   "bytes": 393816,
+   "sha256": "0784974270765253572fd72fd3f88f16f42d94131a87ffc58679873830b22fdc",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-tang-3-24-toa-be2-phan-khu-the-beverly-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-tang-3-24-toa-be2-phan-khu-the-beverly-vinhomes-ocean-park.jpg",
+   "bytes": 437235,
+   "sha256": "0e43beb7970fd85e3253d80ce35f6558256fad5bed9991364327c0dec71a302b",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-tang-3-24-toa-be3-the-beverly-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-tang-3-24-toa-be3-the-beverly-vinhomes-ocean-park.jpg",
+   "bytes": 433242,
+   "sha256": "d29cb984f6cb9cdca60ac77057213c5be9fadde14febd6618b1a024a4bcf2939",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-toa-h2-masteri-waterfront-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-toa-h2-masteri-waterfront-ocean-park.jpg",
+   "bytes": 500121,
+   "sha256": "df58652985c9dc871732f7f23ba09022dafc879969ac024fe0181ee449a6ea10",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-toa-m1-h1-masteri-waterfront-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-toa-m1-h1-masteri-waterfront-ocean-park.jpg",
+   "bytes": 425503,
+   "sha256": "70b0f8d8a3933d8e9cf0625a2b398226abcdcfc849839914fc1234b42aa35b72",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-toa-m2-masteri-waterfront-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-toa-m2-masteri-waterfront-ocean-park.jpg",
+   "bytes": 487180,
+   "sha256": "9960f328fc72733a4ef600d96ae3a0ddcfd04f1bb02e1feb187411d7cba4204f",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/mat-bang-toa-m3-h3-masteri-waterfront-ocean-park.jpg": {
+   "file": "plans/voc/2024/05/mat-bang-toa-m3-h3-masteri-waterfront-ocean-park.jpg",
+   "bytes": 437092,
+   "sha256": "de468c9f546fabed417eecb0a57439553720f8b9be02b3761db6f79f93bce509",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/05/tong-mat-bang-masteri-waterfront.jpg": {
+   "file": "plans/voc/2024/05/tong-mat-bang-masteri-waterfront.jpg",
+   "bytes": 571826,
+   "sha256": "b07bbfc1b8496b1bafd604d3841ac96c33481ffb144db779ecaa15895f05b836",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/07/mat-bang-toa-be1-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/07/mat-bang-toa-be1-vinhomes-ocean-park.jpg",
+   "bytes": 496942,
+   "sha256": "1441e0b0f3219d0930066af4cf0caca333c9b4e3f2fa0e0b314afcfdb60389ee",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/08/mat-bang-toa-be1-tang-2-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/08/mat-bang-toa-be1-tang-2-vinhomes-ocean-park.jpg",
+   "bytes": 402466,
+   "sha256": "4ba5bedbb0df0474b654a29cfdb851eff0bf8163900c2f6153b4d0dcf91900ba",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/08/mat-bang-toa-be4-the-beverly-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/08/mat-bang-toa-be4-the-beverly-vinhomes-ocean-park.jpg",
+   "bytes": 426874,
+   "sha256": "e95456508e6e67b05d0a6daf4bcc36327c258e475d37d0c05ef0244cca7587c1",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/08/tong-mat-bang-phan-khu-the-beverly-ocean-park.jpg": {
+   "file": "plans/voc/2024/08/tong-mat-bang-phan-khu-the-beverly-ocean-park.jpg",
+   "bytes": 618163,
+   "sha256": "57e98282ced782d937e593755888f55ac901f3092b4bcd03c619922d8995455d",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/09/mat-bang-tang-10-29-toa-ld1-the-london-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/09/mat-bang-tang-10-29-toa-ld1-the-london-vinhomes-ocean-park.jpg",
+   "bytes": 560308,
+   "sha256": "1c7de6b2e6233d021391f56de8e475e69a1b68b701481181755e2bb8ed385f42",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/09/mat-bang-tang-5-26-toa-ld2-the-london-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/09/mat-bang-tang-5-26-toa-ld2-the-london-vinhomes-ocean-park.jpg",
+   "bytes": 562503,
+   "sha256": "967c7e21f6679cbfa70034ccd83d8e5a1d8b358116441ddbd29f725f697c6f1d",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-2-4-6-8-10-12-14-16-18-toa-the-senique-1-ocean-park-1.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-2-4-6-8-10-12-14-16-18-toa-the-senique-1-ocean-park-1.jpg",
+   "bytes": 344912,
+   "sha256": "e6b8f403c2de5e0f19d2d79fd15252c02aa98de5d7d15c2266d871f355567383",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-2-4-6-8-10-12-14-16-18-toa-the-senique-2-ocean-park-1.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-2-4-6-8-10-12-14-16-18-toa-the-senique-2-ocean-park-1.jpg",
+   "bytes": 343819,
+   "sha256": "41e7438b54410b328a96f701454f255044950e64fd23ebb2168e5703c211f702",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-2-4-6-8-10-12-14-16-18-toa-the-senique-premier-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-2-4-6-8-10-12-14-16-18-toa-the-senique-premier-ocean-park.jpg",
+   "bytes": 344090,
+   "sha256": "ff6bf9786fd915627155fc736afc2fc43c8d5a00599219aec2b39d4a3546c7be",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-20-toa-the-senique-1-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-20-toa-the-senique-1-ocean-park.jpg",
+   "bytes": 341562,
+   "sha256": "9526b82307e0314c82ec4e53ab1c801eaf8532b9e15f27c069f5f90b62647da4",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-20-toa-the-senique-2-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-20-toa-the-senique-2-ocean-park.jpg",
+   "bytes": 331635,
+   "sha256": "08845c7078ce570df41d8213f5c031d915b9d8a15517d98d1f8ace3b26a39680",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-21-23-toa-the-senique-1-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-21-23-toa-the-senique-1-ocean-park.jpg",
+   "bytes": 361201,
+   "sha256": "27fa9c21a143ec8eca818752824f6054174ad3357b2f8a782810b07fbb8c7f98",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-21-23-toa-the-senique-2-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-21-23-toa-the-senique-2-ocean-park.jpg",
+   "bytes": 361052,
+   "sha256": "a2265643fc06475a0f601a0d0a5bae05472e49a521b3b78b3695201a0bd77baf",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-21-toa-the-senique-premier.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-21-toa-the-senique-premier.jpg",
+   "bytes": 329705,
+   "sha256": "62aebe6006510f23a43e221b24641d446400982e33e8f83f47e81fcb89a49b01",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-22-24-26-28-30-32-34-toa-the-senique-premier-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-22-24-26-28-30-32-34-toa-the-senique-premier-ocean-park.jpg",
+   "bytes": 334347,
+   "sha256": "da0764d5c7b25fa4be223f252ed7c5298a10afe41c318aa5394dfb50fa968268",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-22-toa-the-senique-1-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-22-toa-the-senique-1-ocean-park.jpg",
+   "bytes": 332118,
+   "sha256": "9933ac604175ace8024986ba29af7b39bc527effdceecc210d6cf0b105808ae0",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-22-toa-the-senique-2-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-22-toa-the-senique-2-ocean-park.jpg",
+   "bytes": 328586,
+   "sha256": "af069a48020fdd3704ad7987c057f4683eb8a223263fa97d022a1c21548bc10b",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-23-25-27-29-31-33-35-toa-the-senique-premier.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-23-25-27-29-31-33-35-toa-the-senique-premier.jpg",
+   "bytes": 332374,
+   "sha256": "2e918e9f350819a6445fe36ac41e0a7ba1f50c5ffca5be042f42ce3e7d6b78df",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-24-26-28-30-32-34-toa-the-senique-1-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-24-26-28-30-32-34-toa-the-senique-1-ocean-park.jpg",
+   "bytes": 339447,
+   "sha256": "52010b9191664add9d882fbc2b7feb771a08af2b963351e1f90659bfa2991318",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-24-26-28-30-32-34-toa-the-senique-2-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-24-26-28-30-32-34-toa-the-senique-2-ocean-park.jpg",
+   "bytes": 335992,
+   "sha256": "c35db5d36bba3f0065b50acd921e9f8eff9a34b92255fcdea565870a4d6e09b1",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-25-27-29-31-33-35-toa-the-senique-1-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-25-27-29-31-33-35-toa-the-senique-1-ocean-park.jpg",
+   "bytes": 338368,
+   "sha256": "bb69460db892eb92af8b73f01c10c73c7562f58f947e649b39971046de70f758",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-25-27-29-31-33-35-toa-the-senique-2-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-25-27-29-31-33-35-toa-the-senique-2-ocean-park.jpg",
+   "bytes": 1216752,
+   "sha256": "d2cfca87116fe30902dceeb44f9fa60d6229fdb15edcabbc591dfc262e4ffae7",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-3-5-7-9-11-13-15-17-toa-the-senique-1-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-3-5-7-9-11-13-15-17-toa-the-senique-1-ocean-park.jpg",
+   "bytes": 350010,
+   "sha256": "0cc39aad5d9f6943dba5ea231e2a5cbd9da7ca9148b115e03eab2147891f1685",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-3-5-7-9-11-13-15-17-toa-the-senique-2-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-3-5-7-9-11-13-15-17-toa-the-senique-2-ocean-park.jpg",
+   "bytes": 350495,
+   "sha256": "bf27251f4a45bbe8e95d1764d891612f75d7dc44478e52d9c391f5aa0f24ffd1",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-3-5-7-9-11-13-15-17-toa-the-senique-premier.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-3-5-7-9-11-13-15-17-toa-the-senique-premier.jpg",
+   "bytes": 342482,
+   "sha256": "3e3393c5ac81c30cebb0e9e3e85d0016278633270093adda757f6925f72066a3",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-36-toa-the-senique-1-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-36-toa-the-senique-1-ocean-park.jpg",
+   "bytes": 327392,
+   "sha256": "aa835bdffd600603395bc1e928259460a1a388c4c0400fc04763877217c591f0",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-36-toa-the-senique-2-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-36-toa-the-senique-2-ocean-park.jpg",
+   "bytes": 324479,
+   "sha256": "957cb0703095395c3267651ff6c042616937b3825cc901b1db5c12a80d06ee2b",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-36-toa-the-senique-premier.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-36-toa-the-senique-premier.jpg",
+   "bytes": 307905,
+   "sha256": "5c099dac9b3127a1aa7ce4bfcf2fd9f723023581351745a9b14c53b0ac059cd4",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-37-toa-the-senique-1-ocean-park-1.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-37-toa-the-senique-1-ocean-park-1.jpg",
+   "bytes": 310824,
+   "sha256": "0710e23148441c71bed451f9234a20c6d9b7b3038fbbe537240a4a7b2311c8e9",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-37-toa-the-senique-1-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-37-toa-the-senique-1-ocean-park.jpg",
+   "bytes": 313196,
+   "sha256": "e394fde7911f4310266504e5e96713ef30bda7782e3b0cc856712d83fb87ec61",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-tang-37-toa-the-senique-premier.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-tang-37-toa-the-senique-premier.jpg",
+   "bytes": 249537,
+   "sha256": "37a5886393a3bd865c2b6f5936e9386eaa49d73435652aad033cdfac33c2fbd3",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/mat-bang-toa-ld3-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/mat-bang-toa-ld3-vinhomes-ocean-park.jpg",
+   "bytes": 517467,
+   "sha256": "aed6993523628fafa63f54b6b69e1ec39716df4a6f64b470d79609ce39190273",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/tong-mat-bang-the-london-vinhomes-ocean-park-full.jpg": {
+   "file": "plans/voc/2024/10/tong-mat-bang-the-london-vinhomes-ocean-park-full.jpg",
+   "bytes": 887656,
+   "sha256": "4de01a93fcae7bc67939d3ffe2d5a3d3b37cca207e81e818f99a8e198c4dd005",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/10/tong-mat-bang-the-senique-hanoi-ocean-park.jpg": {
+   "file": "plans/voc/2024/10/tong-mat-bang-the-senique-hanoi-ocean-park.jpg",
+   "bytes": 530612,
+   "sha256": "e2e36164f5aa2d51d32aff72840db19b51c881c266a2d7337b56fb1fd2efa79f",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/11/mat-bang-tang-1-toa-l1-masteri-lakeside.jpg": {
+   "file": "plans/voc/2024/11/mat-bang-tang-1-toa-l1-masteri-lakeside.jpg",
+   "bytes": 326999,
+   "sha256": "64f365676c7387353daf37ef042466e6127294a46419a2316b61c69537dc3b9a",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/11/mat-bang-tang-2-4-toa-l1-masteri-lakeside.jpg": {
+   "file": "plans/voc/2024/11/mat-bang-tang-2-4-toa-l1-masteri-lakeside.jpg",
+   "bytes": 458281,
+   "sha256": "183fc9184fdc405d370b35e13ca111fe4ece275d4adcdc9cec93f304d7282c48",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/11/mat-bang-tang-25-33-toa-l1-masteri-lakeside.jpg": {
+   "file": "plans/voc/2024/11/mat-bang-tang-25-33-toa-l1-masteri-lakeside.jpg",
+   "bytes": 457645,
+   "sha256": "88de24cc2025903edea2dba820d3f9db2a7cf67d1859b7a15b4a0b3be1b8356f",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/11/mat-bang-tang-5-19-va-21-24-toa-l1-masteri-lakeside.jpg": {
+   "file": "plans/voc/2024/11/mat-bang-tang-5-19-va-21-24-toa-l1-masteri-lakeside.jpg",
+   "bytes": 460016,
+   "sha256": "1b2db500fae4a346172ab93d0cb9528e247e304f81d3e8c6328120cbd1b27515",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/11/mat-bang-toa-pr1-the-paris-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/11/mat-bang-toa-pr1-the-paris-vinhomes-ocean-park.jpg",
+   "bytes": 466986,
+   "sha256": "48e960cf963dbc568137685a4145959514cdc4d9e2fe325e81b5c4e56495e81c",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/11/mat-bang-toa-pr5-the-paris-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/11/mat-bang-toa-pr5-the-paris-vinhomes-ocean-park.jpg",
+   "bytes": 451063,
+   "sha256": "d2f1786835e206904fbb65079bbf0b6b79c6d05a653b8674ca76a8931bb675d1",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/11/mat-bang-toa-s2-17-the-s-vista-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2024/11/mat-bang-toa-s2-17-the-s-vista-vinhomes-ocean-park.jpg",
+   "bytes": 486951,
+   "sha256": "2ffdabbf94e5a2c626eec045c98575b044fcc211895b2fc0d4a6fd2a4f07afae",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2024/11/tong-mat-bang-masteri-lakeside.jpg": {
+   "file": "plans/voc/2024/11/tong-mat-bang-masteri-lakeside.jpg",
+   "bytes": 783225,
+   "sha256": "5ce69e6d9af9f785baeed1026602e90140108d127c5606b31e3feb3196bfd1c0",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/02/mat-bang-toa-pr2-the-paris-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2025/02/mat-bang-toa-pr2-the-paris-vinhomes-ocean-park.jpg",
+   "bytes": 817448,
+   "sha256": "0bd5ca4adf724367c02dacfb937c6dceca90ca6cbcbc3951cbc8236e5cd9e3f9",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/03/mat-bang-tong-the-phan-khu-the-paris-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2025/03/mat-bang-tong-the-phan-khu-the-paris-vinhomes-ocean-park.jpg",
+   "bytes": 813483,
+   "sha256": "a7fb117e5344af55cabbc43db46094e2cbf9ce0e16b6f0940bcf7eb639bc4d43",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/04/mat-bang-toa-pr3-phan-khu-the-paris-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2025/04/mat-bang-toa-pr3-phan-khu-the-paris-vinhomes-ocean-park.jpg",
+   "bytes": 735361,
+   "sha256": "e6b4e7da98d326e59af32ab0ee72c8f840c5497587c78a3eb7c126bb2dedcfd9",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/05/mat-bang-toa-pr6-vinhomes-ocean-park.jpg": {
+   "file": "plans/voc/2025/05/mat-bang-toa-pr6-vinhomes-ocean-park.jpg",
+   "bytes": 693534,
+   "sha256": "060f5161d7e73eb3b262d8bf44f270405c521ea28c5dec769d4ed7c10da40eea",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-18-21-toa-palma-1-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-18-21-toa-palma-1-lumiere-orient-pearl.jpg",
+   "bytes": 355002,
+   "sha256": "eedee451db8531e12fec4592a3dbe934f97293ea881422bc3ec5b6b10c065f3b",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-19-21-toa-palma-2-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-19-21-toa-palma-2-lumiere-orient-pearl.jpg",
+   "bytes": 359494,
+   "sha256": "3248c65c925515a85d81bb2a2f92c8b912c00be58cd9d08ea35e2da7f3bb78ef",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-2-toa-palma-1-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-2-toa-palma-1-lumiere-orient-pearl.jpg",
+   "bytes": 371209,
+   "sha256": "50c02900447c902e077edeac0184259a6961a4f7475171949b650d8866ecb8ba",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-2-toa-palma-2-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-2-toa-palma-2-lumiere-orient-pearl.jpg",
+   "bytes": 370042,
+   "sha256": "2e5afec52be5f747f10aa16930a84a13b89e2b60ac0ca56c45e5204fecab3067",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-22-24-26-28-toa-palma-1-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-22-24-26-28-toa-palma-1-lumiere-orient-pearl.jpg",
+   "bytes": 354003,
+   "sha256": "930ba2075649ccfcc6b0ad956d5afe5b8c8d8619d3f2cbb230f5e271cd926403",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-22-24-26-28-toa-palma-2-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-22-24-26-28-toa-palma-2-lumiere-orient-pearl.jpg",
+   "bytes": 357418,
+   "sha256": "35a8fe4eac5a99f89829ce22adc9f40ecc6895e4ff90647bbcf7343008fc8ebb",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-23-25-27-toa-palma-1-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-23-25-27-toa-palma-1-lumiere-orient-pearl.jpg",
+   "bytes": 352963,
+   "sha256": "27d8b4c71697592a3d4f75454f3286c77212e01c06269f2a5beef8e9fd92504d",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-23-25-27-toa-palma-2-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-23-25-27-toa-palma-2-lumiere-orient-pearl.jpg",
+   "bytes": 356217,
+   "sha256": "cb3c52329a339aa756690dd71be4470614a61072910517ed55f5eb0b15204986",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-29-toa-palma-1-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-29-toa-palma-1-lumiere-orient-pearl.jpg",
+   "bytes": 325054,
+   "sha256": "41ab8286f079f436f4f9e161d8195b9084b266d34953b481c3b40688c14222e4",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-29-toa-palma-2-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-29-toa-palma-2-lumiere-orient-pearl.jpg",
+   "bytes": 332739,
+   "sha256": "272445c3f9cea519d6ca6259dfad7f73239eddd56450b9d90ca64bcd2375a538",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-3-5-toa-palma-1-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-3-5-toa-palma-1-lumiere-orient-pearl.jpg",
+   "bytes": 361187,
+   "sha256": "f93b22cd1c9aedeaec1581bd58373ae081360d32ae3722dc85bb8600c14a4e5c",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-3-5-toa-palma-2-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-3-5-toa-palma-2-lumiere-orient-pearl.jpg",
+   "bytes": 363081,
+   "sha256": "7e0c5f934d272c4abf2b05d8bf878eacf97ee93452a2b4d6c5cedd5fc358896f",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-6-17-toa-palma-1-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-6-17-toa-palma-1-lumiere-orient-pearl.jpg",
+   "bytes": 359803,
+   "sha256": "b43d604ea8f23ae8ef8d867b0e1cee8a9b2049afb20d444e7a1ce782285bf6ab",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/09/mat-bang-tang-6-18-toa-palma-2-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/09/mat-bang-tang-6-18-toa-palma-2-lumiere-orient-pearl.jpg",
+   "bytes": 362105,
+   "sha256": "8d0ff72a061fb6969cdaf33147722c93d2e03ba905c1c1bd3b9307588882bb57",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomeoceanpark.com.vn/wp-content/uploads/2025/10/mat-bang-tong-the-lumiere-orient-pearl.jpg": {
+   "file": "plans/voc/2025/10/mat-bang-tong-the-lumiere-orient-pearl.jpg",
+   "bytes": 573202,
+   "sha256": "8af838c6a4129f8566dcb39f07b747c5efaa7e87f8233535ec85c05c92a5fb3c",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2025/09/mat-bang-phan-khu-the-palma-lumiere-orient-pearl.jpg": {
+   "file": "plans/vinhomesland.vn/wp-content/uploads/2025/09/mat-bang-phan-khu-the-palma-lumiere-orient-pearl.jpg",
+   "bytes": 896985,
+   "sha256": "2443a8f7d741912112fdd2e5fc73a2ea77565b7c8ac715cf25f879b1e1621ca1",
+   "fetched": "2026-12-21"
+  }
+ }
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinhomes Ocean Park 1 – Bản đồ 3D & view theo tầng</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <div id="labels"></div>
+
+    <aside id="sidebar" class="panel">
+      <header>
+        <h1>Vinhomes Ocean Park 1</h1>
+        <p>Bản đồ 3D · Gia Lâm, Hà Nội</p>
+        <button id="sidebar-toggle" class="icon-btn" title="Thu gọn / mở danh sách" aria-label="Thu gọn danh sách">☰</button>
+      </header>
+      <div class="sidebar-body">
+        <div class="tabs" role="tablist">
+          <button id="tab-list" role="tab" aria-selected="true" class="on">Danh sách tòa</button>
+          <button id="tab-find" role="tab" aria-selected="false" title="Lọc tòa, mặt tòa và tầng theo hướng, tầm nhìn, nắng, độ yên tĩnh, phong thủy">Tìm theo tiêu chí</button>
+        </div>
+        <div id="pane-list">
+          <input id="search" type="search" placeholder="Tìm tòa: S1.05, Zenpark, Masteri…" autocomplete="off" />
+          <nav id="tower-list"></nav>
+        </div>
+        <div id="pane-find" hidden></div>
+      </div>
+    </aside>
+
+    <section id="info" class="panel" hidden>
+      <button id="info-close" class="icon-btn" title="Bỏ chọn" aria-label="Bỏ chọn">✕</button>
+      <div class="info-head">
+        <span id="info-dot" class="dot"></span>
+        <div>
+          <h2 id="info-name"></h2>
+          <p id="info-group"></p>
+        </div>
+      </div>
+      <dl id="info-facts"></dl>
+      <p id="info-note" class="note"></p>
+      <div class="floor-pick">
+        <label for="floor-range">Tầng <output id="floor-out">1</output> <small id="floor-height"></small></label>
+        <input id="floor-range" type="range" min="1" max="30" step="1" value="1" />
+        <button id="enter-view" class="primary">Xem view từ tầng này</button>
+        <button id="enter-pick" title="Vào xem view và mở sơ đồ tầng để bấm chọn một căn">Chọn căn trên mặt bằng tầng này</button>
+      </div>
+      <div id="plan" hidden>
+        <div class="plan-head"><strong id="plan-title"></strong><small id="plan-src"></small></div>
+        <button id="plan-thumb" title="Bấm để phóng to mặt bằng"><img id="plan-img" alt="" referrerpolicy="no-referrer" /></button>
+        <div id="plan-chips"></div>
+      </div>
+      <p class="links"><a id="link-osm" target="_blank" rel="noopener">OpenStreetMap</a> · <a id="link-gmap" target="_blank" rel="noopener">Google Maps</a></p>
+    </section>
+
+    <section id="env" class="panel">
+      <div class="row">
+        <label for="time-range">Giờ <output id="time-out">09:30</output></label>
+        <input id="time-range" type="range" min="5" max="19" step="0.25" value="9.5" />
+        <select id="month" aria-label="Tháng"></select>
+      </div>
+      <p id="sun-info"></p>
+      <div class="row toggles">
+        <label><input type="checkbox" id="tg-labels" checked /> Nhãn</label>
+        <label><input type="checkbox" id="tg-trees" checked /> Cây</label>
+        <label><input type="checkbox" id="tg-shadows" checked /> Bóng đổ</label>
+        <span class="view-btns">
+          <button id="view-2d" aria-pressed="false" title="Nhìn thẳng từ trên xuống như bản đồ 2D, hướng Bắc ở phía trên (phím 2). Bấm lần nữa để về 3D (phím 3).">Từ trên xuống</button>
+          <button id="reset-view" title="Về góc nhìn 3D tổng quan">Tổng quan</button>
+        </span>
+      </div>
+    </section>
+
+    <div id="fv" hidden>
+      <div class="fv-top panel">
+        <strong id="fv-title"></strong>
+        <span id="fv-sub"></span>
+        <span id="fv-look"></span>
+      </div>
+      <div class="fv-floor panel">
+        <button id="fv-up" title="Lên một tầng (↑)">▲</button>
+        <output id="fv-floor-out">1</output>
+        <input id="fv-range" type="range" min="1" max="30" step="1" value="1" aria-label="Tầng" />
+        <button id="fv-down" title="Xuống một tầng (↓)">▼</button>
+      </div>
+      <div class="fv-bottom panel">
+        <div id="fv-compass"></div>
+        <span class="fv-move" title="Dịch chỗ đứng dọc theo mặt tòa">
+          <button id="fv-left" title="Dịch chỗ đứng sang trái 4 m (A)" aria-label="Dịch sang trái">◀</button>
+          <button id="fv-right" title="Dịch chỗ đứng sang phải 4 m (D)" aria-label="Dịch sang phải">▶</button>
+        </span>
+        <button id="fv-plan" title="Mở sơ đồ tầng để chọn căn / chỗ đứng (M)">Mặt bằng</button>
+        <button id="fv-lock" title="Luôn giữ nguyên chỗ đứng khi xoay hoặc bấm hướng khác (L)">Khoá vị trí</button>
+        <button id="fv-exit" class="primary" title="Thoát (Esc)">Thoát view</button>
+      </div>
+      <div id="picker" class="panel" hidden>
+        <div class="pk-bar">
+          <strong id="pk-title"></strong>
+          <button id="pk-align" title="Căn đường viền tòa cho trùng với hình tòa trong ảnh mặt bằng">Căn chỉnh</button>
+          <button id="pk-zoom" title="Mở ảnh mặt bằng cỡ lớn">Ảnh lớn</button>
+          <button id="pk-close" class="icon-btn" title="Đóng (M)" aria-label="Đóng">✕</button>
+        </div>
+        <div id="pk-tools" hidden>
+          <label>Xoay <input id="pk-rot" type="range" min="-180" max="180" step="0.5" /> <output id="pk-rot-out"></output></label>
+          <button id="pk-r90">+90°</button>
+          <button id="pk-reset">Đặt lại</button>
+          <button id="pk-copy" title="Chép thông số để đưa vào data/floorplans.json">Chép thông số</button>
+          <button id="pk-done" class="primary">Lưu</button>
+        </div>
+        <div id="pk-stage"><div id="pk-world"><img id="pk-img" alt="" referrerpolicy="no-referrer" draggable="false" /><svg id="pk-svg"></svg></div></div>
+        <p id="pk-note"></p>
+      </div>
+      <canvas id="fv-map" class="panel" width="220" height="220"></canvas>
+      <p class="fv-hint">Kéo chuột để nhìn quanh · cuộn để phóng to · ↑ ↓ đổi tầng · ← → xoay · A D dịch dọc mặt tòa</p>
+    </div>
+
+    <div id="lightbox" hidden>
+      <div class="lb-bar">
+        <strong id="lb-title"></strong>
+        <span id="lb-src"></span>
+        <a id="lb-open" target="_blank" rel="noopener"title="Mở ảnh ở trang nguồn (ảnh đang hiện là bản lưu trong dự án)">Mở ảnh gốc</a>
+        <a id="lb-page" target="_blank" rel="noopener">Trang nguồn</a>
+        <button id="lb-close" class="icon-btn" title="Đóng (Esc)" aria-label="Đóng">✕</button>
+      </div>
+      <div id="lb-stage"><img id="lb-img" alt="" referrerpolicy="no-referrer" draggable="false" /><p id="lb-err" hidden>Không tải được ảnh – hãy thử “Mở ảnh gốc” ở trang nguồn.</p></div>
+      <p class="lb-hint">Cuộn để phóng to · kéo để di chuyển · bấm đúp để về vừa khung</p>
+    </div>
+
+    <button id="compass" title="La bàn – bấm để xoay bản đồ về hướng Bắc" aria-label="La bàn, bấm để xoay về hướng Bắc">
+      <svg viewBox="-50 -50 100 100" aria-hidden="true">
+        <circle r="47" class="face" />
+        <g class="rose">
+          <path d="M0-31 7 0H-7Z" class="n" /><path d="M0 31 7 0H-7Z" class="s" />
+          <path d="M-36 0h6M30 0h6" class="tick" />
+          <text y="-36" class="n">B</text><text x="39" y="0">Đ</text><text y="40">N</text><text x="-39" y="0">T</text>
+        </g>
+      </svg>
+      <span id="compass-text"></span>
+    </button>
+    <div id="attrib">Dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors · số tầng theo thông tin công bố · tòa chưa có trên OSM dựng theo mặt bằng dự án</div>
+    <div id="loading">Đang tải dữ liệu bản đồ…</div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
