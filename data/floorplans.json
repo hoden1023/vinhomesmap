@@ -8,6 +8,10 @@
   "ml": {
    "label": "masteriseland.vn",
    "base": "https://masteriseland.vn/wp-content/uploads/"
+  },
+  "vl": {
+   "label": "vinhomesland.vn",
+   "base": "https://vinhomesland.vn/wp-content/uploads/"
   }
  },
  "groups": {
@@ -132,11 +136,116 @@
     ["*", "voc:2019/10/mat-bang-toa-S1.12-final.jpg"]
    ]
   },
+  "S2.01": {
+   "cal": {"s": 0.015813, "rot": -49.8, "x": 0.6013, "y": 0.6428},
+   "page": "https://vinhomesland.vn/toa-s201-vinhomes-ocean-park/",
+   "plans": [
+    ["2-27", "vl:2022/09/mat-bang-toa-s201-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.02": {
+   "cal": {"s": 0.010143, "rot": -50, "x": 0.6125, "y": 0.3464},
+   "page": "https://vinhomesland.vn/toa-s202-vinhomes-ocean-park/",
+   "plans": [
+    ["2-27", "vl:2022/09/mat-bang-toa-s202-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.03": {
+   "cal": {"s": 0.007557, "rot": -50.3, "x": 0.4944, "y": 0.3152},
+   "page": "https://vinhomesland.vn/toa-s203-vinhomes-ocean-park/",
+   "plans": [
+    ["2-26", "vl:2022/09/mat-bang-toa-s203-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.05": {
+   "cal": {"s": 0.010548, "rot": -49.6, "x": 0.4704, "y": 0.3296},
+   "page": "https://vinhomesland.vn/toa-s205-vinhomes-ocean-park/",
+   "plans": [
+    ["2-26", "vl:2022/09/mat-bang-toa-s205-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.06": {
+   "cal": {"s": 0.007728, "rot": -31.9, "x": 0.4953, "y": 0.3193},
+   "page": "https://vinhomesland.vn/toa-s206-vinhomes-ocean-park/",
+   "plans": [
+    ["2-26", "vl:2022/09/mat-bang-toa-s206-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.07": {
+   "cal": {"s": 0.011272, "rot": -31.1, "x": 0.6196, "y": 0.7529},
+   "page": "https://vinhomesland.vn/toa-s207-vinhomes-ocean-park/",
+   "plans": [
+    ["3-25", "vl:2022/09/mat-bang-toa-s207-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.08": {
+   "cal": {"s": 0.00744, "rot": -31, "x": 0.4957, "y": 0.3289},
+   "page": "https://vinhomesland.vn/toa-s208-vinhomes-ocean-park/",
+   "plans": [
+    ["3-26", "vl:2022/09/mat-bang-toa-s208-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.09": {
+   "cal": {"s": 0.01101, "rot": -31.6, "x": 0.6258, "y": 0.7579},
+   "page": "https://vinhomesland.vn/toa-s209-vinhomes-ocean-park/",
+   "plans": [
+    ["3-26", "vl:2022/09/mat-bang-toa-s209-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.10": {
+   "cal": {"s": 0.015544, "rot": -30.4, "x": 0.4706, "y": 0.5476},
+   "page": "https://vinhomesland.vn/toa-s210-vinhomes-ocean-park/",
+   "plans": [
+    ["3-26", "vl:2022/09/mat-bang-toa-s210-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.11": {
+   "cal": {"s": 0.010532, "rot": -31.1, "x": 0.4592, "y": 0.3331},
+   "page": "https://vinhomesland.vn/toa-s211-vinhomes-ocean-park/",
+   "plans": [
+    ["3-26", "vl:2022/09/mat-bang-toa-s211-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.12": {
+   "cal": {"s": 0.010727, "rot": -32.1, "x": 0.5728, "y": 0.4458},
+   "page": "https://vinhomesland.vn/toa-s212-vinhomes-ocean-park/",
+   "plans": [
+    ["3-26", "vl:2022/09/mat-bang-toa-s212-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.15": {
+   "cal": {"s": 0.015418, "rot": -31.9, "x": 0.5163, "y": 0.6521},
+   "page": "https://vinhomesland.vn/toa-s215-vinhomes-ocean-park/",
+   "plans": [
+    ["3-26", "vl:2022/09/mat-bang-toa-s215-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.16": {
+   "cal": {"s": 0.011801, "rot": -30.8, "x": 0.6132, "y": 0.7489},
+   "page": "https://vinhomesland.vn/toa-s216-vinhomes-ocean-park/",
+   "plans": [
+    ["2-26", "vl:2022/09/mat-bang-toa-s216-vinhomes-ocean-park.jpg"]
+   ]
+  },
   "S2.17": {
    "cal": {"s": 0.016007, "rot": -30.5, "x": 0.5744, "y": 0.6402},
    "page": "https://vinhomeoceanpark.com.vn/toa-s2-17-the-s-vista",
    "plans": [
     ["*", "voc:2024/11/mat-bang-toa-s2-17-the-s-vista-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.18": {
+   "cal": {"s": 0.010923, "rot": -31.6, "x": 0.5738, "y": 0.4446},
+   "page": "https://vinhomesland.vn/toa-s218-vinhomes-ocean-park/",
+   "plans": [
+    ["3-26", "vl:2022/09/mat-bang-toa-s218-vinhomes-ocean-park.jpg"]
+   ]
+  },
+  "S2.19": {
+   "cal": {"s": 0.010166, "rot": -31, "x": 0.4599, "y": 0.3408},
+   "page": "https://vinhomesland.vn/toa-s219-vinhomes-ocean-park/",
+   "plans": [
+    ["3-26", "vl:2022/09/mat-bang-toa-s219-vinhomes-ocean-park.jpg"]
    ]
   },
   "R1.01": {

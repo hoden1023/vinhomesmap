@@ -50,8 +50,8 @@ export class FloorView {
   /** Chuyển sang đứng ở mặt tòa quay về hướng `deg` và nhìn thẳng ra. */
   faceTo(deg) { this.yaw = ((deg % 360) + 360) % 360; if (!this.locked) { this.anchor = null; this.pinned = false; } this.apply(); }
   /** Đứng ở mặt ngoài gần điểm (x, y) nhất – dùng khi chọn một căn trên mặt bằng – và nhìn thẳng ra. */
-  standAt(x, y) {
-    const an = nearestAnchor(this.tower, this.eyeHeight, [x, y]);
+  standAt(x, y, faceDeg = null) {
+    const an = nearestAnchor(this.tower, this.eyeHeight, [x, y], faceDeg);
     if (!an) return;
     this.anchor = an; this.pinned = true; this.yaw = an.nb; this.pitch = -6;
     this.apply();

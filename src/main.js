@@ -138,7 +138,7 @@ async function init() {
       if (fv.active) exitFloorView();
       select(world.byId.get(r.tower.id), { fly: !view });
       floor = r.bestFloor; renderFloor(); syncHash();
-      if (view) { jumpToTower(r.tower); enterFloorView(r.deg); const p = r.stand || r.m.point; fv.standAt(p[0], p[1]); }
+      if (view) { jumpToTower(r.tower); enterFloorView(r.deg); const p = r.stand || r.m.point; fv.standAt(p[0], p[1], r.deg); }
     },
   });
   const setTab = (find) => {

@@ -230,7 +230,12 @@ export function facadeAnchor(tower, elev, yawDeg, maxDev = 60) {
 }
 
 /** Điểm đứng trên mặt ngoài gần điểm `p` nhất (ví dụ: điểm bấm vào một căn hộ trên mặt bằng). */
-export function nearestAnchor(tower, elev, p) {
+/** faceDeg (tuỳ chọn): chỉ nhận các đoạn tường quay về hướng đó (±46°) – để điểm sát góc tòa không bị bắt nhầm sang mặt bên cạnh. */
+export function nearestAnchor(tower, elev, p, faceDeg = null) {
+  if (faceDeg != null) return nearestAnchorOn(tower, elev, p, faceDeg) || nearestAnchorOn(tower, elev, p, null);
+  return nearestAnchorOn(tower, elev, p, null);
+}
+function nearestAnchorOn(tower, elev, p, faceDeg) {
   const rings = ringsAt(tower, elev);
   let best = null, bd = Infinity;
   rings.forEach((r, ri) => {
@@ -241,6 +246,7 @@ export function nearestAnchor(tower, elev, p) {
       const d = Math.hypot(a[0] + ex * f - p[0], a[1] + ey * f - p[1]);
       if (d >= bd) continue;
       const an = anchorAt(rings, ri, ei, f);
+      if (faceDeg != null && angDiffDeg(an.nb, faceDeg) > 46) continue;
       if (!blockedAnchor(an, rings)) { bd = d; best = an; }
     }
   });
