@@ -1,5 +1,5 @@
 // Bảng "Tìm theo tiêu chí" trong thanh bên: nhập tiêu chí → danh sách mặt tòa / dải tầng phù hợp + tô sáng trên bản đồ.
-import { buildProfiles, search, kua, KUA_LABELS, SUN_OPTS, QUIET_OPTS, searchable, OPEN_CAP, COMPASS, COMPASS_SHORT } from './finder.js';
+import { buildProfiles, search, kua, napAm, KUA_LABELS, FLOOR_REL, SUN_OPTS, QUIET_OPTS, searchable, OPEN_CAP, COMPASS, COMPASS_SHORT } from './finder.js';
 import { GROUP_ORDER, GROUP_COLOR } from './world.js';
 import { UNIT_TYPES, UNIT_TYPE_TITLE } from './units.js';
 
@@ -27,11 +27,13 @@ export class Finder {
         <div class="f-field f-inline"><label class="f-lab" for="f-sun">Nắng</label><select id="f-sun">${opts(SUN_OPTS)}</select></div>
         <div class="f-field f-inline"><label class="f-lab" for="f-quiet">Yên tĩnh</label><select id="f-quiet">${opts(QUIET_OPTS)}</select></div>
         <div class="f-field f-inline"><label class="f-lab" for="f-group">Phân khu</label><select id="f-group"><option value="">Tất cả</option>${groups.map((g) => `<option>${g}</option>`).join('')}</select></div>
-        <div class="f-field"><span class="f-lab">Phong thủy (Bát trạch)</span>
+        <div class="f-field"><span class="f-lab">Phong thủy theo tuổi</span>
           <div class="f-inline"><label>Năm sinh <input id="f-year" type="number" min="1900" max="2100" inputmode="numeric" placeholder="âm lịch" /></label>
           <select id="f-gender" aria-label="Giới tính"><option value="m">Nam</option><option value="f">Nữ</option></select></div>
           <p id="f-kua" class="f-note" hidden></p>
           <label class="f-check" id="f-kua-wrap" hidden><input type="checkbox" id="f-kua-only" checked /> Chỉ lấy hướng hợp tuổi</label>
+          <p id="f-menh" class="f-note" hidden></p>
+          <label class="f-check" id="f-menh-wrap" hidden><input type="checkbox" id="f-menh-only" /> Chỉ lấy tầng hợp tuổi</label>
         </div>
       </details>
       <p id="f-status" class="f-note"></p>
@@ -49,8 +51,14 @@ export class Finder {
     this.root.querySelectorAll('.f-chips button.on').forEach((b) => b.classList.remove('on'));
     this.root.querySelectorAll('input[type=number]').forEach((i) => (i.value = ''));
     this.root.querySelectorAll('select').forEach((s) => (s.selectedIndex = 0));
-    this.$('#f-kua-only').checked = true;
+    this.$('#f-kua-only').checked = true; this.$('#f-menh-only').checked = false;
     this.run();
+  }
+
+  /** Hồ sơ tầm nhìn của mọi mặt tòa: chỉ tính một lần, dùng chung cho thẻ này và chế độ dễ dùng. */
+  ensureProfiles(onProgress) {
+    if (onProgress) (this._listeners ||= []).push(onProgress);
+    return (this._building ||= buildProfiles(this.data, (k) => this._listeners?.forEach((fn) => fn(k))).then((p) => (this.profiles = p)));
   }
 
   /** Bật / tắt khi đổi thẻ; tắt thì bỏ tô sáng trên bản đồ. */
@@ -59,7 +67,7 @@ export class Finder {
     if (!on) { this.world.setFilter(null); this.onChange?.(); return; }
     if (!this.profiles) {
       this.$('#f-status').textContent = 'Đang tính tầm nhìn cho từng mặt tòa…';
-      this.profiles = await buildProfiles(this.data, (k) => { this.$('#f-status').textContent = `Đang tính tầm nhìn cho từng mặt tòa… ${Math.round(k * 100)}%`; });
+      await this.ensureProfiles((k) => { this.$('#f-status').textContent = `Đang tính tầm nhìn cho từng mặt tòa… ${Math.round(k * 100)}%`; });
     }
     if (this.active) this.run();
   }
@@ -73,6 +81,7 @@ export class Finder {
       types: new Set([...this.root.querySelectorAll('#f-types button.on')].map((b) => b.dataset.type)),
       fMin: num('#f-fmin'), fMax: num('#f-fmax'), water: on('water'), green: on('green'), open: on('open'),
       sun: $('#f-sun').value, quiet: +$('#f-quiet').value, group: $('#f-group').value, kua: k, kuaOnly: $('#f-kua-only').checked,
+      menh: year ? napAm(year) : null, menhOnly: $('#f-menh-only').checked,
     };
   }
 
@@ -85,7 +94,14 @@ export class Finder {
       $('#f-kua').textContent = `Cung ${c.kua.name} (${c.kua.group}) – hợp: ${c.kua.dirs.slice(0, 4).map((d, i) => `${COMPASS_SHORT[d]} ${KUA_LABELS[i]}`).join(', ')}.`;
       $('#f-kua').title = 'Tính theo hướng ban công / mặt thoáng của căn. Năm sinh theo âm lịch: sinh trước Tết thì lấy năm trước.';
     }
-    const nCrit = (c.dirs.size ? 1 : 0) + (c.types.size ? 1 : 0) + (c.fMin || c.fMax ? 1 : 0) + c.water + c.green + c.open + (c.sun ? 1 : 0) + (c.quiet ? 1 : 0) + (c.group ? 1 : 0) + (c.kua && c.kuaOnly ? 1 : 0);
+    // mệnh ngũ hành và các tầng hợp
+    $('#f-menh').hidden = $('#f-menh-wrap').hidden = !c.menh;
+    if (c.menh) {
+      const mh = c.menh, d = (r) => mh.digits(r).join(', ');
+      $('#f-menh').textContent = `Mệnh ${mh.hanh} (${mh.name}, ${mh.canChi}) – tầng hợp: số cuối ${d(0)} (${mh.sinh} sinh ${mh.hanh}) và ${d(1)} (cùng hành); kỵ số cuối ${d(4)} (${mh.khac} khắc ${mh.hanh}).`;
+      $('#f-menh').title = 'Mệnh lấy theo nạp âm của năm sinh âm lịch. Hành của tầng lấy theo chữ số cuối: 1-6 Thủy, 2-7 Hỏa, 3-8 Mộc, 4-9 Kim, 5-0 Thổ. Số tầng là số thứ tự thật của tầng; tòa nào ghi 12A thay cho 13 thì số trên hợp đồng có thể khác.';
+    }
+    const nCrit = (c.dirs.size ? 1 : 0) + (c.types.size ? 1 : 0) + (c.fMin || c.fMax ? 1 : 0) + c.water + c.green + c.open + (c.sun ? 1 : 0) + (c.quiet ? 1 : 0) + (c.group ? 1 : 0) + (c.kua && c.kuaOnly ? 1 : 0) + (c.menh && c.menhOnly ? 1 : 0);
     $('#f-count').textContent = nCrit ? `· đang bật ${nCrit}` : '';
     $('#f-clear').hidden = !nCrit;
     this.results = search(this.data, this.profiles, c);
@@ -113,7 +129,8 @@ export class Finder {
       const head = el('div', 'fr-head'), dot = el('span', 'dot');
       dot.style.setProperty('--c', GROUP_COLOR[t.group] || '#888');
       const name = el('strong', null, `${t.code && t.code !== '—' ? t.code : t.name} · mặt ${r.short} ${r.deg}°`);
-      const fl = el('span', 'fr-floors', 'Tầng ' + r.ranges.map(([a, b]) => (a === b ? a : `${a}–${b}`)).join(', '));
+      // nhiều dải rời nhau (ví dụ khi chỉ lấy tầng hợp tuổi) thì ghi gọn, danh sách tầng nằm ở dòng dưới
+      const fl = el('span', 'fr-floors', r.ranges.length > 3 ? `${r.floors.length} tầng trong ${r.floors[0]}–${r.floors[r.floors.length - 1]}` : 'Tầng ' + r.ranges.map(([a, b]) => (a === b ? a : `${a}–${b}`)).join(', '));
       head.append(dot, name, fl);
       const tags = el('div', 'fr-tags');
       const tag = (text, cls) => tags.append(el('span', cls || null, text));
@@ -123,6 +140,13 @@ export class Finder {
       tag(m.open >= OPEN_CAP - 1 ? `Thoáng ${OPEN_CAP} m+` : `Chắn ở ${Math.round(m.open)} m`);
       tag(`Đường lớn ${Math.round(m.roadDist / 10) * 10} m`);
       if (c.sun || m.sunSummerPM >= 2) tag(m.sunSummerPM >= 2 ? `Nắng chiều hè ${fmt1(m.sunSummerPM)} h` : c.sun === 'winter' ? `Nắng đông ${fmt1(m.sunWinter)} h` : c.sun === 'morning' ? `Nắng sáng ${fmt1(m.sunSummerAM)} h` : 'Không nắng chiều hè', m.sunSummerPM >= 2 ? 'bad' : null);
+      let menhLine = null;
+      if (r.goodFloors) {
+        menhLine = el('div', 'fr-menh');
+        if (r.goodFloors.length) menhLine.append(el('b', null, `Tầng hợp mệnh ${c.menh.hanh}:`), ' ' + r.goodFloors.join(', '));
+        else menhLine.append(`Không có tầng hợp mệnh ${c.menh.hanh} trong dải này`);
+        menhLine.title = r.goodFloors.map((n) => `Tầng ${n}: ${FLOOR_REL[c.menh.rank(n)].toLowerCase()}`).join(' · ');
+      }
       let unitLine = null;
       if (r.units) {
         // gom theo loại chính xác (2PN, 2PN+1…): mã căn + khoảng diện tích thông thủy
@@ -142,7 +166,7 @@ export class Finder {
       view.addEventListener('click', (e) => { e.stopPropagation(); this.pick(r, li, true); });
       tags.append(view);
       li.title = `${t.name} – mặt hướng ${r.name} (${r.deg}°), số liệu ở tầng ${r.bestFloor}:\nthấy hồ ${Math.round(m.water * 100)}% góc nhìn, cây xanh ${Math.round(m.green * 100)}%, vật chắn ngang tầm mắt cách ${m.open >= OPEN_CAP - 1 ? 'hơn ' + OPEN_CAP : Math.round(m.open)} m\nđường lớn gần nhất${m.roadName ? ` (${m.roadName})` : ''} cách ${Math.round(m.roadDist)} m\nnắng trực tiếp: tháng 6 sáng ${fmt1(m.sunSummerAM)} h, chiều (sau 14h) ${fmt1(m.sunSummerPM)} h; tháng 12 ${fmt1(m.sunWinter)} h`;
-      li.append(head, ...(unitLine ? [unitLine] : []), tags);
+      li.append(head, ...(unitLine ? [unitLine] : []), ...(menhLine ? [menhLine] : []), tags);
       li.addEventListener('click', () => this.pick(r, li, false));
       li.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.pick(r, li, false); } });
       return li;

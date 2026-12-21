@@ -5,8 +5,12 @@ import { buildWorld, GROUP_ORDER, GROUP_COLOR } from './world.js';
 import { SkyAndSun } from './sun.js';
 import { FloorView } from './floorview.js';
 import { PlanPicker } from './planpicker.js';
+import { ZoomView } from './zoomview.js';
 import { initPlanImages, setPlanSrc, planFallback, planSavedDate } from './planimg.js';
 import { Finder } from './finderui.js';
+import { EasyMode } from './easy.js';
+import { parseUnitCode, unitCodeText, plainType, unitHint } from './unitcode.js';
+import { unitsOf } from './units.js';
 import { floorElevation, compassName, facadeDirections, COMPASS, COMPASS_SHORT } from './geo.js';
 
 const $ = (s) => document.querySelector(s);
@@ -73,9 +77,16 @@ async function init() {
     camera.updateProjectionMatrix();
     cam2.left = (-SPAN0 / 2) * (w / h); cam2.right = (SPAN0 / 2) * (w / h);
     cam2.updateProjectionMatrix();
+    applyInset();
     if (fv.active) fv.apply();
   }
   window.addEventListener('resize', resize);
+  // Phần màn hình bị một khung che (chế độ dễ dùng): dời tâm khung nhìn 3D sang giữa phần còn thấy.
+  const inset = { left: 0, bottom: 0 };
+  function applyInset() {
+    if (fv.active || (!inset.left && !inset.bottom)) camera.clearViewOffset();
+    else camera.setViewOffset(window.innerWidth, window.innerHeight, -inset.left / 2, inset.bottom / 2, window.innerWidth, window.innerHeight);
+  }
 
   // ---------- Trạng thái ----------
   let selected = null; // entry trong world.towers
@@ -83,6 +94,7 @@ async function init() {
   let showLabels = true;
   let anim = null;
   let savedOrbit = null;
+  let easy = null; // chế độ dễ dùng (tạo sau khi có đủ các hàm bên dưới)
 
   const fv = new FloorView({ camera, dom: canvas, data, minimap: $('#fv-map'), onChange: updateFvHud });
 
@@ -117,8 +129,24 @@ async function init() {
     det.append(sum, grid);
     listEl.append(det);
   }
+  // Gõ mã căn (ZR2.1409, "zr2 14 09"…) vào ô tìm: hiện nút xem view căn đó ngay trên danh sách, Enter cũng mở.
+  // Mã gõ chưa đúng thì hiện lời giải thích và các gợi ý bấm được (unitcode.js).
+  let unitHit = null;
+  const openUnitHit = () => { $('#search').value = unitHit.code; showUnit(unitHit); };
+  const pickUnitHint = (sg) => { const inp = $('#search'); inp.value = sg.text; inp.dispatchEvent(new Event('input')); if (sg.full && unitHit?.ok) openUnitHit(); else inp.focus(); };
+  $('#search').addEventListener('keydown', (e) => { if (e.key === 'Enter' && unitHit?.ok) openUnitHit(); });
   $('#search').addEventListener('input', (ev) => {
-    const q = ev.target.value.trim().toLowerCase();
+    let q = ev.target.value.trim().toLowerCase();
+    unitHit = q ? parseUnitCode(data, q) : null;
+    // ô này trước hết để lọc tên tòa: chỉ coi là mã căn khi đọc được, hoặc khi đã gõ tới phần số tầng / số căn
+    const box = $('#unit-hit'), asCode = unitHit && (unitHit.ok || (unitHit.tower ? !unitHit.towerOnly : !unitHit.partial && /\d{3}/.test(q)));
+    box.hidden = !asCode;
+    if (asCode) {
+      const kids = unitHint(unitHit, pickUnitHint);
+      if (unitHit.ok) { const b = document.createElement('button'); b.className = 'primary'; b.type = 'button'; b.textContent = `Xem view căn ${unitHit.code}`; b.addEventListener('click', openUnitHit); kids.unshift(b); }
+      box.replaceChildren(...kids);
+    }
+    if (unitHit?.tower) q = unitHit.tower.code.toLowerCase(); // danh sách bên dưới chỉ còn tòa của mã căn
     for (const det of listEl.children) {
       let any = false;
       for (const b of det.querySelectorAll('button')) { const ok = !q || b.dataset.q.includes(q); b.hidden = !ok; any ||= ok; }
@@ -134,13 +162,27 @@ async function init() {
   const finder = new Finder({
     data, world, root: $('#pane-find'),
     onChange: () => { lastLabel = 0; },
-    onPick: (r, view) => {
-      if (fv.active) exitFloorView();
-      select(world.byId.get(r.tower.id), { fly: !view });
-      floor = r.bestFloor; renderFloor(); syncHash();
-      if (view) { jumpToTower(r.tower); enterFloorView(r.deg); const p = r.stand || r.m.point; fv.standAt(p[0], p[1], r.deg); }
-    },
+    onPick: showResult,
   });
+  /** Chọn tòa và tầng của một kết quả tìm kiếm; view = vào xem cảnh ngay tại điểm đứng của kết quả. */
+  function showResult(r, view) {
+    if (fv.active) exitFloorView();
+    select(world.byId.get(r.tower.id), { fly: !view });
+    floor = r.bestFloor; renderFloor(); syncHash();
+    if (view) { jumpToTower(r.tower); enterFloorView(r.deg); const p = r.stand || r.m.point; fv.standAt(p[0], p[1], r.deg); }
+  }
+  /** Vào xem cảnh từ đúng một căn (kết quả của parseUnitCode): đứng ở mặt ngoài của căn, nhìn thẳng ra. */
+  let fvUnit = null; // căn đang đứng xem: { unit, pos } – hết hiệu lực khi dịch chỗ đứng đi nơi khác
+  function showUnit(hit) {
+    if (fv.active) exitFloorView();
+    if (easy?.active) easy.beginView(hit.tower.id);
+    select(world.byId.get(hit.tower.id), { fly: false });
+    floor = hit.floor; renderFloor();
+    jumpToTower(hit.tower); enterFloorView(hit.unit.deg);
+    fv.standAt(hit.unit.wall[0], hit.unit.wall[1], hit.unit.deg);
+    fvUnit = { unit: hit.unit, pos: [...fv.pos] };
+    updateFvHud();
+  }
   const setTab = (find) => {
     $('#tab-list').classList.toggle('on', !find); $('#tab-find').classList.toggle('on', find);
     $('#tab-list').setAttribute('aria-selected', !find); $('#tab-find').setAttribute('aria-selected', find);
@@ -175,6 +217,9 @@ async function init() {
     $('#info-group').textContent = t.group + (t.inOCP ? '' : ' · ngoài Ocean Park 1') + (t.planned ? ' · chưa mở bán' : t.underConstruction ? (t.footprintSource === 'plan' ? ' · đang xây' : ' · đang xây (theo OSM)') : '');
     const SRC = { official: 'kênh của chủ đầu tư', web: 'trang dự án / môi giới', estimate: 'ước tính', osm: 'OpenStreetMap', default: 'mặc định', computed: 'tính từ số tầng' };
     const link = (ref) => { if (!ref) return null; const a = document.createElement('a'); a.href = ref.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = ref.label; return a; };
+    // ba con số chính ở đầu bảng; nguồn và cách tính nằm trong bảng chi tiết bên dưới
+    const stat = (v, k) => { const d = document.createElement('div'), b = document.createElement('b'), sp = document.createElement('span'); b.textContent = v; sp.textContent = k; d.append(b, sp); return d; };
+    $('#info-stats').replaceChildren(stat(`${t.levels}`, 'tầng nổi'), stat(`${t.heightSource === 'osm' ? '' : '≈ '}${fmt(t.height, 0)} m`, 'chiều cao'), stat(`${fmt(t.floorH, 2)} m`, 'cao mỗi tầng'));
     const dl = $('#info-facts'); dl.replaceChildren();
     const row = (k, v, sub) => {
       const dt = document.createElement('dt'); dt.textContent = k;
@@ -239,34 +284,38 @@ async function init() {
   const planFor = (t, f) => { const ps = towerPlans(t); return ps.find((p) => p.set && p.set.has(f)) || ps.find((p) => !p.set) || null; };
   const planCaption = (t, p, f) => `${t.name} – ${p.set ? `mặt bằng tầng ${p.label}` : 'mặt bằng điển hình'}${f && p.set && p.set.size > 1 ? ` (đang xem tầng ${f})` : ''}`;
 
-  const lb = { el: $('#lightbox'), img: $('#lb-img'), stage: $('#lb-stage'), s: 1, x: 0, y: 0, drag: null };
-  const lbApply = () => { lb.img.style.transform = `translate(${lb.x}px, ${lb.y}px) scale(${lb.s})`; };
+  const lb = { el: $('#lightbox'), img: $('#lb-img'), stage: $('#lb-stage') };
+  lb.view = new ZoomView(lb.stage, lb.img, { onChange: (v) => { $('#lb-fit').disabled = v.atFit; $('#lb-out').disabled = v.atFit; $('#lb-in').disabled = v.k >= v.maxK * 0.999; } });
   function openLightbox({ title, url, src, page }) {
     $('#lb-title').textContent = title;
     $('#lb-src').textContent = src ? `Nguồn: ${src}${planSavedDate() ? ` · bản lưu ${planSavedDate().split('-').reverse().join('/')}` : ''}` : '';
     $('#lb-open').href = url;
     $('#lb-page').hidden = !page; if (page) $('#lb-page').href = page;
     $('#lb-err').hidden = true; lb.img.hidden = false;
-    lb.s = 1; lb.x = lb.y = 0; lbApply();
-    setPlanSrc(lb.img, url);
+    lb.view.reset(); // ẩn ảnh tới khi tải xong và đã căn vừa trọn khung
     lb.el.hidden = false;
+    setPlanSrc(lb.img, url);
+    lb.view.check();
   }
   const closeLightbox = () => { lb.el.hidden = true; };
   lb.img.addEventListener('error', () => { if (planFallback(lb.img)) return; lb.img.hidden = true; $('#lb-err').hidden = false; });
   $('#lb-close').addEventListener('click', closeLightbox);
-  lb.el.addEventListener('click', (e) => { if (e.target === lb.el) closeLightbox(); });
-  lb.stage.addEventListener('wheel', (e) => {
+  $('#lb-in').addEventListener('click', () => lb.view.zoomBy(1.5));
+  $('#lb-out').addEventListener('click', () => lb.view.zoomBy(1 / 1.5));
+  $('#lb-fit').addEventListener('click', () => lb.view.fit(true));
+  const lbKey = (e) => {
+    const k = e.key, step = 80;
+    if (k === 'Escape') closeLightbox();
+    else if (k === '+' || k === '=') lb.view.zoomBy(1.5);
+    else if (k === '-' || k === '_') lb.view.zoomBy(1 / 1.5);
+    else if (k === '0') lb.view.fit(true);
+    else if (k === 'ArrowLeft') lb.view.panBy(step, 0, true);
+    else if (k === 'ArrowRight') lb.view.panBy(-step, 0, true);
+    else if (k === 'ArrowUp') lb.view.panBy(0, step, true);
+    else if (k === 'ArrowDown') lb.view.panBy(0, -step, true);
+    else return;
     e.preventDefault();
-    const r = lb.stage.getBoundingClientRect(), cx = e.clientX - r.left - r.width / 2, cy = e.clientY - r.top - r.height / 2;
-    const s1 = THREE.MathUtils.clamp(lb.s * Math.exp(-e.deltaY * 0.001), 1, 8), k = s1 / lb.s;
-    lb.x = cx - (cx - lb.x) * k; lb.y = cy - (cy - lb.y) * k; lb.s = s1;
-    if (s1 === 1) lb.x = lb.y = 0;
-    lbApply();
-  }, { passive: false });
-  lb.stage.addEventListener('pointerdown', (e) => { lb.drag = { x: e.clientX - lb.x, y: e.clientY - lb.y }; lb.stage.setPointerCapture(e.pointerId); });
-  lb.stage.addEventListener('pointermove', (e) => { if (!lb.drag) return; lb.x = e.clientX - lb.drag.x; lb.y = e.clientY - lb.drag.y; lbApply(); });
-  lb.stage.addEventListener('pointerup', () => { lb.drag = null; });
-  lb.stage.addEventListener('dblclick', () => { lb.s = 1; lb.x = lb.y = 0; lbApply(); });
+  };
 
   function openPlan(t, f) {
     const p = planFor(t, f);
@@ -304,9 +353,48 @@ async function init() {
   }
   $('#plan-thumb').addEventListener('click', () => openPlan(selected.info, floor));
   $('#plan-img').addEventListener('error', (e) => { if (!planFallback(e.target)) $('#plan-thumb').classList.add('err'); });
-  const picker = new PlanPicker({ fv, planFor, openImage: openPlan });
+  const picker = new PlanPicker({ fv, planFor, openImage: openPlan, anchor: $('#fv-plan') });
   $('#fv-plan').addEventListener('click', () => { picker.toggle(); updateFvHud(); });
   $('#enter-pick').addEventListener('click', () => { enterFloorView(); picker.show(); });
+
+  // ---------- Chế độ dễ dùng (mặc định) / chế độ nâng cao ----------
+  // Lựa chọn của người dùng được nhớ trong trình duyệt; lần đầu vào là chế độ dễ dùng.
+  const MODE_KEY = 'ocp1.mode';
+  let booting = true; // lúc mở trang chỉ áp chế độ, không ghi đè lựa chọn đã lưu và không sửa địa chỉ
+  easy = new EasyMode({
+    root: $('#easy'), mapUi: $('#ez-map'), data, world,
+    getProfiles: (onProgress) => finder.ensureProfiles(onProgress),
+    viewResult: (r) => showResult(r, true),
+    findUnit: (text) => parseUnitCode(data, text), viewUnit: (hit) => showUnit(hit),
+    openPlan, hasPlan: (t) => towerPlans(t).length > 0,
+    map: {
+      zoom(f) { // lại gần / ra xa điểm đang ngắm
+        const off = camera.position.clone().sub(controls.target);
+        off.setLength(THREE.MathUtils.clamp(off.length() * f, controls.minDistance * 2, 6500));
+        flyTo(controls.target.clone().add(off), controls.target.clone(), 380);
+      },
+      rotate(deg) { rotateTo(cameraHeading() + deg, 520); },
+      home() { // khung che bớt bản đồ nên lùi ra xa đủ để phần còn thấy vẫn chứa trọn khu
+        select(null);
+        flyTo(HOME.target.clone().add(HOME.pos.clone().sub(HOME.target).multiplyScalar(insetScale())), HOME.target, 900);
+      },
+      focus(t, side = null) { select(world.byId.get(t.id)); flyToTower(t, { side, far: 1 + (insetScale(25) - 1) * 0.6 }); },
+      clear() { if (selected) select(null); },
+      refresh() { lastLabel = 0; },
+      setInset(left, bottom) { inset.left = left; inset.bottom = bottom; applyInset(); },
+    },
+    onToggle: (on) => {
+      if (fv.active) exitFloorView();
+      if (on && mode2d) to3d({ tilt: true });
+      if (!booting) { // người dùng tự bấm chuyển: nhớ lại, và bỏ ?de-dung / ?nang-cao / #tower=… cũ để tải lại không bị ép ngược
+        try { localStorage.setItem(MODE_KEY, on ? 'easy' : 'advanced'); } catch { /* không lưu được thì thôi */ }
+        history.replaceState(null, '', location.pathname);
+      }
+      if (!on) { if (finder.active) finder.run(); else world.setFilter(null); syncHash(); }
+      lastLabel = 0; shadowsDirty = true;
+    },
+  });
+  $('#easy-open').addEventListener('click', () => easy.open());
 
   function renderFloor() {
     const t = selected.info;
@@ -334,7 +422,14 @@ async function init() {
     camera.position.copy(target).add(new THREE.Vector3(-260, 300, 420));
     controls.update();
   }
-  function flyToTower(t) {
+  /** Hệ số lùi máy quay khi một khung đang che bớt màn hình: phần còn thấy hẹp hơn nên phải đứng xa hơn. */
+  function insetScale(wantH = 33) {
+    const t = Math.tan((camera.fov * RAD) / 2);
+    const tanV = t * (1 - inset.bottom / window.innerHeight), tanH = t * camera.aspect * (1 - inset.left / window.innerWidth);
+    return THREE.MathUtils.clamp(Math.max(t / tanV, Math.tan(wantH * RAD) / tanH), 1, 3.4);
+  }
+  /** side: hướng la bàn (độ) của mặt tòa cần thấy – máy quay đứng chếch về phía đó; bỏ trống thì giữ hướng đang nhìn. */
+  function flyToTower(t, { side = null, far = 1 } = {}) {
     if (mode2d) { // 2D: dời tâm tới tòa, phóng vào nếu đang nhìn quá rộng
       anim = { two: { t0: controls2.target.clone(), t1: new THREE.Vector3(t.c[0], 0, -t.c[1]), z0: cam2.zoom, z1: Math.max(cam2.zoom, SPAN0 / 480) }, start: performance.now(), ms: 800 };
       return;
@@ -342,8 +437,9 @@ async function init() {
     const target = new THREE.Vector3(t.c[0], t.height * 0.45, -t.c[1]);
     const off = camera.position.clone().sub(controls.target);
     off.y = 0;
+    if (side != null) off.set(Math.sin((side + 25) * RAD), 0, -Math.cos((side + 25) * RAD));
     if (off.lengthSq() < 1) off.set(0, 0, 1);
-    const dist = THREE.MathUtils.clamp(t.height * 2.6, 240, 620);
+    const dist = THREE.MathUtils.clamp(t.height * 2.6, 240, 620) * far;
     off.normalize().multiplyScalar(dist * 0.85);
     flyTo(target.clone().add(off).setY(t.height * 0.45 + dist * 0.6), target);
   }
@@ -431,29 +527,42 @@ async function init() {
     $('#fv').hidden = false;
     world.setFloorBand(null);
     world.setCompass(null);
+    camera.clearViewOffset();
     $('#fv-range').max = selected.info.levels;
     fv.enter(selected.info, floor, yawDeg);
     shadowsDirty = true;
   }
   function exitFloorView() {
     if (!fv.active) return;
-    picker.close();
+    picker.close(true);
+    setFvClean(false);
+    fvUnit = null;
     fv.exit();
     document.body.classList.remove('fv-on');
     $('#fv').hidden = true;
     camera.fov = 50; camera.near = 2; camera.updateProjectionMatrix();
+    applyInset();
     if (savedOrbit) { camera.position.copy(savedOrbit.pos); controls.target.copy(savedOrbit.target); }
     controls.enabled = !mode2d; controls2.enabled = mode2d; ctl().update();
     lastLabel = 0; lastHeading = null;
     world.setCompass(selected ? selected.info : null);
     renderFloor();
+    // chế độ dễ dùng: bỏ link cảnh nhìn trên thanh địa chỉ, để tải lại trang không mở lại cảnh vừa thoát
+    if (easy.active && location.hash) history.replaceState(null, '', location.pathname + location.search);
     syncHash();
+    easy.onViewExit();
   }
   function updateFvHud() {
     const t = fv.tower;
     floor = fv.floor;
+    if (fvUnit && Math.hypot(fv.pos[0] - fvUnit.pos[0], fv.pos[1] - fvUnit.pos[1]) > 1.5) fvUnit = null; // đã rời khỏi căn
     $('#fv-title').textContent = `${t.name} · Tầng ${fv.floor}/${t.levels}`;
-    $('#fv-sub').textContent = `Tầm mắt ≈ ${fmt(fv.eyeHeight, 1)} m · Đứng ở mặt ${compassName(fv.anchor.nb)} (${Math.round(fv.anchor.nb) % 360}°) · Nhìn về ${compassName(fv.yaw)} (${Math.round(fv.yaw) % 360}°)${fv.locked ? ' · đã khoá vị trí' : ''}`;
+    if (fvUnit) {
+      const u = fvUnit.unit, us = unitsOf(t);
+      $('#fv-unit').textContent = `Căn ${unitCodeText(t, fv.floor, u)} · ${plainType(u.type)}${u.area ? ` · ${fmt(u.area, 1)} m²` : ''}`
+        + (us && !us.onFloor(fv.floor) ? ` · tầng ${fv.floor} dùng mặt bằng khác tầng điển hình, vị trí căn có thể lệch` : '');
+    } else $('#fv-unit').textContent = '';
+    $('#fv-sub').textContent = `Tầm mắt ≈ ${fmt(fv.eyeHeight, 1)} m · Đứng ở mặt ${compassName(fv.anchor.nb)} (${Math.round(fv.anchor.nb) % 360}°) · Nhìn về ${compassName(fv.yaw)} (${Math.round(fv.yaw) % 360}°)${fv.locked ? ' · đang giữ chỗ đứng' : ''}`;
     const look = fv.lookingAt();
     $('#fv-look').textContent = look.length ? 'Nhìn về: ' + look.map((l) => `${l.name} (${l.dist < 1000 ? fmt(Math.round(l.dist / 10) * 10) + ' m' : fmt(l.dist / 1000, 1) + ' km'})`).join(' · ') : '';
     $('#fv-floor-out').textContent = fv.floor;
@@ -469,7 +578,7 @@ async function init() {
   const angDiff = (a, b) => Math.abs(((a - b + 540) % 360 + 360) % 360 - 180);
   function buildFvDirs(t) {
     const dirs = facadeDirections(t).sort((a, b) => a.deg - b.deg);
-    const list = dirs.length ? dirs.map((d) => ({ deg: d.deg, text: `${d.short} ${d.deg}°`, title: `Mặt hướng ${d.name} (${d.deg}°)` }))
+    const list = dirs.length ? dirs.map((d) => ({ deg: d.deg, text: d.name, title: `Mặt hướng ${d.name} (${d.deg}°)` }))
       : COMPASS_SHORT.map((s, i) => ({ deg: i * 45, text: s, title: `Nhìn về hướng ${COMPASS[i]}` }));
     compassEl.replaceChildren(...list.map((d) => {
       const b = document.createElement('button');
@@ -486,11 +595,47 @@ async function init() {
   $('#fv-left').addEventListener('click', () => fv.move(-4));
   $('#fv-right').addEventListener('click', () => fv.move(4));
   $('#fv-exit').addEventListener('click', exitFloorView);
+  /** Ẩn mọi bảng chọn, chỉ để lại cảnh nhìn, dòng tên tòa / hướng và la bàn. */
+  function setFvClean(on) {
+    if (on && picker.open) picker.close(true);
+    document.body.classList.toggle('fv-clean', on);
+    const b = $('#fv-hide');
+    b.textContent = on ? 'Hiện bảng chọn' : 'Ẩn bảng chọn';
+    b.setAttribute('aria-pressed', on);
+    if (fv.active) updateFvHud();
+  }
+  $('#fv-hide').addEventListener('click', () => setFvClean(!document.body.classList.contains('fv-clean')));
+  /** Thông số của đúng cảnh đang xem: tòa, tầng, hướng nhìn, chỗ đứng, độ ngẩng và độ phóng (nếu khác mặc định). */
+  function viewParams() {
+    const p = new URLSearchParams(), t = fv.tower;
+    p.set('tower', t.code !== '—' ? t.code : t.id); p.set('floor', fv.floor); p.set('dir', Math.round(fv.yaw));
+    p.set('x', fv.pos[0].toFixed(1)); p.set('y', fv.pos[1].toFixed(1));
+    if (Math.round(fv.pitch) !== -6) p.set('pitch', Math.round(fv.pitch));
+    if (Math.round(fv.fov) !== 65) p.set('zoom', Math.round(fv.fov));
+    if (fvUnit) p.set('unit', fvUnit.unit.code);
+    return p;
+  }
+  let shareTimer = 0;
+  async function shareView() {
+    const url = location.origin + location.pathname + '#' + viewParams().toString(), b = $('#fv-share');
+    // điện thoại: mở bảng chia sẻ của máy (Zalo, Messenger…); máy tính: chép link vào bộ nhớ tạm
+    if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
+      try { await navigator.share({ title: `${fv.tower.name} · tầng ${fv.floor}`, text: `Cảnh nhìn từ ${fv.tower.name}, tầng ${fv.floor}, hướng ${compassName(fv.yaw)}`, url }); return; }
+      catch (e) { if (e.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(url); b.textContent = '✓ Đã chép link'; b.classList.add('on'); }
+    catch { window.prompt('Chép link này để gửi cho người khác:', url); return; }
+    clearTimeout(shareTimer);
+    shareTimer = setTimeout(() => { b.textContent = 'Chia sẻ link'; b.classList.remove('on'); }, 2200);
+  }
+  $('#fv-share').addEventListener('click', shareView);
+  // thanh nút dưới có thể xuống 2–3 hàng tuỳ bề rộng màn và cỡ chữ: báo chiều cao thật cho CSS để bản đồ nhỏ, la bàn né lên trên
+  new ResizeObserver(() => { const h = $('.fv-bottom').offsetHeight; if (h) document.body.style.setProperty('--fv-bar', h + 'px'); }).observe($('.fv-bottom'));
   window.addEventListener('keydown', (e) => {
-    if (e.target.matches?.('input[type=search], input[type=number], select')) return;
-    if (!lb.el.hidden) { if (e.key === 'Escape') { closeLightbox(); e.preventDefault(); } return; }
+    if (e.target.matches?.('input[type=search], input[type=number], input[type=text], select')) return;
+    if (!lb.el.hidden) { lbKey(e); return; }
     if (fv.active) {
-      if (e.key === 'Escape') { if (picker.open) { picker.close(); updateFvHud(); } else exitFloorView(); }
+      if (e.key === 'Escape') { if (picker.open) { picker.close(); updateFvHud(); } else if (document.body.classList.contains('fv-clean')) setFvClean(false); else exitFloorView(); }
       else if (e.key === 'ArrowUp') fv.setFloor(fv.floor + 1);
       else if (e.key === 'ArrowDown') fv.setFloor(fv.floor - 1);
       else if (e.key === 'ArrowLeft') fv.setYaw(fv.yaw - 15);
@@ -498,10 +643,12 @@ async function init() {
       else if (e.key.toLowerCase() === 'l') fv.toggleLock();
       else if (e.key.toLowerCase() === 'a') fv.move(e.shiftKey ? -12 : -4);
       else if (e.key.toLowerCase() === 'd') fv.move(e.shiftKey ? 12 : 4);
-      else if (e.key.toLowerCase() === 'm') { picker.toggle(); updateFvHud(); }
+      else if (e.key.toLowerCase() === 'm') { if (document.body.classList.contains('fv-clean')) setFvClean(false); picker.toggle(); updateFvHud(); }
+      else if (e.key.toLowerCase() === 'h') setFvClean(!document.body.classList.contains('fv-clean'));
       else return;
       e.preventDefault();
-    } else if (e.key === 'Escape' && selected) select(null);
+    } else if (easy.active) return;
+    else if (e.key === 'Escape' && selected) select(null);
     else if (e.key === '2' && !mode2d) to2d();
     else if (e.key === '3' && mode2d) to3d();
   });
@@ -524,6 +671,7 @@ async function init() {
     down = null;
     if (moved > 5 || e.button !== 0) return;
     const entry = pick(e);
+    if (easy.active) { easy.pickTower(entry ? entry.info : null); return; }
     if (entry) select(entry, { fly: false }); else if (selected) select(null);
   });
   canvas.addEventListener('pointermove', (e) => {
@@ -531,7 +679,7 @@ async function init() {
     lastHover = performance.now();
     canvas.classList.toggle('hover', !!pick(e));
   });
-  canvas.addEventListener('dblclick', (e) => { const entry = pick(e); if (entry) { select(entry, { fly: true }); } });
+  canvas.addEventListener('dblclick', (e) => { if (easy.active) return; const entry = pick(e); if (entry) { select(entry, { fly: true }); } });
 
   // ---------- Ánh sáng / lớp ----------
   const monthSel = $('#month');
@@ -576,7 +724,7 @@ async function init() {
           vis = !occRay.intersectObjects(world.towerMeshes, false).some((h) => h.object !== own);
         }
       } else if (vis) {
-        if (u.type === 'tower') vis = d < 1900 || (selected && u.tower === selected.info) || !!world.filter?.has(u.tower.id);
+        if (u.type === 'tower') vis = d < 1900 || (selected && u.tower === selected.info) || !!world.filter?.has(u.tower.id) || !!l.element.dataset.rank;
         else if (u.type === 'zone') vis = d >= 1500 && d < 9000;
         else if (u.type === 'water') vis = d < (u.area > 60000 ? 7000 : 2600);
         else vis = d < 1700;
@@ -589,10 +737,11 @@ async function init() {
   let hashTimer = 0;
   function syncHash() {
     clearTimeout(hashTimer);
+    if (easy?.active) return; // chế độ dễ dùng không ghi tòa / tầng lên thanh địa chỉ; muốn gửi cảnh đang xem thì dùng nút Chia sẻ link
     hashTimer = setTimeout(() => {
-      const p = new URLSearchParams();
-      if (selected) { p.set('tower', selected.info.code !== '—' ? selected.info.code : selected.info.id); p.set('floor', floor); }
-      if (fv.active) p.set('dir', Math.round(fv.yaw));
+      let p = new URLSearchParams();
+      if (fv.active) p = viewParams();
+      else if (selected) { p.set('tower', selected.info.code !== '—' ? selected.info.code : selected.info.id); p.set('floor', floor); }
       if (mode2d) p.set('view', '2d');
       history.replaceState(null, '', p.size ? '#' + p.toString() : location.pathname + location.search);
     }, 250);
@@ -611,13 +760,41 @@ async function init() {
       mode2d = keep2d;
     }
     if (want2d && (entry || !mode2d)) to2d({ animate: false });
-    if (entry && p.has('dir')) enterFloorView(parseFloat(p.get('dir')) || 0);
+    if (entry && p.has('dir')) {
+      const dir = parseFloat(p.get('dir')) || 0, x = parseFloat(p.get('x')), y = parseFloat(p.get('y'));
+      enterFloorView(dir);
+      if (Number.isFinite(x) && Number.isFinite(y)) { // link từ nút Chia sẻ: đứng đúng chỗ, nhìn đúng góc của người gửi
+        fv.standAt(x, y);
+        const pitch = parseFloat(p.get('pitch')), zoom = parseFloat(p.get('zoom'));
+        if (Number.isFinite(pitch)) fv.pitch = THREE.MathUtils.clamp(pitch, -88, 70);
+        if (Number.isFinite(zoom)) fv.fov = THREE.MathUtils.clamp(zoom, 18, 95);
+        fv.setYaw(dir);
+        const u = p.has('unit') && unitsOf(entry.info)?.units.find((x) => x.code === p.get('unit'));
+        if (u) { fvUnit = { unit: u, pos: [...fv.pos] }; updateFvHud(); }
+      }
+    }
   }
 
   // ---------- Vòng lặp vẽ ----------
   resize();
-  applyHash();
-  window.addEventListener('hashchange', () => { if (fv.active) exitFloorView(); applyHash(); });
+  // Chế độ lúc mở trang, theo thứ tự ưu tiên: link ép chế độ (?de-dung, ?nang-cao) → link tòa / tầng của chế độ
+  // nâng cao (#tower=… không có dir) → lựa chọn đã lưu → lần đầu vào: chế độ dễ dùng.
+  // Link cảnh nhìn (#tower=…&dir=…, từ nút Chia sẻ) mở thẳng màn xem view ở chế độ của người nhận.
+  const query = new URLSearchParams(location.search);
+  let savedMode = null;
+  try { savedMode = localStorage.getItem(MODE_KEY); } catch { /* không đọc được thì coi như lần đầu */ }
+  const hashKind = () => { const p = new URLSearchParams(location.hash.slice(1)); return p.has('tower') && p.has('dir') ? 'view' : p.has('tower') || p.has('view') ? 'map' : ''; };
+  /** Chế độ dễ dùng: mở cảnh nhìn trong link (nếu link hỏng thì ở lại bản đồ). */
+  const easyViewFromHash = () => { if (fv.active) exitFloorView(); easy.beginView(); applyHash(); if (!fv.active) easy.onViewExit(); };
+  const wantEasy = query.has('de-dung') || (!query.has('nang-cao') && hashKind() !== 'map' && savedMode !== 'advanced');
+  if (!wantEasy) applyHash();
+  window.addEventListener('hashchange', () => {
+    if (easy.active) { if (hashKind() === 'view') easyViewFromHash(); return; }
+    if (fv.active) exitFloorView();
+    applyHash();
+  });
+  if (wantEasy) { easy.open(); if (hashKind() === 'view') easyViewFromHash(); }
+  booting = false;
   $('#loading').classList.add('done');
 
   function frame(now) {
@@ -653,5 +830,5 @@ async function init() {
   requestAnimationFrame(frame);
 
   // tiện cho việc gỡ lỗi trong console
-  window.__ocp = { finder, data, world, camera, controls, cam2, controls2, to2d, to3d, is2d: () => mode2d, fv, picker, select, enterFloorView, exitFloorView, scene, renderer, sky };
+  window.__ocp = { finder, easy, data, world, camera, controls, cam2, controls2, to2d, to3d, is2d: () => mode2d, fv, picker, select, enterFloorView, exitFloorView, scene, renderer, sky };
 }

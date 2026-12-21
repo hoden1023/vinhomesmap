@@ -15,6 +15,7 @@
         <h1>Vinhomes Ocean Park 1</h1>
         <p>Bản đồ 3D · Gia Lâm, Hà Nội</p>
         <button id="sidebar-toggle" class="icon-btn" title="Thu gọn / mở danh sách" aria-label="Thu gọn danh sách">☰</button>
+        <button id="easy-open" class="primary" title="Quay về chế độ dễ dùng: chữ to, nút lớn, bấm chọn điều mong muốn rồi xem các tòa gợi ý ngay trên bản đồ. Trình duyệt sẽ nhớ lựa chọn này.">Chế độ dễ dùng</button>
       </header>
       <div class="sidebar-body">
         <div class="tabs" role="tablist">
@@ -22,14 +23,15 @@
           <button id="tab-find" role="tab" aria-selected="false" title="Lọc tòa, mặt tòa và tầng theo hướng, tầm nhìn, nắng, độ yên tĩnh, phong thủy">Tìm theo tiêu chí</button>
         </div>
         <div id="pane-list">
-          <input id="search" type="search" placeholder="Tìm tòa: S1.05, Zenpark, Masteri…" autocomplete="off" />
-          <nav id="tower-list"></nav>
+          <input id="search" type="search" placeholder="Tìm tòa hoặc mã căn: S1.05, ZR2.1409…" title="Gõ tên tòa để lọc danh sách, hoặc mã căn (tòa + tầng + số căn, ví dụ ZR2.1409) để xem view từ đúng căn đó" autocomplete="off" />
+          <div id="unit-hit" class="uc-box" hidden></div>
+          <nav id="tower-list" class="scroll-y"></nav>
         </div>
-        <div id="pane-find" hidden></div>
+        <div id="pane-find" class="scroll-y" hidden></div>
       </div>
     </aside>
 
-    <section id="info" class="panel" hidden>
+    <section id="info" class="scroll-y panel" hidden>
       <button id="info-close" class="icon-btn" title="Bỏ chọn" aria-label="Bỏ chọn">✕</button>
       <div class="info-head">
         <span id="info-dot" class="dot"></span>
@@ -38,6 +40,7 @@
           <p id="info-group"></p>
         </div>
       </div>
+      <div id="info-stats"></div>
       <dl id="info-facts"></dl>
       <p id="info-note" class="note"></p>
       <div class="floor-pick">
@@ -75,24 +78,30 @@
     <div id="fv" hidden>
       <div class="fv-top panel">
         <strong id="fv-title"></strong>
+        <span id="fv-unit"></span>
         <span id="fv-sub"></span>
         <span id="fv-look"></span>
       </div>
+      <div class="fv-tools">
+        <button id="fv-share" title="Lấy link của đúng cảnh nhìn này (tòa, tầng, chỗ đứng, hướng) để gửi cho người khác">Chia sẻ link</button>
+        <button id="fv-hide" aria-pressed="false" title="Ẩn các bảng chọn, chỉ để lại cảnh nhìn và hướng (H)">Ẩn bảng chọn</button>
+      </div>
       <div class="fv-floor panel">
-        <button id="fv-up" title="Lên một tầng (↑)">▲</button>
+        <button id="fv-up" title="Lên một tầng (↑)">▲ Lên tầng</button>
         <output id="fv-floor-out">1</output>
         <input id="fv-range" type="range" min="1" max="30" step="1" value="1" aria-label="Tầng" />
-        <button id="fv-down" title="Xuống một tầng (↓)">▼</button>
+        <button id="fv-down" title="Xuống một tầng (↓)">▼ Xuống tầng</button>
       </div>
       <div class="fv-bottom panel">
+        <span class="fv-lab">Nhìn ra hướng:</span>
         <div id="fv-compass"></div>
         <span class="fv-move" title="Dịch chỗ đứng dọc theo mặt tòa">
-          <button id="fv-left" title="Dịch chỗ đứng sang trái 4 m (A)" aria-label="Dịch sang trái">◀</button>
-          <button id="fv-right" title="Dịch chỗ đứng sang phải 4 m (D)" aria-label="Dịch sang phải">▶</button>
+          <button id="fv-left" title="Dịch chỗ đứng sang trái 4 m (A)" >◀ Dịch trái</button>
+          <button id="fv-right" title="Dịch chỗ đứng sang phải 4 m (D)" >Dịch phải ▶</button>
         </span>
-        <button id="fv-plan" title="Mở sơ đồ tầng để chọn căn / chỗ đứng (M)">Mặt bằng</button>
-        <button id="fv-lock" title="Luôn giữ nguyên chỗ đứng khi xoay hoặc bấm hướng khác (L)">Khoá vị trí</button>
-        <button id="fv-exit" class="primary" title="Thoát (Esc)">Thoát view</button>
+        <button id="fv-plan" title="Mở sơ đồ tầng để chọn căn / chỗ đứng (M)">Sơ đồ tầng · chọn căn</button>
+        <button id="fv-lock" title="Luôn giữ nguyên chỗ đứng khi xoay hoặc bấm hướng khác (L)">Giữ chỗ đứng</button>
+        <button id="fv-exit" class="primary" title="Thoát chế độ xem view, quay lại bản đồ (Esc)">← Quay lại bản đồ</button>
       </div>
       <div id="picker" class="panel" hidden>
         <div class="pk-bar">
@@ -112,19 +121,47 @@
         <p id="pk-note"></p>
       </div>
       <canvas id="fv-map" class="panel" width="220" height="220"></canvas>
-      <p class="fv-hint">Kéo chuột để nhìn quanh · cuộn để phóng to · ↑ ↓ đổi tầng · ← → xoay · A D dịch dọc mặt tòa</p>
+      <p class="fv-hint">Kéo chuột để nhìn quanh · cuộn để phóng to · ↑ ↓ đổi tầng · ← → xoay · A D dịch dọc mặt tòa · H ẩn bảng chọn</p>
+    </div>
+
+    <!-- Chế độ dễ dùng: bản đồ luôn hiện, khung chọn yêu cầu + gợi ý nằm bên cạnh (src/easy.js) -->
+    <aside id="easy" hidden>
+      <header class="ez-top">
+        <div class="ez-brand"><strong>Tìm căn hộ phù hợp</strong><span>Vinhomes Ocean Park 1</span></div>
+        <div class="ez-tools">
+          <button id="ez-smaller" type="button" title="Thu nhỏ cỡ chữ">Chữ nhỏ hơn</button>
+          <button id="ez-bigger" type="button" title="Phóng to cỡ chữ">Chữ to hơn</button>
+          <button id="ez-full" type="button" title="Chuyển sang chế độ nâng cao: bản đồ 3D với đầy đủ công cụ (danh sách tòa, tìm theo tiêu chí, ánh nắng, nhìn từ trên xuống…). Trình duyệt sẽ nhớ lựa chọn này.">Chế độ nâng cao</button>
+        </div>
+        <button id="ez-fold" type="button" aria-expanded="true" title="Thu bảng này lại để xem bản đồ rộng hơn">▾ Thu gọn</button>
+      </header>
+      <main id="ez-main" class="scroll-y"></main>
+    </aside>
+    <div id="ez-map" hidden>
+      <p class="ez-tip">Bấm vào một tòa trên bản đồ để xem chi tiết<span class="more"> · kéo để di chuyển bản đồ</span></p>
+      <div class="ez-ctl">
+        <button id="ezm-in" type="button" title="Phóng to bản đồ"><b>+</b><span>Phóng to</span></button>
+        <button id="ezm-out" type="button" title="Thu nhỏ bản đồ"><b>−</b><span>Thu nhỏ</span></button>
+        <button id="ezm-rot" type="button" title="Xoay bản đồ sang góc khác"><b>↻</b><span>Xoay</span></button>
+        <button id="ezm-home" type="button" title="Về góc nhìn toàn khu"><span>Toàn cảnh</span></button>
+      </div>
     </div>
 
     <div id="lightbox" hidden>
       <div class="lb-bar">
         <strong id="lb-title"></strong>
         <span id="lb-src"></span>
-        <a id="lb-open" target="_blank" rel="noopener"title="Mở ảnh ở trang nguồn (ảnh đang hiện là bản lưu trong dự án)">Mở ảnh gốc</a>
+        <a id="lb-open" target="_blank" rel="noopener" title="Mở ảnh ở trang nguồn (ảnh đang hiện là bản lưu trong dự án)">Mở ảnh gốc</a>
         <a id="lb-page" target="_blank" rel="noopener">Trang nguồn</a>
+        <span class="lb-zoom">
+          <button id="lb-out" class="icon-btn" title="Thu nhỏ (−)" aria-label="Thu nhỏ">−</button>
+          <button id="lb-in" class="icon-btn" title="Phóng to (+)" aria-label="Phóng to">+</button>
+          <button id="lb-fit" class="icon-btn" title="Hiện trọn ảnh trong khung (0)">Vừa khung</button>
+        </span>
         <button id="lb-close" class="icon-btn" title="Đóng (Esc)" aria-label="Đóng">✕</button>
       </div>
       <div id="lb-stage"><img id="lb-img" alt="" referrerpolicy="no-referrer" draggable="false" /><p id="lb-err" hidden>Không tải được ảnh – hãy thử “Mở ảnh gốc” ở trang nguồn.</p></div>
-      <p class="lb-hint">Cuộn để phóng to · kéo để di chuyển · bấm đúp để về vừa khung</p>
+      <p class="lb-hint">Lăn chuột hoặc chụm hai ngón trên touchpad để phóng to · kéo (hoặc trượt hai ngón) để di chuyển · bấm đúp để phóng to / về vừa khung</p>
     </div>
 
     <button id="compass" title="La bàn – bấm để xoay bản đồ về hướng Bắc" aria-label="La bàn, bấm để xoay về hướng Bắc">
@@ -138,7 +175,7 @@
       </svg>
       <span id="compass-text"></span>
     </button>
-    <div id="attrib">Dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors · số tầng theo thông tin công bố · tòa chưa có trên OSM dựng theo mặt bằng dự án</div>
+    <div id="attrib">Dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors<span class="more"> · số tầng theo thông tin công bố · tòa chưa có trên OSM dựng theo mặt bằng dự án</span></div>
     <div id="loading">Đang tải dữ liệu bản đồ…</div>
 
     <script type="module" src="/src/main.js"></script>

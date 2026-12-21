@@ -225,6 +225,31 @@ export function kua(year, male) {
   return { k, name: KUA_NAME[k], group: [1, 3, 4, 9].includes(k) ? 'Đông tứ mệnh' : 'Tây tứ mệnh', dirs, rank: (sector) => dirs.indexOf(sector) };
 }
 
+// ---------- Tầng hợp tuổi: ngũ hành nạp âm của năm sinh so với hành của số tầng ----------
+const HANH = ['Mộc', 'Hỏa', 'Thổ', 'Kim', 'Thủy']; // hành i sinh hành i+1, khắc hành i+2
+const CAN = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý'];
+const CHI = ['Tý', 'Sửu', 'Dần', 'Mão', 'Thìn', 'Tỵ', 'Ngọ', 'Mùi', 'Thân', 'Dậu', 'Tuất', 'Hợi'];
+// Lục thập hoa giáp: 30 cặp năm, bắt đầu từ Giáp Tý – Ất Sửu (1984–1985); chữ cuối là hành
+const NAP_AM = ['Hải Trung Kim', 'Lư Trung Hỏa', 'Đại Lâm Mộc', 'Lộ Bàng Thổ', 'Kiếm Phong Kim', 'Sơn Đầu Hỏa', 'Giản Hạ Thủy', 'Thành Đầu Thổ', 'Bạch Lạp Kim', 'Dương Liễu Mộc',
+  'Tuyền Trung Thủy', 'Ốc Thượng Thổ', 'Tích Lịch Hỏa', 'Tùng Bách Mộc', 'Trường Lưu Thủy', 'Sa Trung Kim', 'Sơn Hạ Hỏa', 'Bình Địa Mộc', 'Bích Thượng Thổ', 'Kim Bạch Kim',
+  'Phú Đăng Hỏa', 'Thiên Hà Thủy', 'Đại Trạch Thổ', 'Thoa Xuyến Kim', 'Tang Đố Mộc', 'Đại Khê Thủy', 'Sa Trung Thổ', 'Thiên Thượng Hỏa', 'Thạch Lựu Mộc', 'Đại Hải Thủy'];
+// hành của tầng theo chữ số cuối (Hà Đồ): 1-6 Thủy, 2-7 Hỏa, 3-8 Mộc, 4-9 Kim, 5-0 Thổ
+const DIGIT_HANH = [2, 4, 1, 0, 3, 2, 4, 1, 0, 3];
+// xếp hạng quan hệ tầng – mệnh, 0 tốt nhất; "hợp" là hạng 0 và 1
+export const FLOOR_REL = ['Tầng sinh mệnh', 'Cùng hành', 'Mệnh khắc tầng', 'Mệnh sinh tầng', 'Tầng khắc mệnh'];
+const REL_BY_STEP = [1, 3, 2, 4, 0]; // (hành tầng − hành mệnh) mod 5 → hạng
+/** Mệnh ngũ hành (nạp âm) theo năm sinh âm lịch, kèm cách xét từng tầng. Trả về null nếu năm không hợp lệ. */
+export function napAm(year) {
+  if (!Number.isInteger(year) || year < 1900 || year > 2100) return null;
+  const i = (((year - 1984) % 60) + 60) % 60, name = NAP_AM[i >> 1], h = HANH.indexOf(name.split(' ').pop());
+  const rank = (floor) => REL_BY_STEP[(DIGIT_HANH[floor % 10] - h + 5) % 5];
+  return {
+    name, hanh: HANH[h], canChi: `${CAN[i % 10]} ${CHI[i % 12]}`, rank, good: (floor) => rank(floor) <= 1,
+    digits: (r) => [1, 2, 3, 4, 5, 6, 7, 8, 9, 0].filter((d) => rank(d) === r), // các chữ số cuối của tầng ứng với hạng r
+    sinh: HANH[(h + 4) % 5], khac: HANH[(h + 3) % 5], // hành sinh ra mệnh, hành khắc mệnh
+  };
+}
+
 // ---------- Lọc ----------
 export const SUN_OPTS = { '': 'Không quan tâm', noWest: 'Tránh nắng chiều mùa hè', morning: 'Đón nắng sáng', winter: 'Có nắng mùa đông' };
 export const QUIET_OPTS = { 0: 'Không quan tâm', 120: 'Xa đường lớn (từ 120 m)', 250: 'Rất xa đường lớn (từ 250 m)' };
@@ -256,18 +281,21 @@ export function search(data, profiles, c) {
       let best = null, bestScore = -1;
       for (let n = f0; n <= f1; n++) {
         if (types && !us.onFloor(n)) continue;
+        const fr = c.menh ? c.menh.rank(n) : -1; // quan hệ tầng – mệnh
+        if (c.menh && c.menhOnly && fr > 1) continue;
         const m = metrics(t, f, n);
         if (!floorOk(m, c)) continue;
         ok.push(n);
         // tiêu chí đang bật được tính nặng hơn khi xếp hạng
         const s = (c.water ? 0.5 : 0.2) * m.water + (c.green ? 0.4 : 0.1) * m.green + (c.open ? 0.4 : 0.2) * (m.open / OPEN_CAP)
-          + (c.quiet ? 0.5 : 0.15) * Math.min(m.quiet, 600) / 600 + (rank >= 0 && rank < 4 ? 0.15 * (1 - rank / 6) : 0) + 0.03 * (n / 40);
+          + (c.quiet ? 0.5 : 0.15) * Math.min(m.quiet, 600) / 600 + (rank >= 0 && rank < 4 ? 0.15 * (1 - rank / 6) : 0) + 0.03 * (n / 40)
+          + (fr === 0 ? 0.12 : fr === 1 ? 0.08 : fr === 4 ? -0.12 : 0); // "Xem view" ưu tiên tầng hợp mệnh, tránh tầng khắc
         if (s > bestScore) { bestScore = s; best = m; best.floor = n; }
       }
       if (!ok.length) continue;
       const ranges = [];
       for (const n of ok) { const last = ranges[ranges.length - 1]; if (last && last[1] === n - 1) last[1] = n; else ranges.push([n, n]); }
-      const r = { tower: t, facade: f, deg: f.deg, short: f.short, name: f.name, ranges, floors: ok, bestFloor: best.floor, m: best, score: bestScore, kuaRank: rank };
+      const r = { tower: t, facade: f, deg: f.deg, short: f.short, name: f.name, ranges, floors: ok, bestFloor: best.floor, m: best, score: bestScore, kuaRank: rank, goodFloors: c.menh ? ok.filter(c.menh.good) : null };
       if (units) {
         // điểm đứng khi "Xem view": căn đúng loại nằm gần điểm lấy số liệu nhất
         const wallOf = (u) => (u.deg === f.deg ? u.wall : u.wall2), d2 = (u) => (wallOf(u)[0] - best.point[0]) ** 2 + (wallOf(u)[1] - best.point[1]) ** 2;

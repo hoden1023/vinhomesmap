@@ -12,8 +12,10 @@ const $ = (s) => document.querySelector(s);
 const svgEl = (tag, attrs = {}) => { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
 
 export class PlanPicker {
-  constructor({ fv, planFor, openImage }) {
-    Object.assign(this, { fv, planFor, openImage });
+  /** anchor: nút bật/tắt bảng – bảng phóng ra từ nút và thu về nút đó. */
+  constructor({ fv, planFor, openImage, anchor = null }) {
+    Object.assign(this, { fv, planFor, openImage, anchor });
+    this._closing = false; this._anim = null;
     this.el = $('#picker'); this.stage = $('#pk-stage'); this.world = $('#pk-world'); this.img = $('#pk-img'); this.svg = $('#pk-svg');
     this.view = { k: 1, x: 0, y: 0 }; this.H = W; this.cal = null; this.calSource = 'none'; this.align = false; this.key = null; this.plan = null; this.tower = null;
     try { this.store = JSON.parse(localStorage.getItem(LS_KEY) || '{}'); } catch { this.store = {}; }
@@ -34,10 +36,50 @@ export class PlanPicker {
     this._bind();
   }
 
-  get open() { return !this.el.hidden; }
-  show() { this.el.hidden = false; this.key = null; this.sync(); }
-  close() { this.el.hidden = true; this._setAlign(false); }
+  get open() { return !this.el.hidden && !this._closing; }
+  show() {
+    const fresh = this.el.hidden || this._closing;
+    this._stopFly(); this.el.hidden = false; this.key = null; this.sync();
+    if (fresh) this._fly(true);
+    this._markAnchor();
+  }
+  /** instant: đóng ngay, không chạy hiệu ứng (khi thoát chế độ xem view). */
+  close(instant = false) {
+    if (this.el.hidden) return;
+    this._setAlign(false);
+    if (instant) { this._stopFly(); this.el.hidden = true; this._markAnchor(); return; }
+    if (this._closing) return;
+    this._closing = true; this.el.classList.add('closing'); this._markAnchor();
+    this._fly(false, () => {
+      this._stopFly(); this.el.hidden = true;
+      const a = this.anchor;
+      if (a) { a.classList.remove('ping'); void a.offsetWidth; a.classList.add('ping'); a.addEventListener('animationend', () => a.classList.remove('ping'), { once: true }); }
+    });
+  }
   toggle() { if (this.open) this.close(); else this.show(); }
+
+  _markAnchor() { if (this.anchor) this.anchor.classList.toggle('on', this.open); } // nút sáng khi bảng đang mở, kể cả khi đóng bằng ✕
+  _stopFly() {
+    const an = this._anim; this._anim = null; clearTimeout(this._flyTimer);
+    if (an) an.cancel();
+    this._closing = false; this.el.classList.remove('closing');
+  }
+  /** Phóng bảng ra từ nút (opening) hoặc thu bảng về nút; done gọi khi chạy xong (hoặc ngay nếu không chạy được hiệu ứng). */
+  _fly(opening, done) {
+    const a = this.anchor, el = this.el;
+    const pr = el.getBoundingClientRect(), br = a ? a.getBoundingClientRect() : null;
+    if (!br || !br.width || !pr.width || !el.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) { if (done) done(); return; }
+    const k = Math.max(0.06, Math.min(br.width / pr.width, br.height / pr.height) * 1.6);
+    const dx = br.left + br.width / 2 - (pr.left + pr.width / 2), dy = br.top + br.height / 2 - (pr.top + pr.height / 2);
+    const small = { transform: `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px) scale(${k.toFixed(3)})`, opacity: 0.15 }, full = { transform: 'translate(0, 0) scale(1)', opacity: 1 };
+    const dur = opening ? 280 : 220;
+    const an = el.animate(opening ? [small, full] : [full, small], { duration: dur, easing: opening ? 'cubic-bezier(0.2, 0.8, 0.2, 1)' : 'cubic-bezier(0.5, 0, 0.9, 0.4)', fill: opening ? 'none' : 'forwards' });
+    this._anim = an;
+    // mở: hết giờ mà hiệu ứng chưa xong (thẻ đang ẩn) thì huỷ để bảng hiện đủ cỡ ngay
+    const end = () => { if (this._anim !== an) return; clearTimeout(this._flyTimer); if (done) done(); else { this._anim = null; if (an.playState !== 'finished') an.cancel(); } };
+    an.addEventListener('finish', end);
+    this._flyTimer = setTimeout(end, dur + 150); // phòng khi trình duyệt không bắn sự kiện finish (thẻ đang ẩn)
+  }
 
   /** Gọi mỗi khi chế độ xem view đổi tầng / chỗ đứng / góc nhìn. */
   sync() {
