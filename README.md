@@ -1,5 +1,11 @@
 # Vinhomes Ocean Park 1, 2, 3, Smart City & Cổ Loa – bản đồ 3D & view theo tầng
 
+**🌐 Xem trang: [timnhavinhomes.com](https://timnhavinhomes.com)**
+
+[![Bản đồ 3D timnhavinhomes.com](public/share.jpg)](https://timnhavinhomes.com)
+
+Mở thẳng từng khu: [Ocean Park 1](https://timnhavinhomes.com/?khu=ocp1) · [Ocean Park 2](https://timnhavinhomes.com/?khu=ocp2) · [Ocean Park 3](https://timnhavinhomes.com/?khu=ocp3) · [Smart City](https://timnhavinhomes.com/?khu=smartcity) · [Cổ Loa](https://timnhavinhomes.com/?khu=coloa)
+
 Trang web dựng 3D các khu chung cư Vinhomes Ocean Park 1 (Gia Lâm, Hà Nội), Vinhomes Smart City (Nam Từ Liêm, Hà Nội), Vinhomes Ocean Park 2 và Vinhomes Ocean Park 3 (Văn Giang, Hưng Yên), Vinhomes Cổ Loa (Đông Anh, Hà Nội) từ dữ liệu OpenStreetMap và cho xem thử view từ từng tầng của mỗi tòa.
 
 ```bash
