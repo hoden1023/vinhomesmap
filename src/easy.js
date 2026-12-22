@@ -395,7 +395,7 @@ export class EasyMode {
   _head(t, no) {
     const head = el('div', 'ez-card-head');
     const dot = el('span', 'dot'); dot.style.setProperty('--c', GROUP_COLOR[t.group] || '#888');
-    const grp = el('span', 'ez-grp'); grp.append(dot, t.group + (t.planned ? ' · chưa mở bán' : t.underConstruction ? ' · đang xây' : ''));
+    const grp = el('span', 'ez-grp'); grp.append(dot, t.group + (t.planned ? ` · ${t.planned === true ? 'chưa mở bán' : t.planned}` : t.underConstruction ? ' · đang xây' : ''));
     head.append(el('span', 'ez-no', no), el('h3', null, towerTitle(t)), grp);
     return head;
   }

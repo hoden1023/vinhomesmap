@@ -1,0 +1,14 @@
+{
+ "_comment": "Vinhomes Ocean Park 3 chưa có tòa cao tầng nào vẽ trên OpenStreetMap nên tệp này chỉ khai báo số tầng hầm; các tòa nằm trong extra-towers.json. Cùng định dạng với data/overrides.json (xem chú thích ở đó).",
+ "sources": {},
+ "byId": {},
+ "towers": {},
+ "groups": {
+  "Masteri Era Landmark": {
+   "basements": 2
+  },
+  "The CityOn": {
+   "basements": 2
+  }
+ }
+}

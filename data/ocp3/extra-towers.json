@@ -1,0 +1,159 @@
+{
+ "_comment": "Các tòa cao tầng trong Vinhomes Ocean Park 3, đều chưa có hình trên OpenStreetMap. Dự án không có `plan` thì `ring` là các đỉnh [vĩ độ, kinh độ]: đã dò trên mặt bằng tổng thể của dự án, khớp vào đường trên OSM rồi so với ảnh vệ tinh (chi tiết ở data/raw/ocp3-evidence.json). The CityOn dự kiến 23–24 tòa nhưng mới công bố khu A gồm 4 tòa; 19 tòa còn lại chỉ có nét vẽ quy hoạch nên không dựng.",
+ "projects": [
+  {
+   "_comment": "3 phân khu, 10 tòa hình chữ Z.",
+   "group": "Masteri Era Landmark",
+   "planRef": {
+    "label": "vinhomesland.vn – mặt bằng tổng thể Masteri Era Landmark",
+    "url": "https://vinhomesland.vn/masteri-era-landmark/"
+   },
+   "levelsRef": {
+    "label": "masterisehomes.com – Masteri Era Landmark",
+    "url": "https://masterisehomes.com/masteri-era-landmark/vi"
+   },
+   "towers": [
+    {
+     "code": "S1",
+     "alt": "C1Z1",
+     "name": "The Spark 1 (C1Z1)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.960265, 105.968807 ], [ 20.960112, 105.968881 ], [ 20.959968, 105.968546 ], [ 20.960062, 105.9685 ], [ 20.959939, 105.968216 ], [ 20.960081, 105.968146 ], [ 20.960245, 105.968526 ], [ 20.960162, 105.968567 ]],
+     "note": "Phân khu The Spark: căn hộ từ tầng 5, tầng 28 có penthouse. Đang xây, khoảng tầng 21–22 vào tháng 8/2026; dự kiến bàn giao quý I/2028 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "S2",
+     "alt": "C1Z2",
+     "name": "The Spark 2 (C1Z2)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.959862, 105.969364 ], [ 20.959508, 105.969536 ], [ 20.959471, 105.969449 ], [ 20.959245, 105.96956 ], [ 20.959174, 105.969396 ], [ 20.959491, 105.969241 ], [ 20.959533, 105.96934 ], [ 20.959797, 105.969212 ]],
+     "note": "Phân khu The Spark: căn hộ từ tầng 4, tầng 28 có penthouse. Đang xây, khoảng tầng 21–22 vào tháng 8/2026; dự kiến bàn giao quý I/2028 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "S3",
+     "alt": "C1Z3",
+     "name": "The Spark 3 (C1Z3)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.958531, 105.969355 ], [ 20.958448, 105.969395 ], [ 20.958285, 105.969015 ], [ 20.958426, 105.968946 ], [ 20.958549, 105.969231 ], [ 20.958643, 105.969185 ], [ 20.958787, 105.96952 ], [ 20.958634, 105.969595 ]],
+     "note": "Phân khu The Spark: căn hộ từ tầng 5, tầng 28 có penthouse. Đang xây, khoảng tầng 21–22 vào tháng 8/2026; dự kiến bàn giao quý I/2028 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "V1",
+     "alt": "C2Z1",
+     "name": "The Vision 1 (C2Z1)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.958142, 105.970257 ], [ 20.957784, 105.970432 ], [ 20.957719, 105.970279 ], [ 20.957984, 105.970149 ], [ 20.95794, 105.970048 ], [ 20.958259, 105.969892 ], [ 20.958331, 105.970058 ], [ 20.958104, 105.970169 ]],
+     "note": "Phân khu The Vision: căn hộ từ tầng 5. Đang xây những tầng thấp (ảnh chụp 10/2026); dự kiến bàn giao quý I–II/2028 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "V2",
+     "alt": "C2Z2",
+     "name": "The Vision 2 (C2Z2)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.957122, 105.970771 ], [ 20.956771, 105.970942 ], [ 20.956733, 105.970853 ], [ 20.956509, 105.970962 ], [ 20.956439, 105.970799 ], [ 20.956752, 105.970646 ], [ 20.956796, 105.970746 ], [ 20.957056, 105.970619 ]],
+     "note": "Phân khu The Vision: căn hộ từ tầng 5. Đang xây những tầng thấp (ảnh chụp 10/2026); dự kiến bàn giao quý I–II/2028 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "V3",
+     "alt": "C2Z3",
+     "name": "The Vision 3 (C2Z3)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.957838, 105.968892 ], [ 20.957696, 105.968961 ], [ 20.957575, 105.968681 ], [ 20.957482, 105.968726 ], [ 20.957339, 105.968394 ], [ 20.957491, 105.96832 ], [ 20.957592, 105.968555 ], [ 20.957676, 105.968514 ]],
+     "note": "Phân khu The Vision: căn hộ từ tầng 4. Đang xây những tầng thấp (ảnh chụp 10/2026); dự kiến bàn giao quý I–II/2028 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "V3A",
+     "alt": "C2Z4",
+     "name": "The Vision 3A (C2Z4)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.956101, 105.969745 ], [ 20.955959, 105.969814 ], [ 20.955796, 105.969437 ], [ 20.955879, 105.969396 ], [ 20.955778, 105.969161 ], [ 20.955931, 105.969086 ], [ 20.956076, 105.969423 ], [ 20.955983, 105.969469 ]],
+     "note": "Phân khu The Vision: căn hộ từ tầng 5. Đang xây những tầng thấp (ảnh chụp 10/2026); dự kiến bàn giao quý I–II/2028 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "F1",
+     "alt": "C3Z1",
+     "name": "The Flow 1 (C3Z1)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.955986, 105.970872 ], [ 20.955833, 105.970946 ], [ 20.955689, 105.970611 ], [ 20.955783, 105.970565 ], [ 20.95566, 105.97028 ], [ 20.955802, 105.970211 ], [ 20.955966, 105.970591 ], [ 20.955883, 105.970632 ]],
+     "note": "Phân khu The Flow: căn hộ từ tầng 5. Đang xây, gần hết chiều cao vào tháng 10/2026; các nguồn ghi ngày bàn giao khác nhau, từ quý IV/2027 đến quý II/2028."
+    },
+    {
+     "code": "F2",
+     "alt": "C3Z2",
+     "name": "The Flow 2 (C3Z2)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.955599, 105.971424 ], [ 20.955245, 105.971597 ], [ 20.955208, 105.97151 ], [ 20.954982, 105.97162 ], [ 20.954911, 105.971456 ], [ 20.955228, 105.971302 ], [ 20.955271, 105.971401 ], [ 20.955534, 105.971272 ]],
+     "note": "Phân khu The Flow: căn hộ từ tầng 4. Đang xây, gần hết chiều cao vào tháng 10/2026; các nguồn ghi ngày bàn giao khác nhau, từ quý IV/2027 đến quý II/2028."
+    },
+    {
+     "code": "F3",
+     "alt": "C3Z3",
+     "name": "The Flow 3 (C3Z3)",
+     "levels": 28,
+     "source": "official",
+     "ring": [[ 20.954251, 105.971413 ], [ 20.954168, 105.971453 ], [ 20.954005, 105.971073 ], [ 20.954147, 105.971004 ], [ 20.954269, 105.971289 ], [ 20.954363, 105.971243 ], [ 20.954507, 105.971578 ], [ 20.954354, 105.971653 ]],
+     "note": "Phân khu The Flow: căn hộ từ tầng 5. Cất nóc 17/10/2026; các nguồn ghi ngày bàn giao khác nhau, từ quý IV/2027 đến quý II/2028."
+    }
+   ]
+  },
+  {
+   "_comment": "Khu A của The CityOn (MIK Group, Imperia Ocean City giai đoạn 2). Trên OSM lô đất này còn ghi tên cũ NOXH.",
+   "group": "The CityOn",
+   "planRef": {
+    "label": "vinhomesland.vn – mặt bằng tổng thể The CityOn",
+    "url": "https://vinhomesland.vn/imperia-ocean-city-the-cityon/"
+   },
+   "levelsRef": {
+    "label": "vinhomesland.vn – tòa A2 The CityOn",
+    "url": "https://vinhomesland.vn/toa-a2-imperia-ocean-city-the-cityon/"
+   },
+   "towers": [
+    {
+     "code": "A2",
+     "name": "The CityOn A2",
+     "levels": 35,
+     "source": "web",
+     "planned": "chưa khởi công",
+     "ring": [[ 20.960842, 105.978988 ], [ 20.960985, 105.979316 ], [ 20.960899, 105.979359 ], [ 20.961031, 105.979662 ], [ 20.960877, 105.979738 ], [ 20.96071, 105.979357 ], [ 20.960806, 105.97931 ], [ 20.960697, 105.97906 ]],
+     "note": "Tầng 1 cửa hàng, tầng 2 tiện ích, tầng 3–35 căn hộ. Từ tầng 32 đầu phía Tây giật cấp; mô hình vẽ thẳng đến nóc. Chưa khởi công (đất trống trên ảnh vệ tinh 28/11/2026); dự kiến bàn giao quý III/2030 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "CO Bắc",
+     "name": "The CityOn – tòa phía Bắc",
+     "levels": 35,
+     "source": "web",
+     "planned": "chưa khởi công",
+     "ring": [[ 20.961261, 105.979918 ], [ 20.961505, 105.980485 ], [ 20.961343, 105.980564 ], [ 20.961112, 105.979998 ]],
+     "note": "Chủ đầu tư chưa công bố tên tòa này; “tòa phía Bắc” chỉ là cách gọi trên bản đồ. Chưa khởi công (đất trống trên ảnh vệ tinh 28/11/2026); dự kiến bàn giao quý III/2030 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "CO Nam",
+     "name": "The CityOn – tòa phía Nam",
+     "levels": 35,
+     "source": "web",
+     "planned": "chưa khởi công",
+     "ring": [[ 20.960452, 105.979892 ], [ 20.960691, 105.980424 ], [ 20.960546, 105.980494 ], [ 20.960319, 105.979963 ]],
+     "note": "Chủ đầu tư chưa công bố tên tòa này; “tòa phía Nam” chỉ là cách gọi trên bản đồ. Chưa khởi công (đất trống trên ảnh vệ tinh 28/11/2026); dự kiến bàn giao quý III/2030 (theo thông tin bán hàng)."
+    },
+    {
+     "code": "CO Đông",
+     "name": "The CityOn – tòa phía Đông",
+     "levels": 35,
+     "source": "web",
+     "planned": "chưa khởi công",
+     "ring": [[ 20.961431, 105.980899 ], [ 20.961485, 105.981049 ], [ 20.960982, 105.981287 ], [ 20.960916, 105.981133 ]],
+     "note": "Chủ đầu tư chưa công bố tên tòa này; “tòa phía Đông” chỉ là cách gọi trên bản đồ. Chưa khởi công (đất trống trên ảnh vệ tinh 28/11/2026); dự kiến bàn giao quý III/2030 (theo thông tin bán hàng)."
+    }
+   ]
+  }
+ ]
+}

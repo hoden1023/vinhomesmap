@@ -92,7 +92,8 @@ async function init() {
   { // dòng ghi nguồn: chỉ nêu những nguồn khu này thật sự dùng
     const inside = data.towers.filter(searchable), published = inside.filter((t) => t.levelsSource === 'official' || t.levelsSource === 'web').length;
     $('#attrib-more').textContent = ` · số tầng theo ${published > inside.length / 2 ? 'thông tin công bố' : published ? 'OpenStreetMap và thông tin công bố' : 'OpenStreetMap'}`
-      + (inside.some((t) => t.footprintSource === 'plan') ? (data.meta.satHouses ? ' · tòa mới theo mặt bằng dự án' : ' · tòa chưa có trên OSM dựng theo mặt bằng dự án') : '');
+      + (inside.some((t) => t.footprintSource === 'plan') ? (data.meta.satHouses ? ' · tòa mới theo mặt bằng dự án' : ' · tòa chưa có trên OSM dựng theo mặt bằng dự án') : '')
+      + (data.meta.filledRows ? ' · một phần nhà thấp tầng vẽ minh họa' : '');
     if (data.meta.satHouses) { // giấy phép CC BY yêu cầu ghi nguồn, nên hiện cả trên điện thoại
       const a = $('#attrib-sat'); a.hidden = false; a.title = 'Một phần nhà thấp tầng nhận dạng từ ảnh vệ tinh (Google Open Buildings, CC BY 4.0); chiều cao ước lượng';
     }
@@ -291,7 +292,7 @@ async function init() {
     $('#info').hidden = false;
     $('#info-dot').style.setProperty('--c', GROUP_COLOR[t.group]);
     $('#info-name').textContent = t.name;
-    $('#info-group').textContent = t.group + (t.inOCP ? '' : ` · ngoài ${data.meta.short}`) + (t.planned ? ' · chưa mở bán' : t.underConstruction ? (t.footprintSource === 'plan' ? ' · đang xây' : ' · đang xây (theo OSM)') : '');
+    $('#info-group').textContent = (t.area2 ? `Thuộc ${t.area2}, sát bên` : t.group + (t.inOCP ? '' : ` · ngoài ${data.meta.short}`)) + (t.planned ? ` · ${t.planned === true ? 'chưa mở bán' : t.planned}` : t.underConstruction ? (t.footprintSource === 'plan' ? ' · đang xây' : ' · đang xây (theo OSM)') : '');
     const SRC = { official: 'kênh của chủ đầu tư', web: 'trang dự án / môi giới', estimate: 'ước tính', osm: 'OpenStreetMap', default: 'mặc định', computed: 'tính từ số tầng' };
     const link = (ref) => { if (!ref) return null; const a = document.createElement('a'); a.href = ref.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = ref.label; return a; };
     // ba con số chính ở đầu bảng; nguồn và cách tính nằm trong bảng chi tiết bên dưới
@@ -765,7 +766,7 @@ async function init() {
   /** Thông số của đúng cảnh đang xem: tòa, tầng, hướng nhìn, chỗ đứng, độ ngẩng và độ phóng (nếu khác mặc định). */
   function viewParams() {
     const p = new URLSearchParams(), t = fv.tower;
-    p.set('tower', t.code !== '—' ? t.code : t.id); p.set('floor', fv.floor); p.set('dir', Math.round(fv.yaw));
+    p.set('tower', t.code !== '—' && !t.area2 ? t.code : t.id); p.set('floor', fv.floor); p.set('dir', Math.round(fv.yaw));
     p.set('x', fv.pos[0].toFixed(1)); p.set('y', fv.pos[1].toFixed(1));
     if (Math.round(fv.pitch) !== -6) p.set('pitch', Math.round(fv.pitch));
     if (Math.round(fv.fov) !== 65) p.set('zoom', Math.round(fv.fov));
@@ -914,7 +915,7 @@ async function init() {
     hashTimer = setTimeout(() => {
       let p = new URLSearchParams();
       if (fv.active) p = viewParams();
-      else if (selected) { p.set('tower', selected.info.code !== '—' ? selected.info.code : selected.info.id); p.set('floor', floor); }
+      else if (selected) { p.set('tower', selected.info.code !== '—' && !selected.info.area2 ? selected.info.code : selected.info.id); p.set('floor', floor); }
       if (mode2d) p.set('view', '2d');
       history.replaceState(null, '', p.size ? '#' + p.toString() : location.pathname + location.search);
     }, 250);
@@ -922,7 +923,8 @@ async function init() {
   function applyHash() {
     const p = new URLSearchParams(location.hash.slice(1));
     const key = p.get('tower'), want2d = p.get('view') === '2d';
-    const entry = key ? world.towers.find((e) => e.info.code === key || e.info.alt === key || e.info.id === key || e.info.name === key) : null;
+    const same = key ? world.towers.filter((e) => e.info.code === key || e.info.alt === key || e.info.id === key || e.info.name === key) : [];
+    const entry = same.find((e) => e.info.inOCP) || same[0] || null; // tòa của khu sát bên có thể trùng mã
     if (!want2d && mode2d) to3d({ tilt: !entry });
     if (entry) {
       select(entry, { fly: false });

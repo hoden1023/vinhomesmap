@@ -76,6 +76,7 @@ select {
 #sidebar.collapsed .sidebar-body { display: none; }
 /* chọn khu đô thị (Ocean Park 1 / Smart City): bấm là tải lại trang với dữ liệu khu đó */
 .area-switch { display: flex; gap: 3px; padding: 3px; margin: 0 16px 10px; background: rgba(31, 41, 51, 0.07); border-radius: 11px; }
+.area-switch:not([hidden]):has(button:nth-child(4)) { display: grid; grid-template-columns: 1fr 1fr; }
 .area-switch[hidden] { display: none; }
 .area-switch button { flex: 1; border: 0; background: none; padding: 7px 4px; border-radius: 8px; font-size: 12.5px; font-weight: 600; color: var(--muted); white-space: nowrap; }
 .area-switch button:hover { color: var(--ink); background: rgba(255, 255, 255, 0.5); }

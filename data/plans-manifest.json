@@ -49,6 +49,30 @@
    "sha256": "de520da08ca3b4614b9afbbbbad9e101fa1e1f7ef0f21e3db3c1c30dac645588",
    "fetched": "2026-12-22"
   },
+  "https://api.masterise-homes.net.vn/storage/media/flow-1-layout-tang-ch-dien-hinh-4-1785323479.webp": {
+   "file": "plans/mhn/flow-1-layout-tang-ch-dien-hinh-4-1785323479.webp",
+   "bytes": 318286,
+   "sha256": "38d971dddadf4ff463f6b767d1695507073262e1a9c5dcc3fa3aea1c544be0f0",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/flow-1-layout-tang-ch-dien-hinh-5-1785323487.webp": {
+   "file": "plans/mhn/flow-1-layout-tang-ch-dien-hinh-5-1785323487.webp",
+   "bytes": 320794,
+   "sha256": "0e5d34238d56492f3a8418ff274e25c9d5351fb80c55d45af31fe91baf944a68",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/flow-3-tang5-6-1785323988.webp": {
+   "file": "plans/mhn/flow-3-tang5-6-1785323988.webp",
+   "bytes": 320562,
+   "sha256": "133ea8c38c5d8f04fcb6a41b8b5366924913135f263f401fd632f1d64e3e5993",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/flow-3-tang7-27-1785323988.webp": {
+   "file": "plans/mhn/flow-3-tang7-27-1785323988.webp",
+   "bytes": 323012,
+   "sha256": "a087dfcc743c300e5379787a17ca22fc181064e8bb9fddf77b0aecc3b317c334",
+   "fetched": "2026-12-22"
+  },
   "https://api.masterise-homes.net.vn/storage/media/s1-3-1784736116.webp": {
    "file": "plans/mhn/s1-3-1784736116.webp",
    "bytes": 367530,
@@ -127,10 +151,82 @@
    "sha256": "d726b445b41a8ebad4271d50f9f31476d2f65dde082b7c0f9ced3d7a47e36a1d",
    "fetched": "2026-12-22"
   },
+  "https://api.masterise-homes.net.vn/storage/media/t4-5-1785324445.webp": {
+   "file": "plans/mhn/t4-5-1785324445.webp",
+   "bytes": 341260,
+   "sha256": "ed3797f96c4b126f613f5323d713755f4b7f40963c1c9cb2972a10e5c89c224f",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t4-5-1785324979.webp": {
+   "file": "plans/mhn/t4-5-1785324979.webp",
+   "bytes": 313200,
+   "sha256": "c165366ccde445fc00aec57f15b2e5912769462de3d6a7a7f181ebd0e8d62b61",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t5-6-1785324625.webp": {
+   "file": "plans/mhn/t5-6-1785324625.webp",
+   "bytes": 310716,
+   "sha256": "edc01bafe17a0cd3f1819c53fd55e8759f3422a3d5a5e2e6bbbb38cd254c501e",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t5-6-1785324915.webp": {
+   "file": "plans/mhn/t5-6-1785324915.webp",
+   "bytes": 336592,
+   "sha256": "d3506fe5e7118272d019002cd79074e6444bfa3db23a80518ed468d0d283025d",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t5-6-1785324952.webp": {
+   "file": "plans/mhn/t5-6-1785324952.webp",
+   "bytes": 338620,
+   "sha256": "4a66d96a313d91cca5f700f1c25c5d23fb90de57f26f8982ee942b1e139d6e49",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t5-6-1785325006.webp": {
+   "file": "plans/mhn/t5-6-1785325006.webp",
+   "bytes": 320464,
+   "sha256": "831b8e2b4dedd1a0d190a40a28e4dee9eb75abc831992feeae973bfbd4b422e9",
+   "fetched": "2026-12-22"
+  },
   "https://api.masterise-homes.net.vn/storage/media/t6-20-1784724396.webp": {
    "file": "plans/mhn/t6-20-1784724396.webp",
    "bytes": 361376,
    "sha256": "e28a590d99eadfd50654cd60041c7cda04113516e88051c1605aeb913302445f",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t6-27-1785324445.webp": {
+   "file": "plans/mhn/t6-27-1785324445.webp",
+   "bytes": 340910,
+   "sha256": "b1505655503f2abce788f8e71a2eec87c7b5fd1a03b48588644bf86f48879742",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t6-27-1785324979.webp": {
+   "file": "plans/mhn/t6-27-1785324979.webp",
+   "bytes": 316518,
+   "sha256": "4071951107b7eb47a0d16fb712203832d021887867b3713c06a686663accfa18",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t7-27-1785324625.webp": {
+   "file": "plans/mhn/t7-27-1785324625.webp",
+   "bytes": 309252,
+   "sha256": "7a371d4cb9c7b7962bfc8337458c2572528efba14d3761f9fd250bfddee24cec",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t7-27-1785324919.webp": {
+   "file": "plans/mhn/t7-27-1785324919.webp",
+   "bytes": 334484,
+   "sha256": "86c812522fa8763db9af149a38fe4491d50dec97493f45a0f1228671923428a8",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t7-27-1785324952.webp": {
+   "file": "plans/mhn/t7-27-1785324952.webp",
+   "bytes": 342368,
+   "sha256": "fb0eb0a588348966b325892f77f59b10d5a9dc7e605052956e08410127031004",
+   "fetched": "2026-12-22"
+  },
+  "https://api.masterise-homes.net.vn/storage/media/t7-27-1785325006.webp": {
+   "file": "plans/mhn/t7-27-1785325006.webp",
+   "bytes": 320012,
+   "sha256": "53dc2e9d5044600341d3c924c4ef61b0c9fe5082d9cbeb04893af5a730097f50",
    "fetched": "2026-12-22"
   },
   "https://api.masterise-homes.net.vn/storage/media/toa-c1-c2z1-hinh-anh-2-1784719970.webp": {
@@ -210,6 +306,24 @@
    "bytes": 433391,
    "sha256": "010e9121927f9097993b0f1f0d8dfa755e1e828a07334356bb8325f080dc7fd4",
    "fetched": "2026-12-21"
+  },
+  "https://drive.google.com/thumbnail?sz=w0&id=17ZKvwxafGdMjQBxlhAELs8jQSOm2uLdP": {
+   "file": "plans/gd/17ZKvwxafGdMjQBxlhAELs8jQSOm2uLdP.jpg",
+   "bytes": 576594,
+   "sha256": "6659a25add0ef2dd6315e69379c581d5a15386af1b511ccbca771a77859eb453",
+   "fetched": "2026-12-22"
+  },
+  "https://drive.google.com/thumbnail?sz=w0&id=1bWcF9bCBsCemAyJwIATd3Y57bcaV37y-": {
+   "file": "plans/gd/1bWcF9bCBsCemAyJwIATd3Y57bcaV37y-.jpg",
+   "bytes": 480861,
+   "sha256": "e56205c78f2b484daa06536d87c7c39df75cafe759f72deaef838215ab7d52ea",
+   "fetched": "2026-12-22"
+  },
+  "https://drive.google.com/thumbnail?sz=w0&id=1HLTa_NUG8SAbiMyTcu95tfjIc2_PpgJj": {
+   "file": "plans/gd/1HLTa_NUG8SAbiMyTcu95tfjIc2_PpgJj.jpg",
+   "bytes": 504010,
+   "sha256": "2f7ea8b7290ffb2870b3348c4376fc52c6fba89f1de8d0f2e0b955b59558a4aa",
+   "fetched": "2026-12-22"
   },
   "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-1-toa-west-a-b-masteri-west-heights.jpg": {
    "file": "plans/ml/2023/11/mat-bang-tang-1-toa-west-a-b-masteri-west-heights.jpg",
@@ -360,6 +474,18 @@
    "bytes": 1060362,
    "sha256": "f4262c653956fb4a382e0b37c1bce4c04d94bcb940618014c6ec95fbabbfce15",
    "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2025/11/mat-bang-tang-4-5-toa-flow-2-masteri-era-landmark.jpg": {
+   "file": "plans/ml/2025/11/mat-bang-tang-4-5-toa-flow-2-masteri-era-landmark.jpg",
+   "bytes": 335106,
+   "sha256": "0e06d4cef5b300406baacaedbe2d3a8d8bbbbb0f344c71793698a845ccf2a7c6",
+   "fetched": "2026-12-22"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2025/11/mat-bang-tang-6-27-toa-flow-2-masteri-era-landmark.jpg": {
+   "file": "plans/ml/2025/11/mat-bang-tang-6-27-toa-flow-2-masteri-era-landmark.jpg",
+   "bytes": 319356,
+   "sha256": "f1bc3270dfb03b390855ca2d5fda9edb3b326c6802bb7ea6de6cbc6f3581adf9",
+   "fetched": "2026-12-22"
   },
   "https://masterisevietnam.com/wp-content/uploads/2024/10/mat-bang-amor-l1-lumiere-springbay.jpg": {
    "file": "plans/mv/2024/10/mat-bang-amor-l1-lumiere-springbay.jpg",
@@ -1753,6 +1879,12 @@
    "sha256": "2443a8f7d741912112fdd2e5fc73a2ea77565b7c8ac715cf25f879b1e1621ca1",
    "fetched": "2026-12-21"
   },
+  "https://vinhomesland.vn/wp-content/uploads/2025/11/mat-bang-tong-the-masteri-era-landmark.jpg": {
+   "file": "plans/vl/2025/11/mat-bang-tong-the-masteri-era-landmark.jpg",
+   "bytes": 586515,
+   "sha256": "a96b676d6a3819c8a2b02b566abd297109b73d5d34d6927cfca1ff3f4456d12d",
+   "fetched": "2026-12-22"
+  },
   "https://vinhomesland.vn/wp-content/uploads/2025/12/mat-bang-toa-p1-imperia-ocean-city-the-parkland.jpg": {
    "file": "plans/vl/2025/12/mat-bang-toa-p1-imperia-ocean-city-the-parkland.jpg",
    "bytes": 347900,
@@ -2099,6 +2231,60 @@
    "file": "plans/vl/2026/07/mat-bang-tong-the-lumiere-ocean-crest.jpg",
    "bytes": 1065669,
    "sha256": "17399e2149ca8e60d947f31f6e7a76c7252356644684853e02ef59a3aedc8f49",
+   "fetched": "2026-12-22"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2026/10/mat-bang-tong-the-imperia-ocean-city-the-cityon.jpg": {
+   "file": "plans/vl/2026/10/mat-bang-tong-the-imperia-ocean-city-the-cityon.jpg",
+   "bytes": 786455,
+   "sha256": "f29187c4207ff8fbe2cddb8c5be11c02207e9d1498e59e783175f86f5480e97a",
+   "fetched": "2026-12-22"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-3-toa-a2-imperia-ocean-city-the-cityon.jpg": {
+   "file": "plans/vl/2026/12/mat-bang-tang-3-toa-a2-imperia-ocean-city-the-cityon.jpg",
+   "bytes": 2588086,
+   "sha256": "47daebd5f95efc1f80a5702255fbbf9cc07e85137903afdae1b1e0dc22055ad3",
+   "fetched": "2026-12-22"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-32-toa-a2-imperia-ocean-city-the-cityon.jpg": {
+   "file": "plans/vl/2026/12/mat-bang-tang-32-toa-a2-imperia-ocean-city-the-cityon.jpg",
+   "bytes": 2230494,
+   "sha256": "c4a11d6b9ee8cda16f068633cb4fbca6da159c846db25f15b0be58849e0dbf67",
+   "fetched": "2026-12-22"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-33-toa-a2-imperia-ocean-city-the-cityon.jpg": {
+   "file": "plans/vl/2026/12/mat-bang-tang-33-toa-a2-imperia-ocean-city-the-cityon.jpg",
+   "bytes": 2227796,
+   "sha256": "1633745aeabca808ac463c3a19e85d446770f762b540a0444d7384f5c1338396",
+   "fetched": "2026-12-22"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-34-toa-a2-imperia-ocean-city-the-cityon.jpg": {
+   "file": "plans/vl/2026/12/mat-bang-tang-34-toa-a2-imperia-ocean-city-the-cityon.jpg",
+   "bytes": 2247137,
+   "sha256": "cb2054ae35bcee700b6776f907ebc62d2920ea495c1c111522e975e8b9846fec",
+   "fetched": "2026-12-22"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-35-toa-a2-imperia-ocean-city-the-cityon.jpg": {
+   "file": "plans/vl/2026/12/mat-bang-tang-35-toa-a2-imperia-ocean-city-the-cityon.jpg",
+   "bytes": 2109848,
+   "sha256": "0e0e3eb3b3c2dedc8501a0a744041db4f14507227b816f9ca577c35580fdc1dd",
+   "fetched": "2026-12-22"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-4-31-toa-a2-imperia-ocean-city-the-cityon.jpg": {
+   "file": "plans/vl/2026/12/mat-bang-tang-4-31-toa-a2-imperia-ocean-city-the-cityon.jpg",
+   "bytes": 2600302,
+   "sha256": "4533a096659c9fb0f54b522e08ae9b0202e3bcab7c439fc6834348b9f30c3144",
+   "fetched": "2026-12-22"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-5-6-toa-spark-1-masteri-era-landmark.jpg": {
+   "file": "plans/vl/2026/12/mat-bang-tang-5-6-toa-spark-1-masteri-era-landmark.jpg",
+   "bytes": 1991459,
+   "sha256": "0343e0633845a6d6a85a8387b7460c1491b49d5a8b2a58280bec93743990c2ee",
+   "fetched": "2026-12-22"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-7-27-toa-spark-1-masteri-era-landmark.jpg": {
+   "file": "plans/vl/2026/12/mat-bang-tang-7-27-toa-spark-1-masteri-era-landmark.jpg",
+   "bytes": 1991542,
+   "sha256": "df3b91d16947c5d04109fbd45ba04aa771641abbafb7c8fd3daa80338de76a87",
    "fetched": "2026-12-22"
   }
  }

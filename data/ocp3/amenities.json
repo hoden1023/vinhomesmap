@@ -1,0 +1,276 @@
+{
+ "_comment": "Tiện ích trong và sát khu Ocean Park 3, cùng định dạng với data/amenities.json (xem chú thích ở đó). Kiểm tra lần cuối: 22/12/2026; chi tiết từng nguồn ở data/raw/ocp3-evidence.json. Mười mục cuối thuộc Ocean Park 2, chép từ data/ocp2/amenities.json. Cố ý không đưa vào vì chưa xác nhận được: Vinschool trong Ocean Park 3 (OSM ghi tên nhưng Vinschool không có cơ sở nào ở đây), WinMart/WinMart+, nhà để xe nổi, bến xe buýt; trong khu chưa có bệnh viện hay phòng khám.",
+ "items": [
+  {
+   "name": "Vin Nexus Center",
+   "cat": "school",
+   "lat": 20.9622,
+   "lon": 105.9808,
+   "note": "Trường cho trẻ có nhu cầu giáo dục đặc biệt, đón học sinh từ 9/2026. Vị trí trên bản đồ là gần đúng.",
+   "osmNames": ["Vinschool"],
+   "src": ["https://giaoduc.net.vn/vin-nexus-center-ngoi-truong-mang-mau-nhung-dam-may-ban-mai-post263099.gd", "https://anninhthudo.vn/vin-nexus-center-truong-hoc-hanh-phuc-hinh-trai-tim-va-nhung-gam-mau-rat-la-post670341.antd"]
+  },
+  {
+   "name": "VinWonders Water Park",
+   "cat": "park",
+   "osm": "w1183899061",
+   "note": "Công viên nước có vé, có hồ nước mặn. Mở cửa 9:00–18:00; các trò dưới nước tạm nghỉ từ 2/11/2026.",
+   "osmNames": ["VinWonders Water Park", "Paradise Bay"],
+   "src": ["https://vinwonders.com/vi/vinwonders-wave-park-water-park/", "https://vinwonders.com/vi/wonderpedia/news/thong-bao-mo-cua-cong-vien-nuoc-tai-vinwonders-wave-park-water-park/", "https://vinwonders.com/vi/wonderpedia/news/vinwonders-water-park-gia-ve-gio-hoat-dong/", "https://www.openstreetmap.org/way/1183899061"]
+  },
+  {
+   "name": "Bể bơi bốn mùa Four Seasons",
+   "cat": "pool",
+   "osm": "w1236610065",
+   "note": "Bể trong nhà dưới mái vòm trắng, nằm trong VinWonders Water Park.",
+   "src": ["https://oceanpark3.vinhomes.vn/", "https://vinwonders.com/vi/wonderpedia/news/vinwonders-water-park-gia-ve-gio-hoat-dong/", "https://www.openstreetmap.org/way/1236610065"]
+  },
+  {
+   "name": "Bể bơi kình ngư Olympics",
+   "cat": "pool",
+   "osm": "w1204536891",
+   "note": "Hai bể ngoài trời dài 50 m và 100 m, nằm trong VinWonders Water Park.",
+   "src": ["https://oceanpark3.vinhomes.vn/", "https://vinwonders.com/vi/wonderpedia/news/vinwonders-water-park-gia-ve-gio-hoat-dong/", "https://www.openstreetmap.org/way/1204536891"]
+  },
+  {
+   "name": "Mega Grand World Hà Nội – The Venice",
+   "cat": "mall",
+   "osm": "w1461455672",
+   "note": "Phố mua sắm, ăn uống ngoài trời ven kênh, khai trương 21/12/2023, vào cửa tự do.",
+   "osmNames": ["Mega Grand World Hà Nội"],
+   "src": ["https://tuoitre.vn/khai-truong-quan-the-mega-grand-world-ha-noi-20231221224002133.htm", "https://vinwonders.com/vi/wonderpedia/news/kinh-nghiem-kham-pha-grand-world/", "https://www.openstreetmap.org/way/1461455672"]
+  },
+  {
+   "name": "Công viên Thời Đại",
+   "cat": "park",
+   "lat": 20.95494,
+   "lon": 105.97276,
+   "note": "Tên theo OpenStreetMap.",
+   "osmNames": ["Công viên Thời Đại"],
+   "src": ["https://www.openstreetmap.org/node/13360883549", "https://oceanpark3.vinhomes.vn/"]
+  },
+  {
+   "name": "Bể bơi ngoài trời Thời Đại",
+   "cat": "pool",
+   "osm": "w1456829700",
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-thoi-dai-vinhomes-ocean-park-3/", "https://www.openstreetmap.org/way/1456829700"]
+  },
+  {
+   "name": "Công viên Phố Biển",
+   "cat": "park",
+   "osm": "w1474408316",
+   "note": "Tên theo OpenStreetMap. Có sân thể thao.",
+   "osmNames": ["Công Viên Phố Biển", "Công viên Phố Biển"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-pho-bien-vinhomes-ocean-park-3/", "https://www.openstreetmap.org/way/1474408316"]
+  },
+  {
+   "name": "Bể bơi ngoài trời Phố Biển",
+   "cat": "pool",
+   "lat": 20.95733,
+   "lon": 105.98127,
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-pho-bien-vinhomes-ocean-park-3/"]
+  },
+  {
+   "name": "Công viên Ánh Dương",
+   "cat": "park",
+   "osm": "w1534767485",
+   "note": "Tên theo OpenStreetMap. Có sân tennis, bóng rổ và sân chơi trẻ em.",
+   "osmNames": ["Công viên Ánh Dương", "Công Viên Ánh Dương"],
+   "src": ["https://oceanpark3.vinhomes.vn/", "https://www.openstreetmap.org/way/1534767485"]
+  },
+  {
+   "name": "Công viên Pearl Garden",
+   "cat": "park",
+   "osm": "w1508748833",
+   "note": "Phân khu Đảo Ngọc.",
+   "src": ["https://oceanpark3.vinhomes.vn/", "https://market.vinhomes.vn/phan-khu/dao-ngoc-vinhomes-ocean-park-3", "https://www.openstreetmap.org/way/1508748833"]
+  },
+  {
+   "name": "Bể bơi ngoài trời Đảo Ngọc",
+   "cat": "pool",
+   "lat": 20.9643,
+   "lon": 105.96716,
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://oceanpark3.vinhomes.vn/"]
+  },
+  {
+   "name": "Công viên Santorini Garden",
+   "cat": "park",
+   "lat": 20.96075,
+   "lon": 105.97028,
+   "note": "Phân khu Vịnh Tây.",
+   "src": ["https://oceanpark3.vinhomes.vn/", "https://duanvinhomes.vn/tin-tuc/phan-khu-vinh-tay-vinhomes-ocean-park-3/"]
+  },
+  {
+   "name": "Bể bơi ngoài trời Vịnh Tây",
+   "cat": "pool",
+   "lat": 20.96077,
+   "lon": 105.97019,
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://oceanpark3.vinhomes.vn/"]
+  },
+  {
+   "name": "Công viên Caribbean Bay",
+   "cat": "park",
+   "lat": 20.96627,
+   "lon": 105.97006,
+   "note": "Các đảo trong hồ, phân khu Vịnh Xanh.",
+   "src": ["https://oceanpark3.vinhomes.vn/", "https://market.vinhomes.vn/phan-khu/vinh-xanh-vinhomes-ocean-park-3"]
+  },
+  {
+   "name": "Bể bơi ngoài trời Vịnh Xanh",
+   "cat": "pool",
+   "lat": 20.9654,
+   "lon": 105.97065,
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://oceanpark3.vinhomes.vn/"]
+  },
+  {
+   "name": "Công viên Bella",
+   "cat": "park",
+   "osm": "w1460503783",
+   "note": "Tên theo OpenStreetMap.",
+   "osmNames": ["Công viên Bella", "Công Viên Bella"],
+   "src": ["https://www.openstreetmap.org/way/1460503783"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "lat": 20.96152,
+   "lon": 105.97919,
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch 1/500 (10/2025), chưa công bố đơn vị vận hành.",
+   "src": ["https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "lat": 20.96253,
+   "lon": 105.97908,
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch 1/500 (10/2025), chưa công bố đơn vị vận hành.",
+   "src": ["https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "lat": 20.96055,
+   "lon": 105.98388,
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch 1/500 (10/2025), chưa công bố đơn vị vận hành.",
+   "src": ["https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "lat": 20.95918,
+   "lon": 105.96655,
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch 1/500 (10/2025), chưa công bố đơn vị vận hành.",
+   "src": ["https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "lat": 20.95675,
+   "lon": 105.96766,
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch 1/500 (10/2025), chưa công bố đơn vị vận hành.",
+   "src": ["https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html"]
+  },
+  {
+   "name": "Đất quy hoạch trường mầm non",
+   "cat": "kindergarten",
+   "lat": 20.95865,
+   "lon": 105.9833,
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch 1/500 (10/2025), chưa công bố đơn vị vận hành.",
+   "src": ["https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html"]
+  },
+  {
+   "name": "Đất quy hoạch trường mầm non",
+   "cat": "kindergarten",
+   "lat": 20.95808,
+   "lon": 105.9673,
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch 1/500 (10/2025), chưa công bố đơn vị vận hành.",
+   "src": ["https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html"]
+  },
+  {
+   "name": "Vincom Mega Mall Ocean City",
+   "cat": "mall",
+   "osm": "w1504821223",
+   "note": "Bên Ocean Park 2. Mở cửa 10:00–22:00, đón khách từ 22/8/2025. Có rạp CGV ở tầng 3 và Aquafield ở tầng 2.",
+   "src": ["https://vincom.com.vn/vincom-mega-mall-ocean-city", "https://tuoitre.vn/chinh-thuc-khai-truong-trung-tam-thuong-mai-vincom-mega-mall-ocean-city-20251003214845789.htm", "https://www.openstreetmap.org/way/1504821223"]
+  },
+  {
+   "name": "Siêu thị AEON Văn Giang",
+   "cat": "supermarket",
+   "lat": 20.9512,
+   "lon": 105.97515,
+   "note": "Bên Ocean Park 2. Tầng 1 và 2 Vincom Mega Mall Ocean City, khai trương 2/10/2025.",
+   "src": ["https://nhandan.vn/aeon-mo-sieu-thi-dau-tien-tai-hung-yen-post912373.html", "https://vneconomy.vn/aeon-viet-nam-khanh-thanh-cua-hang-moi-tai-hung-yen.htm"]
+  },
+  {
+   "name": "Trường Hàn Quốc KIS (cạnh K-Town)",
+   "cat": "school",
+   "osm": "w1468450589",
+   "status": "construction",
+   "note": "Bên Ocean Park 2. Báo Hàn Quốc 12/2025 ghi đang xây; chưa có nguồn xác nhận đã khai giảng. Vị trí là suy đoán theo khu đất cạnh K-Town.",
+   "src": ["https://biz.heraldcorp.com/article/10632818", "https://www.aseanexpress.co.kr/news/article.html?no=12388", "https://www.openstreetmap.org/way/1468450589"]
+  },
+  {
+   "name": "VinWonders Wave Park",
+   "cat": "park",
+   "osm": "w1145184205",
+   "note": "Bên Ocean Park 2. Công viên nước có vé, 18 ha, mở từ 30/4/2022. Mở cửa 9:00–18:00; các trò dưới nước tạm nghỉ từ 2/11/2026.",
+   "osmNames": ["Royal Wave Park", "VinWonders Wave Park", "Công viên sóng Royal Wave Park"],
+   "src": ["https://vinwonders.com/vi/vinwonders-wave-park-water-park/", "https://vinwonders.com/vi/wonderpedia/news/thong-bao-mo-cua-cong-vien-nuoc-tai-vinwonders-wave-park-water-park/", "https://www.openstreetmap.org/way/1145184205"]
+  },
+  {
+   "name": "Trường Vinschool Ocean Park 2",
+   "cat": "school",
+   "osm": "w1450280071",
+   "note": "Trường tư liên cấp ở phân khu Cọ Xanh, khai trương 15/8/2024.",
+   "src": ["https://vnexpress.net/vinschool-khai-truong-cum-truong-tai-hung-yen-va-kien-giang-4784123.html", "https://vinschool.edu.vn/news_event/ngay-hoi-tuyen-sinh-vinschool-ocean-park-2/", "https://www.openstreetmap.org/way/1450280071"]
+  },
+  {
+   "name": "Công viên trung tâm Empire Park",
+   "cat": "park",
+   "osm": "w1455700129",
+   "status": "unknown",
+   "note": "Bên Ocean Park 2. Rộng 7,5 ha. Chưa có thông báo khai trương toàn bộ.",
+   "src": ["https://market.vinhomes.vn/tien-ich/cong-vien-empire-park", "https://vnexpress.net/to-hop-cong-vien-cay-xanh-the-thao-7-5-ha-tai-vinhomes-ocean-park-2-4755770.html", "https://www.openstreetmap.org/way/1455700129"]
+  },
+  {
+   "name": "Công viên San Hô 1",
+   "cat": "park",
+   "osm": "w1465502916",
+   "note": "Bên Ocean Park 2. Tên theo OpenStreetMap.",
+   "src": ["https://market.vinhomes.vn/phan-khu/san-ho-vinhomes-ocean-park-2", "https://www.openstreetmap.org/way/1465502916"]
+  },
+  {
+   "name": "Công viên Sao Biển 1",
+   "cat": "park",
+   "osm": "w1464525488",
+   "note": "Bên Ocean Park 2. Tên theo OpenStreetMap.",
+   "src": ["https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-ocean-park-2/", "https://www.openstreetmap.org/way/1464525488"]
+  },
+  {
+   "name": "Bể bơi ngoài trời Sao Biển",
+   "cat": "pool",
+   "osm": "w1464525480",
+   "note": "Bên Ocean Park 2. Dành cho cư dân, hoạt động theo mùa hè.",
+   "src": ["https://canhovinhomes.info/nhung-dieu-cu-dan-vinhomes-ocean-park-2-can-biet/", "https://www.openstreetmap.org/way/1464525480"]
+  },
+  {
+   "name": "Công viên Silk Park",
+   "cat": "park",
+   "osm": "w1491144409",
+   "note": "Bên Ocean Park 2. Dải công viên ven kênh dài 2,6 km ở phía Tây và Nam khu.",
+   "src": ["https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-ocean-park-2/", "https://market.vinhomes.vn/phan-khu/dao-dua-vinhomes-ocean-park-2", "https://www.openstreetmap.org/way/1491144409"]
+  }
+ ]
+}

@@ -2,14 +2,14 @@
 // Trong dữ liệu, mỗi ảnh vẫn được nhận diện bằng URL gốc (để ghi nguồn và làm khoá lưu thông số căn ảnh).
 let local = null;
 
-/** meta.planLocal = { map: [[base URL gốc, thư mục lưu], …], missing: [URL chưa có bản lưu], saved: ngày tải gần nhất } */
+/** meta.planLocal = { map: [[base URL gốc, thư mục lưu, đuôi tệp thêm vào nếu URL không có], …], missing: [URL chưa có bản lưu], saved: ngày tải gần nhất } */
 export function initPlanImages(meta) { local = meta?.planLocal || null; }
 export const planSavedDate = () => local?.saved || null;
 
 /** URL gốc → đường dẫn bản lưu (hoặc chính URL gốc nếu chưa lưu). root = '/' khi gọi từ trang trong thư mục con (tools/). */
 export function planImage(url, root = '') {
   if (!local || !url || local.missing.includes(url)) return url;
-  for (const [base, dir] of local.map) if (url.startsWith(base)) return root + dir + url.slice(base.length);
+  for (const [base, dir, ext = ''] of local.map) if (url.startsWith(base)) return root + dir + url.slice(base.length) + ext;
   return url;
 }
 

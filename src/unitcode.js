@@ -45,6 +45,9 @@ function index(data) {
     const m = t.code.match(/^[A-Za-z]+(\d+)$/); // ZR2 → "Zurich 2", "The Zurich 2"
     // phần tên đứng trước mã tòa: "The Sola Park G1" → "The Sola Park", "Sola Park"
     const label = t.name.replace(/ \([^)]*\)$/, ''), brand = label.endsWith(' ' + t.code) ? label.slice(0, -t.code.length).trim() : '';
+    // tên thương mại có số riêng, khác mã: "The Spark 1" (mã S1), "The Vision 3A" (V3A) → "Spark 1", "Spark"
+    const own = !brand && t.alt && label.match(/^(?:The )?([^\d]+) (\d+A?)$/);
+    if (own) { add(norm(own[1] + own[2]), t, true); add(norm('The' + own[1] + own[2]), t, true); addGroup(norm(own[1]), t); addGroup(norm('The' + own[1]), t); }
     for (const w of new Set([norm(brand), norm(brand.replace(/^The /, ''))])) if (/^[A-Z]+$/.test(w)) { addGroup(w, t); if (m) add(w + m[1], t, true); }
     if (m && t.group) { add(last + m[1], t, true); add(norm(t.group) + m[1], t, true); }
     const word = t.code.match(/^([A-Za-z]{4,}) [A-Z]$/); if (word) addGroup(norm(word[1]), t); // "West" → West A, West B…
@@ -143,7 +146,7 @@ export function parseUnitCode(data, text) {
     if (tries.length) return tries.find((r) => r.ok) || tries[0];
   }
   for (const [key, towers] of byName.slice(0, 1)) {
-    return { ok: false, partial: q.length === key.length, msg: `${new Set(towers.map((t) => t.group)).size > 1 ? `Có ${towers.length} tòa tên gần giống.` : `${towers[0].group} có ${towers.length} tòa.`} Chọn đúng tòa:`, sugg: forTowers(towers, [q.slice(key.length)], MAX_GROUP) };
+    return { ok: false, partial: q.length === key.length, msg: `${new Set(towers.map((t) => t.group)).size > 1 || data.towers.some((t) => t.group === towers[0].group && unitsOf(t) && !towers.includes(t)) ? `Có ${towers.length} tòa tên gần giống.` : `${towers[0].group} có ${towers.length} tòa.`} Chọn đúng tòa:`, sugg: forTowers(towers, [q.slice(key.length)], MAX_GROUP) };
   }
   if (/^[A-Z]{3,}$/.test(q)) { // đang gõ dở tên phân khu ("master", "sapph")
     const towers = [...new Set(ix.groups.filter(([key]) => key.startsWith(q)).flatMap(([, ts]) => ts))];

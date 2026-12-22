@@ -1,0 +1,4453 @@
+{
+ "_comment": "Kết quả tra cứu và kiểm chứng độc lập cho Vinhomes Ocean Park 3 (22/12/2026): era = Masteri Era Landmark, inventory = các dự án cao tầng khác, zones = phân khu thấp tầng, amen = tiện ích. Mỗi mục: kết luận của lượt kiểm chứng, độ tin cậy, số liệu, nguồn.",
+ "era": [
+  {
+   "item": "SITE",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "name": "Masteri Era Landmark",
+    "contractor_project_name": "Masteri Đại An (name used by contractor CENTRAL)",
+    "estate": "Vinhomes Ocean Park 3 - The Crown (legal name: Khu đô thị Đại An)",
+    "brand_developer": "Masterise Homes",
+    "legal_investor": "Công ty TNHH Đầu tư và Phát triển BĐS Đại Dương Xanh (as stated by moso.vn)",
+    "area_m2": "112,234 (official site); 112,234.67 for 'Đất ở - chung cư cao cấp' in the planning table",
+    "zones": {
+     "The Spark": "3 towers, 32,538 m2 STATED (official page and official leaflet)",
+     "The Vision": "4 towers, 47,179 m2 STATED (official page)",
+     "The Flow": "3 towers. The official Flow page prints 32.538 m2, the same figure as Spark. That does not add up to 112,234, so it is probably a copy error; about 32,517 m2 INFERRED by subtraction"
+    },
+    "towers": 10,
+    "floors": 28,
+    "basements": "2 connected basements per zone",
+    "amenities": "209 (official)",
+    "density": "12.74% project (official); leaflet says ~13% for The Spark",
+    "planning_limits": "max 28 floors, building density 35%, GFA 392,066.13 m2, FAR 3.49, population 7,664 (STATED in the QH-02A table for the whole 112,234.67 m2 class). No CCCT lot names in the text layer of QH-02A; I did not re-verify that the three blocks are hatched on the drawing",
+    "unit_total": "about 4,820 INFERRED (Spark 1,442, Flow 1,442, Vision about 1,939); brokers say about 5,000",
+    "site_plan_overall_with_names_and_compass": [
+     "https://vinhomesland.vn/wp-content/uploads/2025/11/mat-bang-tong-the-masteri-era-landmark.jpg",
+     "https://api.clickhomes.vn/storage/media/tmb-1774521279.webp"
+    ],
+    "site_plan_overall_official_no_tower_names_with_compass": "https://mel-ldp.masterisehomes.com/uploads/img_floor_1a3dc30db3.webp",
+    "official_leaflet_project_pdf": "https://mel-ldp.masterisehomes.com/uploads/Leaflet_du_an_2810_print_df8ac97989.pdf",
+    "official_leaflet_spark_pdf": "https://mel-ldp.masterisehomes.com/uploads/Leaflet_CT_01_2910_8c2d60dbd7.pdf",
+    "official_leaflets_local": [
+     "(tệp tạm) check-era/pdf/Leaflet_du_an_2810_print_df8ac97989.pdf",
+     "(tệp tạm) check-era/pdf/Leaflet_CT_01_2910_8c2d60dbd7.pdf"
+    ],
+    "zone_plans_with_tower_names_unit_numbers_compass": {
+     "Spark": "https://vinhomesland.vn/wp-content/uploads/2025/11/mat-bang-phan-khu-the-spark-masteri-era-landmark.jpg",
+     "Flow": "https://vinhomesland.vn/wp-content/uploads/2025/11/mat-bang-phan-khu-the-flow-masteri-era-landmark.jpg",
+     "Vision": "https://vinhomesland.vn/wp-content/uploads/2025/11/mat-bang-phan-khu-the-vision-masteri-era-landmark.jpg",
+     "Spark_6000px": "https://drive.google.com/thumbnail?id=1Y3QwC9xYmf7fQYtVu0wvHpJ0f1lkj7mT&sz=w0"
+    },
+    "planning_drawing": "https://nhuquynh.hungyen.gov.vn/updload_ubt/userfiles/files/QH%2002A%20-%20QH%20SDD%20-%20DIEU%20CHINH%20-%20250826%20A0FIT.pdf",
+    "planning_drawing_status": "Consultation version of a 2025 local adjustment that concerns other lots (NOTM-01, NOTM-02, TH-01, HTKT-03). Era Landmark class figures are the same before and after. The 'before' column cites approved decisions 1455 (24/6/2021), 1382 (29/6/2023), 2720 (10/12/2024) and 1579/QĐ-UBND (27/6/2025). Approved version of the newest adjustment not found.",
+    "planning_explanatory_text": "https://nhuquynh.hungyen.gov.vn/updload_ubt/userfiles/files/Thuyet%20minh.pdf",
+    "orientation": "Site plans are drawn with up = north-east; blocks run Spark, Vision, Flow from NW to SE. Plan-up bearing about 65.4 degrees true INFERRED; the short sides of the OSM Flow block measure 65.8 and 66.1 degrees and its long sides 155.2 and 155.9",
+    "lots": "Flow = CCCT-03 STATED on the CENTRAL topping-out banner. Spark = CCCT-01 and Vision = CCCT-02 now supported by the developer's own file names: renders CCCT01_* on the Spark page, V32_DA_LSC_CCCT02_18.jpg on the Vision page (the render shows the Vision lagoon and red walkway), and the Spark leaflet is named Leaflet_CT_01",
+    "excluded_plot": "The plot between V1 and V2 (greyed park on the site plan, fenced compound on the satellite image) lies outside the Vision block outline on the floor-plan key maps, so do not draw Vision as a full rectangle",
+    "permits": "GPXD 40/GPXD-SXD 31/12/2024 (CCCT-03); GPXD 06/GPXD-SXD 21/01/2025 (CCCT-01); 915/SXD-HTKT&NO 27/5/2025 eligible for sale CCCT-01 and CCCT-03 (via moso.vn, originals not seen)",
+    "contractor": "CENTRAL is general contractor for CCCT-03 (The Flow), consultant Artelia; Spark and Vision contractors not found",
+    "georeference_method": "INFERRED. Original: similarity fit of the 2000x1125 site plan to OSM, 9 control points, residuals 3.5-11.9 m, 0.4285 m per plan pixel, then shifted to slabs on Esri imagery. My checks: (1) satellite image warped into the plan frame lines up for all three blocks and for the fenced compound; (2) lift-shaft openings located on z19 imagery agree with the six Spark/Flow footprints within about 2 m; (3) size recomputed from printed unit areas gives about 71 x 29 m; (4) Vision checked on the 17/10/2026 aerial photo.",
+    "imagery_date": "Esri metadata at this point: 16 Jan 2025, 0.34 m resolution, stated accuracy 8.47 m",
+    "footprint_file": "(tệp tạm) era/footprints_inferred.json",
+    "overlay_check": [
+     "(tệp tạm) era/look/sat2.png",
+     "(tệp tạm) check-era/look/ov.jpg",
+     "(tệp tạm) check-era/look/ov0.jpg"
+    ],
+    "images_folder": "(tệp tạm) era/plans/"
+   },
+   "reason": "Main figures hold on the reopened official page and the government table. Corrected: the Flow page does print an area (32,538), the Spark and Vision lots have developer support, the satellite image date is known, and two official leaflets were missed.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi",
+     "says": "112,234 m2, 3 zones, 10 towers, 28 floors, density 12.74%, two connected basements per zone; links two PDF leaflets"
+    },
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi/theflow",
+     "says": "The Flow: 3 towers, 28 floors, 32.538 m2"
+    },
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi/the-vision",
+     "says": "4 towers, 28 floors, 47.179 m2; image file names contain CCCT02"
+    },
+    {
+     "url": "https://nhuquynh.hungyen.gov.vn/cong-khai-lay-y-kien-do-an-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ty-le-1500-du-an-khu-do-thi-c225.html",
+     "says": "Consultation page with the Đại An planning drawings and explanatory text",
+     "date": "2025-09"
+    },
+    {
+     "url": "https://moso.vn/masteri-era-landmark",
+     "says": "Permits, lots and legal investor"
+    },
+    {
+     "url": "https://www.centralcons.vn/le-cat-noc-du-an-masteri-dai-an/",
+     "says": "Lot CCCT03 (banner), 2 basements, 3 towers of 28 floors, CFA 217,000 m2",
+     "date": "2026-10-17"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/identify",
+     "says": "Image date 20250116, accuracy 8.47 m",
+     "date": "2025-01-16"
+    }
+   ]
+  },
+  {
+   "item": "The Spark 1 (S1)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "The Spark 1",
+    "printed_code": "S1",
+    "technical_code": "C1Z1. Not only a sales-system code: the text layer of the developer's Spark leaflet has unit tags C1Z1_2BR, C1Z1_3BR, C1Z1_STUDIO on the Spark 1 page (not visible on the rendered page)",
+    "zone": "The Spark",
+    "lot": "CCCT-01",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 5,
+    "unit_count": 474,
+    "units_per_floor": "20 on floors 5-27, 14 on floor 28 (recounted on drawings)",
+    "shape": "Two parallel offset bars joined at the lift core (stepped Z), about 71 x 29 m INFERRED; long axis SW-NE",
+    "position": "North-west end of the Spark block (left on the site plan)",
+    "lat": 20.960103,
+    "lon": 105.968519,
+    "latlon_method": "INFERRED: site plan fitted to OSM, then shifted to the slab on Esri imagery; about +/-5 m. Lift core measured independently at 20.960103,105.968536, within about 2 m of the footprint's core",
+    "footprint_latlon": [
+     [
+      20.960265,
+      105.968807
+     ],
+     [
+      20.960112,
+      105.968881
+     ],
+     [
+      20.959968,
+      105.968546
+     ],
+     [
+      20.960062,
+      105.9685
+     ],
+     [
+      20.959939,
+      105.968216
+     ],
+     [
+      20.960081,
+      105.968146
+     ],
+     [
+      20.960245,
+      105.968526
+     ],
+     [
+      20.960162,
+      105.968567
+     ]
+    ],
+    "status": "Under construction, about floor 21-22 in 08/2026 (zone-level); topping-out not found",
+    "handover": "Q1/2028 expected (broker)",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "5-6",
+      "url": "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-5-6-toa-spark-1-masteri-era-landmark.jpg"
+     },
+     {
+      "floors": "7-27",
+      "url": "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-7-27-toa-spark-1-masteri-era-landmark.jpg"
+     },
+     {
+      "floors": "28",
+      "url": "https://drive.google.com/thumbnail?id=1HLTa_NUG8SAbiMyTcu95tfjIc2_PpgJj&sz=w0"
+     }
+    ],
+    "plans_alternative": [
+     {
+      "floors": "5-6",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t5-6-1785324179.webp"
+     },
+     {
+      "floors": "7-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t7-27-1785324179.webp"
+     }
+    ],
+    "plan_official": {
+     "floors": "7-27",
+     "url": "https://mel-ldp.masterisehomes.com/uploads/Leaflet_CT_01_2910_8c2d60dbd7.pdf",
+     "page": 9
+    },
+    "plans_local": [
+     "(tệp tạm) era/plans/vhl/2026-12_mat-bang-tang-5-6-toa-spark-1.jpg",
+     "(tệp tạm) era/plans/vhl/2026-12_mat-bang-tang-7-27-toa-spark-1.jpg",
+     "(tệp tạm) era/plans/moc/spark1_28.img"
+    ]
+   },
+   "reason": "Sheets, floor ranges, counts and position hold. Only the claim about the technical code changes: the developer's own PDF carries it.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi/the-spark",
+     "says": "3 towers, 28 floors"
+    },
+    {
+     "url": "https://mel-ldp.masterisehomes.com/uploads/Leaflet_CT_01_2910_8c2d60dbd7.pdf",
+     "says": "Page 9: Spark 1 (S1), floors 7-27, text layer C1Z1_*"
+    },
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Spark 1 = C1Z1"
+    },
+    {
+     "url": "https://duanmasterise.clickhomes.vn/masteri-era-landmark/tien-do",
+     "says": "Zone-level progress to 08/2026; nothing newer",
+     "date": "2026-08"
+    }
+   ]
+  },
+  {
+   "item": "The Spark 2 (S2)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "The Spark 2",
+    "printed_code": "S2",
+    "technical_code": "C1Z2. The text layer of the developer's Spark leaflet has unit tags C1Z2_1BR+, C1Z2_2BR+, C1Z2_STUDIO only on the Spark 2 page (not visible on the rendered page)",
+    "zone": "The Spark",
+    "lot": "CCCT-01",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 4,
+    "unit_count": 494,
+    "units_per_floor": "20 on floors 4-27, 14 on floor 28 (recounted on drawings)",
+    "shape": "Two parallel offset bars joined at the lift core (stepped Z), about 71 x 29 m INFERRED; long axis NW-SE",
+    "position": "North-east edge of the Spark block (top centre on the site plan)",
+    "lat": 20.959513,
+    "lon": 105.969387,
+    "latlon_method": "INFERRED: site plan fitted to OSM, then shifted to the slab on Esri imagery; about +/-5 m. Lift core measured independently at 20.959515,105.969388",
+    "footprint_latlon": [
+     [
+      20.959862,
+      105.969364
+     ],
+     [
+      20.959508,
+      105.969536
+     ],
+     [
+      20.959471,
+      105.969449
+     ],
+     [
+      20.959245,
+      105.96956
+     ],
+     [
+      20.959174,
+      105.969396
+     ],
+     [
+      20.959491,
+      105.969241
+     ],
+     [
+      20.959533,
+      105.96934
+     ],
+     [
+      20.959797,
+      105.969212
+     ]
+    ],
+    "status": "Under construction, about floor 21-22 in 08/2026 (zone-level); topping-out not found",
+    "handover": "Q1/2028 expected (broker)",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "4-5",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t4-5-1785324445.webp"
+     },
+     {
+      "floors": "6-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t6-27-1785324445.webp"
+     },
+     {
+      "floors": "28",
+      "url": "https://drive.google.com/thumbnail?id=17ZKvwxafGdMjQBxlhAELs8jQSOm2uLdP&sz=w0"
+     }
+    ],
+    "plan_official": {
+     "floors": "6-27",
+     "url": "https://mel-ldp.masterisehomes.com/uploads/Leaflet_CT_01_2910_8c2d60dbd7.pdf",
+     "page": 11
+    },
+    "plans_local": [
+     "(tệp tạm) era/plans/mhnv/t4-5-1785324445.webp",
+     "(tệp tạm) era/plans/mhnv/t6-27-1785324445.webp",
+     "(tệp tạm) era/plans/moc/spark2_28.img"
+    ]
+   },
+   "reason": "Sheets, floor ranges, counts and position hold. Only the claim about the technical code changes: the developer's own PDF carries it.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi/the-spark",
+     "says": "3 towers, 28 floors; indoor amenities on floor 3 of Spark 2"
+    },
+    {
+     "url": "https://mel-ldp.masterisehomes.com/uploads/Leaflet_CT_01_2910_8c2d60dbd7.pdf",
+     "says": "Page 11: Spark 2 (S2), floors 6-27, text layer C1Z2_*"
+    },
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Spark 2 = C1Z2"
+    },
+    {
+     "url": "https://duanmasterise.clickhomes.vn/masteri-era-landmark/tien-do",
+     "says": "Zone-level progress to 08/2026",
+     "date": "2026-08"
+    }
+   ]
+  },
+  {
+   "item": "The Spark 3 (S3)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "The Spark 3",
+    "printed_code": "S3",
+    "technical_code": "C1Z3 (sales system). The official leaflet page for S3 reuses C1Z1_* unit-type tags because S3 mirrors S1, so do not read them as the tower code",
+    "zone": "The Spark",
+    "lot": "CCCT-01",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 5,
+    "unit_count": 474,
+    "units_per_floor": "20 on floors 5-27, 14 on floor 28 (recounted on drawings)",
+    "shape": "Stepped Z of two offset bars, mirror image of S1, about 71 x 29 m INFERRED; long axis SW-NE",
+    "position": "South-east end of the Spark block (right on the site plan)",
+    "lat": 20.958535,
+    "lon": 105.969277,
+    "latlon_method": "INFERRED: site plan fitted to OSM, then shifted to the slab on Esri imagery; about +/-5 m. Lift core measured independently at 20.958532,105.969295, within about 2 m of the footprint's core",
+    "footprint_latlon": [
+     [
+      20.958531,
+      105.969355
+     ],
+     [
+      20.958448,
+      105.969395
+     ],
+     [
+      20.958285,
+      105.969015
+     ],
+     [
+      20.958426,
+      105.968946
+     ],
+     [
+      20.958549,
+      105.969231
+     ],
+     [
+      20.958643,
+      105.969185
+     ],
+     [
+      20.958787,
+      105.96952
+     ],
+     [
+      20.958634,
+      105.969595
+     ]
+    ],
+    "status": "Under construction, about floor 21-22 in 08/2026 (zone-level); topping-out not found",
+    "handover": "Q1/2028 expected (broker)",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "5-6",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t5-6-1785324625.webp"
+     },
+     {
+      "floors": "7-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t7-27-1785324625.webp"
+     },
+     {
+      "floors": "28",
+      "url": "https://drive.google.com/thumbnail?id=1bWcF9bCBsCemAyJwIATd3Y57bcaV37y-&sz=w0"
+     }
+    ],
+    "plan_official": {
+     "floors": "7-27",
+     "url": "https://mel-ldp.masterisehomes.com/uploads/Leaflet_CT_01_2910_8c2d60dbd7.pdf",
+     "page": 13
+    },
+    "plans_local": [
+     "(tệp tạm) era/plans/mhnv/t5-6-1785324625.webp",
+     "(tệp tạm) era/plans/mhnv/t7-27-1785324625.webp",
+     "(tệp tạm) era/plans/moc/spark3_28.img"
+    ]
+   },
+   "reason": "All three sheets viewed: name, floor range and unit counts match. Position confirmed by an independent lift-core measurement.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi/the-spark",
+     "says": "3 towers, 28 floors"
+    },
+    {
+     "url": "https://mel-ldp.masterisehomes.com/uploads/Leaflet_CT_01_2910_8c2d60dbd7.pdf",
+     "says": "Page 13: Spark 3 (S3), floors 7-27"
+    },
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Spark 3 = C1Z3"
+    },
+    {
+     "url": "https://duanmasterise.clickhomes.vn/masteri-era-landmark/tien-do",
+     "says": "Zone-level progress to 08/2026",
+     "date": "2026-08"
+    }
+   ]
+  },
+  {
+   "item": "The Vision 1 (V1)",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "marketing_name": "The Vision 1",
+    "printed_code": "V1",
+    "technical_code": "C2Z1 (sales system only)",
+    "zone": "The Vision",
+    "lot": "CCCT-02",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 5,
+    "unit_count": "474 (broker)",
+    "units_per_floor": "20 (recounted on both sheets)",
+    "shape": "Stepped Z of two offset bars, mirror image of V2, about 71 x 29 m INFERRED; long axis NW-SE",
+    "position": "North corner of the Vision block (top left on the site plan)",
+    "lat": 20.958031,
+    "lon": 105.970163,
+    "latlon_method": "INFERRED: site plan fitted to OSM plus the mean Spark/Flow shift; about +/-10 m. Satellite image warped into the plan frame lines up at the block edges, but this tower was not measured separately",
+    "footprint_latlon": [
+     [
+      20.958142,
+      105.970257
+     ],
+     [
+      20.957784,
+      105.970432
+     ],
+     [
+      20.957719,
+      105.970279
+     ],
+     [
+      20.957984,
+      105.970149
+     ],
+     [
+      20.95794,
+      105.970048
+     ],
+     [
+      20.958259,
+      105.969892
+     ],
+     [
+      20.958331,
+      105.970058
+     ],
+     [
+      20.958104,
+      105.970169
+     ]
+    ],
+    "status": "Under construction: Vision zone at foundations/basement in 08/2026; on the 17/10/2026 aerial photo only its south-east end is in view, a low netted structure of a few storeys",
+    "handover": "Q1/2028 or Q2/2028 expected (brokers disagree; doubtful given the progress)",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "5-6",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t5-6-1785324915.webp"
+     },
+     {
+      "floors": "7-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t7-27-1785324919.webp"
+     }
+    ],
+    "plans_local": [
+     "(tệp tạm) era/plans/mhnv/t5-6-1785324915.webp",
+     "(tệp tạm) era/plans/mhnv/t7-27-1785324919.webp"
+    ]
+   },
+   "reason": "Name, floor ranges and 20 units match on both sheets. Position less certain than Spark and Flow. Floor 28 plan not found.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi/the-vision",
+     "says": "4 towers, 28 floors, 47,179 m2"
+    },
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Vision 1 = C2Z1"
+    },
+    {
+     "url": "https://www.centralcons.vn/wp-content/uploads/2026/10/IMG_2850.jpeg",
+     "says": "Aerial photo, Vision still low-rise",
+     "date": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "item": "The Vision 2 (V2)",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "marketing_name": "The Vision 2",
+    "printed_code": "V2",
+    "technical_code": "C2Z2 (sales system only)",
+    "zone": "The Vision",
+    "lot": "CCCT-02",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 5,
+    "unit_count": "474 (broker)",
+    "units_per_floor": "20 (recounted on both sheets)",
+    "shape": "Stepped Z of two offset bars, about 70 x 29 m INFERRED; long axis NW-SE",
+    "position": "East corner of the Vision block (top right on the site plan)",
+    "lat": 20.956776,
+    "lon": 105.970792,
+    "latlon_method": "INFERRED: site plan fitted to OSM plus the mean Spark/Flow shift; about +/-10 m. On the 17/10/2026 aerial photo the built structure stands in this corner with the same Z shape; my photo rectification put its corners 14-16 m south-west of the footprint, a direction explained by the deck being lower than the rooftops used as reference, so I did not move it",
+    "footprint_latlon": [
+     [
+      20.957122,
+      105.970771
+     ],
+     [
+      20.956771,
+      105.970942
+     ],
+     [
+      20.956733,
+      105.970853
+     ],
+     [
+      20.956509,
+      105.970962
+     ],
+     [
+      20.956439,
+      105.970799
+     ],
+     [
+      20.956752,
+      105.970646
+     ],
+     [
+      20.956796,
+      105.970746
+     ],
+     [
+      20.957056,
+      105.970619
+     ]
+    ],
+    "status": "Under construction: Vision zone at foundations/basement in 08/2026; on the 17/10/2026 aerial photo V2 is a low netted structure of a few storeys",
+    "handover": "Q1/2028 or Q2/2028 expected (brokers disagree; doubtful given the progress)",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "5-6",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t5-6-1785324952.webp"
+     },
+     {
+      "floors": "7-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t7-27-1785324952.webp"
+     }
+    ],
+    "plans_local": [
+     "(tệp tạm) era/plans/mhnv/t5-6-1785324952.webp",
+     "(tệp tạm) era/plans/mhnv/t7-27-1785324952.webp"
+    ]
+   },
+   "reason": "Name, floor ranges and 20 units match on both sheets. Shape and corner confirmed on the aerial photo. Floor 28 plan not found.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi/the-vision",
+     "says": "4 towers, 28 floors"
+    },
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Vision 2 = C2Z2"
+    },
+    {
+     "url": "https://www.centralcons.vn/wp-content/uploads/2026/10/IMG_2850.jpeg",
+     "says": "Aerial photo showing the low V2 structure",
+     "date": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "item": "The Vision 3 (V3)",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "marketing_name": "The Vision 3",
+    "printed_code": "V3",
+    "technical_code": "C2Z3 (sales system; the developer's site also uses a render file named 260207_C2Z3_Yoga)",
+    "zone": "The Vision",
+    "lot": "CCCT-02",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 4,
+    "unit_count": "494 (broker)",
+    "units_per_floor": "20 (recounted on both sheets)",
+    "shape": "Stepped Z of two offset bars, about 70 x 29 m INFERRED; long axis SW-NE",
+    "position": "West corner of the Vision block (bottom left on the site plan)",
+    "lat": 20.95759,
+    "lon": 105.968635,
+    "latlon_method": "INFERRED: site plan fitted to OSM plus the mean Spark/Flow shift; not measured separately; about +/-10 m",
+    "footprint_latlon": [
+     [
+      20.957838,
+      105.968892
+     ],
+     [
+      20.957696,
+      105.968961
+     ],
+     [
+      20.957575,
+      105.968681
+     ],
+     [
+      20.957482,
+      105.968726
+     ],
+     [
+      20.957339,
+      105.968394
+     ],
+     [
+      20.957491,
+      105.96832
+     ],
+     [
+      20.957592,
+      105.968555
+     ],
+     [
+      20.957676,
+      105.968514
+     ]
+    ],
+    "status": "Under construction: Vision zone at foundations/basement in 08/2026; this tower is not clearly in view on the 17/10/2026 aerial photo",
+    "handover": "Q1/2028 or Q2/2028 expected (brokers disagree; doubtful given the progress)",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "4-5",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t4-5-1785324979.webp"
+     },
+     {
+      "floors": "6-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t6-27-1785324979.webp"
+     }
+    ],
+    "plans_local": [
+     "(tệp tạm) era/plans/mhnv/t4-5-1785324979.webp",
+     "(tệp tạm) era/plans/mhnv/t6-27-1785324979.webp"
+    ]
+   },
+   "reason": "Name, floor ranges and 20 units match on both sheets. Position rests on the site-plan fit only. Floor 28 plan not found.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi/the-vision",
+     "says": "4 towers, 28 floors; page data contains C2Z3_Yoga file name"
+    },
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Vision 3 = C2Z3"
+    },
+    {
+     "url": "https://www.centralcons.vn/wp-content/uploads/2026/10/IMG_2850.jpeg",
+     "says": "Aerial photo, Vision zone still low",
+     "date": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "item": "The Vision 3A (V3A)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "The Vision 3A",
+    "printed_code": "V3A",
+    "technical_code": "C2Z4 (sales system only)",
+    "zone": "The Vision",
+    "lot": "CCCT-02",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 5,
+    "unit_count": "474 published by a broker, contradicted by the drawings; about 497 INFERRED (23 x 21 = 483, plus 14 if floor 28 is like Spark)",
+    "units_per_floor": "21 (recounted on both sheets; ClickHomes also states 21)",
+    "shape": "Stepped Z of two offset bars, about 70 x 29 m INFERRED; long axis SW-NE; same shape visible on the 17/10/2026 aerial photo",
+    "position": "South corner of the Vision block (bottom right on the site plan)",
+    "lat": 20.955939,
+    "lon": 105.969446,
+    "latlon_method": "INFERRED: site plan fitted to OSM plus the mean Spark/Flow shift. Independent check: 17/10/2026 aerial photo rectified on shophouse roof corners gives a centre of 20.955924,105.969485, about 4-5 m away; so about +/-5 m, better than the +/-10 m first given",
+    "footprint_latlon": [
+     [
+      20.956101,
+      105.969745
+     ],
+     [
+      20.955959,
+      105.969814
+     ],
+     [
+      20.955796,
+      105.969437
+     ],
+     [
+      20.955879,
+      105.969396
+     ],
+     [
+      20.955778,
+      105.969161
+     ],
+     [
+      20.955931,
+      105.969086
+     ],
+     [
+      20.956076,
+      105.969423
+     ],
+     [
+      20.955983,
+      105.969469
+     ]
+    ],
+    "status": "Under construction: on the 17/10/2026 aerial photo V3A is a low netted structure of a few storeys, the clearest Vision tower in that photo",
+    "handover": "Q1/2028 or Q2/2028 expected (brokers disagree; doubtful given the progress)",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "5-6",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t5-6-1785325006.webp"
+     },
+     {
+      "floors": "7-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/t7-27-1785325006.webp"
+     }
+    ],
+    "plans_local": [
+     "(tệp tạm) era/plans/mhnv/t5-6-1785325006.webp",
+     "(tệp tạm) era/plans/mhnv/t7-27-1785325006.webp"
+    ]
+   },
+   "reason": "21 units per floor confirmed on both sheets, so the broker's 474 is wrong. Position now has an independent check. Floor 28 plan not found.",
+   "sources": [
+    {
+     "url": "https://api.masterise-homes.net.vn/storage/media/t7-27-1785325006.webp",
+     "says": "Vision 3A, floors 7-27, 21 units"
+    },
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2025/11/mat-bang-phan-khu-the-vision-masteri-era-landmark.jpg",
+     "says": "V3A drawn with units up to 21"
+    },
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Vision 3A = C2Z4"
+    },
+    {
+     "url": "https://www.centralcons.vn/wp-content/uploads/2026/10/IMG_2850.jpeg",
+     "says": "Aerial photo showing V3A as a low Z-shaped structure",
+     "date": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "item": "The Flow 1 (F1)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "The Flow 1",
+    "printed_code": "F1",
+    "technical_code": "C3Z1 (sales system)",
+    "zone": "The Flow",
+    "lot": "CCCT-03",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 5,
+    "unit_count": "474 (broker)",
+    "units_per_floor": "20 (recounted on both sheets)",
+    "shape": "Same stepped Z as S1, about 71 x 29 m INFERRED; long axis SW-NE",
+    "position": "North-west end of the Flow block (left on the site plan)",
+    "lat": 20.955825,
+    "lon": 105.970584,
+    "latlon_method": "INFERRED: site plan fitted to OSM, then shifted to the slab on Esri imagery; about +/-5 m. Lift core measured independently at 20.95583,105.970595, within about 2 m of the footprint's core",
+    "footprint_latlon": [
+     [
+      20.955986,
+      105.970872
+     ],
+     [
+      20.955833,
+      105.970946
+     ],
+     [
+      20.955689,
+      105.970611
+     ],
+     [
+      20.955783,
+      105.970565
+     ],
+     [
+      20.95566,
+      105.97028
+     ],
+     [
+      20.955802,
+      105.970211
+     ],
+     [
+      20.955966,
+      105.970591
+     ],
+     [
+      20.955883,
+      105.970632
+     ]
+    ],
+    "status": "Near full height on the 17/10/2026 aerial photo; its own topping-out notice not found",
+    "handover": "Conflicting broker dates: Q1/2028, Q2/2028 and Q4/2027",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "5-6",
+      "url": "https://api.masterise-homes.net.vn/storage/media/flow-1-layout-tang-ch-dien-hinh-4-1785323479.webp"
+     },
+     {
+      "floors": "7-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/flow-1-layout-tang-ch-dien-hinh-5-1785323487.webp"
+     }
+    ],
+    "plans_local": [
+     "(tệp tạm) era/plans/mhnv/flow-1-layout-tang-ch-dien-hinh-4-1785323479.webp",
+     "(tệp tạm) era/plans/mhnv/flow-1-layout-tang-ch-dien-hinh-5-1785323487.webp"
+    ]
+   },
+   "reason": "Name, floor ranges and 20 units match on both sheets; position confirmed on imagery. Floor 28 plan not found.",
+   "sources": [
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Flow 1 = C3Z1"
+    },
+    {
+     "url": "https://www.centralcons.vn/le-cat-noc-du-an-masteri-dai-an/",
+     "says": "Lot CCCT03: 3 towers, 28 floors, 2 basements",
+     "date": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "item": "The Flow 2 (F2)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "The Flow 2",
+    "printed_code": "F2",
+    "technical_code": "C3Z2 (sales system)",
+    "zone": "The Flow",
+    "lot": "CCCT-03",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 4,
+    "unit_count": "494 (broker)",
+    "units_per_floor": "20 (recounted on both sheets)",
+    "shape": "Same stepped Z as S2, about 71 x 29 m INFERRED; long axis NW-SE",
+    "position": "North-east edge of the Flow block (top centre on the site plan)",
+    "lat": 20.955251,
+    "lon": 105.971447,
+    "latlon_method": "INFERRED: site plan fitted to OSM, then shifted to the slab on Esri imagery; about +/-5 m. Lift core measured independently at 20.955237,105.971452",
+    "footprint_latlon": [
+     [
+      20.955599,
+      105.971424
+     ],
+     [
+      20.955245,
+      105.971597
+     ],
+     [
+      20.955208,
+      105.97151
+     ],
+     [
+      20.954982,
+      105.97162
+     ],
+     [
+      20.954911,
+      105.971456
+     ],
+     [
+      20.955228,
+      105.971302
+     ],
+     [
+      20.955271,
+      105.971401
+     ],
+     [
+      20.955534,
+      105.971272
+     ]
+    ],
+    "status": "Near full height on the 17/10/2026 aerial photo; its own topping-out notice not found",
+    "handover": "Conflicting broker dates: Q1/2028, Q2/2028 and Q4/2027",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "4-5",
+      "url": "https://api.masterise-homes.net.vn/storage/media/flow-2-tang4-5-1785323820.webp"
+     },
+     {
+      "floors": "6-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/flow-2-tang6-27-1785323820.webp"
+     }
+    ],
+    "plans_local": [
+     "(tệp tạm) era/plans/mhnv/flow-2-tang4-5-1785323820.webp",
+     "(tệp tạm) era/plans/mhnv/flow-2-tang6-27-1785323820.webp"
+    ]
+   },
+   "reason": "Name, floor ranges and 20 units match on both sheets; position confirmed on imagery. Floor 28 plan not found.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-era-landmark/vi/theflow",
+     "says": "3 towers, 28 floors; indoor amenities on floor 3 of Flow 2"
+    },
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Flow 2 = C3Z2"
+    },
+    {
+     "url": "https://www.centralcons.vn/le-cat-noc-du-an-masteri-dai-an/",
+     "says": "Lot CCCT03: 3 towers, 28 floors, 2 basements",
+     "date": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "item": "The Flow 3 (F3)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "The Flow 3",
+    "printed_code": "F3",
+    "technical_code": "C3Z3 (sales system, and the contractor uses C3Z3 for the tower it topped out)",
+    "zone": "The Flow",
+    "lot": "CCCT-03",
+    "floors_above_ground": 28,
+    "basements": 2,
+    "first_residential_floor": 5,
+    "unit_count": "474 (broker)",
+    "units_per_floor": "20 (recounted on both sheets)",
+    "shape": "Same stepped Z as S3 (mirror of F1), about 71 x 29 m INFERRED; long axis SW-NE",
+    "position": "South-east end of the Flow block (right on the site plan)",
+    "lat": 20.954255,
+    "lon": 105.971335,
+    "latlon_method": "INFERRED: site plan fitted to OSM, then shifted to the slab on Esri imagery; about +/-5 m. Lift core measured independently at 20.954249,105.971352, within about 2 m of the footprint's core",
+    "footprint_latlon": [
+     [
+      20.954251,
+      105.971413
+     ],
+     [
+      20.954168,
+      105.971453
+     ],
+     [
+      20.954005,
+      105.971073
+     ],
+     [
+      20.954147,
+      105.971004
+     ],
+     [
+      20.954269,
+      105.971289
+     ],
+     [
+      20.954363,
+      105.971243
+     ],
+     [
+      20.954507,
+      105.971578
+     ],
+     [
+      20.954354,
+      105.971653
+     ]
+    ],
+    "status": "Topped out 17/10/2026 (contractor CENTRAL); not handed over",
+    "handover": "Conflicting broker dates: Q1/2028, Q2/2028 and Q4/2027",
+    "floor_height": "not found",
+    "plans": [
+     {
+      "floors": "5-6",
+      "url": "https://api.masterise-homes.net.vn/storage/media/flow-3-tang5-6-1785323988.webp"
+     },
+     {
+      "floors": "7-27",
+      "url": "https://api.masterise-homes.net.vn/storage/media/flow-3-tang7-27-1785323988.webp"
+     }
+    ],
+    "plans_local": [
+     "(tệp tạm) era/plans/mhnv/flow-3-tang5-6-1785323988.webp",
+     "(tệp tạm) era/plans/mhnv/flow-3-tang7-27-1785323988.webp"
+    ]
+   },
+   "reason": "Name, floor ranges and 20 units match on both sheets; the reopened contractor page names tower C3Z3 as topped out. Floor 28 plan not found.",
+   "sources": [
+    {
+     "url": "https://www.centralcons.vn/le-cat-noc-du-an-masteri-dai-an/",
+     "says": "C3Z3 topped out",
+     "date": "2026-10-17"
+    },
+    {
+     "url": "https://myoceancity.vn/project/pt3/bl10846.html",
+     "says": "Flow 3 = C3Z3"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-era-landmark-vinhomes-ocean-park-3/",
+     "says": "Repeats the topping-out; handover Q4/2027"
+    }
+   ]
+  }
+ ],
+ "inventory": [
+  {
+   "item": "The CityOn (MIK Group, Imperia Ocean City phase 2 / 'IOC 1.2'): project level",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "inside_ocean_park_3": true,
+    "location_statement": "CONFIRMED: inside Ocean Park 3, on its east side, on the plot OSM still labels 'NOXH' (way 1461447104). Every traced tower corner is inside OSM way 1183925307 (my own point-in-polygon test). Seller text (the-cityon.com.vn): NW = Phố Biển 7 and the school cluster; SW = Phố Biển 1 and Phố Biển 22; SE = partly Ring Road 3.5 and Phố Biển 16; NE = planned road and farmland. The plot wraps around a walled cemetery.",
+    "why_name_seen_near_ocean_park_2": "The Imperia Ocean City brand covers The Parkland (Ocean Park 2) and The CityOn (Ocean Park 3). cityon.vn describes The Parkland (33.68 ha, 9 towers P1..M1, 'ground-breaking Q4/2025, handover Q2/2028') under the CityOn name: ignore that page for The CityOn. The launch and model-room event was at Vincom Mega Mall Ocean Park 2.",
+    "area_ha_stated": 20.9,
+    "planning_plot": "NOTM-02 (200,921.10 m2 before the split), now NOTM-02.1 53,987.54 m2, NOTM-02.2 54,030.91 m2, NOTM-02.3 64,089.79 m2, plus parks CX-21/22/23 and school plot TLC-06. Cross-check: the three sub-plots plus NOTM-01 add up to 204,213.36 m2, the total printed in Decision 1441. The link CityOn = NOTM-02 is INFERRED (same shape, streets, cemetery hole and zone A layout); no document found names both.",
+    "planned_storeys": "35 maximum (Decision 1441/QĐ-UBND, 18/10/2025; raised from 30). Basements raised from 1 to 2 in the same decision, which matches the '35 floors plus 2 basements' on seller pages. The 9/2025 consultation draft said 27-35 storeys for NOTM-02.",
+    "tower_count": "23 on approved drawing QH-03 (I counted them again: 23). Sellers conflict: imperiaoceancity-mik.vn says 23 (and once 32, probably a typo); cafeland, vinhomesland, the-cityon.com.vn and duanvinhomes say 24. No developer page gives a count.",
+    "total_units": "about 12,000 (vinhomesland.vn only)",
+    "zones": "6 zones, A to F; only zone A is published: 4 towers, 2,119 units. Only the code A2 is published.",
+    "status": "Taking bookings for A2; no tower built. Kick-off for sales agents 29/9/2026; launch event and scale model 07/11/2026. Ground-breaking was expected 11/2026; duanvinhomes.vn says no notice had appeared by 12/11/2026. NEW: cafebiz.vn (25/11/2026) still describes it as being introduced, with amenities yet to be built. I found no ground-breaking report up to 22/12/2026.",
+    "satellite_check_new": "Sentinel-2 series (10 m) from 17/01/2025 to 28/11/2026. The worker camps, big blue sheds and storage seen on the Esri picture were gone by 07/04/2026. On 28/11/2026 the western part of the plot, including zone A, is bare flat ground: no pit, building or tower shadow visible. The image of 08/12/2026 is mostly cloud; later passes are 92-100% cloud.",
+    "concert_ground_warning": "The south-east part of the plot (around 20.9591 N, 105.9848 E) shows large structures on 08/12/2025 and 28/11/2026 that are absent on 07/01/2026, 10/08/2026 and 06/10/2026. INFERRED: temporary concert stages (Anh Trai Vượt Ngàn Chông Gai played Ocean Park 3 on 5-6/12/2026). They are not buildings and must not be drawn.",
+    "any_building_exists": "No",
+    "handover": "Q3/2030 (most seller pages); Q2/2029 (vinhomeoceanpark.com.vn). Sales contracts expected 8/2027 (seller pages).",
+    "storey_height_m": null,
+    "local_files": {
+     "tower_rings_latlon": "(tệp tạm) inventory/cityon_rings.json",
+     "overlay_check_on_drawing": "(tệp tạm) inventory/crops/chk_qh03.jpg",
+     "overlay_check_on_satellite": "(tệp tạm) inventory/crops/chk_sat.jpg",
+     "official_utility_site_plan": "(tệp tạm) inventory/plans/cityon_master_vhl.jpg",
+     "sentinel2_time_series": "(tệp tạm) check-inventory/img/m_c.jpg",
+     "sentinel2_20261128_whole_area": "(tệp tạm) check-inventory/img/s2_1128.png",
+     "sentinel2_20261128_with_tower_rings": "(tệp tạm) check-inventory/img/zA_ov.jpg",
+     "zone_A_plan_mikland": "(tệp tạm) check-inventory/img/mik_zoneA.jpg"
+    },
+    "site_plan_urls": [
+     "https://vinhomesland.vn/wp-content/uploads/2026/10/mat-bang-tong-the-imperia-ocean-city-the-cityon.jpg",
+     "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/mat-bang-du-an-the-cityon-size-lon.jpg",
+     "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/mat-bang-phan-khu-a-the-cityon-size-lon.jpg",
+     "https://the-cityon.com.vn/wp-content/uploads/2026/09/tong-mat-bang-the-cityon-giai-doan-1-rumor.jpg",
+     "https://mikland.com.vn/wp-content/uploads/2026/09/vi-tri-zone-a-the-cityon.webp"
+    ]
+   },
+   "reason": "Location, size, storeys and 'not started' all hold. Corrected: the plot no longer has camps and sheds, there is newer evidence on status (25/11 press, 28/11 satellite), and the structures in the south-east are temporary.",
+   "sources": [
+    {
+     "url": "http://mikgroup.vn/en/from-homeownership-dreams-to-accessible-realities-for-hanois-young-generation/",
+     "says": "Developer: Imperia Ocean City has two sub-projects, The Parkland and The Cityon; The Cityon is 20.9 ha, next to Ring Road 3.5",
+     "date": "undated, read 2026-12-22"
+    },
+    {
+     "url": "https://cafebiz.vn/the-cityon-can-ho-moi-giua-nhip-song-thuong-mai-cua-ocean-city-176261125182711353.chn",
+     "says": "In the Phố Biển sub-area of Ocean Park 3; zone A 4 towers, about 2,119 units; A2 first, about 601; still being introduced, amenities not built",
+     "date": "2026-11-25"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-the-cityon-vinhomes-ocean-park-3/",
+     "says": "Inside Ocean Park 3; booking, not started; no ground-breaking notice as of 12/11/2026; launch event 07/11/2026; about 24 towers",
+     "date": "2026-10-31, updated 2026-11-12"
+    },
+    {
+     "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261128T033109_R018_T48QXJ_20261128T071813",
+     "says": "Sentinel-2 image, 0.3% cloud: zone A bare ground, no towers",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://imperiaoceancity-mik.vn/the-cityon/",
+     "says": "20.9 ha, 23 towers, 35 floors plus 2 basements, density 31.4%, 6 zones A-F, handover Q3/2030",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://vinhomeoceanpark.com.vn/the-cityon",
+     "says": "24 towers of 30-35 floors, 2 basements; zone A 35 floors; ground-breaking expected 11/2026; handover Q2/2029",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://the-cityon.com.vn/",
+     "says": "24 towers, 35 floors, 2 linked basements; site cleared by end of 9/2026; boundaries by street name",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://cafeland.vn/du-an/the-cityon-ocean-park-3-hung-yen-6181.html",
+     "says": "6 zones, 24 towers of 30-35 floors, site preparation, ground-breaking expected 11/2026",
+     "date": "2026-10-21"
+    },
+    {
+     "url": "https://vinhomesland.vn/imperia-ocean-city-the-cityon/",
+     "says": "24 towers, about 12,000 units, 6 zones, zone A the only one on sale at end of 2026",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://cafef.vn/bien-nguoi-dang-do-ve-hung-yen-188261205181056939.chn",
+     "says": "Concert crowd and stage at Vinhomes Ocean Park 3 on 5/12/2026 (exact plot not named)",
+     "date": "2026-12-05"
+    },
+    {
+     "url": "https://cityon.vn/",
+     "says": "Mislabels The Parkland (33.68 ha, 9 towers) as The Cityon phase 1",
+     "date": "read 2026-12-22"
+    }
+   ]
+  },
+  {
+   "item": "The CityOn, tower A2 (zone A)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "name": "A2",
+    "floors": 35,
+    "basements": 2,
+    "units": 601,
+    "units_check": "The sheets add up to exactly 601: floors 3-31 have 19 each (551), floor 32 has 14, floor 33 has 13, floor 34 has 14, floor 35 has 9. Duplex CH-01 spans 32-33 and 34-35 and is counted once each.",
+    "units_per_floor": "19 on floors 3-31",
+    "floor_use": "Floor 1 shops, floor 2 indoor amenities, floors 3-31 flats, 32-34 flats and duplex, 35 flats, duplex and 3 penthouses (vinhomesland.vn)",
+    "unit_codes_floors_3_to_31": [
+     "CH-01",
+     "CH-02",
+     "CH-03",
+     "CH-05",
+     "CH-05A",
+     "CH-06",
+     "CH-08",
+     "CH-08A",
+     "CH-09",
+     "CH-10",
+     "CH-11",
+     "CH-12",
+     "CH-12A",
+     "CH-15",
+     "CH-15A",
+     "CH-16",
+     "CH-17",
+     "CH-18",
+     "CH-19"
+    ],
+    "two_editions_of_floor_plans": "IMPORTANT. Edition 1 (files dated 1-20/10/2026: the-cityon.com.vn, imperiaoceancity-mik.vn webp and PDF): CH-15A 78.31 m2, CH-19 78.38, CH-15 78.33 net; no separate service lift beside CH-01. Edition 2 (vinhomesland.vn, all six sheets, files dated 19/12/2026): CH-15A 81.71, CH-19 81.61, CH-15 81.73 net; floor 35 penthouses CH-15 129.69 and CH-16 129.60 (were 126.36 and 126.20); duplex 90.26 + 77.98 (was 90.18 + 77.08); extra service lift, larger core. Unit codes, types and count are the same. Use edition 2; that it is the newer design is INFERRED from file dates. Seller text still quotes the edition 1 areas.",
+    "net_area_m2_edition2_floors_4_31": {
+     "CH-01": 58.43,
+     "CH-02": 31.49,
+     "CH-03": 46.84,
+     "CH-05": 66.23,
+     "CH-05A": 66.23,
+     "CH-06": 46.81,
+     "CH-08": 31.49,
+     "CH-08A": 46.87,
+     "CH-09": 66.24,
+     "CH-10": 57.55,
+     "CH-11": 57.67,
+     "CH-12": 31.44,
+     "CH-12A": 46.79,
+     "CH-15": 81.73,
+     "CH-15A": 81.71,
+     "CH-16": 46.67,
+     "CH-17": 57.51,
+     "CH-18": 57.67,
+     "CH-19": 81.61
+    },
+    "status": "Booking, not started. Bare ground on the 28/11/2026 satellite image.",
+    "position": {
+     "lat": 20.96086,
+     "lon": 105.97934
+    },
+    "ring_latlon": [
+     [
+      20.960832,
+      105.978988
+     ],
+     [
+      20.960976,
+      105.979318
+     ],
+     [
+      20.960888,
+      105.979362
+     ],
+     [
+      20.961036,
+      105.979654
+     ],
+     [
+      20.960883,
+      105.979728
+     ],
+     [
+      20.960714,
+      105.979355
+     ],
+     [
+      20.960814,
+      105.979298
+     ],
+     [
+      20.960699,
+      105.979054
+     ]
+    ],
+    "podium_ring_latlon": [
+     [
+      20.960699,
+      105.979054
+     ],
+     [
+      20.960802,
+      105.97932
+     ],
+     [
+      20.960251,
+      105.979636
+     ],
+     [
+      20.960139,
+      105.979378
+     ]
+    ],
+    "podium_height": "not found; the tower elevation icon on the sheets shows about 2 floors below floor 3",
+    "ring_method": "INFERRED. Re-measured by me: from a different picture (the MIK utility site plan, fitted on the four cemetery corners and the Phố Biển 1 / Phố Biển 7 junction) the A2 centre comes out at 20.96089, 105.97945, which is 11 m east and 4 m north of the given ring. Ring size also matches the floor sheet: about 72 m long, two blocks each about 17-19 m deep. Keep the ring; expect 5-15 m absolute error.",
+    "ring_caution": "OSM way 1461447104 runs about 20 m north-west of the plot edge used for the fit, so A2 will look set back from the OSM line. That is an OSM outline problem, not a tower error.",
+    "design_change_warning": "QH-03 (10/2025) draws A2 mirrored: west half to the south. All MIK 2026 sheets and site plans draw the west half to the north. The ring follows MIK. Confirmed.",
+    "plan_north": "North is about 24 degrees clockwise from image-up on the A2 sheets (my fit of the site plan gives 24.4)",
+    "setback_floors": "Floors 32-35 stop short at the west end: the four west units (CH-03, 05, 05A, 06) and CH-02 are missing",
+    "floor_plans": {
+     "3": "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-3-toa-a2-imperia-ocean-city-the-cityon.jpg",
+     "32": "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-32-toa-a2-imperia-ocean-city-the-cityon.jpg",
+     "33": "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-33-toa-a2-imperia-ocean-city-the-cityon.jpg",
+     "34": "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-34-toa-a2-imperia-ocean-city-the-cityon.jpg",
+     "35": "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-35-toa-a2-imperia-ocean-city-the-cityon.jpg",
+     "4-31": "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-4-31-toa-a2-imperia-ocean-city-the-cityon.jpg"
+    },
+    "floor_plans_older_edition_oct2026": {
+     "3": "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/mat-bang-tang-3-toa-A2-the-cityon.webp",
+     "32": "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/mat-bang-tang-32-toa-A2-the-cityon.webp",
+     "33": "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/mat-bang-tang-33-toa-A2-the-cityon.webp",
+     "34": "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/mat-bang-tang-34-toa-A2-the-cityon.webp",
+     "35": "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/mat-bang-tang-35-toa-A2-the-cityon.webp",
+     "4-31": "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/mat-bang-tang-4-31-toa-A2-the-cityon.webp",
+     "all_in_one_pdf": "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/tong-the-mat-bang-toa-a2-the-cityon.pdf"
+    },
+    "local_plan_files": [
+     "(tệp tạm) check-inventory/plans/A2_3_rev202612.jpg",
+     "(tệp tạm) check-inventory/plans/A2_4-31_rev202612.jpg",
+     "(tệp tạm) check-inventory/plans/A2_32_rev202612.jpg",
+     "(tệp tạm) check-inventory/plans/A2_33_rev202612.jpg",
+     "(tệp tạm) check-inventory/plans/A2_34_rev202612.jpg",
+     "(tệp tạm) check-inventory/plans/A2_35_rev202612.jpg"
+    ],
+    "local_plan_files_older_edition": [
+     "(tệp tạm) check-inventory/plans/A2_all_oct2026.pdf",
+     "(tệp tạm) inventory/plans/A2_3.webp",
+     "(tệp tạm) inventory/plans/A2_4-31.webp",
+     "(tệp tạm) inventory/plans/A2_32.webp",
+     "(tệp tạm) inventory/plans/A2_33.webp",
+     "(tệp tạm) inventory/plans/A2_34.webp",
+     "(tệp tạm) inventory/plans/A2_35.webp"
+    ],
+    "other_local_copy": "(tệp tạm) inventory/plans/A2_4-31_vhl.jpg is identical to the 12/2026 floor 4-31 sheet",
+    "looked_at": "I viewed all six sheets of both editions",
+    "image_size_px_edition2": "8000 x 5657",
+    "certain_enough_to_draw": "Yes, as 'planned, not started'"
+   },
+   "reason": "Name, 35 floors, 601 units, position and orientation all hold. Correction: the first report mixed two editions of the floor plans; a complete revised set was uploaded on 19/12/2026 and should replace the October one.",
+   "sources": [
+    {
+     "url": "https://vinhomesland.vn/toa-a2-imperia-ocean-city-the-cityon/",
+     "says": "35 floors, floor uses, 601 units, 19 per floor, 5+1 lifts, 2 basements, handover Q3/2030; links all six December sheets",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2026/12/mat-bang-tang-4-31-toa-a2-imperia-ocean-city-the-cityon.jpg",
+     "says": "MIK-branded sheet, floors 4-31, 19 units, areas, north arrow, key plan (edition 2)",
+     "date": "file date 2026-12-19"
+    },
+    {
+     "url": "https://imperiaoceancity-mik.vn/wp-content/uploads/2026/10/tong-the-mat-bang-toa-a2-the-cityon.pdf",
+     "says": "Six-page MIK-branded PDF of all A2 floors (edition 1)",
+     "date": "file date 2026-10-20"
+    },
+    {
+     "url": "https://thecityonmik.com/",
+     "says": "Zone A: 4 towers, 2,119 units; A2 has 601 units, opens first, fronts Phố Biển 1 and Phố Biển 7",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://imperiaoceancity-mik.vn/the-cityon/",
+     "says": "35 floors plus 2 basements. Its text gives units per floor the wrong way round compared with the sheets",
+     "date": "read 2026-12-22"
+    }
+   ]
+  },
+  {
+   "item": "The CityOn, other three zone A towers (north-middle, south-middle, east)",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "codes": "not found (only A2 is named on every page I opened; do not invent A1, A3 or others)",
+    "floors": 35,
+    "basements": 2,
+    "units_three_towers_together": 1518,
+    "units_note": "INFERRED: 2,119 minus 601",
+    "north_middle": {
+     "lat": 20.96131,
+     "lon": 105.98024,
+     "ring": [
+      [
+       20.961261,
+       105.979918
+      ],
+      [
+       20.961505,
+       105.980485
+      ],
+      [
+       20.961343,
+       105.980564
+      ],
+      [
+       20.961112,
+       105.979998
+      ]
+     ],
+     "my_independent_centre": [
+      20.96132,
+      105.98031
+     ]
+    },
+    "south_middle": {
+     "lat": 20.9605,
+     "lon": 105.98019,
+     "ring": [
+      [
+       20.960452,
+       105.979892
+      ],
+      [
+       20.960691,
+       105.980424
+      ],
+      [
+       20.960546,
+       105.980494
+      ],
+      [
+       20.960319,
+       105.979963
+      ]
+     ],
+     "my_independent_centre": [
+      20.96054,
+      105.98025
+     ]
+    },
+    "east": {
+     "lat": 20.9612,
+     "lon": 105.98109,
+     "ring": [
+      [
+       20.961431,
+       105.980899
+      ],
+      [
+       20.961485,
+       105.981049
+      ],
+      [
+       20.960982,
+       105.981287
+      ],
+      [
+       20.960916,
+       105.981133
+      ]
+     ],
+     "my_independent_centre": [
+      20.96117,
+      105.98113
+     ]
+    },
+    "position_check": "My centres, traced from the MIK utility site plan with my own fit, differ by 5-7 m from the rings. Using the cemetery corners alone the difference grows to 17-28 m, because the MIK render is not exactly to scale; the fit that includes the road junction is the better one.",
+    "status": "Not started; bare ground on 28/11/2026",
+    "shared_note": "Each also has a low podium drawn beside it on the site plan; podium height not found",
+    "certain_enough_to_draw": "Yes, as planned masses with neutral labels. No floor plans published."
+   },
+   "reason": "The approved drawing, the MIK site plan, the mikland.com.vn zone A plan and the A2 key plan all show the same four-tower zone A, and my separate measurement lands within 5-7 m.",
+   "sources": [
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2026/10/mat-bang-tong-the-imperia-ocean-city-the-cityon.jpg",
+     "says": "MIK utility site plan drawing only the four zone A towers; other plots shown as trees",
+     "date": "uploaded 10/2026"
+    },
+    {
+     "url": "https://mikland.com.vn/wp-content/uploads/2026/09/vi-tri-zone-a-the-cityon.webp",
+     "says": "Same four towers, frame marked ZONE A, Phố Biển 1 and Phố Biển 7 labelled",
+     "date": "uploaded 09/2026"
+    },
+    {
+     "url": "https://vinhomeoceanpark.com.vn/the-cityon",
+     "says": "Zone A: 4 towers, 35 floors, 2 basements, about 2,119 units",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "says": "QH-03 layout attached to Decision 1441",
+     "date": "2025-10-18"
+    }
+   ]
+  },
+  {
+   "item": "The CityOn, remaining 19 building outlines (zones B-F)",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "status_of_item": "The count and outlines are confirmed as a planning layout only; these are not named or launched towers",
+    "count": "19 on drawing QH-03 (23 minus zone A; recounted). Four of them, east of zone A along Phố Biển 7, also appear on the A2 key plan; the other 15 appear as outlines only on QH-03. The MIK site plan shows tree-covered building pads for the later zones, without outlines or codes.",
+    "codes": "not found",
+    "floors": "35 is the planning maximum. Actual storeys per tower are not published.",
+    "centres_latlon_QH03": {
+     "1": [
+      20.95936,
+      105.98552
+     ],
+     "2": [
+      20.95997,
+      105.98508
+     ],
+     "3": [
+      20.95986,
+      105.98438
+     ],
+     "4": [
+      20.95927,
+      105.98434
+     ],
+     "5": [
+      20.95848,
+      105.98462
+     ],
+     "6": [
+      20.95879,
+      105.98401
+     ],
+     "7": [
+      20.95935,
+      105.98335
+     ],
+     "8": [
+      20.96125,
+      105.98341
+     ],
+     "9": [
+      20.96193,
+      105.98289
+     ],
+     "10": [
+      20.96188,
+      105.98222
+     ],
+     "11": [
+      20.96158,
+      105.98157
+     ],
+     "13": [
+      20.96039,
+      105.98099
+     ],
+     "14": [
+      20.95965,
+      105.98124
+     ],
+     "15": [
+      20.95898,
+      105.9824
+     ],
+     "16": [
+      20.95857,
+      105.98167
+     ],
+     "17": [
+      20.95903,
+      105.98099
+     ],
+     "18": [
+      20.9582,
+      105.98071
+     ],
+     "19": [
+      20.95929,
+      105.98027
+     ],
+     "20": [
+      20.95987,
+      105.97992
+     ]
+    },
+    "numbering": "The first researcher's own numbering, not official. Numbers 12, 21, 22 and 23 are the zone A towers. 8, 9, 10 and 11 are the four also on the MIK key plan.",
+    "ring_file": "(tệp tạm) inventory/cityon_rings.json",
+    "ground_today": "No towers. Outlines 1-7 fall on the ground used for temporary concert stages.",
+    "certain_enough_to_draw": "Not as real towers. At most as an optional 'future phase, layout may change' layer. MIK has already changed A2 from the approved drawing."
+   },
+   "reason": "I recounted the drawing and tested all outlines as inside the boundary. I did not re-trace the 19 positions one by one. I relied on the first report for the note on the drawing that building positions are indicative.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "says": "QH-03 with 23 outlines marked 01 (commercial housing) on NOTM-02",
+     "date": "2025-10-18"
+    },
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2026/10/mat-bang-tong-the-imperia-ocean-city-the-cityon.jpg",
+     "says": "Later zones shown only as tree-covered pads",
+     "date": "uploaded 10/2026"
+    },
+    {
+     "url": "https://nhuquynh.hungyen.gov.vn/cong-khai-lay-y-kien-do-an-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ty-le-1500-du-an-khu-do-thi-c225.html",
+     "says": "Consultation draft with a different layout (as reported by the first researcher; I read only its text report)",
+     "date": "2025-09-03"
+    }
+   ]
+  },
+  {
+   "item": "Social housing (NOXH), OSM way 1461447104",
+   "verdict": "refuted",
+   "confidence": "high",
+   "facts": {
+    "meaning_of_verdict": "The idea that social housing exists or is planned here is refuted. The first report was right.",
+    "what_it_is_now": "No longer social housing. Plots NOXH-01 and NOXH-02 were converted to high-rise commercial housing (NOTM-01 and NOTM-02). The OSM plot is now The CityOn.",
+    "chain": [
+     "Notice 2175-TB/TU, 17/6/2025 (Provincial Party Committee)",
+     "Notice 216/TB-UBND, 19/6/2025: changes the form of investment and proposes social housing elsewhere (Hưng Yên city, Văn Lâm, Kim Động)",
+     "Decision 1579/QĐ-UBND, 27/6/2025: local adjustment of NOXH-01 and NOXH-02, 30 floors",
+     "Decision 1441/QĐ-UBND, 18/10/2025: 35 floors, replaces Decision 1579"
+    ],
+    "building_exists": "No (Sentinel-2, 28/11/2026)",
+    "action": "Do not draw or label social housing here; the OSM name is out of date. The old Vinhomes master plan image also still prints NOXH on this plot."
+   },
+   "reason": "I read the signed decision: its land-use table prints 'Đất ở - nhà ở thương mại cao tầng (chuyển đổi từ đất NOXH)', 204,213.36 m2, and Article 3 replaces Decision 1579.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "says": "Decision 1441 and QH-02: high-rise commercial housing converted from social housing land",
+     "date": "2025-10-18"
+    },
+    {
+     "url": "https://nhuquynh.hungyen.gov.vn/updload_ubt/userfiles/files/Thuyet%20minh.pdf",
+     "says": "Report for the adjustment: history of the conversion and the decision numbers",
+     "date": "2025-09-03"
+    }
+   ]
+  },
+  {
+   "item": "Vinhomes 30-storey office tower (OSM way 1456418542 'V_INvest_Group')",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "name": "No trade name found; press calls it 'toà tháp văn phòng' between Vinhomes Ocean Park 2 and 3",
+    "developer": "Vinhomes",
+    "floors": 30,
+    "basements": "up to 4",
+    "ground_breaking": "2023-10-16",
+    "planned_completion": "2026 (stated in 2023)",
+    "status_today": "NEW: still no tower. Sentinel-2 on 28/11/2026 shows a bright low structure or slab of roughly 80 x 65 m with a small open centre. Its shadow is only about 25-30 m at 45 degrees sun height, so nothing taller than about 30 m stood there (INFERRED). A 100 m tower would throw a 100 m shadow, as the Era Landmark towers clearly do in the same image. The open pit seen in 01/2025 is no longer visible.",
+    "osm_status": "landuse=construction, check_date 2026-04-25, operator Vingroup",
+    "inside_boundary": true,
+    "plot_centre": {
+     "lat": 20.95352,
+     "lon": 105.97461
+    },
+    "plot_area_ha": 1.29,
+    "plot_match": "INFERRED but strong: press places it opposite Vincom Mega Mall; the Vinhomes master plan marks 'Văn phòng' at this corner; satellite images show the pit, then the new structure, exactly inside the OSM plot.",
+    "footprint": "No published footprint or plan found",
+    "rejected_claims": "trannghia.net (2/2026) says an office 'Tower 1' was 40% into basement works, but the same page lists blocks A1-A8 as finished, which do not exist here, so I gave it no weight. The '43 floors, 186.18 m' figures printed in some reprints belong to TechnoPark Tower in Ocean Park 1, not to this tower.",
+    "master_plan_note": "The older Vinhomes master plan marks a second office plot across the avenue, now low-rise Grand World shop rows. It also prints a separate faint 'Toà văn phòng (... tầng)' plot on the Ocean Park 2 side, west of the mall; the storey number is hard to read and that plot is outside this boundary.",
+    "certain_enough_to_draw": "No tower outline. Mark the plot as an office tower under construction, 30 storeys planned, no tall structure yet at end of 11/2026.",
+    "local_files": {
+     "sentinel2_time_series": "(tệp tạm) check-inventory/img/m_o.jpg",
+     "sentinel2_20261128_with_plot": "(tệp tạm) check-inventory/img/off_ov.jpg"
+    }
+   },
+   "reason": "The 2023 facts hold. Corrected status: images nearly two years newer show the pit replaced by a low structure and still no tower. Whether that structure is the podium or something else is unknown.",
+   "sources": [
+    {
+     "url": "https://baodautu.vn/vinhomes-khoi-cong-xay-dung-toa-van-phong-tai-tam-diem-vinhomes-ocean-park-2-va-3-d201037.html",
+     "says": "Ground-breaking 16/10/2023, 30 floors, up to 4 basements, opposite Vincom Mega Mall, completion 2026",
+     "date": "2023-10-17"
+    },
+    {
+     "url": "https://dantri.com.vn/bat-dong-san/toa-thap-van-phong-moi-cu-hich-cho-vinhomes-ocean-park-2-20231103142853095.htm",
+     "says": "30 floors and 4 basements, gateway of Ocean Park 2 and 3, opposite the mall",
+     "date": "2023-11-03"
+    },
+    {
+     "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261128T033109_R018_T48QXJ_20261128T071813",
+     "says": "Satellite image: low bright structure, no tower shadow",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1456418542",
+     "says": "landuse=construction, check_date 2026-04-25",
+     "date": "local OSM extract 2026-12-22"
+    },
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2023/05/mat-bang-tong-the-vinhomes-ocean-park-3.jpg",
+     "says": "Vinhomes master plan with 'Văn phòng' plots at the avenue / Ring Road 3.5 corner",
+     "date": "uploaded 05/2023"
+    },
+    {
+     "url": "https://vinhomesland.vn/imperia-ocean-city-the-cityon/",
+     "says": "Broker names the 30-storey Ocean Park 3 office tower as a landmark under 1 km away, without status",
+     "date": "read 2026-12-22"
+    }
+   ]
+  },
+  {
+   "item": "NOTM-01 high-rise plot (north bank of the canal, Như Quỳnh)",
+   "verdict": "exclude",
+   "confidence": "high",
+   "facts": {
+    "area_m2": 32105.12,
+    "max_floors": 35,
+    "buildings_on_drawing": 4,
+    "approx_centre": {
+     "lat": 20.9725,
+     "lon": 105.9756
+    },
+    "centre_note": "Re-measured by me from QH-02 with three control points at the CityOn plot: 20.9725, 105.9756, about 45 m from the first report's 20.9724, 105.9760. INFERRED, error tens of metres.",
+    "inside_osm_boundary": false,
+    "project_name": "not found",
+    "possible_link": "The first report cites a seller page mentioning an upcoming 'project 1.3' of Imperia Ocean City; I did not re-find that line, and a link to this plot is not established.",
+    "status": "Planning only"
+   },
+   "reason": "Exclusion confirmed: the plot is about 500 m north of 20.9676 N, outside OSM way 1183925307.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "says": "NOTM-01: 32,105.12 m2, raised to 35 floors; QH-02 shows it north of the canal",
+     "date": "2025-10-18"
+    }
+   ]
+  },
+  {
+   "item": "MEGA COMPLEX, OSM way 1468450588",
+   "verdict": "exclude",
+   "confidence": "high",
+   "facts": {
+    "inside_osm_boundary": false,
+    "position": "20.95287-20.95406 N, 105.98057-105.98164 E, south of Ring Road 3.5, Ocean Park 2 side",
+    "floors": 4,
+    "use": "commercial shophouses",
+    "high_rise": false,
+    "origin_of_facts": "I reopened the broker page: it prints 'Chiều cao: 4 tầng' for the Mega Complex product in Ocean Park 2. Which of its sub-areas this OSM plot is, I did not establish."
+   },
+   "reason": "Exclusion confirmed: outside the boundary by my own test, and a 4-floor product.",
+   "sources": [
+    {
+     "url": "https://vinhomesland.vn/mega-complex-vinhomes-ocean-park-2/",
+     "says": "Mega Complex, Ocean Park 2, 4 floors, commercial use only",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1468450588",
+     "says": "landuse=construction, name MEGA COMPLEX",
+     "date": "local OSM extract 2026-12-22"
+    }
+   ]
+  },
+  {
+   "item": "Hotels, serviced apartments, hospital towers inside Ocean Park 3",
+   "verdict": "exclude",
+   "confidence": "medium",
+   "facts": {
+    "found": "None",
+    "satellite_check_new": "On the 28/11/2026 Sentinel-2 image the only long tower shadows inside the boundary are on the Era Landmark strip on the west side; nothing else tall is visible.",
+    "planning_room": "Urban-level public / service / commercial land totals 247,369.28 m2 with a cap of 30 floors, so towers are legally possible. The 2021 adjustment names plots CC-11A and CC-12 with a 30-floor maximum; not located on a map.",
+    "hospital": "Vinmec Ocean Park 2 is in Ocean Park 2, not here",
+    "hotel": "The Vinhomes/Vinpearl StaynFun hotels are described in Ocean Park 2 (K-Town / Capital of Light), not here"
+   },
+   "reason": "Searches, the master plan, OSM and fresh satellite images show no such project in the boundary. A planning cap is not a project.",
+   "sources": [
+    {
+     "url": "https://vietnamfinance.vn/dien-bien-moi-tai-sieu-do-thi-dai-an-hon-32600-ty-cua-vinhomes-o-hung-yen-d66765.html",
+     "says": "Adjustment: CC-11A and CC-12 up to 30 floors; high-rise units cut from 14 to 10",
+     "date": "2021-06-25"
+    },
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "says": "Urban public / commercial land: 30 floors maximum",
+     "date": "2025-10-18"
+    },
+    {
+     "url": "https://www.finhay.com.vn/anh-trai-vuot-ngan-chong-gai-2026-day-3-va-day-4",
+     "says": "StaynFun is in K-Town, Ocean Park 2",
+     "date": "read 2026-12-22"
+    }
+   ]
+  },
+  {
+   "item": "Planning documents for Khu đô thị Đại An (legal name of Ocean Park 3)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "investment_policy": "Decision 515/QĐ-TTg, 31/3/2021 (cited in the government planning report, so stronger than a broker site); adjusted, with investor approval, by Decision 129/QĐ-UBND, 21/11/2024. The 2021 term was 6 years from approval, i.e. to about 3/2027 (press).",
+    "detailed_plan_1_500": [
+     "2289/QĐ-UBND 14/10/2019 (original)",
+     "1455/QĐ-UBND 24/6/2021",
+     "1382/QĐ-UBND 29/6/2023",
+     "2720/QĐ-UBND 10/12/2024",
+     "1579/QĐ-UBND 27/6/2025",
+     "1441/QĐ-UBND 18/10/2025 (in force, replaces 1579)"
+    ],
+    "sub_area_plan_1_2000": "E4: 1999/QĐ-UBND 19/9/2024, adjusted by 1439/QĐ-UBND 18/10/2025",
+    "plan_applicant": "Công ty Cổ phần Vinhomes",
+    "total_area_m2": 2939600,
+    "population": "about 50,000 (was 42,000)",
+    "basement_cap": "raised from 1 to 2 levels",
+    "storey_caps": {
+     "premium apartments (112,234.67 m2)": 28,
+     "NOTM-01 and NOTM-02": 35,
+     "urban commercial / service": 30,
+     "multi-level schools": 5,
+     "villas": 4,
+     "terraced houses": 5
+    },
+    "note_era": "The 112,234.67 m2 apartment land matches the 11.2 ha of Masteri Era Landmark (INFERRED); that project is outside this task",
+    "later_adjustment": "None found after 18/10/2025",
+    "local_files": [
+     "(tệp tạm) inventory/plans/QD1441.pdf",
+     "(tệp tạm) inventory/plans/QH02_1441.pdf",
+     "(tệp tạm) inventory/plans/QH03_1441.pdf",
+     "(tệp tạm) inventory/plans/QH04_1441.pdf",
+     "(tệp tạm) inventory/src/thuyetminh.txt"
+    ]
+   },
+   "reason": "I opened the signed decision page by page and the stamped QH-02 sheet: numbers, dates, areas and storey caps match the first report.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "says": "Decision 1441/QĐ-UBND with report and drawings",
+     "date": "decision 2025-10-18, page 2025-10-22"
+    },
+    {
+     "url": "https://nhuquynh.hungyen.gov.vn/updload_ubt/userfiles/files/Thuyet%20minh.pdf",
+     "says": "Planning report: decision history, 515/QĐ-TTg of 31/3/2021, 129/QĐ-UBND of 21/11/2024",
+     "date": "2025-09-03"
+    },
+    {
+     "url": "https://vietnamfinance.vn/dien-bien-moi-tai-sieu-do-thi-dai-an-hon-32600-ty-cua-vinhomes-o-hung-yen-d66765.html",
+     "says": "Investor Vinhomes; 6-year schedule from approval",
+     "date": "2021-06-25"
+    }
+   ]
+  },
+  {
+   "item": "New school buildings north of the Phố Biển 7 extension, OSM way 1461447105 'Vinschool' (found by this check)",
+   "verdict": "include",
+   "confidence": "medium",
+   "facts": {
+    "what": "New low buildings facing CityOn zone A across the Phố Biển 7 extension. Visible on Sentinel-2 from about 07/04/2026 (first outlines), and clearly on 10/08, 06/10 and 28/11/2026. Not on the Esri picture of 01/2025, so tracing from that picture will miss them.",
+    "approx_extent_latlon": {
+     "lat": [
+      20.9615,
+      20.9626
+     ],
+     "lon": [
+      105.9798,
+      105.9818
+     ]
+    },
+    "extent_note": "Read from 10 m pixels, error about 10-15 m. The south edge lies slightly south of the OSM school outline, so the OSM line between the school and CityOn is probably about 15-20 m too far north.",
+    "planning_caps": "Decision 1441: multi-level school plots up to 5 floors; secondary 4; kindergarten 3",
+    "name": "OSM: 'Vinschool'. the-cityon.com.vn: a multi-level school cluster and the non-profit Vin Nexus Center for children with special educational needs. Which building is which: not established.",
+    "opening_status": "not found in this check",
+    "local_file": "(tệp tạm) check-inventory/img/zA_ov.jpg"
+   },
+   "reason": "Not a tower, but it is a real new building next to zone A that older imagery does not show, and it affects low-level views.",
+   "sources": [
+    {
+     "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261128T033109_R018_T48QXJ_20261128T071813",
+     "says": "Bright new building group north of the plot",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://the-cityon.com.vn/",
+     "says": "North-west of the project: Phố Biển 7, multi-level school cluster and Vin Nexus Center",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1461447105",
+     "says": "landuse=construction, name Vinschool",
+     "date": "local OSM extract 2026-12-22"
+    }
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "item": "Registration of the official master plan (method for every position below)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "plan": "Developer flyer 'Flyer toàn dự án', page 8, flat overall plan 'QUY MÔ 294HA'; it prints a coloured outline for each zone",
+    "local_file": "(tệp tạm) zones/img/official/vhop3-flyer.pdf",
+    "polygons_file": "(tệp tạm) zones/zones.json",
+    "file_check": "I downloaded the flyer again: identical file (same SHA-1)",
+    "researcher_fit": "6-parameter affine on 17 street points, rms 5.9 m, largest residual 12 m (researcher's figures)",
+    "checker_fit": "My own fit on 24 other street points: rms 7.3 m. South of the river the two fits differ by about 6 to 12 m at the outer corners I compared, and pool/lagoon positions agree within about 13 m",
+    "north_of_river": "No control points exist north of the river. There my fit and the researcher's drift apart by about 48 m, so that part rests on the satellite overlay, where the researcher's outline follows the graded land and Đại lộ Hừng Đông well",
+    "polygon_accuracy": "about 10-15 m south of the river; about 15-25 m for The Fullton outlines (estimate)",
+    "coordinate_order": "[lat, lon]",
+    "satellite_date": "Esri World Imagery here is dated 16 Jan 2025 (checked with the Esri identify service)"
+   },
+   "reason": "Reproduced with different control points; outlines match built blocks on the satellite overlay.",
+   "sources": [
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Official flyer PDF with the flat master plan"
+    },
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Official site, still lists 8 zones including Hải Đăng"
+    }
+   ]
+  },
+  {
+   "item": "Đảo Ngọc",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Đảo Ngọc",
+    "label_point": [
+     20.96333,
+     105.96629
+    ],
+    "centroid": [
+     20.9633,
+     105.96697
+    ],
+    "polygon_area_ha_incl_water": 26.1,
+    "ring": [
+     [
+      20.96575,
+      105.9647
+     ],
+     [
+      20.96503,
+      105.96777
+     ],
+     [
+      20.96557,
+      105.96891
+     ],
+     [
+      20.96256,
+      105.97065
+     ],
+     [
+      20.96226,
+      105.97055
+     ],
+     [
+      20.96152,
+      105.96875
+     ],
+     [
+      20.96116,
+      105.96411
+     ],
+     [
+      20.96338,
+      105.96405
+     ]
+    ],
+    "house_types_on_plan": "detached and semi-detached villas on curved fingers in a lake; shophouses along Đại lộ Hừng Đông and Đại lộ Bốn Mùa",
+    "storeys": {
+     "villas": "4 (inferred from the government maximum and brokers; one broker 4.5 with attic)",
+     "shophouses": "5 (broker, same as government maximum)"
+    },
+    "units": 544,
+    "style": "Hy Lạp",
+    "access": "gated",
+    "status": "built; developer says completed",
+    "amenities_on_flyer": [
+     "Đường chạy bộ Coco Run",
+     "Bể bơi Đảo Ngọc",
+     "Vườn BBQ VIP",
+     "Suối bậc cảnh quan",
+     "Vườn yoga nhiệt đới",
+     "Sân chơi trẻ em chủ đề Sóng xanh"
+    ],
+    "park": "Pearl Garden (official site)"
+   },
+   "reason": "Units, style and status re-read on the developer page; outline re-read on the flyer.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/dao-ngoc-vinhomes-ocean-park-3",
+     "says": "544 units, Greek style, 'Đã hoàn thành'; Pearl Garden with resort-style pool"
+    },
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Zone outline, house types, amenity list"
+    },
+    {
+     "url": "https://banvinhomes.vn/vinhomes-ocean-park-3.html",
+     "says": "Shophouse Đảo Ngọc 5 storeys (broker)"
+    }
+   ]
+  },
+  {
+   "item": "Vịnh Xanh",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Vịnh Xanh",
+    "label_point": [
+     20.96472,
+     105.97172
+    ],
+    "centroid": [
+     20.965,
+     105.97267
+    ],
+    "polygon_area_ha_incl_lake": 23.9,
+    "developer_area_ha": 10.5,
+    "ring": [
+     [
+      20.96694,
+      105.96952
+     ],
+     [
+      20.96643,
+      105.97203
+     ],
+     [
+      20.96606,
+      105.97459
+     ],
+     [
+      20.96607,
+      105.97546
+     ],
+     [
+      20.96624,
+      105.97637
+     ],
+     [
+      20.96646,
+      105.97702
+     ],
+     [
+      20.9654,
+      105.9775
+     ],
+     [
+      20.96513,
+      105.97713
+     ],
+     [
+      20.96474,
+      105.97637
+     ],
+     [
+      20.96399,
+      105.97455
+     ],
+     [
+      20.96255,
+      105.97121
+     ],
+     [
+      20.96266,
+      105.97087
+     ],
+     [
+      20.96559,
+      105.96905
+     ],
+     [
+      20.96617,
+      105.9688
+     ],
+     [
+      20.96652,
+      105.96946
+     ]
+    ],
+    "house_types_on_plan": "detached, semi-detached, row houses, shophouses along the two boulevards",
+    "storeys": {
+     "villas": "4 plus roof attic (CafeLand: '4 tầng 1 tum')",
+     "row_houses_and_shophouses": 5
+    },
+    "units": 748,
+    "style": "Hy Lạp",
+    "access": "gated",
+    "construction_start": "Quý III/2022 (developer page)",
+    "status": "built; developer says completed",
+    "amenities_on_flyer": [
+     "Bể bơi bờ vịnh Caribbean",
+     "Đảo BBQ VIP",
+     "Vườn yoga nhiệt đới",
+     "Vườn cờ",
+     "Vườn xích đu nhiệt đới",
+     "Sân chơi trẻ em + Vận động liên hoàn Cướp biển Caribbean"
+    ]
+   },
+   "reason": "Developer figures re-read; the outline includes the lake and islands, so it is larger than 10.5 ha.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/vinh-xanh-vinhomes-ocean-park-3",
+     "says": "10.5 ha, 748 units, Greek style, started Q3/2022, completed, closed compound"
+    },
+    {
+     "url": "https://cafeland.vn/du-an/phan-khu-vinh-xanh-vinhomes-ocean-park-3-hung-yen-5590.html",
+     "says": "Two house types listed as '4 tầng 1 tum', two as 5 storeys"
+    },
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Zone outline and amenity list"
+    }
+   ]
+  },
+  {
+   "item": "Ánh Dương",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Ánh Dương",
+    "label_point": [
+     20.96196,
+     105.97422
+    ],
+    "centroid": [
+     20.9621,
+     105.97472
+    ],
+    "polygon_area_ha": 20.2,
+    "developer_area_ha": 16.5,
+    "ring": [
+     [
+      20.96262,
+      105.97176
+     ],
+     [
+      20.96458,
+      105.97645
+     ],
+     [
+      20.96438,
+      105.9766
+     ],
+     [
+      20.9632,
+      105.97715
+     ],
+     [
+      20.96332,
+      105.97748
+     ],
+     [
+      20.96194,
+      105.97813
+     ],
+     [
+      20.9601,
+      105.97384
+     ],
+     [
+      20.95958,
+      105.97243
+     ],
+     [
+      20.95965,
+      105.97229
+     ],
+     [
+      20.96094,
+      105.9718
+     ],
+     [
+      20.9612,
+      105.97241
+     ]
+    ],
+    "house_types_on_plan": "mostly row houses, a block of four-unit villas (tứ lập), few detached, shophouses on the edges",
+    "storeys": {
+     "row_houses_and_shophouses": 5,
+     "villas": "4 (inferred from government maximum)"
+    },
+    "units": 1219,
+    "style": "Hiện đại",
+    "construction_start": "Quý III/2023 (developer page)",
+    "status": "built on the 16 Jan 2025 and Nov 2026 satellite images; the developer page still says 'Đang xây dựng'",
+    "amenities_on_flyer": [
+     "Quảng trường Ánh Dương",
+     "Vườn tượng nghệ thuật châu Âu",
+     "Sân chơi trẻ em chủ đề Sinh vật biển",
+     "Vườn BBQ",
+     "Cụm công viên thể thao đa dạng loại hình"
+    ]
+   },
+   "reason": "Name, area, units and outline STATED. The 'under construction' label is stale against satellite (INFERRED).",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/anh-duong-vinhomes-ocean-park-3-1",
+     "says": "16.5 ha, 1,219 units, modern, Q3/2023, 'Đang xây dựng'; Europe Square"
+    },
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Zone outline and amenity list"
+    }
+   ]
+  },
+  {
+   "item": "Vịnh Thiên Đường",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Vịnh Thiên Đường",
+    "label_point": [
+     20.95521,
+     105.97535
+    ],
+    "centroid": [
+     20.95677,
+     105.97509
+    ],
+    "polygon_area_ha": 12.6,
+    "ring": [
+     [
+      20.95958,
+      105.97259
+     ],
+     [
+      20.96002,
+      105.97376
+     ],
+     [
+      20.95579,
+      105.97575
+     ],
+     [
+      20.9567,
+      105.97801
+     ],
+     [
+      20.95589,
+      105.9785
+     ],
+     [
+      20.95559,
+      105.97837
+     ],
+     [
+      20.95427,
+      105.97512
+     ],
+     [
+      20.95442,
+      105.9749
+     ],
+     [
+      20.95941,
+      105.9725
+     ]
+    ],
+    "shape": "L around the west and south sides of the central park; the park itself is not in this polygon",
+    "house_types_on_plan": "row houses, shophouses, one row of semi-detached on Vịnh Thiên Đường 5",
+    "storeys": {
+     "row_houses_and_shophouses": 5,
+     "semi_detached": "4 (inferred)"
+    },
+    "units": 1007,
+    "style": "Hiện đại",
+    "status": "built; developer says completed"
+   },
+   "reason": "The flyer prints the L outline and a separate outline for the central park.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/vinh-thien-duong-vinhomes-ocean-park-3-1",
+     "says": "1,007 units, modern style, 'Đã hoàn thiện'"
+    },
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Zone outline"
+    }
+   ]
+  },
+  {
+   "item": "Phố Biển",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Phố Biển",
+    "label_point": [
+     20.9573,
+     105.97915
+    ],
+    "centroid": [
+     20.95847,
+     105.97923
+    ],
+    "polygon_area_ha": 18.1,
+    "ring": [
+     [
+      20.9619,
+      105.97819
+     ],
+     [
+      20.9614,
+      105.9769
+     ],
+     [
+      20.9603,
+      105.97728
+     ],
+     [
+      20.96003,
+      105.97661
+     ],
+     [
+      20.9558,
+      105.9786
+     ],
+     [
+      20.95578,
+      105.97878
+     ],
+     [
+      20.95769,
+      105.98326
+     ],
+     [
+      20.95879,
+      105.98277
+     ],
+     [
+      20.95775,
+      105.98028
+     ],
+     [
+      20.95787,
+      105.98013
+     ],
+     [
+      20.9605,
+      105.97885
+     ]
+    ],
+    "house_types_on_plan": "row houses and shophouses only",
+    "storeys": {
+     "row_houses_and_shophouses": 5
+    },
+    "units": 1100,
+    "style": "Hiện đại",
+    "status": "built; developer says handed over",
+    "amenities_on_flyer": [
+     "Bể bơi nhiệt đới",
+     "Bể sục jacuzzi",
+     "Sân chơi trẻ em chủ đề Sóng xanh",
+     "Vườn gym liên hoàn"
+    ]
+   },
+   "reason": "Outline re-read on the flyer, including the eastern arm along Phố Biển 16 to 23.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/pho-bien-vinhomes-ocean-park-3-2",
+     "says": "1,100 units, modern style, 'Đã bàn giao'"
+    },
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Zone outline and amenity list"
+    }
+   ]
+  },
+  {
+   "item": "Vịnh Tây",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Vịnh Tây",
+    "label_point": [
+     20.95997,
+     105.97069
+    ],
+    "centroid_is_outside_polygon": true,
+    "polygon_area_ha": 13.9,
+    "ring": [
+     [
+      20.96107,
+      105.96415
+     ],
+     [
+      20.96137,
+      105.9688
+     ],
+     [
+      20.96215,
+      105.97055
+     ],
+     [
+      20.96202,
+      105.97082
+     ],
+     [
+      20.95944,
+      105.97213
+     ],
+     [
+      20.95932,
+      105.97204
+     ],
+     [
+      20.95862,
+      105.97027
+     ],
+     [
+      20.95867,
+      105.97014
+     ],
+     [
+      20.96098,
+      105.96913
+     ],
+     [
+      20.96082,
+      105.96704
+     ],
+     [
+      20.95986,
+      105.96721
+     ],
+     [
+      20.96011,
+      105.96787
+     ],
+     [
+      20.95808,
+      105.96892
+     ],
+     [
+      20.95773,
+      105.96818
+     ],
+     [
+      20.96004,
+      105.96702
+     ],
+     [
+      20.9599,
+      105.96503
+     ],
+     [
+      20.96066,
+      105.96497
+     ],
+     [
+      20.96061,
+      105.96415
+     ]
+    ],
+    "shape": "wraps around high-rise lot A, which is left out",
+    "house_types_on_plan": "row houses, shophouses, some semi-detached, two detached",
+    "house_counts": {
+     "detached": 2,
+     "semi_detached": 36,
+     "row_houses": 738,
+     "shophouses": 162
+    },
+    "storeys": {
+     "row_houses_and_shophouses": 5,
+     "villas": "4 plus roof attic"
+    },
+    "units": 938,
+    "style": "Đông Dương",
+    "status": "built on satellite; a property site gives handover June 2024; developer page status 'Đang cập nhật'",
+    "amenities_on_flyer": [
+     "Bể bơi nhiệt đới",
+     "Bể sục jacuzzi",
+     "Sân chơi trẻ em chủ đề Sóng xanh",
+     "Vườn gym liên hoàn"
+    ]
+   },
+   "reason": "Developer figures confirmed; the CafeLand counts add up exactly to the developer's 938. Use label_point, not the centroid.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/vinh-tay-vinhomes-ocean-park-3-1",
+     "says": "938 units, Indochine style, Santorini Garden"
+    },
+    {
+     "url": "https://cafeland.vn/du-an/vinh-tay-phan-khu-thap-tang-thuoc-vinhomes-ocean-park-3-5657.html",
+     "says": "Counts per house type; villas '4 tầng tum', row houses and shophouses 5 storeys"
+    },
+    {
+     "url": "https://thuviennhadat.vn/thi-truong-bat-dong-san/thong-tin-phan-khu-vinh-tay-vinhomes-ocean-park-3-663839.html",
+     "says": "Handover June 2024; villas 4 storeys, shophouses 5"
+    },
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Zone outline"
+    }
+   ]
+  },
+  {
+   "item": "Thời Đại",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Thời Đại",
+    "label_point": [
+     20.95448,
+     105.97338
+    ],
+    "centroid": [
+     20.95579,
+     105.972
+    ],
+    "polygon_area_ha": 18.6,
+    "developer_area_ha": 16.5,
+    "ring": [
+     [
+      20.95859,
+      105.97037
+     ],
+     [
+      20.95935,
+      105.97215
+     ],
+     [
+      20.95406,
+      105.97474
+     ],
+     [
+      20.95392,
+      105.97466
+     ],
+     [
+      20.95304,
+      105.97259
+     ],
+     [
+      20.9538,
+      105.97233
+     ],
+     [
+      20.95321,
+      105.9698
+     ],
+     [
+      20.95626,
+      105.96868
+     ],
+     [
+      20.95631,
+      105.96885
+     ],
+     [
+      20.95552,
+      105.96913
+     ],
+     [
+      20.95586,
+      105.96997
+     ],
+     [
+      20.95382,
+      105.97096
+     ],
+     [
+      20.95438,
+      105.97232
+     ],
+     [
+      20.95849,
+      105.97031
+     ]
+    ],
+    "shape": "main block plus a western strip, around high-rise lots B and C, which are left out",
+    "house_types_on_plan": "mostly row houses, shophouses on the edges, some semi-detached, very few detached",
+    "storeys": {
+     "row_houses_and_shophouses": 5,
+     "villas": "4 (inferred)"
+    },
+    "units": 1313,
+    "style": "Đông Dương",
+    "status": "built; developer page says 'Đã bàn giao' (handed over). The 2023 policy expected handover in Oct 2023",
+    "amenities_on_flyer": [
+     "Quảng trường Thời đại",
+     "Tháp đồng hồ Đông Dương",
+     "Đường dạo massage yoga",
+     "Vườn yoga dưỡng sinh",
+     "Sân chơi trẻ em + Vận động liên hoàn chủ đề tàu Viễn dương",
+     "Vườn cờ kết hợp giàn hoa leo",
+     "Bể bơi phong cách resort",
+     "Bể bơi Ngọc Trai"
+    ]
+   },
+   "reason": "Correction: the developer page does state handed over; the first report cited only the expected date.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/thoi-dai-vinhomes-ocean-park-3-1",
+     "says": "16.5 ha, 1,313 units, Indochine style, 'Đã bàn giao'"
+    },
+    {
+     "url": "https://storage.googleapis.com/vinhomes-data-02/230608_VHOP3_CSBH_V11_KH_1686652231.pdf",
+     "date": "2023-06-08",
+     "says": "Expected handover: Thời Đại Oct 2023, Phố Biển Nov 2023, Vịnh Thiên Đường Dec 2023"
+    },
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Zone outline and amenity list"
+    }
+   ]
+  },
+  {
+   "item": "Hải Đăng (2022 zone name), now The Fullton",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "name_2022": "Hải Đăng",
+    "current_name": "The Fullton (CapitaLand Development, co-developed with Far East Organization)",
+    "label_point": [
+     20.97561,
+     105.98189
+    ],
+    "polygon_area_ha": 28.7,
+    "official_area_ha": 25,
+    "ring": [
+     [
+      20.97871,
+      105.98143
+     ],
+     [
+      20.97721,
+      105.98407
+     ],
+     [
+      20.97389,
+      105.9832
+     ],
+     [
+      20.97391,
+      105.98133
+     ],
+     [
+      20.97026,
+      105.97989
+     ],
+     [
+      20.97026,
+      105.97972
+     ],
+     [
+      20.97075,
+      105.97818
+     ],
+     [
+      20.96918,
+      105.97749
+     ],
+     [
+      20.97094,
+      105.97573
+     ],
+     [
+      20.97358,
+      105.97934
+     ],
+     [
+      20.97287,
+      105.98003
+     ],
+     [
+      20.97419,
+      105.98054
+     ],
+     [
+      20.97435,
+      105.98012
+     ],
+     [
+      20.97482,
+      105.98006
+     ],
+     [
+      20.97594,
+      105.98018
+     ]
+    ],
+    "location": "north of the Bắc Hưng Hải river, outside OSM way 1183925307 but inside the developer's 294 ha line",
+    "transfer": "Vinhomes announced the transfer of its whole stake in Lighthouse 1 on 21 Dec 2024; the new owner, CVH Nachos 1, shares CapitaLand's Singapore address",
+    "groundbreaking": "6 June 2025 (CapitaLand)",
+    "evidence_not_built_as_haidang": "Esri image of 16 Jan 2025 shows bare graded land; Sentinel-2 of 28 Nov 2026 shows new rows only in the southern half",
+    "conflict": "The Vinhomes Market page says Hải Đăng is 'Đã bàn giao' in Dutch style, and the official OCP3 site still lists the zone; satellite and the CapitaLand project contradict this",
+    "old_hai_dang_parks_not_built": [
+     "Beach Garden",
+     "Waverly Garden",
+     "Light House"
+    ]
+   },
+   "reason": "Stronger than first reported: CafeLand states outright that The Fullton was first the Hải Đăng zone and was transferred to CapitaLand, and CapitaLand places it inside Vinhomes Ocean Park 3. Label it The Fullton. CapitaLand itself was not seen using the name Hải Đăng.",
+   "sources": [
+    {
+     "url": "https://cafeland.vn/du-an/du-an-the-fullton-hung-yen-4539.html",
+     "says": "The Fullton was originally named the Hải Đăng zone, then transferred to CapitaLand"
+    },
+    {
+     "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/vietnam/2025/capitaland-development-breaks-ground-on-the-fullton---its-first-.html",
+     "date": "2025-06-06",
+     "says": "Groundbreaking; within Vinhomes Ocean Park 3; 25 ha in two phases"
+    },
+    {
+     "url": "https://theinvestor.vn/singapore-firm-becomes-new-player-in-vinhomes-ocean-park-3-project-d14057.html",
+     "says": "Vinhomes transferred its whole stake in Lighthouse 1"
+    },
+    {
+     "url": "https://the-fullton.com/",
+     "says": "Sales site: on the former Hải Đăng zone"
+    },
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/hai-dang-vinhomes-ocean-park-3",
+     "says": "Hải Đăng, Dutch style, 'Đã bàn giao'"
+    },
+    {
+     "url": "https://thefulltoncapitaland.com/chu-dau-tu/",
+     "says": "Contract companies Lighthouse 1 (Edition) and Lighthouse 2 (Regal); inside KĐT Đại An"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/XJ/2026/11/S2B_48QXJ_20261128_0_L2A/TCI.tif",
+     "date": "2026-11-28",
+     "says": "Satellite image used for the built status"
+    }
+   ]
+  },
+  {
+   "item": "The Fullton Edition (phase 1)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "label_point": [
+     20.97185,
+     105.97912
+    ],
+    "polygon_area_ha": 13.2,
+    "stated_area_ha": "12 (CapitaLand) / 11.6 (sales site)",
+    "ring": [
+     [
+      20.97419,
+      105.98054
+     ],
+     [
+      20.97391,
+      105.98133
+     ],
+     [
+      20.97026,
+      105.97989
+     ],
+     [
+      20.97026,
+      105.97972
+     ],
+     [
+      20.97075,
+      105.97818
+     ],
+     [
+      20.96918,
+      105.97749
+     ],
+     [
+      20.97094,
+      105.97573
+     ],
+     [
+      20.97358,
+      105.97934
+     ],
+     [
+      20.97287,
+      105.98003
+     ]
+    ],
+    "units": 342,
+    "storeys_by_type": {
+     "Boutique Townhouse (78)": 5,
+     "Enclave Villa (72)": 4,
+     "Twin Villa (132)": 4,
+     "Garden Villa (46)": 4,
+     "Pool Villa (14)": 4.5
+    },
+    "amenity": "1.9 ha Central Park with five sports courts, pool and the clubhouse, printed 'The Fulhaus' on the plan (sales sites also write 'Fullhaus'); a school plot at the north end",
+    "status": "rows visible 28 Nov 2026. CapitaLand said in 2026 it would welcome residents in the last months of the year; the sales site gives 30/11/2026 in the contract and a notice for Dec 2026. No announcement of a completed handover was found",
+    "plan_file": "(tệp tạm) zones/img/fullton/mat-bang-tong-the-the-fullton-edition.jpg"
+   },
+   "reason": "The Edition plan matches the southern part of the old outline: same rows, triangular park, school plot and excluded commercial lot. Storeys come only from sales sites.",
+   "sources": [
+    {
+     "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/vietnam/2025/capitaland-development-breaks-ground-on-the-fullton---its-first-.html",
+     "date": "2025-06-06",
+     "says": "342 units on 12 ha by 2026; 1.9 ha Central Park"
+    },
+    {
+     "url": "https://www.capitaland.com/vn/vi/about-capitaland/newsroom/2026/capitaland-development-chao-on-nhng-c-dan-u-tien-ti-lumi-hanoi.html",
+     "date": "2026",
+     "says": "Residents to be welcomed at The Fullton Edition in the last months of the year"
+    },
+    {
+     "url": "https://thefulltoncapitaland.com/",
+     "says": "Unit table with storeys, 11.6 ha, handover dates"
+    },
+    {
+     "url": "https://vietnamnews.vn/economy/1717046/capitaland-to-develop-800m-low-rise-residential-project-in-hung-yen.html",
+     "says": "25 ha in two phases, 342 units by 2026"
+    },
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2025/08/mat-bang-tong-the-the-fullton-edition.jpg",
+     "says": "Edition master plan"
+    }
+   ]
+  },
+  {
+   "item": "The Fullton Regal (phase 2)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "label_point": [
+     20.97563,
+     105.9819
+    ],
+    "polygon_area_ha": 15.4,
+    "stated_area_ha": "13 (CapitaLand 2025) / 14.5 (sales site, CafeLand)",
+    "ring": [
+     [
+      20.97871,
+      105.98143
+     ],
+     [
+      20.97721,
+      105.98407
+     ],
+     [
+      20.97389,
+      105.9832
+     ],
+     [
+      20.97391,
+      105.98133
+     ],
+     [
+      20.97435,
+      105.98012
+     ],
+     [
+      20.97482,
+      105.98006
+     ],
+     [
+      20.97594,
+      105.98018
+     ]
+    ],
+    "units": 348,
+    "parts": "Regal West (206) and Regal East (142), either side of Đại lộ Hừng Đông",
+    "storeys_by_type": {
+     "Terrace Townhouse (92)": 5,
+     "Patio Twin Villa (116)": 4,
+     "Courtyard Villa (98)": 4,
+     "Park Mansion (42)": 4
+    },
+    "amenity": "The Courtyard Clubhouse, West Park and East Park",
+    "status": "no houses built: underground works, drainage and levelling in June 2026; bare earth on 28 Nov and still bare in the clear part of the 8 Dec 2026 image",
+    "handover": "Q4/2028 per sales site citing the draft contract; CapitaLand said 2027 in 2025",
+    "plan_file": "(tệp tạm) zones/img/fullton/mat-bang-the-fullton-regal.jpg"
+   },
+   "reason": "Show as planned, not as existing houses. The Regal plan matches the northern part of the old outline by shape.",
+   "sources": [
+    {
+     "url": "https://cafeland.vn/du-an/the-fullton-regal-du-an-nha-pho-biet-thu-tai-ha-noi-5703.html",
+     "says": "348 units, about 14.5 ha, storeys 5 and 4; June 2026 groundworks"
+    },
+    {
+     "url": "https://thefulltoncapitaland.com/",
+     "says": "Unit table with storeys, 14.5 ha, handover expected Q4/2028"
+    },
+    {
+     "url": "https://thefulltoncapitaland.com.vn/wp-content/uploads/mat-bang-the-fullton-regal.jpg",
+     "says": "Regal master plan"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/XJ/2026/12/S2B_48QXJ_20261208_0_L2A/TCI.tif",
+     "date": "2026-12-08",
+     "says": "Partly cloudy image; visible part of the Regal land is bare"
+    }
+   ]
+  },
+  {
+   "item": "Storeys of low-rise houses, estate-wide rule",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "government_maximum": {
+     "villas (biệt thự)": 4,
+     "row houses (liền kề)": 5,
+     "existing high-rise lots (chung cư cao cấp)": 28,
+     "commercial high-rise converted from social housing": 35
+    },
+    "broker_agreement": "5 for row houses and shophouses, 4 for villas; CafeLand writes '4 tầng tum' (4 plus roof attic) for villas",
+    "outliers": "The first report says vinhomescenter.vn gives 4 for row houses and thienphucgroup 3-4 plus attic; not re-checked in detail",
+    "developer_statement": "not found",
+    "storey_height_m": "not found",
+    "density": "villas 60-78%, row houses 78-100%",
+    "decision": "QĐ 1441/QĐ-UBND dated 18/10/2025",
+    "plan_total_ha": 293.96
+   },
+   "reason": "Read directly on drawing QH02. It is a maximum, not an as-built count. That shophouses fall under 'liền kề' is INFERRED: the table has no separate shophouse line.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "date": "2025-10-18 (date of the decision, printed on QH02)",
+     "says": "1/500 plan of Khu đô thị Đại An; land-use table on drawing QH02"
+    },
+    {
+     "url": "https://banvinhomes.vn/vinhomes-ocean-park-3.html",
+     "says": "Shophouses 5 storeys in each zone (broker)"
+    },
+    {
+     "url": "https://cafeland.vn/du-an/vinh-tay-phan-khu-thap-tang-thuoc-vinhomes-ocean-park-3-5657.html",
+     "says": "Villas 4 plus attic, others 5"
+    }
+   ]
+  },
+  {
+   "item": "Paradise Bay central park / VinWonders Water Park",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "official_names": "Vịnh biển bốn mùa Paradise Bay, printed 'Công viên trung tâm' on the plan; now operated as VinWonders Water Park",
+    "osm": "way 1183899061, leisure=water_park, no name, 11.77 ha",
+    "centre": [
+     20.95841,
+     105.97592
+    ],
+    "polygon_area_ha": 12.5,
+    "stated_area_ha": 12.3,
+    "ring": [
+     [
+      20.96008,
+      105.97385
+     ],
+     [
+      20.96096,
+      105.97597
+     ],
+     [
+      20.95678,
+      105.97801
+     ],
+     [
+      20.95589,
+      105.9758
+     ]
+    ],
+    "open": "Opened for the 2026 season on 02/04/2026; the operator's page gives daily 09:00-18:00",
+    "hours_conflict": "the first report also saw 09:00-11:00 and 14:00-18:00 on another operator page",
+    "winter": "The outdoor water area is seasonal. A search summary of a ticket seller (page itself returned 403) says it closed from 8/11/2025 to the end of March 2026, which fits the April 2026 reopening notice. No notice for winter 2026-27 was found, so show the December 2026 status as unknown, probably closed (INFERRED)",
+    "indoor_pool": "The four-season pool runs on its own schedule: maintenance 13-20/04/2026, open again 21/04/2026"
+   },
+   "reason": "Name, position and 2026 opening confirmed. Correction: do not present it as simply open all year.",
+   "sources": [
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/thong-bao-mo-cua-cong-vien-nuoc-tai-vinwonders-wave-park-water-park/",
+     "date": "2026-04-02",
+     "says": "Water park open from 02/04/2026"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/vinwonders-water-park-gia-ve-gio-hoat-dong/",
+     "says": "Daily 09:00-18:00, 2026 prices"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/thong-tin-van-hanh-tai-vinwonders-wave-park-water-park/",
+     "date": "2026-04-14",
+     "says": "Maintenance of the four-season pool 13-20/04/2026"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/thong-bao-thay-doi-gio-hoat-dong-vinwonders-wave-park-water-park/",
+     "date": "2025-02-13",
+     "says": "Water Park suspended except for pre-booked groups"
+    },
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Paradise Bay, 12.3 ha, list of amenities"
+    }
+   ]
+  },
+  {
+   "item": "Amenities inside Paradise Bay",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "Hồ nước mặn Tropical Lagoon": {
+     "position": [
+      20.95896,
+      105.9758
+     ],
+     "osm": "way 1183925277, unnamed natural=water, 2.47 ha",
+     "stated_ha": 2.8
+    },
+    "Hồ bơi trong nhà Four Seasons": {
+     "position": [
+      20.95758,
+      105.97607
+     ],
+     "note": "white dome south of the lagoon; OSM pool way 1236610065 (covered=yes) lies about 22 m north of this point"
+    },
+    "Olympics Swimming Pool": {
+     "position": [
+      20.95645,
+      105.9762
+     ],
+     "osm": "ways 1204536891 and 1455940063 (two pools)",
+     "stated": "two pools, 50 m and 100 m long"
+    },
+    "Vịnh trượt nước Aqua Bay": {
+     "position": [
+      20.9573,
+      105.97692
+     ]
+    },
+    "without_exact_position": [
+     "Aquarium playground",
+     "Quảng trường Marina Square",
+     "BBQ Garden",
+     "Gym Park"
+    ]
+   },
+   "reason": "I measured the four positions again with my own fit: all within about 13 m. Opening of each single amenity was not checked.",
+   "sources": [
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Panorama labels and flat plan"
+    },
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Lagoon 2.8 ha; two Olympics pools of 50 m and 100 m"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/vinhomes-ocean-park-3-phia-dong-ha-noi/",
+     "says": "Operator page on the area (contents as given in the first report)"
+    }
+   ]
+  },
+  {
+   "item": "Mega Grand World Hà Nội (The Venice, K-Town)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "position": [
+     20.95536,
+     105.97944
+    ],
+    "osm": "way 1461455672, retail, 12.4 ha; canal way 1456215433 at about 20.9554, 105.9797, 1.8 ha",
+    "belongs_to": "The Venice was sold as part of Vinhomes Ocean Park 3 and the OSM site lies inside the OCP3 boundary. The operator describes Grand World as a whole as standing where Ocean Park 2 and 3 meet, 18.7 ha with two parts",
+    "open": "Yes; operator says 24/7, with separate hours for some services",
+    "storeys": "4.5 to 5.5 (property site); no developer figure",
+    "canal_length": "about 800 m: 802 m measured on OSM; the press says over 800 m long and 36 m wide"
+   },
+   "reason": "Canal length and storeys can now be filled in. The first report's 300 m and 2 km figures do not fit the measured canal. The claim that duanvinhomes.vn assigns it to Ocean Park 2 was not re-checked.",
+   "sources": [
+    {
+     "url": "https://storage.googleapis.com/vinhomes-data-02/230707_VHOP3_The_20Venice_CSBH_v01_ra_20hang_KH_1688699601.pdf",
+     "date": "2023-07-07",
+     "says": "Sales policy for The Venice, project Vinhomes Ocean Park 3"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/kinh-nghiem-kham-pha-grand-world/",
+     "says": "24/7; at the meeting point of Ocean Park 2 and 3; 18.7 ha"
+    },
+    {
+     "url": "https://baodautu.vn/ga-de-trung-vang-mega-grand-world-thu-hut-nha-ban-le-dich-vu-trong-nuoc-va-quoc-te-d194083.html",
+     "says": "Venice river over 800 m long, 36 m wide"
+    },
+    {
+     "url": "https://thuviennhadat.vn/du-an-bat-dong-san/mega-grand-world-ha-noi-4108.html",
+     "says": "Height 4.5 to 5.5 storeys"
+    }
+   ]
+  },
+  {
+   "item": "Parks inside the low-rise zones",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "Caribbean Bay (Vịnh Xanh), pool island": [
+     20.96535,
+     105.97055
+    ],
+    "Caribbean Bay, north-west island": [
+     20.96617,
+     105.96998
+    ],
+    "Caribbean Bay, east island": [
+     20.96591,
+     105.97241
+    ],
+    "Pearl Garden (Đảo Ngọc)": [
+     20.96429,
+     105.96728
+    ],
+    "Santorini Garden (Vịnh Tây)": [
+     20.96075,
+     105.97023
+    ],
+    "Ánh Dương sports park with Europe Square": [
+     20.9636,
+     105.97634
+    ],
+    "Phố Biển park with tropical pool (no park name found; OSM way 1474408316, 0.62 ha)": [
+     20.95727,
+     105.98121
+    ],
+    "Tropical Garden, probable (Thời Đại, park with pool between streets Thời Đại 10 and 11)": [
+     20.95504,
+     105.97295
+    ],
+    "Thời Đại garden strip between streets 17 and 18 (name not matched)": [
+     20.95427,
+     105.96999
+    ],
+    "park printed on high-rise lot B beside Thời Đại 15 (leave out)": [
+     20.95728,
+     105.97028
+    ],
+    "Thoi_Dai_park_features": {
+     "Tropical Garden": "830 m² resort pool, mist garden, gym, Sóng xanh playground",
+     "Times Garden": "Quảng trường Thời đại, 30 m clock tower, waterfall, Viễn dương playground, yoga",
+     "Gallery Avenue": "art square with palms, fountain, music-themed playground"
+    },
+    "name_basis": "Pearl Garden, Santorini Garden and the Ánh Dương park are each the only park drawn in their zone, and the features listed by the developer match the drawing",
+    "pool_check": "pools in OSM or on satellite at the Vịnh Xanh, Đảo Ngọc, Vịnh Tây, Phố Biển and Thời Đại 10-11 parks",
+    "open": "not checked one by one"
+   },
+   "reason": "Three names marked 'inferred' or 'not matched' in the first report can now be used. Tropical Garden stays INFERRED: two Thời Đại parks have a pool on the plan, but the one on lot B lies on tower land. The lot B park should be left out.",
+   "sources": [
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Amenity list per zone on page 8"
+    },
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Pearl Garden, Caribbean Bay, Santorini Garden, three Thời Đại parks"
+    },
+    {
+     "url": "https://daibieunhandan.vn/phan-khu-thoi-dai-vinhomes-ocean-park-3-the-crown-duoc-ua-chuong-vi-giao-thuong-sam-uat-10297905.html",
+     "says": "Features of the three Thời Đại parks"
+    },
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/anh-duong-vinhomes-ocean-park-3-1",
+     "says": "Europe Square, classical statue garden, BBQ park"
+    },
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/vinh-tay-vinhomes-ocean-park-3-1",
+     "says": "Santorini Garden with resort pool and sports courts"
+    }
+   ]
+  },
+  {
+   "item": "Lots that must not be drawn as low-rise zones",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "lot_A_beside_Vinh_Tay": {
+     "label_point": [
+      20.95913,
+      105.96918
+     ],
+     "area_ha": 3.2,
+     "ring": [
+      [
+       20.96013,
+       105.96802
+      ],
+      [
+       20.9606,
+       105.96919
+      ],
+      [
+       20.95863,
+       105.97012
+      ],
+      [
+       20.95812,
+       105.96892
+      ]
+     ],
+     "towers_drawn_2022": 3
+    },
+    "lot_B_middle": {
+     "label_point": [
+      20.95709,
+      105.9697
+     ],
+     "area_ha": 5.4,
+     "ring": [
+      [
+       20.95768,
+       105.96832
+      ],
+      [
+       20.95847,
+       105.97021
+      ],
+      [
+       20.95641,
+       105.97117
+      ],
+      [
+       20.95565,
+       105.96919
+      ]
+     ],
+     "towers_drawn_2022": 4
+    },
+    "lot_C_beside_Thoi_Dai": {
+     "label_point": [
+      20.95473,
+      105.9713
+     ],
+     "area_ha": 3.2,
+     "ring": [
+      [
+       20.95586,
+       105.97006
+      ],
+      [
+       20.95634,
+       105.9712
+      ],
+      [
+       20.9544,
+       105.97219
+      ],
+      [
+       20.95387,
+       105.97102
+      ]
+     ],
+     "towers_drawn_2022": 3
+    },
+    "government_check": "Chung cư cao cấp land is 11.22 ha with at most 28 storeys; the three lots measure 11.8 ha together",
+    "status": "bare in Jan 2025; construction and long tower shadows on 28 Nov 2026"
+   },
+   "reason": "The flyer colours them as high-rise, ten towers in all, and the government area fits. The 2022 tower shapes may be outdated; tower names are outside this task.",
+   "sources": [
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Lots coloured as high-rise with ten tower footprints"
+    },
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "date": "2025-10-18",
+     "says": "112,234.67 m² chung cư cao cấp, at most 28 storeys"
+    }
+   ]
+  },
+  {
+   "item": "OSM names and tags to correct",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "boundary_way_1183925307": "Omits the northern part across the river (The Fullton); measured 244.8 ha against 293.96 ha in the government plan",
+    "way_1464263643_Dai_An": "50 ha construction area north of the river. 'Đại An' is the legal name of the whole urban area, not of this part",
+    "Anh_Duong_1_and_2": "NEW: names are shifted by one street. OSM 'Ánh Dương 1' (way 1253154402) lies on the street printed Ánh Dương 2, and OSM 'Ánh Dương 2' (way 1238253049) on the street printed Ánh Dương 3. The street printed Ánh Dương 1, at about 20.96265, 105.97792, has no way in the project's OSM file",
+    "Vinh_Xanh_streets": "OSM 'Vịnh Xanh 5' also covers the street printed Vịnh Xanh 8; OSM 'Vịnh Xanh 2' also covers the cross street printed Vịnh Xanh 6. No OSM way is named Vịnh Xanh 6, 7 or 8",
+    "Dao_Ngoc_1": "OSM says Đảo Ngọc 1; the flyer prints 'Đảo Ngọc 2' on both the first and second fingers. Probably a flyer misprint (inferred), so keep the OSM name",
+    "Vinh_Thien_Duong_3": "the southern part in OSM sits about 15-20 m west of the printed position; not a naming fault",
+    "Pho_Bien_1_and_2": "No fault found: OSM Phố Biển 2 lies on the printed Phố Biển 2",
+    "Vinh_Tay_and_Thoi_Dai": "numbered streets Vịnh Tây 1-14 and Thời Đại 1-18 follow the printed order wherever I compared them; no naming fault found",
+    "Dai_Lo_Hung_Dong_north": "The main axis is right; the first report found cross paths in the Fullton area that also carry this name (not re-checked)",
+    "way_1461447104_NOXH": "21.9 ha 'NOXH' is outdated: the Oct 2025 plan makes it commercial high-rise, lots NOTM-02.1 to 02.3, at most 35 storeys. Do not show the label",
+    "way_1456418542_V_INvest_Group": "Not a place name; Vingroup construction land at about 20.9535, 105.9746",
+    "way_1455741855_Vinchool": "Typo for Vinschool; at about 20.9539, 105.982, just south of the OCP3 boundary",
+    "unnamed": "Lagoon way 1183925277 and water park way 1183899061 have no name"
+   },
+   "reason": "All tags re-read from the project's OSM file. The Ánh Dương shift is supported by the flyer, where Phố Biển 1, 2, 3 continue straight into Ánh Dương 1, 2, 3; in OSM Phố Biển 2 meets 'Ánh Dương 1'.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1183925307",
+     "says": "OSM boundary"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1253154402",
+     "says": "Named Ánh Dương 1 in the project's OSM file"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1238253049",
+     "says": "Named Ánh Dương 2 in the project's OSM file"
+    },
+    {
+     "url": "https://market-files.vinhomes.vn/public-mngt/d/424bf66f-49b8-4cfd-bfce-8c6f28e3129e",
+     "says": "Printed street names"
+    },
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "date": "2025-10-18",
+     "says": "Social-housing land converted to commercial high-rise"
+    }
+   ]
+  },
+  {
+   "item": "Future high-rise lots from the October 2025 plan (NOTM-01, NOTM-02)",
+   "verdict": "include",
+   "confidence": "high",
+   "facts": {
+    "NOTM-01": {
+     "location": "north of the river, west of The Fullton Edition",
+     "approx_position": [
+      20.9723,
+      105.9759
+     ],
+     "area_ha": 3.21
+    },
+    "NOTM-02": {
+     "location": "east of Phố Biển, around the cemetery; same land as OSM way 1461447104",
+     "approx_position": [
+      20.9601,
+      105.9834
+     ],
+     "parts": [
+      "NOTM-02.1",
+      "NOTM-02.2",
+      "NOTM-02.3"
+     ]
+    },
+    "total_ha": 20.42,
+    "max_storeys": 35,
+    "status": "land being prepared on the 28 Nov 2026 image; no zone name searched"
+   },
+   "reason": "Added by the checker. Useful so these lots are not drawn as houses or labelled social housing, and because views eastward may be blocked later. The NOTM-01 position is read from the 2022 flyer, accuracy about 25 m.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "date": "2025-10-18",
+     "says": "Drawing QH02: 204,213.36 m² commercial high-rise converted from social-housing land, at most 35 storeys"
+    }
+   ]
+  }
+ ],
+ "amen": [
+  {
+   "item": "Vin Nexus Center",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "name": "Vin Nexus Center",
+    "cat": "school",
+    "status": "open",
+    "openingDate": "2026-09 (first intake)",
+    "lat": 20.9622,
+    "lon": 105.9808,
+    "osm": null,
+    "positionStatus": "INFERRED, but now well supported: list it with a pin marked approximate. No source prints the plot or street.",
+    "siteRing_INFERRED": [
+     [
+      20.96201,
+      105.97951
+     ],
+     [
+      20.96248,
+      105.98059
+     ],
+     [
+      20.96277,
+      105.98063
+     ],
+     [
+      20.96243,
+      105.98215
+     ],
+     [
+      20.96145,
+      105.97989
+     ]
+    ],
+    "buildingCentres_mySentinelReading": {
+     "oval block with courtyards": [
+      20.96238,
+      105.98128
+     ],
+     "second block": [
+      20.96192,
+      105.98027
+     ]
+    },
+    "addressStated": "Vinhomes Ocean Park 3, Nghĩa Trụ, Hưng Yên",
+    "areaStated": "1.6 ha",
+    "whyPosition": [
+     "Official render (VinWonders-style aerial in the press) shows an oval, two-lobed block with several courtyards plus a separate second block. Sentinel-2 of 2026-04-07, 2026-10-06 and 2026-11-28 shows exactly that on plots TMN-03 (oval, several courtyards) and TLC-05 (second block).",
+     "TLC-05 8,292.30 m2 + TMN-03 8,053.11 m2 = 16,345 m2, against the stated 1.6 ha.",
+     "Bare on 2026-01-07, finished-looking on 2026-08-10; opened September 2026 after a stated 11 months of construction.",
+     "The rival building on the west THCS plot (20.9566,105.9674) is one square block of about 110 x 86 m with a single small courtyard, so it does not match the render."
+    ],
+    "stillAgainst": "No text source ties the school to these plots; the official drone photo of 2026-09-03 carries no GPS data.",
+    "note_vi": "Trường chuyên biệt cho trẻ 2–18 tuổi có nhu cầu giáo dục đặc biệt, đón học sinh khóa đầu từ 9/2026. Vị trí suy đoán theo ảnh vệ tinh và bản vẽ quy hoạch.",
+    "phone": "19009469",
+    "site": "vinnexus.edu.vn",
+    "localFiles": [
+     "(tệp tạm) check-amen/s2_ne.jpg",
+     "(tệp tạm) check-amen/s2_w.jpg",
+     "(tệp tạm) amenities/img/nx_air2.jpg",
+     "(tệp tạm) check-amen/img/nx/Ban-sao-cua-DJI_20260903102457_0035_D_QD.jpg"
+    ]
+   },
+   "reason": "Existence, 1.6 ha, first intake and phone were re-read and hold. The position was left empty; comparing the building shape in the render with satellite images over time makes TLC-05 + TMN-03 the clear best match. Vinmec's page says 'hơn 16 ha', which contradicts the 1.6 ha in several papers and looks like a typo.",
+   "sources": [
+    {
+     "url": "https://giaoduc.net.vn/vin-nexus-center-ngoi-truong-mang-mau-nhung-dam-may-ban-mai-post263099.gd",
+     "date": "2026-10-01",
+     "says": "1.6 ha, first school year from 9/2026, under 12 months from approval to opening"
+    },
+    {
+     "url": "https://giaoduc.net.vn/vin-nexus-center-truong-hoc-hanh-phuc-hinh-trai-tim-va-nhung-gam-mau-rat-la-post263077.gd",
+     "date": "2026-09-30",
+     "says": "Heart-shaped seen from above; aerial render"
+    },
+    {
+     "url": "https://anninhthudo.vn/vin-nexus-center-truong-hoc-hanh-phuc-hinh-trai-tim-va-nhung-gam-mau-rat-la-post670341.antd",
+     "says": "1.6 ha; address Vinhomes Ocean Park 3, Nghĩa Trụ"
+    },
+    {
+     "url": "https://lsvn.vn/giam-doc-du-an-vin-nexus-center-chung-toi-khong-dat-tran-giao-duc-cho-tre-dac-biet-a180095.html",
+     "says": "In operation after 11 months of construction, 130 pupils in the first intake"
+    },
+    {
+     "url": "https://vinnexus.edu.vn/",
+     "says": "Hotline 19009469, address at estate level only"
+    },
+    {
+     "url": "https://vinnexus.edu.vn/wp-content/uploads/2026/09/Ban-sao-cua-DJI_20260903102457_0035_D_QD.jpg",
+     "date": "2026-09-03",
+     "says": "Official drone photo of the finished building"
+    },
+    {
+     "url": "https://www.vinmec.com/vie/bai-viet/vingroup-trien-khai-mo-hinh-giao-duc-dac-biet-cho-tre-tu-ky",
+     "says": "Contradicting figure: hơn 16 ha"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/XJ/2026/4/S2C_48QXJ_20260407_0_L2A/TCI.tif",
+     "date": "2026-04-07"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/10/S2A_48QWJ_20261006_0_L2A/TCI.tif",
+     "date": "2026-10-06"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/XJ/2026/11/S2B_48QXJ_20261128_0_L2A/TCI.tif",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "item": "VinWonders Water Park",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "name": "VinWonders Water Park",
+    "cat": "park",
+    "osm": "w1183899061",
+    "lat": 20.95846,
+    "lon": 105.97596,
+    "status": "open",
+    "statusDetail": "Water activities paused from 2026-11-02 until further notice",
+    "openingDate": "2022-10-08 as Paradise Bay (secondary source; Bao Dau tu confirms the launch event of 8-9/10)",
+    "season2026Start": "2026-04-02",
+    "hours": "9:00-18:00",
+    "address": "Đường D25, Vinhomes Ocean Park 3, Nghĩa Trụ, Hưng Yên",
+    "note_vi": "Công viên nước có vé, có hồ nước mặn Tropical Lagoon. Mở cửa 9:00–18:00; các trò dưới nước tạm nghỉ từ 2/11/2026.",
+    "osmNames_suggested": [
+     "VinWonders Water Park",
+     "Paradise Bay"
+    ]
+   },
+   "reason": "All facts hold, but one citation was wrong. The pause from 02/11/2026 is on the operator's ticket page, not on the 'thông báo mở cửa' article, which only announces the season start on 02/04/2026. The 12.3 ha area also appears on the project master plan poster, not only on a broker page.",
+   "sources": [
+    {
+     "url": "https://vinwonders.com/vi/vinwonders-wave-park-water-park/",
+     "says": "Hours 9:00-18:00; water activities stopped from 02/11/2026 until further notice"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/thong-bao-mo-cua-cong-vien-nuoc-tai-vinwonders-wave-park-water-park/",
+     "date": "2026-04-02",
+     "says": "Water parks open from 02/04/2026; does not mention the November pause"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/vinwonders-water-park-gia-ve-gio-hoat-dong/",
+     "says": "Address Đường D25, hours 9-18, former name Paradise Bay"
+    },
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Tropical Lagoon 2.8 ha and other components"
+    },
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2023/05/mat-bang-tong-the-vinhomes-ocean-park-3.jpg",
+     "says": "Master plan poster: Paradise Bay 12.3 ha"
+    },
+    {
+     "url": "https://baodautu.vn/batdongsan/vinhomes-ocean-park-3--the-crown-hut-khach-dau-tu-sau-man-khai-truong-bom-tan-d176261.html",
+     "says": "Paradise Bay Fest, 8-9/10"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1183899061"
+    }
+   ]
+  },
+  {
+   "item": "Bể bơi bốn mùa Four Seasons",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "name": "Bể bơi bốn mùa Four Seasons",
+    "cat": "pool",
+    "osm": "w1236610065",
+    "lat": 20.95772,
+    "lon": 105.97608,
+    "status": "open",
+    "winterStatus": "not found: no source says whether the pause from 2026-11-02 includes this indoor pool",
+    "note_vi": "Bể bơi trong nhà dưới mái vòm trắng, nằm trong VinWonders Water Park."
+   },
+   "reason": "Developer, operator and press all name an indoor four-season pool here; the white dome is visible on Esri imagery of 2025-01-16. A new search found nothing on winter 2026 opening.",
+   "sources": [
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Hồ bơi trong nhà Four Seasons"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/vinwonders-water-park-gia-ve-gio-hoat-dong/",
+     "says": "Indoor four-season pool inside Water Park"
+    },
+    {
+     "url": "https://baodautu.vn/batdongsan/vinhomes-ocean-park-3--the-crown-hut-khach-dau-tu-sau-man-khai-truong-bom-tan-d176261.html",
+     "says": "Indoor saltwater pool Four Seasons, up to 2,000 m2, canopy dome"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1236610065"
+    }
+   ]
+  },
+  {
+   "item": "Bể bơi Olympic (kình ngư)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "name": "Bể bơi kình ngư Olympics",
+    "cat": "pool",
+    "osm": "w1204536891",
+    "lat": 20.9566,
+    "lon": 105.97596,
+    "secondPoolOsm": "w1455940063 (20.95638,105.97633)",
+    "status": "open",
+    "winterStatus": "INFERRED paused with the other water activities since 2026-11-02",
+    "note_vi": "Hai bể ngoài trời dài 50 m và 100 m, nằm trong VinWonders Water Park."
+   },
+   "reason": "Developer text states two pools up to 50 m and 100 m; both lane pools are visible on satellite and drawn on OSM (993 and 2,461 m2).",
+   "sources": [
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "2 pools up to 50 m and 100 m long, 14 lanes"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/vinwonders-water-park-gia-ve-gio-hoat-dong/",
+     "says": "Bể bơi Kình ngư, Olympic standard"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1204536891"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1455940063"
+    }
+   ]
+  },
+  {
+   "item": "Mega Grand World Hà Nội – The Venice",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "name": "Mega Grand World Hà Nội – The Venice",
+    "cat": "mall",
+    "catCaveat": "Open-air shopping and entertainment street, not an indoor mall",
+    "osm": "w1461455672",
+    "lat": 20.95536,
+    "lon": 105.97944,
+    "status": "open",
+    "openingDate": "2023-12-21",
+    "osmNames": [
+     "Mega Grand World Hà Nội"
+    ],
+    "note_vi": "Phố mua sắm, ăn uống ngoài trời ven kênh, khai trương 21/12/2023, vào cửa tự do. Phần K-Town nằm bên Ocean Park 2."
+   },
+   "reason": "Both newspapers re-read: launched 21-12-2023, 18.7 ha in two zones, Venice and K-Town, 830 m canal. 'Vào cửa tự do' was not seen in the pages I reopened; they say only that the evening show was free, so soften or drop it if strict sourcing is wanted.",
+   "sources": [
+    {
+     "url": "https://tuoitre.vn/khai-truong-quan-the-mega-grand-world-ha-noi-20231221224002133.htm",
+     "date": "2023-12-22",
+     "says": "Launched 21-12; 18.7 ha; Venice and K-Town; 830 m canal; show free of charge"
+    },
+    {
+     "url": "https://giaoduc.net.vn/dai-do-thi-ocean-city-khai-truong-sieu-quan-the-mega-grand-world-ha-noi-post240091.gd",
+     "date": "2023-12-22",
+     "says": "Officially launched 21/12/2023"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/kinh-nghiem-kham-pha-grand-world/"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1461455672"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Thời Đại",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "name": "Công viên Thời Đại",
+    "cat": "park",
+    "osm": "n13360883549",
+    "lat": 20.95494,
+    "lon": 105.97276,
+    "status": "open",
+    "statusBasis": "INFERRED from satellite: built and planted",
+    "developerNamesForZone": [
+     "Tropical Garden",
+     "Gallery Avenue",
+     "Times Garden"
+    ],
+    "note_vi": "Tên theo OpenStreetMap."
+   },
+   "reason": "Finished park with pool, courts and playground visible on Esri imagery; the master plan poster shows a park here in the Thời Đại zone. Which developer name applies was not found.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/node/13360883549"
+    },
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Three theme parks named for this zone"
+    },
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2023/05/mat-bang-tong-the-vinhomes-ocean-park-3.jpg",
+     "says": "Park with pool drawn at this spot"
+    }
+   ]
+  },
+  {
+   "item": "Bể bơi ngoài trời Thời Đại",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "name": "Bể bơi ngoài trời Thời Đại",
+    "nameBasis": "Descriptive label, not an official name",
+    "cat": "pool",
+    "osm": "w1456829700",
+    "lat": 20.95514,
+    "lon": 105.97292,
+    "area_m2_osm": 718,
+    "status": "built; season and hours not found"
+   },
+   "reason": "The OSM outline matches the water on satellite. A broker page describes a resort-style pool of over 600 m2 in this zone, consistent with 718 m2 on OSM.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1456829700"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-thoi-dai-vinhomes-ocean-park-3/",
+     "date": "2026",
+     "says": "Resort pool over 600 m2 with jacuzzi"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Phố Biển và bể bơi",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "name": "Công viên Phố Biển",
+    "cat": "park",
+    "osm": "w1474408316",
+    "lat": 20.95729,
+    "lon": 105.98129,
+    "nameOsmNode": "n13526280406 (Công Viên Phố Biển)",
+    "status": "open (INFERRED: built, seen on satellite)",
+    "pool": {
+     "cat": "pool",
+     "lat": 20.95733,
+     "lon": 105.98127,
+     "osm": null,
+     "basis": "read from satellite; season and hours not found"
+    },
+    "note_vi": "Có bể bơi ngoài trời và sân thể thao."
+   },
+   "reason": "My own Esri crop puts the pool under the given point; courts are visible inside the OSM outline.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1474408316"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/13526280406"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-pho-bien-vinhomes-ocean-park-3/",
+     "date": "2026",
+     "says": "Resort pool, jacuzzi, sports courts"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Ánh Dương",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "name": "Công viên Ánh Dương",
+    "cat": "park",
+    "osm": "w1534767485",
+    "lat": 20.96331,
+    "lon": 105.97619,
+    "oldPoint": "20.96358,105.97663 is the bounding-box centre and falls on the bare plot cut out of the park",
+    "nameOsmNode": "n13361586389 (20.96328,105.97624)",
+    "status": "open (INFERRED: built, seen on satellite)",
+    "pool": "none seen",
+    "note_vi": "Có sân thể thao và sân chơi trẻ em."
+   },
+   "reason": "The park is real, but it is U-shaped around an unbuilt plot, so the pin must be moved inside the outline.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1534767485"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/13361586389"
+    },
+    {
+     "url": "https://oceanpark3.vinhomes.vn/"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-anh-duong-vinhomes-ocean-park-3/",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "item": "Cụm sân thể thao Ánh Dương",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "name": "Cụm sân thể thao Ánh Dương",
+    "nameBasis": "Descriptive label, not an official name",
+    "cat": "sport",
+    "lat": 20.964,
+    "lon": 105.9764,
+    "osmWays": [
+     "w1534767492 to w1534767496 (3 tennis, 2 basketball)",
+     "w1456903409 (tennis, 20.96351,105.97623)"
+    ],
+    "status": "built; hours not found"
+   },
+   "reason": "Courts are visible along the north and middle strips of the park. Developer states 10 courts. Optional if the park entry already mentions them.",
+   "sources": [
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "10 sân tập đa dạng các bộ môn"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1534767492"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1456903409"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Pearl Garden (Đảo Ngọc) và bể bơi",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "name": "Công viên Pearl Garden",
+    "cat": "park",
+    "osm": "w1508748833",
+    "lat": 20.96483,
+    "lon": 105.96743,
+    "oldPoint": "20.96469,105.9668 is the bounding-box centre and falls outside the park outline",
+    "status": "open (INFERRED: built, seen on satellite)",
+    "pool": {
+     "cat": "pool",
+     "lat": 20.9643,
+     "lon": 105.96716,
+     "osm": null,
+     "basis": "read from satellite, checked on my own crop"
+    },
+    "note_vi": "Công viên trong phân khu Đảo Ngọc, có bể bơi ngoài trời."
+   },
+   "reason": "Vinhomes Market also says Pearl Garden has a resort-style pool, which supports the match with this park (still INFERRED). The pin point needed moving inside the outline.",
+   "sources": [
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Pearl Garden in Đảo Ngọc"
+    },
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/dao-ngoc-vinhomes-ocean-park-3",
+     "says": "Pearl Garden with resort pool, gym garden, BBQ, courts"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1508748833"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Santorini Garden (Vịnh Tây) và bể bơi",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "name": "Công viên Santorini Garden",
+    "cat": "park",
+    "osm": null,
+    "lat": 20.96075,
+    "lon": 105.97028,
+    "positionBasis": "read from satellite, not on OSM",
+    "status": "open (INFERRED: built, seen on satellite)",
+    "pool": {
+     "cat": "pool",
+     "lat": 20.96077,
+     "lon": 105.97019,
+     "osm": null
+    }
+   },
+   "reason": "The pool sits at the given point on my crop. A broker page says Santorini Garden has an 850 m2 resort pool, which fits. The match of name to spot is INFERRED.",
+   "sources": [
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Santorini Garden theme park"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-vinh-tay-vinhomes-ocean-park-3/",
+     "date": "2026",
+     "says": "Santorini Garden with 850 m2 resort pool"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Caribbean Bay (Vịnh Xanh) và bể bơi",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "name": "Công viên Caribbean Bay",
+    "cat": "park",
+    "osm": null,
+    "lat": 20.96627,
+    "lon": 105.97006,
+    "positionBasis": "read from satellite, not on OSM",
+    "status": "open (INFERRED: built, seen on satellite)",
+    "pool": {
+     "cat": "pool",
+     "lat": 20.9654,
+     "lon": 105.97065,
+     "osm": null
+    }
+   },
+   "reason": "Two linked islands in the lake are visible, one with the pool. Vinhomes Market describes three amenity islands: pool, outdoor gym and BBQ.",
+   "sources": [
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Caribbean Bay park island"
+    },
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/vinh-xanh-vinhomes-ocean-park-3",
+     "says": "Pool island, gym island, BBQ island"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Bella",
+   "verdict": "confirmed",
+   "confidence": "low",
+   "facts": {
+    "name": "Công viên Bella",
+    "cat": "park",
+    "osm": "w1460503783",
+    "lat": 20.95423,
+    "lon": 105.97734,
+    "area_m2_osm": 1038,
+    "nameOsmNode": "n11506138278",
+    "status": "built (small canal-side green strip with a round pavilion seen on satellite); no opening source",
+    "note_vi": "Tên theo OpenStreetMap."
+   },
+   "reason": "Name appears only on OSM. It is a strip of about 1,000 m2 beside the Venice canal, not a real neighbourhood park; leaving it out loses little.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1460503783"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/11506138278"
+    }
+   ]
+  },
+  {
+   "item": "Đất trường học quy hoạch phía đông bắc: TLC-04 và THPT",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "cat": "school",
+    "status": "planned",
+    "operator": "not announced",
+    "plots": [
+     {
+      "code": "TLC-04",
+      "type": "trường liên cấp",
+      "area_m2": 9467,
+      "lat": 20.96152,
+      "lon": 105.97919
+     },
+     {
+      "code": "THPT (unnumbered on the sheet)",
+      "type": "high school",
+      "area_m2": 30911,
+      "areaBasis": "land-use table total for THPT; applies to this plot if it is the only THPT plot (INFERRED); my outline measures 2.87 ha",
+      "lat": 20.96253,
+      "lon": 105.97908
+     }
+    ],
+    "positionBasis": "INFERRED: centroids of plot outlines I traced again, using the first researcher's control points; about +/-15 m",
+    "osm": "inside w1461447105, labelled Vinschool",
+    "osmNames": [
+     "Vinschool"
+    ],
+    "note_vi": "Đất trường học theo quy hoạch 1/500 (10/2025), chưa công bố đơn vị vận hành.",
+    "localPlan": "(tệp tạm) amenities/img/plan_ne.jpg"
+   },
+   "reason": "Both plots are in the signed plan and still without a school building on 2026-11-28. Vinschool's own list of new campuses for 2027-2028 does not include Ocean Park 3, so the OSM label stays unsupported. THPT area and TLC-04 point refined.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "date": "2025-10-22",
+     "says": "Decision 1441, plan sheets and land-use table"
+    },
+    {
+     "url": "https://vinschool.edu.vn/en/home-page/",
+     "says": "New clusters for 2027-2028; none in Ocean Park 3"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1461447105"
+    }
+   ]
+  },
+  {
+   "item": "Đất trường học quy hoạch TLC-05 và TMN-03 (đã có công trình)",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "cat": "school",
+    "status": "built in 2026; treat as Vin Nexus Center (INFERRED)",
+    "plots": [
+     {
+      "code": "TLC-05",
+      "area_m2": 8292,
+      "lat": 20.96179,
+      "lon": 105.98021
+     },
+     {
+      "code": "TMN-03",
+      "area_m2": 8053,
+      "lat": 20.96233,
+      "lon": 105.98113
+     }
+    ],
+    "seen": "Bare on 2026-01-07; ring-shaped structure with courtyards on 2026-04-07; roofs complete-looking on 2026-08-10, 2026-10-06 and 2026-11-28",
+    "listing": "Do not list separately; merge into the Vin Nexus Center entry",
+    "localFile": "(tệp tạm) check-amen/s2_ne.jpg"
+   },
+   "reason": "Building shape, area and timing all match Vin Nexus Center. A separate 'planned school' entry here would be wrong.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "date": "2025-10-22"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/11/S2B_48QWJ_20261128_0_L2A/TCI.tif",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/XJ/2026/3/S2B_48QXJ_20260313_0_L2A/TCI.tif",
+     "date": "2026-03-13"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/XJ/2026/4/S2C_48QXJ_20260407_0_L2A/TCI.tif",
+     "date": "2026-04-07"
+    }
+   ]
+  },
+  {
+   "item": "Đất trường học quy hoạch phía đông: TLC-06 và TMN-04",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "status": "planned",
+    "operator": "not announced",
+    "plots": [
+     {
+      "code": "TLC-06",
+      "cat": "school",
+      "area_m2": 12810,
+      "lat": 20.96055,
+      "lon": 105.98388
+     },
+     {
+      "code": "TMN-04",
+      "cat": "kindergarten",
+      "area_m2": 4850,
+      "lat": 20.95865,
+      "lon": 105.9833
+     }
+    ],
+    "positionBasis": "INFERRED from plan georeferencing, about +/-15 m; my traced outlines give 12,844 and 4,587 m2",
+    "note_vi": "Đất trường học theo quy hoạch 1/500 (10/2025), chưa công bố đơn vị vận hành.",
+    "localPlan": "(tệp tạm) amenities/img/plan_ne.jpg"
+   },
+   "reason": "Codes and areas read again from the sheet. The six TLC plots add up to 78,301.64 m2, exactly the total in the plan's table. Points moved by under 10 m to the outline centroids.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "date": "2025-10-22"
+    }
+   ]
+  },
+  {
+   "item": "Đất trường học quy hoạch phía tây: TLC-03, mầm non và THCS",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "status": "planned",
+    "operator": "not announced",
+    "plots": [
+     {
+      "code": "TLC-03",
+      "cat": "school",
+      "area_m2": 26408,
+      "lat": 20.95918,
+      "lon": 105.96655,
+      "seen": "Works with blue-roofed structures around the edge since January 2026; purpose unknown"
+     },
+     {
+      "code": "kindergarten plot (unlabelled)",
+      "cat": "kindergarten",
+      "area_ha_approx": 1.44,
+      "lat": 20.95808,
+      "lon": 105.9673,
+      "seen": "Blue roofs since December 2025, still there on 2026-11-28; possibly temporary site buildings (INFERRED)"
+     },
+     {
+      "code": "THCS plot",
+      "cat": "school",
+      "area_m2": 24484,
+      "areaBasis": "land-use table total for THCS; applies to this plot if it is the only THCS plot (INFERRED); my outline measures 2.33 ha",
+      "lat": 20.95675,
+      "lon": 105.96766,
+      "seen": "White-roofed square building about 110 x 86 m with one small courtyard at 20.9566,105.9674; roofed by 2026-04-07 and unchanged on 2026-11-28; use unknown"
+     }
+    ],
+    "positionBasis": "INFERRED from plan georeferencing, about +/-15 m",
+    "listingAdvice": "List TLC-03 as planned land. For the THCS plot say that a building of unknown use stands there, or leave it out.",
+    "localFiles": [
+     "(tệp tạm) amenities/img/plan_w.jpg",
+     "(tệp tạm) check-amen/s2_w.jpg"
+    ]
+   },
+   "reason": "Plots confirmed on the signed sheet and on the project master plan (Trường Tiểu học, Mầm non, THCS). THCS area corrected from the plan's table. Two searches found no name for the new building.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "date": "2025-10-22"
+    },
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2023/05/mat-bang-tong-the-vinhomes-ocean-park-3.jpg",
+     "says": "Same three school plots on the older master plan"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/11/S2B_48QWJ_20261128_0_L2A/TCI.tif",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "item": "Đất trường học quy hoạch phía bắc sông: TLC-02 (và TLC-01)",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "cat": "school",
+    "status": "planned",
+    "plots": [
+     {
+      "code": "TLC-02",
+      "area_m2": 9040,
+      "lat": 20.97048,
+      "lon": 105.98073,
+      "distance_m": 362
+     },
+     {
+      "code": "TLC-01",
+      "area_m2": 12284,
+      "lat": 20.97179,
+      "lon": 105.98134,
+      "distance_m": 519
+     }
+    ],
+    "positionBasis": "INFERRED",
+    "include": "only if the site covers Hải Đăng",
+    "localPlan": "(tệp tạm) amenities/img/plan_n.jpg"
+   },
+   "reason": "Codes and areas read again on the sheet (9,040.02 and 12,284.09 m2). Both are outside the OSM boundary, across the Bắc Hưng Hải river.",
+   "sources": [
+    {
+     "url": "https://soxaydung.hungyen.gov.vn/quyet-dinh-phe-duyet-dieu-chinh-cuc-bo-quy-hoach-chi-tiet-xay-dung-ti-le-1500-khu-do-thi-dai-an-c21817.html",
+     "date": "2025-10-22"
+    }
+   ]
+  },
+  {
+   "item": "Vincom Mega Mall Ocean City",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "name": "Vincom Mega Mall Ocean City",
+    "cat": "mall",
+    "osm": "w1504821223",
+    "status": "open",
+    "openingDate": "2025-08-22",
+    "distance_m": 16,
+    "area": "Ocean Park 2",
+    "note_vi": "Mở cửa 10:00–22:00, đón khách từ 22/8/2025. Có rạp CGV ở tầng 3 và Aquafield ở tầng 2.",
+    "extra_optional": "Nhà hát Vinpearl Theatre Ocean City on floor 3"
+   },
+   "reason": "Matches data/ocp2/amenities.json; distance re-measured at 16 m. I did not reopen the mall's opening articles.",
+   "sources": [
+    {
+     "url": "https://vincom.com.vn/vincom-mega-mall-ocean-city"
+    },
+    {
+     "url": "https://tuoitre.vn/chinh-thuc-khai-truong-trung-tam-thuong-mai-vincom-mega-mall-ocean-city-20251003214845789.htm"
+    },
+    {
+     "url": "https://vinwonders.com/?p=274447",
+     "says": "Vinpearl Theatre is on floor 3 of the mall, Ocean Park 2"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1504821223"
+    }
+   ]
+  },
+  {
+   "item": "Siêu thị AEON Văn Giang",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "name": "Siêu thị AEON Văn Giang",
+    "cat": "supermarket",
+    "lat": 20.9512,
+    "lon": 105.97515,
+    "status": "open",
+    "openingDate": "2025-10-02",
+    "distance_m": 139,
+    "area": "Ocean Park 2",
+    "note_vi": "Tầng 1 và 2 Vincom Mega Mall Ocean City, khai trương 2/10/2025."
+   },
+   "reason": "Matches data/ocp2/amenities.json; distance re-measured at 139 m. No nearer supermarket found. I did not reopen the articles.",
+   "sources": [
+    {
+     "url": "https://nhandan.vn/aeon-mo-sieu-thi-dau-tien-tai-hung-yen-post912373.html"
+    },
+    {
+     "url": "https://vneconomy.vn/aeon-viet-nam-khanh-thanh-cua-hang-moi-tai-hung-yen.htm"
+    }
+   ]
+  },
+  {
+   "item": "Trường Hàn Quốc KIS (cạnh K-Town)",
+   "verdict": "confirmed",
+   "confidence": "low",
+   "facts": {
+    "name": "Trường Hàn Quốc KIS (cạnh K-Town)",
+    "cat": "school",
+    "osm": "w1468450589",
+    "status": "construction",
+    "distance_m": 24,
+    "area": "Ocean Park 2",
+    "note_vi": "Báo Hàn Quốc 12/2025 ghi đang xây; chưa có nguồn xác nhận đã khai giảng. Vị trí là suy đoán theo khu đất cạnh K-Town.",
+    "doNotList": "OSM w1455741855 (Vinchool, 54 m away) separately"
+   },
+   "reason": "The December 2025 Korean article still says approval is pending and shows the site sign in Ocean City. Social posts promise opening in August or Q3 2026, but no reliable report of an opening was found.",
+   "sources": [
+    {
+     "url": "https://biz.heraldcorp.com/article/10632818"
+    },
+    {
+     "url": "https://www.aseanexpress.co.kr/news/article.html?no=12388"
+    },
+    {
+     "url": "https://www.heraldk.com/article/2025120821321553120",
+     "date": "2025-12-08",
+     "says": "Association urges approval of the second Korean school; site under construction in Ocean City, Hưng Yên"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1468450589"
+    }
+   ]
+  },
+  {
+   "item": "VinWonders Wave Park (Royal Wave Park)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "name": "VinWonders Wave Park",
+    "cat": "park",
+    "osm": "w1145184205",
+    "status": "open",
+    "openingDate": "2022-04-30",
+    "distance_m": 301,
+    "area": "Ocean Park 2",
+    "osmNames": [
+     "Royal Wave Park",
+     "VinWonders Wave Park",
+     "Công viên sóng Royal Wave Park"
+    ],
+    "note_vi": "Công viên nước có vé, 18 ha, mở từ 30/4/2022. Mở cửa 9:00–18:00; các trò dưới nước tạm nghỉ từ 2/11/2026."
+   },
+   "reason": "Facts hold. As with Water Park, the pause is stated on the ticket page only; the 'thông báo mở cửa' article is about 02/04/2026.",
+   "sources": [
+    {
+     "url": "https://vinwonders.com/vi/vinwonders-wave-park-water-park/",
+     "says": "Hours 9:00-18:00; pause from 02/11/2026"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/thong-bao-mo-cua-cong-vien-nuoc-tai-vinwonders-wave-park-water-park/",
+     "date": "2026-04-02",
+     "says": "Season start 02/04/2026"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1145184205"
+    }
+   ]
+  },
+  {
+   "item": "Trường Vinschool Ocean Park 2",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "name": "Trường Vinschool Ocean Park 2",
+    "cat": "school",
+    "osm": "w1450280071",
+    "status": "open",
+    "openingDate": "2024-08-15",
+    "distance_m": 411,
+    "area": "Ocean Park 2",
+    "note_vi": "Trường tư liên cấp ở phân khu Cọ Xanh, khai trương 15/8/2024.",
+    "kindergarten": {
+     "name": "Trường Mầm non Vinschool Ocean Park 2",
+     "lat": 20.94961,
+     "lon": 105.96619,
+     "distance_m": 548,
+     "remark": "same campus, slightly over 500 m; optional"
+    }
+   },
+   "reason": "Vinschool's contact list has kindergarten, primary and secondary on Đường Cọ Xanh 1, Ocean Park 2. Distances re-measured. I did not reopen the VnExpress article for the opening date.",
+   "sources": [
+    {
+     "url": "https://vinschool.edu.vn/contact/",
+     "says": "Three schools on Cọ Xanh 1, Vinhomes Ocean Park 2"
+    },
+    {
+     "url": "https://vnexpress.net/vinschool-khai-truong-cum-truong-tai-hung-yen-va-kien-giang-4784123.html"
+    },
+    {
+     "url": "https://vinschool.edu.vn/news_event/ngay-hoi-tuyen-sinh-vinschool-ocean-park-2/"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1450280071"
+    }
+   ]
+  },
+  {
+   "item": "Công viên San Hô 1",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "name": "Công viên San Hô 1",
+    "cat": "park",
+    "osm": "w1465502916",
+    "status": "open",
+    "distance_m": 214,
+    "area": "Ocean Park 2",
+    "note_vi": "Tên theo OpenStreetMap."
+   },
+   "reason": "Matches data/ocp2/amenities.json and OSM (name on node n13351098620); distance re-measured.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/san-ho-vinhomes-ocean-park-2"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1465502916"
+    }
+   ]
+  },
+  {
+   "item": "Công viên trung tâm Empire Park",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "name": "Công viên trung tâm Empire Park",
+    "cat": "park",
+    "osm": "w1455700129",
+    "status": "unknown",
+    "distance_m": 342,
+    "area": "Ocean Park 2",
+    "note_vi": "Rộng 7,5 ha. Chưa có thông báo khai trương toàn bộ."
+   },
+   "reason": "Matches data/ocp2/amenities.json; distance re-measured. Sources were not reopened.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/tien-ich/cong-vien-empire-park"
+    },
+    {
+     "url": "https://vnexpress.net/to-hop-cong-vien-cay-xanh-the-thao-7-5-ha-tai-vinhomes-ocean-park-2-4755770.html"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1455700129"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Sao Biển 1 và Bể bơi ngoài trời Sao Biển",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "park": {
+     "cat": "park",
+     "osm": "w1464525488",
+     "distance_m": 393,
+     "note_vi": "Tên theo OpenStreetMap."
+    },
+    "pool": {
+     "cat": "pool",
+     "osm": "w1464525480",
+     "distance_m": 442,
+     "note_vi": "Dành cho cư dân, hoạt động theo mùa hè."
+    },
+    "status": "open",
+    "area": "Ocean Park 2"
+   },
+   "reason": "Match data/ocp2/amenities.json; distances re-measured. Sources were not reopened.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-ocean-park-2/"
+    },
+    {
+     "url": "https://canhovinhomes.info/nhung-dieu-cu-dan-vinhomes-ocean-park-2-can-biet/"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1464525488"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1464525480"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Silk Park",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "name": "Công viên Silk Park",
+    "cat": "park",
+    "osm": "w1491144409",
+    "status": "open",
+    "distance_m": 405,
+    "area": "Ocean Park 2",
+    "note_vi": "Dải công viên ven kênh dài 2,6 km ở phía Tây và Nam khu Ocean Park 2."
+   },
+   "reason": "Matches data/ocp2/amenities.json; distance re-measured. The note now names Ocean Park 2 so the directions are not misread on the Ocean Park 3 map.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-ocean-park-2/"
+    },
+    {
+     "url": "https://market.vinhomes.vn/phan-khu/dao-dua-vinhomes-ocean-park-2"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1491144409"
+    }
+   ]
+  },
+  {
+   "item": "Trường Mầm non Vinschool Ocean Park 3",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "listing": "exclude",
+    "trueLocation": "Đường Đại Dương, Vinhomes Ocean Park, Gia Lâm, Hà Nội (Ocean Park 1)",
+    "osm": "w1587494430",
+    "openingDate": "2026-06-15"
+   },
+   "reason": "Exclusion confirmed. Vinschool's contact page gives the Gia Lâm address for 'Mầm non Vinschool Ocean Park 3'; the English page calls it 'Kindergarten 3'.",
+   "sources": [
+    {
+     "url": "https://vinschool.edu.vn/contact/",
+     "says": "Đường Đại Dương, Vinhomes Ocean Park, Gia Lâm"
+    },
+    {
+     "url": "https://vinschool.edu.vn/?p=186836"
+    }
+   ]
+  },
+  {
+   "item": "Vinschool trong Ocean Park 3",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "listing": "exclude",
+    "osm": "w1461447105 is labelled Vinschool",
+    "found": "No official source for a Vinschool campus in Ocean Park 3",
+    "newClusters2027_2028": [
+     "Vinschool The Gallery (Giảng Võ, Hà Nội)",
+     "Vinschool Ocean Park Cambridge (Hà Nội)",
+     "Vinschool Smart City Cambridge (Hà Nội)",
+     "Vinschool Grand Park (TP.HCM)",
+     "Vinschool Royal Island (Vũ Yên, Hải Phòng)",
+     "Vinschool Green City (Tây Ninh)"
+    ]
+   },
+   "reason": "This closes the open question: I reached Vinschool's list of new clusters and none is in Ocean Park 3 or Hưng Yên. 'Ocean Park Cambridge' is listed under Hanoi.",
+   "sources": [
+    {
+     "url": "https://vinschool.edu.vn/en/home-page/",
+     "says": "Four Cambridge clusters for 2027-2028, plus Royal Island"
+    },
+    {
+     "url": "https://soha.vn/thanh-vien-thuoc-vingroup-cua-ong-pham-nhat-vuong-co-dong-thai-moi-tai-2-dia-phuong-198261024103554553.htm",
+     "date": "2026-10-24",
+     "says": "Royal Island and Green City planned for 2027-2028"
+    },
+    {
+     "url": "https://vinschool.edu.vn/contact/"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-ocean-park-3/",
+     "date": "2026-10-26",
+     "says": "Vin Nexus is the only school inside; no Vinschool"
+    }
+   ]
+  },
+  {
+   "item": "Bệnh viện, phòng khám trong hoặc sát Ocean Park 3",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "listing": "exclude",
+    "nearestHospital": "Vinmec Ocean Park 2, OSM w1456180187, 1,868 m",
+    "nearestClinic": "Trạm Y tế xã Nghĩa Trụ, OSM n13031058589, 693 m",
+    "osmPharmacy": "w1465502918, unnamed pharmacy in K-Town, 80 m; name and status not found, so not listed"
+   },
+   "reason": "New searches found no clinic or hospital in Ocean Park 3. A broker page about a 'Vinmec Medical Resort Ocean Park 3' is only an old forecast. Distances re-measured.",
+   "sources": [
+    {
+     "url": "https://www.vinmec.com/vie/co-so-y-te/benh-vien-da-khoa-vinmec-ocean-park-2"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1456180187"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/13031058589"
+    }
+   ]
+  },
+  {
+   "item": "WinMart/WinMart+ và AEON MaxValu trong Ocean Park 3",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "listing": "exclude",
+    "winmart": "51 entries in the official Hưng Yên list, but only 20 are marked open; none has an Ocean Park address. The three with coordinates in the wider surroundings are all closed.",
+    "aeonMaxValu": "The Hưng Yên entries I read are all in Ecopark; I did not recount the 7",
+    "otherChains": "No official Ocean Park 3 store page found"
+   },
+   "reason": "The exclusion stands. '51 stores' overstated it: most entries are closed shops. Some entries have no coordinates, so I also checked the addresses.",
+   "sources": [
+    {
+     "url": "https://api-crownx.winmart.vn/mt/api/web/v1/store-by-province?PageNumber=1&PageSize=1000&ProvinceCode=HYN",
+     "date": "2026-12-22"
+    },
+    {
+     "url": "https://aeonmaxvalu.aeon.com.vn/Home/GetStores?provinceId=2",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "item": "Nhà để xe nổi và bến xe buýt",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "listing": "exclude",
+    "parking": "Only marketing mentions (parking zone at Vịnh Tây) and P marks on the plan; no built structure confirmed",
+    "bus": "No terminal found and no bus stop in range on the OSM extract. OSM route relations r17948451 and r17948452 were cited by the first researcher; I did not reopen them"
+   },
+   "reason": "The developer page mentions a 'parking zone' for Vịnh Tây but gives no building, and my scan of the OSM extract found no parking building or bus stop.",
+   "sources": [
+    {
+     "url": "https://oceanpark3.vinhomes.vn/",
+     "says": "Khu parking zone in the Vịnh Tây text"
+    },
+    {
+     "url": "https://www.openstreetmap.org/relation/17948451"
+    },
+    {
+     "url": "https://www.openstreetmap.org/relation/17948452"
+    }
+   ]
+  }
+ ]
+}

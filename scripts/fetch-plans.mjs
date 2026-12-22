@@ -21,7 +21,7 @@ const UA = 'osm-3d-viewer/0.1';
 
 /** URL ảnh gốc → đường dẫn lưu (tương đối so với public/): plans/<nguồn>/<đường dẫn sau base>. */
 function localPath(url, sources = SOURCES) {
-  for (const [key, s] of Object.entries(sources)) if (url.startsWith(s.base)) return `plans/${key}/${decodeURIComponent(url.slice(s.base.length))}`;
+  for (const [key, s] of Object.entries(sources)) if (url.startsWith(s.base)) return `plans/${key}/${decodeURIComponent(url.slice(s.base.length))}${s.ext || ''}`;
   const u = new URL(url);
   return `plans/${u.hostname}${decodeURIComponent(u.pathname)}`;
 }

@@ -1,6 +1,6 @@
-# Vinhomes Ocean Park 1, Ocean Park 2 & Smart City – bản đồ 3D & view theo tầng
+# Vinhomes Ocean Park 1, 2, 3 & Smart City – bản đồ 3D & view theo tầng
 
-Trang web dựng 3D các khu chung cư Vinhomes Ocean Park 1 (Gia Lâm, Hà Nội), Vinhomes Smart City (Nam Từ Liêm, Hà Nội) và Vinhomes Ocean Park 2 (Văn Giang, Hưng Yên) từ dữ liệu OpenStreetMap và cho xem thử view từ từng tầng của mỗi tòa.
+Trang web dựng 3D các khu chung cư Vinhomes Ocean Park 1 (Gia Lâm, Hà Nội), Vinhomes Smart City (Nam Từ Liêm, Hà Nội), Vinhomes Ocean Park 2 và Vinhomes Ocean Park 3 (Văn Giang, Hưng Yên) từ dữ liệu OpenStreetMap và cho xem thử view từ từng tầng của mỗi tòa.
 
 ```bash
 npm install
@@ -17,9 +17,10 @@ Mỗi khu là một bản đồ riêng (hệ toạ độ mét riêng quanh tâm 
 | `ocp1` | Vinhomes Ocean Park 1 | `data/raw/osm.json` | `data/*.json` | `public/data/ocp1.json` |
 | `smartcity` | Vinhomes Smart City | `data/raw/osm-smartcity.json` | `data/smartcity/*.json` | `public/data/smartcity.json` |
 | `ocp2` | Vinhomes Ocean Park 2 | `data/raw/osm-ocp2.json` | `data/ocp2/*.json` | `public/data/ocp2.json` |
+| `ocp3` | Vinhomes Ocean Park 3 | `data/raw/osm-ocp3.json` | `data/ocp3/*.json` | `public/data/ocp3.json` |
 
-- **Chuyển khu**: các nút *Ocean Park 1 / Smart City / Ocean Park 2* ở đầu khung (cả hai chế độ). Bấm là tải lại trang với dữ liệu khu đó; trình duyệt nhớ khu đã chọn (`localStorage ocp1.area`).
-- **Link**: địa chỉ luôn mang khu đang xem (`?khu=ocp1`, `?khu=smartcity`, `?khu=ocp2`, ví dụ `?khu=smartcity#tower=GS1&floor=23`) nên bấm Quay lại hay gửi link đi vẫn đúng khu. Link không ghi khu mà có `#tower=…` là link Ocean Park 1 kiểu cũ nên luôn mở Ocean Park 1, kể cả khi lần trước đang xem Smart City.
+- **Chuyển khu**: các nút *Ocean Park 1 / Ocean Park 2 / Ocean Park 3 / Smart City* ở đầu khung (cả hai chế độ). Bấm là tải lại trang với dữ liệu khu đó; trình duyệt nhớ khu đã chọn (`localStorage ocp1.area`).
+- **Link**: địa chỉ luôn mang khu đang xem (`?khu=ocp1`, `?khu=smartcity`, `?khu=ocp2`, `?khu=ocp3`, ví dụ `?khu=smartcity#tower=GS1&floor=23`) nên bấm Quay lại hay gửi link đi vẫn đúng khu. Link không ghi khu mà có `#tower=…` là link Ocean Park 1 kiểu cũ nên luôn mở Ocean Park 1, kể cả khi lần trước đang xem Smart City.
 - **Smart City hiện có**: 49 tòa chung cư trong 13 phân khu (Sapphire 1–4, The Miami – tên cũ The Grand Sapphire, The Sakura, The Victoria, The Tonkin, The Canopy Residences, Imperia Smart City, Imperia The Sola Park, Masteri West Heights, Lumière Evergreen), mặt bằng tòa lấy từ OSM, xem view theo tầng, tìm theo hướng / tầng / tầm nhìn / nắng / yên tĩnh / phong thủy.
 - **Số tầng Smart City**: 18 tòa lấy theo báo chí / trang dự án / bản vẽ ([data/smartcity/overrides.json](data/smartcity/overrides.json): The Victoria, The Miami, The Sola Park, The Canopy, West C, SA1), 31 tòa còn lại theo OpenStreetMap; trong đó Sapphire 1, 3, 4, S2.01–S2.03, SA2, SA3, SA5 khớp với tầng cao nhất ghi trong chú giải mặt bằng. Chưa tìm được chiều cao tầng công bố nên dùng mặc định 3,3 m. Lumi Hà Nội (9 tòa của chủ đầu tư khác ở góc tây bắc) được xếp là dự án lân cận, không đưa vào tìm kiếm.
 - **Mặt bằng tầng Smart City**: đủ 49/49 tòa, 95 ảnh (83 ảnh mặt bằng tầng + 12 tổng mặt bằng phân khu) từ vinhomesland.vn, masteriseland.vn và chungcudep.net, đã tải về `public/plans/` và căn sẵn với hình tòa. Hướng Bắc đọc từ mũi tên trên từng bản vẽ rồi đối chiếu với hình tòa OSM; các tòa gần như đối xứng (xoay nửa vòng trông như nhau) được đối chiếu thêm với số căn ghi trên tổng mặt bằng phân khu.
@@ -38,11 +39,21 @@ Mỗi khu là một bản đồ riêng (hệ toạ độ mét riêng quanh tâm 
   - *Nhà thấp tầng*: OSM mới vẽ khoảng 400 nhà trong ranh giới, nên bù thêm khoảng 3.600 nhà nhận dạng từ ảnh vệ tinh (Google Open Buildings v3, CC BY 4.0, và Microsoft; tệp `data/raw/buildings-ocp2.json`, tải bằng `scripts/fetch-buildings.mjs`). Lúc dựng bỏ nhà trùng OSM, nhà quanh chân tòa dưới 75 m (công trường), nhà nhận dạng kém chắc chắn. Chiều cao là ước lượng, nhà mới xây có thể chưa có.
   - *Chưa dựng*: 23 tòa giai đoạn sau của The Parkland, nên view quanh đó thực tế sẽ kín hơn mô hình.
   - Chứng cứ từng mục (tòa, tiến độ, tiện ích): `data/raw/ocp2-evidence.json`.
+- **Ocean Park 3 hiện có** (Vinhomes Ocean Park 3 – The Crown, tên quy hoạch là khu đô thị Đại An): 14 tòa của 2 dự án (kiểm tra 22/12/2026).
+  - *Masteri Era Landmark*: 10 tòa, 28 tầng, 2 hầm, **đang xây**: The Spark S1–S3, The Vision V1, V2, V3, V3A, The Flow F1–F3 (F3 cất nóc 17/10/2026). Mã kỹ thuật dùng trong bảng hàng: C1Z1–C1Z3 = S1–S3; C2Z1–C2Z4 = V1, V2, V3, V3A; C3Z1–C3Z3 = F1–F3. Các mã này trùng chữ với Trinity Square ở Ocean Park 2 nhưng là tòa khác; trang tìm mã trong khu đang xem.
+  - *The CityOn* (MIK Group): khu A gồm 4 tòa, 35 tầng, **chưa khởi công**, vẽ mờ. Mới công bố tên tòa A2, ba tòa kia gọi tạm là “CO Bắc”, “CO Nam”, “CO Đông”. 19 tòa còn lại của dự án chỉ có nét vẽ quy hoạch nên không dựng. OSM còn ghi lô này là “NOXH”; quyết định 1441/QĐ-UBND ngày 18/10/2025 đã chuyển thành nhà ở thương mại cao tầng.
+  - *Vị trí*: OSM chưa có tòa nào. Hình tòa dò từ mặt bằng tổng thể, khớp vào đường trên OSM; The Spark và The Flow đã so với móng thấy trên ảnh vệ tinh (lệch khoảng 5 m), The Vision V1–V3 khoảng 10 m, The CityOn 5–15 m. Chưa có chiều cao tầng công bố nên dùng mặc định 3,3 m.
+  - *Mặt bằng tầng*: 11/14 tòa, 29 ảnh và 2 tổng mặt bằng; 220 căn trong [data/ocp3/units.json](data/ocp3/units.json), mỗi tòa một lượt đọc và một lượt kiểm tra độc lập. Tầng 28 của The Spark và tầng 32–35 của A2 chia căn, đánh số khác nên chỉ có ảnh. Chưa có: tầng 28 của The Vision và The Flow, ba tòa CityOn chưa có tên.
+  - *Hướng*: mũi tên Bắc trên bản vẽ Era Landmark lệch 5–6° so với hình tòa trên bản đồ; đang theo hình tòa.
+  - *Nhà thấp tầng*: cả OSM lẫn dữ liệu nhà từ ảnh vệ tinh đều thiếu phần lớn nhà trong khu, nên `scripts/fill-rows.mjs` thêm khoảng 1.660 dãy nhà **minh họa** dọc các phố nội khu (`fillRows` trong areas.json), đã so với ảnh vệ tinh. Lô trống, lô đang xây khai báo ở `clear` để không đặt nhà vào đó.
+  - *Chưa dựng*: The Fullton (nhà thấp tầng phía bắc sông, đang xây) và tháp văn phòng 30 tầng cạnh Vành đai 3,5 (chưa lên tầng) chỉ có nhãn.
+  - Chứng cứ từng mục: `data/raw/ocp3-evidence.json`.
+- **Hai khu sát nhau** (`neighbors` trong areas.json): Ocean Park 2 và 3 hiện tòa của nhau ở nhóm “Lân cận” để view đúng thực tế. Dữ liệu lấy từ tệp đã dựng của khu kia, nên sửa tòa ở một khu thì dựng lại khu kia sau đó (`node scripts/build-data.mjs ocp3` rồi `ocp2`).
 - **Thêm khu mới**: thêm một mục vào `data/areas.json`, chạy `node scripts/fetch-osm.mjs <khoá>` rồi `npm run data`. Trang tự có thêm nút chuyển khu (danh mục ở `public/data/areas.json` do bước dựng ghi ra).
 
 ## Dữ liệu
 
-Các lệnh dưới đây chạy cho mọi khu; thêm khoá khu để chỉ chạy một khu (`node scripts/fetch-osm.mjs smartcity`, `node scripts/build-data.mjs ocp1`). Phần mô tả tệp số liệu là của Ocean Park 1; Smart City và Ocean Park 2 dùng các tệp cùng tên trong `data/smartcity/`, `data/ocp2/` (tệp nào chưa có coi như rỗng).
+Các lệnh dưới đây chạy cho mọi khu; thêm khoá khu để chỉ chạy một khu (`node scripts/fetch-osm.mjs smartcity`, `node scripts/build-data.mjs ocp1`). Phần mô tả tệp số liệu là của Ocean Park 1; các khu kia dùng các tệp cùng tên trong `data/smartcity/`, `data/ocp2/`, `data/ocp3/` (tệp nào chưa có coi như rỗng).
 
 - `npm run data:fetch` – tải lại OSM (Overpass) vào tệp thô của từng khu rồi dựng lại `public/data/<khoá>.json`. Máy chủ Overpass công cộng hay báo bận; lệnh tự thử lại 3 lượt trên 3 máy chủ.
 - `npm run data` – chỉ dựng lại từ dữ liệu thô sẵn có.
@@ -63,7 +74,7 @@ Link cảnh nhìn: `#tower=S1.05&floor=18&dir=135&x=…&y=…` (tòa, tầng, h�
 
 ## Tiện ích (bệnh viện, trường học, siêu thị, công viên, nhà để xe)
 
-- Danh sách soạn tay, mỗi khu một tệp: `data/amenities.json` (Ocean Park 1), `data/smartcity/amenities.json` và `data/ocp2/amenities.json`. Cách ghi từng mục nằm ở `_comment` đầu tệp; mỗi mục có `src` là nguồn. Sửa xong chạy `npm run data`.
+- Danh sách soạn tay, mỗi khu một tệp: `data/amenities.json` (Ocean Park 1), `data/smartcity/amenities.json`, `data/ocp2/amenities.json` và `data/ocp3/amenities.json`. Cách ghi từng mục nằm ở `_comment` đầu tệp; mỗi mục có `src` là nguồn. Sửa xong chạy `npm run data`.
 - Hình khu đất lấy từ OSM, lưu ở `data/raw/poi-<khu>.json`; tải lại riêng phần này bằng `node scripts/fetch-osm.mjs --poi`. Danh sách cửa hàng AEON MaxValu lưu ở `data/raw/aeon-maxvalu.txt`.
 - Bản đồ: ghim màu theo loại, bấm để xem thẻ; bật / tắt bằng ô "Tiện ích" (nâng cao, máy tính) hoặc nút "Ẩn tiện ích" (dễ dùng, điện thoại), trình duyệt nhớ lựa chọn (`ocp1.amen`). Siêu thị nhỏ và bể bơi chỉ hiện khi phóng gần. Công viên chưa có tên trên OSM không ghim sẵn, chỉ dùng để tính công viên gần nhất.
 - Bảng tòa liệt kê chỗ đang mở gần nhất của mỗi loại, thẻ ở chế độ dễ dùng có dòng "Gần tòa". Chỗ đang xây, dự kiến hoặc chưa rõ đã mở chưa thì có ghim mờ nhưng không tính là gần nhất.

@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { fillRows } from './fill-rows.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const AREAS = JSON.parse(readFileSync(resolve(ROOT, 'data/areas.json'), 'utf8')).areas;
@@ -208,6 +209,22 @@ const LOW_DEFAULT = { house: 10, terrace: 13, detached: 10, school: 13, universi
 
 const UNNAMED = { hospital: 'Bệnh viện', office: 'Tòa văn phòng', hotel: 'Khách sạn', parking: 'Nhà để xe', commercial: 'Tòa thương mại', retail: 'Trung tâm thương mại' };
 const towers = [];
+// Tòa cao tầng của khu sát bên (AREA.neighbors), lấy từ tệp đã dựng của khu đó để view hai khu nhìn thấy nhau đúng hình.
+// Chỉ lấy tòa thuộc chính khu đó (inOCP) nên hai khu trỏ vào nhau cũng không lặp vòng. Dựng lại khu này sau khi sửa khu kia.
+const neighbors = new Map(), nbPodium = new Set();
+for (const k of AREA.neighbors || []) {
+  const nb = readJson(resolve(ROOT, `public/data/${k}.json`), null);
+  if (!nb) { console.warn(`chưa có public/data/${k}.json – chưa thêm được các tòa của khu sát bên`); continue; }
+  const [s, w, n, e] = AREA.bbox.split(',').map(Number), m = nb.meta;
+  const move = (r) => { const o = []; for (let i = 0; i < r.length; i += 2) o.push(...proj(m.center.lat + r[i + 1] / m.mPerDegLat, m.center.lon + r[i] / m.mPerDegLon)); return o; };
+  const byId = readJson(resolve(ROOT, AREAS[k].dataDir, 'overrides.json'), {}).byId || {};
+  for (const t of nb.towers) {
+    if (!t.inOCP || t.lat < s || t.lat > n || t.lon < w || t.lon > e) continue;
+    const { plans, planCal, plansPage, units, alt, ...rest } = t;
+    neighbors.set(t.id, { ...rest, group: 'Lân cận', inOCP: false, area2: nb.meta.short, c: move(t.c), ring: move(t.ring), pieces: t.pieces.map((p) => ({ ...p, ring: move(p.ring) })) });
+    if (byId[t.id]?.ring) nbPodium.add(t.id);
+  }
+}
 const low = []; // [flatRing, height, minHeight, kind]
 const PODIUM_H = 9; // khối đế 2 tầng cửa hàng, chiều cao ước tính
 const isTowerCandidate = (b, levels, height) => {
@@ -234,6 +251,7 @@ function lowHeight(tags, id, c) {
 for (const b of outlines) {
   const t = b.tags;
   if (t.location === 'underground') continue;
+  if (neighbors.has(b.id)) { if (nbPodium.has(b.id)) low.push([flat(b.outer), PODIUM_H, 0, 0]); continue; }
   let levels = num(t['building:levels']);
   let height = num(t.height);
   const fix = OV.byId?.[b.id]; // sửa riêng cho công trình không có mã tòa
@@ -306,15 +324,22 @@ for (const p of parts.filter((p) => p.orphan)) low.push([flat(p.outer), r1(lowHe
 // ---- Tòa đang xây / sắp xây chưa có trên OSM (data/extra-towers.json) ----
 const RAD = Math.PI / 180;
 const extraRings = [];
-for (const proj of EXTRA.projects) {
-  const gov = OV.groups[proj.group];
-  for (const tw of proj.towers) {
+for (const t of neighbors.values()) {
+  towers.push(t);
+  if (t.id[0] === 'x') { const ring = []; for (let i = 0; i < t.ring.length; i += 2) ring.push([t.ring[i], t.ring[i + 1]]); extraRings.push({ ring, bbox: bboxOf(ring) }); }
+}
+for (const pj of EXTRA.projects) {
+  const gov = OV.groups[pj.group];
+  for (const tw of pj.towers) {
     // tòa có `plan` riêng: vòng mặt bằng dò theo ảnh mặt bằng tầng của chính tòa đó (đơn vị 1/1000 bề ngang ảnh)
-    const { origin, px0, scale, bearing } = tw.plan || proj.plan;
+    // không có `plan` nào: `ring` là các đỉnh [vĩ độ, kinh độ]
+    const cal = tw.plan || pj.plan;
+    const { origin, px0, scale, bearing } = cal || { bearing: 0, scale: 1 };
     const u = [Math.sin(bearing * RAD), Math.cos(bearing * RAD)];
     const v = [Math.sin((bearing + 90) * RAD), Math.cos((bearing + 90) * RAD)];
     const [sx, sy] = Array.isArray(scale) ? scale : [scale, scale];
     const ring = cleanRing(tw.ring.map(([px, py]) => {
+      if (!cal) return proj(px, py).map(r1);
       const a = (px - px0[0]) * sx, b = (py - px0[1]) * sy;
       return [r1(origin[0] + a * u[0] + b * v[0]), r1(origin[1] + a * u[1] + b * v[1])];
     }));
@@ -323,16 +348,16 @@ for (const proj of EXTRA.projects) {
     const height = groundH + (tw.levels - 1) * floorH + APT.roofH;
     extraRings.push({ ring, bbox: bboxOf(ring) });
     towers.push({
-      id: 'x-' + (proj.group + '-' + tw.code).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-'),
-      name: tw.name, code: tw.code, ...(tw.alt && { alt: tw.alt }), group: proj.group, kind: 'construction',
-      inOCP: true, levels: tw.levels, levelsSource: tw.source, levelsRef: proj.levelsRef, levelsRange: null, levelsNote: tw.note || null, osmLevels: null,
+      id: 'x-' + (pj.group + '-' + tw.code).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-'),
+      name: tw.name, code: tw.code, ...(tw.alt && { alt: tw.alt }), group: pj.group, kind: 'construction',
+      inOCP: true, levels: tw.levels, levelsSource: tw.source, levelsRef: pj.levelsRef, levelsRange: null, levelsNote: tw.note || null, osmLevels: null,
       height: r1(height), heightSource: 'computed', floorH, floorHSource: gov?.floorH ? gov.floorHSource : 'default', floorHRef: srcRef(gov?.floorHRef), floorHNote: gov?.floorHNote || null,
       clearH: gov?.clearH ?? null, basements: gov?.basements ?? null, groundH, roofH: APT.roofH,
-      underConstruction: true, planned: !!tw.planned,
+      underConstruction: true, planned: tw.planned || false,
       area: Math.round(area), perimeter: Math.round(perimeter(ring)),
       c: [r1(c[0]), r1(c[1])], lat: +(c[1] / M_LAT + CENTER.lat).toFixed(6), lon: +(c[0] / M_LON + CENTER.lon).toFixed(6),
       ring: flat(ring), pieces: [{ ring: flat(ring), h: r1(height), minH: 0 }],
-      website: null, footprintSource: 'plan', footprintRef: proj.planRef,
+      website: null, footprintSource: 'plan', footprintRef: pj.planRef,
     });
     if (tw.fitsFloorplan && tw.plan) {
       // thông số chồng ảnh mặt bằng tầng lên đường viền tòa (xem src/planpicker.js)
@@ -353,20 +378,23 @@ const inExtra = (flatRing) => {
 };
 for (let i = low.length - 1; i >= 0; i--) if (inExtra(low[i][0])) low.splice(i, 1);
 
+// Lô đất trống hoặc đang xây (AREA.clear: mã way OSM hoặc danh sách [vĩ độ, kinh độ]): không đặt nhà vệ tinh và nhà minh họa vào đây
+const clear = (AREA.clear || []).map((r) => cleanRing(typeof r === 'number' ? wayPts(ways.get(r)) : r.map(([lat, lon]) => proj(lat, lon))));
+
 // ---- Nhà nhận dạng từ ảnh vệ tinh, bù cho chỗ OSM chưa vẽ (AREA.buildings, scripts/fetch-buildings.mjs) ----
 let satHouses = 0;
 if (AREA.buildings) {
   const CELL = 60, grid = new Map(), key = (x, y) => `${Math.floor(x / CELL)},${Math.floor(y / CELL)}`;
   const put = (o) => { for (let x = Math.floor(o.bbox[0] / CELL); x <= Math.floor(o.bbox[2] / CELL); x++) for (let y = Math.floor(o.bbox[1] / CELL); y <= Math.floor(o.bbox[3] / CELL); y++) { const k = `${x},${y}`; if (!grid.has(k)) grid.set(k, []); grid.get(k).push(o); } };
   for (const b of [...allB.map((b) => ({ ring: b.outer, bbox: b.bbox })), ...low.map((l) => { const ring = []; for (let i = 0; i < l[0].length; i += 2) ring.push([l[0][i], l[0][i + 1]]); return { ring, bbox: bboxOf(ring) }; })]) put(b);
-  const nearTower = (p) => towers.some((t) => t.inOCP && Math.hypot(p[0] - t.c[0], p[1] - t.c[1]) < 75); // công trường và khối đế quanh tòa
+  const nearTower = (p) => towers.some((t) => (t.inOCP || neighbors.has(t.id)) && Math.hypot(p[0] - t.c[0], p[1] - t.c[1]) < 75); // công trường và khối đế quanh tòa
   const water = [...ways.values()].filter((w) => w.tags?.natural === 'water').map((w) => { const ring = cleanRing(wayPts(w)); return { ring, bbox: bboxOf(ring) }; });
   const hit = (p, o) => p[0] >= o.bbox[0] && p[0] <= o.bbox[2] && p[1] >= o.bbox[1] && p[1] <= o.bbox[3] && pointInRing(p, o.ring);
   for (const [, conf, pts] of JSON.parse(readFileSync(resolve(ROOT, AREA.buildings.file), 'utf8')).items) {
     const ring = cleanRing(pts.map(([lat, lon]) => proj(lat, lon)));
     if (ring.length < 3 || conf < 0.7 && conf > 0) continue;
     const c = centroid(ring), area = Math.abs(ringArea(ring)), bbox = bboxOf(ring);
-    if (area < 25 || nearTower(c) || water.some((w) => hit(c, w))) continue;
+    if (area < 25 || nearTower(c) || clear.some((r) => pointInRing(c, r)) || water.some((w) => hit(c, w))) continue;
     const probes = [c, ...ring], near = new Set();
     for (const p of probes) for (const o of grid.get(key(p[0], p[1])) || []) near.add(o);
     if ([...near].some((o) => probes.some((p) => hit(p, o)) || o.ring.some((p) => hit(p, { ring, bbox })))) continue;
@@ -374,6 +402,23 @@ if (AREA.buildings) {
     low.push([flat(ring.map(([x, y]) => [r1(x), r1(y)])), r1((inside && area >= 40 ? 13 : 7) * (0.85 + 0.3 * hash01(`g${id}`))), 0, inside ? 1 : 0]);
     put({ ring, bbox }); satHouses++;
   }
+}
+
+// ---- Dãy nhà minh họa cho phố nội khu còn trống (AREA.fillRows, scripts/fill-rows.mjs) ----
+let filledRows = 0;
+if (AREA.fillRows) {
+  const roads = [...ways.values()].filter((w) => w.tags?.highway && !/^(footway|path|steps|cycleway|corridor|elevator|track|construction|proposed)$/.test(w.tags.highway) && w.tags.tunnel !== 'yes').map((w) => ({ kind: w.tags.highway.replace(/_link$/, ''), pts: wayPts(w) }));
+  const unflat = (r) => { const o = []; for (let i = 0; i < r.length; i += 2) o.push([r[i], r[i + 1]]); return o; };
+  const keepClear = (t) => !t.building && (t.natural === 'water' || t.natural === 'sand' || t.natural === 'beach' || t.landuse === 'basin' || t.landuse === 'construction' || t.landuse === 'grass' || t.landuse === 'cemetery' || t.landuse === 'forest' || t.leisure || ['school', 'kindergarten', 'hospital', 'parking'].includes(t.amenity) || t.place === 'square');
+  const blocked = [...low.map((l) => unflat(l[0])), ...towers.map((t) => unflat(t.ring)), ...extraRings.map((e) => e.ring),
+    ...[...ways.values()].filter((w) => w.tags && isClosed(w) && w.id !== OCP_WAY_ID && keepClear(w.tags)).map((w) => cleanRing(wayPts(w))),
+    ...relations.filter((r) => r.tags && keepClear(r.tags)).flatMap((r) => r.members.filter((m) => m.type === 'way' && m.role !== 'inner' && ways.has(m.ref) && isClosed(ways.get(m.ref))).map((m) => cleanRing(wayPts(ways.get(m.ref))))),
+    ...clear];
+  for (const ring of fillRows({ roads, boundary: ocpRing, blocked, pointInRing })) {
+    const c = centroid(ring);
+    low.push([flat(ring.map(([x, y]) => [r1(x), r1(y)])), r1(14.5 * (0.93 + 0.14 * hash01(`r${Math.round(c[0])},${Math.round(c[1])}`))), 0, 1]); filledRows++;
+  }
+  console.log(`dãy nhà minh họa: ${filledRows}`);
 }
 
 // ---- Mặt bằng tầng công bố (data/floorplans.json) ----
@@ -400,7 +445,7 @@ for (const t of towers) for (const p of t.plans || []) planUrls.add(p[1]);
 for (const g of Object.values(groupPlans)) { if (g.site) planUrls.add(g.site[0]); for (const ty of g.types) planUrls.add(ty[1]); }
 const hasLocal = (u) => !!MAN[u] && existsSync(resolve(ROOT, 'public', MAN[u].file));
 const planLocal = {
-  map: Object.entries(FP.sources).map(([key, src]) => [src.base, `plans/${key}/`]),
+  map: Object.entries(FP.sources).map(([key, src]) => [src.base, `plans/${key}/`, ...(src.ext ? [src.ext] : [])]),
   missing: [...planUrls].filter((u) => !hasLocal(u)),
   saved: [...planUrls].filter(hasLocal).map((u) => MAN[u].fetched).sort().pop() || null,
 };
@@ -587,7 +632,7 @@ const out = {
     center: CENTER, mPerDegLat: M_LAT, mPerDegLon: M_LON,
     apt: APT,
     osmTimestamp: osm.osm3s?.timestamp_osm_base,
-    attribution: '© OpenStreetMap contributors (ODbL)', ...(satHouses ? { satHouses } : {}),
+    attribution: '© OpenStreetMap contributors (ODbL)', ...(satHouses ? { satHouses } : {}), ...(filledRows ? { filledRows } : {}),
     built: new Date().toISOString(),
   },
   boundary: flat(ocpRing),

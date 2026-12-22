@@ -1,0 +1,115 @@
+{
+ "_comment": "Ảnh mặt bằng tầng của Vinhomes Ocean Park 3, cùng định dạng với data/floorplans.json của Ocean Park 1 (xem chú thích ở đó). Dải tầng lấy theo tiêu đề in trên từng bản vẽ. Nguồn có `ext`: URL không có đuôi tệp nên thêm đuôi này khi lưu. Tòa F2 lấy ảnh của masteriseland.vn vì bản ở masterise-homes.net.vn bị kéo giãn dọc khoảng 8%. Tòa A2 dùng bộ bản vẽ đăng 12/2026 (bộ 10/2026 có diện tích khác vài căn). Chưa có bản vẽ: tầng 28 của The Vision và The Flow, ba tòa CityOn chưa công bố tên.",
+ "sources": {
+  "vl": {
+   "label": "vinhomesland.vn",
+   "base": "https://vinhomesland.vn/wp-content/uploads/"
+  },
+  "mhn": {
+   "label": "masterise-homes.net.vn",
+   "base": "https://api.masterise-homes.net.vn/storage/media/"
+  },
+  "ml": {
+   "label": "masteriseland.vn",
+   "base": "https://masteriseland.vn/wp-content/uploads/"
+  },
+  "gd": {
+   "label": "moso.vn (Google Drive)",
+   "base": "https://drive.google.com/thumbnail?sz=w0&id=",
+   "ext": ".jpg"
+  }
+ },
+ "groups": {
+  "Masteri Era Landmark": {
+   "site": "vl:2025/11/mat-bang-tong-the-masteri-era-landmark.jpg",
+   "page": "https://vinhomesland.vn/masteri-era-landmark/"
+  },
+  "The CityOn": {
+   "site": "vl:2026/10/mat-bang-tong-the-imperia-ocean-city-the-cityon.jpg",
+   "page": "https://vinhomesland.vn/imperia-ocean-city-the-cityon/"
+  }
+ },
+ "towers": {
+  "S1": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [[ "5-6", "vl:2026/12/mat-bang-tang-5-6-toa-spark-1-masteri-era-landmark.jpg" ], [ "7-27", "vl:2026/12/mat-bang-tang-7-27-toa-spark-1-masteri-era-landmark.jpg" ], [ "28", "gd:1HLTa_NUG8SAbiMyTcu95tfjIc2_PpgJj" ]],
+   "cal": {"s": 0.007959, "rot": -66, "x": 0.666, "y": 0.3614}
+  },
+  "S2": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [[ "4-5", "mhn:t4-5-1785324445.webp" ], [ "6-27", "mhn:t6-27-1785324445.webp" ], [ "28", "gd:17ZKvwxafGdMjQBxlhAELs8jQSOm2uLdP" ]],
+   "cal": {"s": 0.00984, "rot": -66, "x": 0.5111, "y": 0.3416}
+  },
+  "S3": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [
+    ["5-6", "mhn:t5-6-1785324625.webp"],
+    ["7-27", "mhn:t7-27-1785324625.webp"],
+    ["28", "gd:1bWcF9bCBsCemAyJwIATd3Y57bcaV37y-", {"s": 0.007609, "rot": -65, "x": 0.6521, "y": 0.3286}]
+   ],
+   "cal": {"s": 0.007937, "rot": -65, "x": 0.6332, "y": 0.3448}
+  },
+  "V1": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [
+    ["5-6", "mhn:t5-6-1785324915.webp", {"s": 0.009863, "rot": -65, "x": 0.5101, "y": 0.3256}],
+    ["7-27", "mhn:t7-27-1785324919.webp"]
+   ],
+   "cal": {"s": 0.009777, "rot": -65, "x": 0.5102, "y": 0.3256}
+  },
+  "V2": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [
+    ["5-6", "mhn:t5-6-1785324952.webp", {"s": 0.009616, "rot": -66, "x": 0.5229, "y": 0.3231}],
+    ["7-27", "mhn:t7-27-1785324952.webp"]
+   ],
+   "cal": {"s": 0.009824, "rot": -66, "x": 0.5291, "y": 0.3175}
+  },
+  "V3": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [[ "4-5", "mhn:t4-5-1785324979.webp" ], [ "6-27", "mhn:t6-27-1785324979.webp" ]],
+   "cal": {"s": 0.008087, "rot": -65, "x": 0.6663, "y": 0.3741}
+  },
+  "V3A": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [[ "5-6", "mhn:t5-6-1785325006.webp" ], [ "7-27", "mhn:t7-27-1785325006.webp" ]],
+   "cal": {"s": 0.008117, "rot": -66, "x": 0.6731, "y": 0.3772}
+  },
+  "F1": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [
+    ["5-6", "mhn:flow-1-layout-tang-ch-dien-hinh-4-1785323479.webp", {"s": 0.008006, "rot": -66, "x": 0.6255, "y": 0.3275}],
+    ["7-27", "mhn:flow-1-layout-tang-ch-dien-hinh-5-1785323487.webp"]
+   ],
+   "cal": {"s": 0.008006, "rot": -66, "x": 0.632, "y": 0.3275}
+  },
+  "F2": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [
+    ["4-5", "ml:2025/11/mat-bang-tang-4-5-toa-flow-2-masteri-era-landmark.jpg", {"s": 0.00874, "rot": -66, "x": 0.5203, "y": 0.361}],
+    ["6-27", "ml:2025/11/mat-bang-tang-6-27-toa-flow-2-masteri-era-landmark.jpg"]
+   ],
+   "cal": {"s": 0.00874, "rot": -66, "x": 0.5188, "y": 0.361}
+  },
+  "F3": {
+   "page": "https://vinhomesland.vn/masteri-era-landmark/",
+   "plans": [
+    ["5-6", "mhn:flow-3-tang5-6-1785323988.webp", {"s": 0.007979, "rot": -65, "x": 0.6592, "y": 0.3238}],
+    ["7-27", "mhn:flow-3-tang7-27-1785323988.webp"]
+   ],
+   "cal": {"s": 0.007989, "rot": -65, "x": 0.6647, "y": 0.3248}
+  },
+  "A2": {
+   "page": "https://vinhomesland.vn/toa-a2-imperia-ocean-city-the-cityon/",
+   "plans": [
+    ["3", "vl:2026/12/mat-bang-tang-3-toa-a2-imperia-ocean-city-the-cityon.jpg", {"s": 0.011693, "rot": 25, "x": 0.5148, "y": 0.3249}],
+    ["4-31", "vl:2026/12/mat-bang-tang-4-31-toa-a2-imperia-ocean-city-the-cityon.jpg"],
+    ["32", "vl:2026/12/mat-bang-tang-32-toa-a2-imperia-ocean-city-the-cityon.jpg", {"s": 0.011563, "rot": 25, "x": 0.5053, "y": 0.3224}],
+    ["33", "vl:2026/12/mat-bang-tang-33-toa-a2-imperia-ocean-city-the-cityon.jpg", {"s": 0.011563, "rot": 25, "x": 0.5053, "y": 0.3219}],
+    ["34", "vl:2026/12/mat-bang-tang-34-toa-a2-imperia-ocean-city-the-cityon.jpg", {"s": 0.011563, "rot": 25, "x": 0.5053, "y": 0.3219}],
+    ["35", "vl:2026/12/mat-bang-tang-35-toa-a2-imperia-ocean-city-the-cityon.jpg", {"s": 0.011563, "rot": 25, "x": 0.5053, "y": 0.3219}]
+   ],
+   "cal": {"s": 0.011635, "rot": 25, "x": 0.5028, "y": 0.3214}
+  }
+ }
+}
