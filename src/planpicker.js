@@ -34,6 +34,9 @@ export class PlanPicker {
     });
     this.img.addEventListener('error', () => { if (planFallback(this.img)) return; this.img.hidden = true; this.H = W; this.cal = this._autoCal(false); this.calSource = 'none'; this._layout(true); });
     this._bind();
+    // khung tiêu đề cao thấp tùy độ dài tên và lời nhắc: bảng luôn bắt đầu ngay dưới nó
+    const head = document.querySelector('.fv-top');
+    if (head) new ResizeObserver(() => { if (head.offsetHeight) this.el.style.setProperty('--pk-top', `${Math.max(112, head.offsetTop + head.offsetHeight + 8)}px`); }).observe(head);
   }
 
   get open() { return !this.el.hidden && !this._closing; }
@@ -86,7 +89,7 @@ export class PlanPicker {
     if (!this.open || !this.fv.active) return;
     const t = this.fv.tower, plan = this.planFor(t, this.fv.floor), key = `${t.id}|${plan ? plan.url : ''}`;
     if (key !== this.key) { this.key = key; this.tower = t; this.plan = plan; this._load(); }
-    $('#pk-title').textContent = `Tầng ${this.fv.floor} · ${plan ? (plan.set ? `mặt bằng tầng ${plan.label}` : 'mặt bằng điển hình') : 'chưa có ảnh mặt bằng'}`;
+    $('#pk-title').textContent = `Tầng ${this.fv.floor} · ${plan ? (plan.set ? `mặt bằng tầng ${plan.label}` : 'mặt bằng điển hình') : 'chưa có dữ liệu mặt bằng tầng này'}`;
     this._draw();
   }
 
@@ -178,7 +181,7 @@ export class PlanPicker {
     this.el.classList.toggle('align', this.align);
     const note = this.align ? 'Kéo để dời đường viền, cuộn để co giãn, thanh trượt để xoay cho tới khi đường viền trùng với hình tòa trong ảnh (giữ Shift để kéo / phóng ảnh). Mũi tên B phải cùng hướng với mũi tên chỉ Bắc của bản vẽ.'
       : this.calSource === 'auto' ? 'Đường viền tòa chưa được căn với ảnh này nên vị trí căn hộ chưa đúng – bấm “Căn chỉnh” (khoảng 10 giây), sau đó mới chọn căn.'
-      : this.calSource === 'none' ? 'Chưa có ảnh mặt bằng cho tầng này. Bấm vào mép tòa để chọn chỗ đứng.'
+      : this.calSource === 'none' ? 'Đây là hình bao của tòa. Bấm vào mép tòa để chọn chỗ đứng.'
       : 'Bấm vào một căn để đứng ở mặt ngoài của căn đó và nhìn ra. Kéo để dời, cuộn để phóng to.';
     $('#pk-note').textContent = note;
     $('#pk-note').classList.toggle('warn', !this.align && this.calSource === 'auto');

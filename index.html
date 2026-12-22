@@ -3,27 +3,50 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vinhomes Ocean Park 1 – Bản đồ 3D & view theo tầng</title>
+    <title>Tìm nhà Vinhomes – Bản đồ 3D, xem view từng căn hộ</title>
+    <meta name="description" content="Bản đồ 3D các tòa chung cư Vinhomes Ocean Park 1 và Smart City. Xem trước cảnh nhìn từ từng tầng, từng căn, mặt bằng tầng, lọc theo hướng và số phòng ngủ. Trang cá nhân, miễn phí." />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0b7285" />
+    <meta name="format-detection" content="telephone=no" />
+    <!-- Xem trước khi gửi link qua Zalo, Facebook… Ảnh phải là địa chỉ đầy đủ. Không đặt og:url để link tòa / khu gửi đi giữ nguyên;
+         canonical do src/main.js đặt theo khu đang xem. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tìm nhà Vinhomes" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:title" content="Tìm nhà Vinhomes – Bản đồ 3D, xem view từng căn hộ" />
+    <meta property="og:description" content="Bản đồ 3D các tòa chung cư Vinhomes Ocean Park 1 và Smart City. Xem trước cảnh nhìn từ từng tầng, từng căn, mặt bằng tầng, lọc theo hướng và số phòng ngủ. Trang cá nhân, miễn phí." />
+    <meta property="og:image" content="https://timnhavinhomes.com/share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bản đồ 3D các tòa chung cư Vinhomes Ocean Park 1" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Tìm nhà Vinhomes","alternateName":"timnhavinhomes.com","url":"https://timnhavinhomes.com/","inLanguage":"vi"}</script>
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
+    <noscript>Trang bản đồ 3D này cần JavaScript. Hãy bật JavaScript trong trình duyệt rồi tải lại trang.</noscript>
     <canvas id="scene"></canvas>
     <div id="labels"></div>
 
     <aside id="sidebar" class="panel">
       <header>
-        <h1>Vinhomes Ocean Park 1</h1>
-        <p>Bản đồ 3D · Gia Lâm, Hà Nội</p>
+        <h1 id="area-title">Vinhomes Ocean Park 1</h1>
+        <p id="area-place">Bản đồ 3D · Gia Lâm, Hà Nội</p>
         <button id="sidebar-toggle" class="icon-btn" title="Thu gọn / mở danh sách" aria-label="Thu gọn danh sách">☰</button>
         <button id="easy-open" class="primary" title="Quay về chế độ dễ dùng: chữ to, nút lớn, bấm chọn điều mong muốn rồi xem các tòa gợi ý ngay trên bản đồ. Trình duyệt sẽ nhớ lựa chọn này.">Chế độ dễ dùng</button>
       </header>
+      <div id="area-switch" class="area-switch" role="group" aria-label="Chọn khu đô thị" hidden></div>
       <div class="sidebar-body">
         <div class="tabs" role="tablist">
           <button id="tab-list" role="tab" aria-selected="true" class="on">Danh sách tòa</button>
           <button id="tab-find" role="tab" aria-selected="false" title="Lọc tòa, mặt tòa và tầng theo hướng, tầm nhìn, nắng, độ yên tĩnh, phong thủy">Tìm theo tiêu chí</button>
         </div>
         <div id="pane-list">
-          <input id="search" type="search" placeholder="Tìm tòa hoặc mã căn: S1.05, ZR2.1409…" title="Gõ tên tòa để lọc danh sách, hoặc mã căn (tòa + tầng + số căn, ví dụ ZR2.1409) để xem view từ đúng căn đó" autocomplete="off" />
+          <input id="search" type="search" placeholder="Tìm tòa theo tên hoặc mã…" title="Gõ tên tòa để lọc danh sách" autocomplete="off" />
           <div id="unit-hit" class="uc-box" hidden></div>
           <nav id="tower-list" class="scroll-y"></nav>
         </div>
@@ -49,12 +72,25 @@
         <button id="enter-view" class="primary">Xem view từ tầng này</button>
         <button id="enter-pick" title="Vào xem view và mở sơ đồ tầng để bấm chọn một căn">Chọn căn trên mặt bằng tầng này</button>
       </div>
+      <div id="info-amen" hidden>
+        <h3>Tiện ích gần tòa</h3>
+        <ul></ul>
+        <p>Khoảng cách theo đường chim bay, tính từ giữa tòa.</p>
+      </div>
       <div id="plan" hidden>
         <div class="plan-head"><strong id="plan-title"></strong><small id="plan-src"></small></div>
         <button id="plan-thumb" title="Bấm để phóng to mặt bằng"><img id="plan-img" alt="" referrerpolicy="no-referrer" /></button>
         <div id="plan-chips"></div>
       </div>
       <p class="links"><a id="link-osm" target="_blank" rel="noopener">OpenStreetMap</a> · <a id="link-gmap" target="_blank" rel="noopener">Google Maps</a></p>
+    </section>
+
+    <section id="amen-card" class="panel" hidden aria-live="polite">
+      <button id="amen-close" class="icon-btn" title="Đóng" aria-label="Đóng">✕</button>
+      <div class="ac-head"><i id="amen-icon"></i><div><h3 id="amen-name"></h3><p id="amen-kind"></p></div></div>
+      <p id="amen-note"></p>
+      <p id="amen-dist"></p>
+      <a id="amen-gmap" target="_blank" rel="noopener">Xem trên Google Maps</a>
     </section>
 
     <section id="env" class="panel">
@@ -66,6 +102,7 @@
       <p id="sun-info"></p>
       <div class="row toggles">
         <label><input type="checkbox" id="tg-labels" checked /> Nhãn</label>
+        <label title="Ẩn / hiện ghim bệnh viện, trường học, siêu thị, công viên, nhà để xe… trên bản đồ"><input type="checkbox" id="tg-amen" checked /> Tiện ích</label>
         <label><input type="checkbox" id="tg-trees" checked /> Cây</label>
         <label><input type="checkbox" id="tg-shadows" checked /> Bóng đổ</label>
         <span class="view-btns">
@@ -127,7 +164,7 @@
     <!-- Chế độ dễ dùng: bản đồ luôn hiện, khung chọn yêu cầu + gợi ý nằm bên cạnh (src/easy.js) -->
     <aside id="easy" hidden>
       <header class="ez-top">
-        <div class="ez-brand"><strong>Tìm căn hộ phù hợp</strong><span>Vinhomes Ocean Park 1</span></div>
+        <div class="ez-brand"><strong>Tìm căn hộ phù hợp</strong><span id="ez-area">Vinhomes Ocean Park 1</span></div>
         <div class="ez-tools">
           <button id="ez-smaller" type="button" title="Thu nhỏ cỡ chữ">Chữ nhỏ hơn</button>
           <button id="ez-bigger" type="button" title="Phóng to cỡ chữ">Chữ to hơn</button>
@@ -143,6 +180,7 @@
         <button id="ezm-in" type="button" title="Phóng to bản đồ"><b>+</b><span>Phóng to</span></button>
         <button id="ezm-out" type="button" title="Thu nhỏ bản đồ"><b>−</b><span>Thu nhỏ</span></button>
         <button id="ezm-rot" type="button" title="Xoay bản đồ sang góc khác"><b>↻</b><span>Xoay</span></button>
+        <button class="amen-toggle" type="button" title="Ẩn / hiện ghim bệnh viện, trường học, siêu thị, công viên, nhà để xe… trên bản đồ"><span>Ẩn tiện ích</span></button>
         <button id="ezm-home" type="button" title="Về góc nhìn toàn khu"><span>Toàn cảnh</span></button>
       </div>
     </div>
@@ -175,7 +213,12 @@
       </svg>
       <span id="compass-text"></span>
     </button>
-    <div id="attrib">Dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors<span class="more"> · số tầng theo thông tin công bố · tòa chưa có trên OSM dựng theo mặt bằng dự án</span></div>
+    <button id="amen-open" class="amen-toggle" type="button" title="Ẩn / hiện ghim bệnh viện, trường học, siêu thị, công viên, nhà để xe… trên bản đồ"><span>Ẩn tiện ích</span></button>
+    <button id="about-open" type="button" title="Thông tin trang, liên hệ, đặt quảng cáo" aria-label="Thông tin trang, liên hệ, đặt quảng cáo" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 11v6" /><path d="M12 7.2v.1" /></svg>
+    </button>
+    <dialog id="about" aria-labelledby="about-title"></dialog>
+    <div id="attrib">Dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors<span class="more" id="attrib-more"></span></div>
     <div id="loading">Đang tải dữ liệu bản đồ…</div>
 
     <script type="module" src="/src/main.js"></script>

@@ -3,7 +3,7 @@
 // kết quả là "tòa – mặt tòa – dải tầng".
 import { toRing, ccw, floorElevation, facadeDirections, COMPASS, COMPASS_SHORT } from './geo.js';
 import { sunPosition } from './sun.js';
-import { unitsOf } from './units.js';
+import { unitsOf, midFloor } from './units.js';
 
 const RAD = Math.PI / 180;
 const angDiff = (a, b) => Math.abs((((a - b) % 360) + 540) % 360 - 180);
@@ -274,15 +274,17 @@ export function search(data, profiles, c) {
       if (c.dirs.size && !c.dirs.has(f.sector)) continue;
       const rank = c.kua ? c.kua.rank(f.sector) : -1;
       if (c.kua && c.kuaOnly && rank > 3) continue;
+      if (c.kuaDirs && !c.kuaDirs.has(f.sector)) continue; // chế độ dễ dùng: chỉ các hướng hợp tuổi còn đang chọn
       // loại căn: mặt này phải có căn đúng loại (căn góc tính cho cả hai mặt), và chỉ xét các tầng dùng mặt bằng điển hình
       const units = types ? us.units.filter((u) => (u.deg === f.deg || u.deg2 === f.deg) && types.has(u.base)) : null;
       if (types && !units.length) continue;
       const ok = [];
-      let best = null, bestScore = -1;
+      const at = new Map(); // tầng đạt → { chỉ số, điểm }
       for (let n = f0; n <= f1; n++) {
-        if (types && !us.onFloor(n)) continue;
+        if (types && !(us.onFloor(n) && units.some((u) => us.has(u, n)))) continue;
         const fr = c.menh ? c.menh.rank(n) : -1; // quan hệ tầng – mệnh
         if (c.menh && c.menhOnly && fr > 1) continue;
+        if (c.digits && !c.digits.has(n % 10)) continue; // chế độ dễ dùng: chỉ các số cuối tầng hợp tuổi còn đang chọn
         const m = metrics(t, f, n);
         if (!floorOk(m, c)) continue;
         ok.push(n);
@@ -290,17 +292,19 @@ export function search(data, profiles, c) {
         const s = (c.water ? 0.5 : 0.2) * m.water + (c.green ? 0.4 : 0.1) * m.green + (c.open ? 0.4 : 0.2) * (m.open / OPEN_CAP)
           + (c.quiet ? 0.5 : 0.15) * Math.min(m.quiet, 600) / 600 + (rank >= 0 && rank < 4 ? 0.15 * (1 - rank / 6) : 0) + 0.03 * (n / 40)
           + (fr === 0 ? 0.12 : fr === 1 ? 0.08 : fr === 4 ? -0.12 : 0); // "Xem view" ưu tiên tầng hợp mệnh, tránh tầng khắc
-        if (s > bestScore) { bestScore = s; best = m; best.floor = n; }
+        at.set(n, { m, s });
       }
       if (!ok.length) continue;
+      // tầng mở xem và lấy số liệu: tầng giữa của các tầng đạt (không tự nhảy lên tầng cao nhất); có lọc mệnh thì ưu tiên tầng hợp
+      const good = c.menh ? ok.filter((n) => c.menh.rank(n) <= 1) : [], viewFloor = midFloor(t, good.length ? good : ok), best = at.get(viewFloor).m;
       const ranges = [];
       for (const n of ok) { const last = ranges[ranges.length - 1]; if (last && last[1] === n - 1) last[1] = n; else ranges.push([n, n]); }
-      const r = { tower: t, facade: f, deg: f.deg, short: f.short, name: f.name, ranges, floors: ok, bestFloor: best.floor, m: best, score: bestScore, kuaRank: rank, goodFloors: c.menh ? ok.filter(c.menh.good) : null };
+      const r = { tower: t, facade: f, deg: f.deg, short: f.short, name: f.name, ranges, floors: ok, viewFloor, m: best, score: at.get(viewFloor).s, kuaRank: rank, goodFloors: c.menh ? ok.filter(c.menh.good) : null };
       if (units) {
         // điểm đứng khi "Xem view": căn đúng loại nằm gần điểm lấy số liệu nhất
         const wallOf = (u) => (u.deg === f.deg ? u.wall : u.wall2), d2 = (u) => (wallOf(u)[0] - best.point[0]) ** 2 + (wallOf(u)[1] - best.point[1]) ** 2;
-        const near = units.reduce((a, b) => (d2(b) < d2(a) ? b : a));
-        r.units = units; r.standUnit = near; r.stand = wallOf(near);
+        const near = units.filter((u) => us.has(u, viewFloor)).reduce((a, b) => (d2(b) < d2(a) ? b : a));
+        r.units = units.filter((u) => ok.some((n) => us.has(u, n))); r.standUnit = near; r.stand = wallOf(near);
       }
       results.push(r);
     }

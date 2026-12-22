@@ -1,6 +1,144 @@
 {
  "_comment": "Bản lưu ảnh mặt bằng trong public/plans/ (tạo bởi scripts/fetch-plans.mjs). Khoá = URL ảnh gốc; file = đường dẫn dưới public/.",
  "files": {
+  "https://chungcudep.net/wp-content/uploads/2023/10/mat-bang-toa-p17-the-canopy-vista-tc1-vinhomes-smart-city.jpg": {
+   "file": "plans/ccd/2023/10/mat-bang-toa-p17-the-canopy-vista-tc1-vinhomes-smart-city.jpg",
+   "bytes": 433391,
+   "sha256": "010e9121927f9097993b0f1f0d8dfa755e1e828a07334356bb8325f080dc7fd4",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-1-toa-west-a-b-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-1-toa-west-a-b-masteri-west-heights.jpg",
+   "bytes": 337981,
+   "sha256": "03bf446addc440645432573e0fefe486f9a9fc264267533ee0c8ab4a1ccb98b2",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-1-toa-west-d-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-1-toa-west-d-masteri-west-heights.jpg",
+   "bytes": 284632,
+   "sha256": "c879e8733b1246749c67891022d156a9f1a0e8e669aad2452be1299bcd3baacf",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-12-19-21-39-toa-the-aura-lumiere-evergreen.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-12-19-21-39-toa-the-aura-lumiere-evergreen.jpg",
+   "bytes": 559759,
+   "sha256": "a49bcc46bae27aef9c8ba9048d97b8e5c4d36c8aad491178b912cb65352ec10b",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-2-5-toa-the-aura-lumiere-evergreen.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-2-5-toa-the-aura-lumiere-evergreen.jpg",
+   "bytes": 559101,
+   "sha256": "a79d02691061b98307e8d0dbacb8e4fe2ce564d5ca18192eac9d03effa6e2343",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-20-toa-west-a-b-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-20-toa-west-a-b-masteri-west-heights.jpg",
+   "bytes": 418749,
+   "sha256": "eeb34cdf4eddec17da9c8344e8cdfdcb338f047e1e304267d52a9752724d3e90",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-20-toa-west-c-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-20-toa-west-c-masteri-west-heights.jpg",
+   "bytes": 378259,
+   "sha256": "20ef50ab586dd559d1d43674bebcc9f7eca454bfb6ab0f963e282ffca067e6a9",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-20-toa-west-d-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-20-toa-west-d-masteri-west-heights.jpg",
+   "bytes": 379646,
+   "sha256": "287566c7354340d6e8094bfabb7ecd1f318c78bdb2169f3773afcdee8f94fbdf",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-37-toa-west-c-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-37-toa-west-c-masteri-west-heights.jpg",
+   "bytes": 417354,
+   "sha256": "3993c1584345c925f0495aa870505790830db213be255684672a23aa688dc24d",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-37-toa-west-d-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-37-toa-west-d-masteri-west-heights.jpg",
+   "bytes": 429762,
+   "sha256": "df63d126a35ee98aa9d7c2f079d098ca398074516b6e958719d0fd0e64520594",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-38-toa-west-c-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-38-toa-west-c-masteri-west-heights.jpg",
+   "bytes": 318051,
+   "sha256": "d8e2347623e8f6577eadfe3d05d5e657cda1e282f5dc0e7c6ec8c7bd59a1b391",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-38-toa-west-d-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-38-toa-west-d-masteri-west-heights.jpg",
+   "bytes": 324019,
+   "sha256": "a5a7c92cd35f2b112c34676c7f73248db932d7de19933181a9a700485db1d605",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-38-west-a-b-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-38-west-a-b-masteri-west-heights.jpg",
+   "bytes": 464240,
+   "sha256": "dec1f726c42978fe0ae70a347a2ee7dc771a306f9a53e3dcff2a5a563d1d4a78",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-39-toa-west-a-b-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-39-toa-west-a-b-masteri-west-heights.jpg",
+   "bytes": 371600,
+   "sha256": "74e62b6b7cd6c6ba71f6dae0f9cee24f7e41756ed6be78ed8f6065f08c5f5791",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tang-6-11-toa-the-aura-lumiere-evergreen.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tang-6-11-toa-the-aura-lumiere-evergreen.jpg",
+   "bytes": 558956,
+   "sha256": "184bc4139aa5fa3ff28b4677f2ec8294dc8854f910c7d6b175039c91e4fa09b6",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-toa-west-a-b-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-toa-west-a-b-masteri-west-heights.jpg",
+   "bytes": 467506,
+   "sha256": "60cad65809782e829465fb334978fa1d681fa5c988cc37e00e7cefd6976daf81",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-toa-west-c-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-toa-west-c-masteri-west-heights.jpg",
+   "bytes": 435727,
+   "sha256": "3c9d0f398422c68677675d0675d2a5a3b81cccf592945ccc5c2c2b4cf036a84c",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-toa-west-d-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-toa-west-d-masteri-west-heights.jpg",
+   "bytes": 436451,
+   "sha256": "f6785668d47c8929b63f88292b9a6f1d2c0a725dfa75f254e18c2f2885da9a21",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2023/11/mat-bang-tong-the-masteri-west-heights.jpg": {
+   "file": "plans/ml/2023/11/mat-bang-tong-the-masteri-west-heights.jpg",
+   "bytes": 804507,
+   "sha256": "f3096142c4206927cc6685197634f41a1eacd5569764bac4e4e9de298340aac0",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2024/04/mat-bang-tang-21-39-toa-the-atmos-lumiere-evergreen.jpg": {
+   "file": "plans/ml/2024/04/mat-bang-tang-21-39-toa-the-atmos-lumiere-evergreen.jpg",
+   "bytes": 429196,
+   "sha256": "c5aaac2f0388461ef439e3f6cdb2168bb8455a64cda0dad9618d396e4d2b4b90",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2024/06/mat-bang-tang-21-39-toa-the-aqua-lumiere-evergreen.jpg": {
+   "file": "plans/ml/2024/06/mat-bang-tang-21-39-toa-the-aqua-lumiere-evergreen.jpg",
+   "bytes": 444175,
+   "sha256": "283513f283f4c587825c08469ccda20670b9011c826c218507f49770f500c576",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2024/06/mat-bang-tong-the-lumiere-evergreen.jpg": {
+   "file": "plans/ml/2024/06/mat-bang-tong-the-lumiere-evergreen.jpg",
+   "bytes": 851739,
+   "sha256": "fb236abc5be7d0e785afe2b2b4411fd8dc4916ce7f0c5681798710bb9f6014b1",
+   "fetched": "2026-12-21"
+  },
+  "https://masteriseland.vn/wp-content/uploads/2024/12/mat-bang-tang-1-toa-west-c-masteri-west-heights.jpg": {
+   "file": "plans/ml/2024/12/mat-bang-tang-1-toa-west-c-masteri-west-heights.jpg",
+   "bytes": 242887,
+   "sha256": "be59bb4653d79c2b91ec203a40427c80e5672904084c4c3da0b789b3977528e5",
+   "fetched": "2026-12-21"
+  },
   "https://masteriseland.vn/wp-content/uploads/2025/03/mat-bang-tang-5-19-toa-l2-masteri-lakeside.jpg": {
    "file": "plans/ml/2025/03/mat-bang-tang-5-19-toa-l2-masteri-lakeside.jpg",
    "bytes": 395278,
@@ -739,6 +877,24 @@
    "sha256": "8af838c6a4129f8566dcb39f07b747c5efaa7e87f8233535ec85c05c92a5fb3c",
    "fetched": "2026-12-21"
   },
+  "https://vinhomesland.vn/wp-content/uploads/2019/08/mat-bang-phan-khu-the-sapphire-1-the-sapphire-2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2019/08/mat-bang-phan-khu-the-sapphire-1-the-sapphire-2-vinhomes-smart-city.jpg",
+   "bytes": 647581,
+   "sha256": "a3ddd8e2bf3d623d237aaac68914af9fa2712531385c1e33db85d832b7df3c67",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2019/08/mat-bang-phan-khu-the-sapphire-3-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2019/08/mat-bang-phan-khu-the-sapphire-3-vinhomes-smart-city.jpg",
+   "bytes": 408333,
+   "sha256": "111987a25dcdf047680654ca062bd8fde1bf998f768aa052b15c3ee2fa796c4b",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2020/02/mat-bang-phan-khu-the-sapphire-4-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2020/02/mat-bang-phan-khu-the-sapphire-4-vinhomes-smart-city.jpg",
+   "bytes": 673793,
+   "sha256": "05df5529ff5202d3fc5b30ad675f34e4be89b891de0c03ee38cb25fc59baaade",
+   "fetched": "2026-12-21"
+  },
   "https://vinhomesland.vn/wp-content/uploads/2022/09/mat-bang-toa-s201-vinhomes-ocean-park.jpg": {
    "file": "plans/vl/2022/09/mat-bang-toa-s201-vinhomes-ocean-park.jpg",
    "bytes": 444518,
@@ -827,6 +983,420 @@
    "file": "plans/vl/2022/09/mat-bang-toa-s219-vinhomes-ocean-park.jpg",
    "bytes": 469197,
    "sha256": "ff2d68cd3096ab76f66493834d88d276bfd47ccbf9172ad94d8703eda590ee3f",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-gs1-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-gs1-vinhomes-smart-city.jpg",
+   "bytes": 961300,
+   "sha256": "69c36e5f3ecc9db04faee22581cfd93e55004b92aaa8c9bdc68d4410f80c5f3b",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-gs2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-gs2-vinhomes-smart-city.jpg",
+   "bytes": 463600,
+   "sha256": "d5f7c791cab9c459a34cc33b87e43b37dcac5d594fae7a8a5caa1cd20ae1d7e5",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-gs3-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-gs3-vinhomes-smart-city.jpg",
+   "bytes": 565088,
+   "sha256": "1eee85eca87a3d0fa13438f36cad6fc6f434a37856e9952a3f2f3c5825f5fca9",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s101-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s101-vinhomes-smart-city.jpg",
+   "bytes": 466547,
+   "sha256": "808130b548c4a42bf89b797e8550ab824eb38fb4457a8625363c1690bf527c85",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s102-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s102-vinhomes-smart-city.jpg",
+   "bytes": 475086,
+   "sha256": "8d3b282c0a3d069498b8b17b5960a5a7236752a13e552d984e541852f96c12fa",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s103-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s103-vinhomes-smart-city.jpg",
+   "bytes": 863237,
+   "sha256": "eaec607b96d8549a17ad42ffe25de0b79397c82e7c4759b2a8b287d65f426276",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s105-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s105-vinhomes-smart-city.jpg",
+   "bytes": 520923,
+   "sha256": "e0767c189c633c232c5e37aa96275819f2937fd0fe7ea6bbe688e71fbe9dcc35",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s106-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s106-vinhomes-smart-city.jpg",
+   "bytes": 507825,
+   "sha256": "d1bb7985f4870af6b2facf83f8cf11f23361a2447683bab44612fb89e53d839e",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s201-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s201-vinhomes-smart-city.jpg",
+   "bytes": 982682,
+   "sha256": "eb8912f02b070c4f5390ba2132f6fe7b1036fd46a73a6d2b650761f7a9ae0ee1",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s202-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s202-vinhomes-smart-city.jpg",
+   "bytes": 902757,
+   "sha256": "1e5a7f63262f09312257904bfe0608179857ae75f40572a97f85fe4893fe85a2",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s203-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s203-vinhomes-smart-city.jpg",
+   "bytes": 396478,
+   "sha256": "0c6e47490b29d2972f58bdb9f18c6cb30cb928576939d02ba9102f6b1dc5cfc5",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s205-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s205-vinhomes-smart-city.jpg",
+   "bytes": 439633,
+   "sha256": "bef82b6d8e0c812c68cb293e223aaec0907a581fa9851113a84eb3c0c7817f16",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s301-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s301-vinhomes-smart-city.jpg",
+   "bytes": 497619,
+   "sha256": "3b45b99b4a0a3c4b174f0a3422cbf7f6abca30645dd98b590b2126cdb257bb0c",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s302-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s302-vinhomes-smart-city.jpg",
+   "bytes": 512621,
+   "sha256": "6ddaae94a046744b7c5d8e68da3573ec458bae86029b408e16c7f76f0b1e4d04",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s303-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s303-vinhomes-smart-city.jpg",
+   "bytes": 470488,
+   "sha256": "1a2714c5066e88dc8d0de623a851ad77a788a0423d5f8015aaceaf63bca6f602",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s401-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s401-vinhomes-smart-city.jpg",
+   "bytes": 882783,
+   "sha256": "aa48cfa558902fb16da37f29f32e591d2c14573399f3e81074328dbb08403d69",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s402-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s402-vinhomes-smart-city.jpg",
+   "bytes": 699266,
+   "sha256": "4135303472caade79a98a3e5a960342ebdc70843ba5296d2b68bc1555f087f34",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-s403-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-s403-vinhomes-smart-city.jpg",
+   "bytes": 426771,
+   "sha256": "e71a7260d7b478866902377ef243bc84b7af34effdaeda18cea2b7b97f4ea27f",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-sa2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-sa2-vinhomes-smart-city.jpg",
+   "bytes": 784569,
+   "sha256": "b8c7a274d79ccd0dd7ab166b16550cec6e2b770bb0b7d5af86c526eea8632746",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/10/mat-bang-toa-sa3-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/10/mat-bang-toa-sa3-vinhomes-smart-city.jpg",
+   "bytes": 767098,
+   "sha256": "1dc3876190558df45d9120381ee86874428ec127acca22e42a06a881e9882039",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-phan-khu-the-tonkin-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-phan-khu-the-tonkin-vinhomes-smart-city.jpg",
+   "bytes": 521537,
+   "sha256": "55a9fd57d2fec2b2481365095378c52d3ef95ddfca8a3ee8d19fd257ca07b12f",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-11-19-toa-tk1-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-11-19-toa-tk1-vinhomes-smart-city.jpg",
+   "bytes": 340263,
+   "sha256": "ef0c0d7bed598472e2e45acf6aa08cb5d705b8fc8a15420168f085db65c1b0cf",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-11-19-toa-tk2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-11-19-toa-tk2-vinhomes-smart-city.jpg",
+   "bytes": 367724,
+   "sha256": "02064bd1deff26e235df8eace10e9abeaa6899eb45cad52984d406b1fe72f8c4",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-20-toa-tk1-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-20-toa-tk1-vinhomes-smart-city.jpg",
+   "bytes": 315898,
+   "sha256": "89f95963f91f41a28d392401c8e53539b8456fb2442b5bbf2c469e6e371c2a6a",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-20-toa-tk2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-20-toa-tk2-vinhomes-smart-city.jpg",
+   "bytes": 342386,
+   "sha256": "475a5d810ee00deb609817817499cb139ce33baa76d9110b9c8970408ca3963b",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-21-30-toa-tk1-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-21-30-toa-tk1-vinhomes-smart-city.jpg",
+   "bytes": 341217,
+   "sha256": "9f7b89fbcca13b3899ec26ab2d4b9bf4f3b012aa443fad1fdeede5d91dcc2ede",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-21-30-toa-tk2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-21-30-toa-tk2-vinhomes-smart-city.jpg",
+   "bytes": 342686,
+   "sha256": "045bf4aae883b40b3290bba2f1998ff69223a50d324f0ec996563090363046ae",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-3-6-toa-tk1-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-3-6-toa-tk1-vinhomes-smart-city.jpg",
+   "bytes": 340429,
+   "sha256": "98d48930890f18637881e8f21a459d2fbf0215cac020c69e10d876e592134615",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-3-6-toa-tk2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-3-6-toa-tk2-vinhomes-smart-city.jpg",
+   "bytes": 367286,
+   "sha256": "40a1a12352410b795b815f5dbfa42222e5db895fab54f0e1a2a48b8161899e87",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-31-38-toa-tk1-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-31-38-toa-tk1-vinhomes-smart-city.jpg",
+   "bytes": 341709,
+   "sha256": "d9d54ef954ba0eb0ca89bfd43cce46cd54d292ca74ef4e1aeca8d426323d9606",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-31-38-toa-tk2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-31-38-toa-tk2-vinhomes-smart-city.jpg",
+   "bytes": 367819,
+   "sha256": "0cbe6582ba13081ad50b58d812f2252f2638fd25413d8ab93661c6daa1146f4d",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-7-10-toa-tk1-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-7-10-toa-tk1-vinhomes-smart-city.jpg",
+   "bytes": 340700,
+   "sha256": "deeaf827ab66af2f9e204f3e244d203a3d850897dc8312d77bc4cf7684e9c935",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2022/12/mat-bang-tang-7-10-toa-tk2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2022/12/mat-bang-tang-7-10-toa-tk2-vinhomes-smart-city.jpg",
+   "bytes": 367539,
+   "sha256": "197855aed3101e722ef3b4e14c415ed1ab5b9d410b1f9e2548fe019fc7750180",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2023/09/mat-bang-toa-sa5-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2023/09/mat-bang-toa-sa5-vinhomes-smart-city.jpg",
+   "bytes": 761829,
+   "sha256": "e6b67f329ca18d66407a9fee9ebd93506f0190be7fda8cf879d63113a99fe93e",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2023/11/mat-bang-phan-khu-the-sakura-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2023/11/mat-bang-phan-khu-the-sakura-vinhomes-smart-city.jpg",
+   "bytes": 1321618,
+   "sha256": "c6c823e5ce2713e9d70a7f47bd500f017fd88c45c19f00c527b4629bbe56f2e7",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2023/11/mat-bang-toa-sa1-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2023/11/mat-bang-toa-sa1-vinhomes-smart-city.jpg",
+   "bytes": 703547,
+   "sha256": "9f1ae5e287ecb64c7f04176b9ee8e1b5dae32b8c69bc8df877bb7d17f697c199",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/01/mat-bang-phan-khu-the-miami-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2024/01/mat-bang-phan-khu-the-miami-vinhomes-smart-city.jpg",
+   "bytes": 1333460,
+   "sha256": "4989ee3873d83c685199cfa329c770babc83bc3b0f47a910f6c7d64b98a2423d",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/01/mat-bang-toa-gs6-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2024/01/mat-bang-toa-gs6-vinhomes-smart-city.jpg",
+   "bytes": 598321,
+   "sha256": "b4089d1fa8225f0985a61846f34f1beafe5f2e1193bcd9581ac6088519bbe491",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/03/mat-bang-toa-tc2-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2024/03/mat-bang-toa-tc2-vinhomes-smart-city.jpg",
+   "bytes": 448021,
+   "sha256": "06309879c78fc5ccabfba9aaf7ff003da63fb50288dcee6a6f5df79723f63eb8",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/05/mat-bang-phan-khu-the-canopy-residences-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2024/05/mat-bang-phan-khu-the-canopy-residences-vinhomes-smart-city.jpg",
+   "bytes": 847081,
+   "sha256": "c16739b4fdda9bd003bd80e51faeee2f9c56b81f16f41a61ecd45e79d80e64ff",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/05/mat-bang-tang-11-19-21-35-toa-g1-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/05/mat-bang-tang-11-19-21-35-toa-g1-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 520674,
+   "sha256": "36e854c1ab72c1fc129b0177dfb89bf4b8e96e36c5fc8b52b77e0b3d2f9516e8",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/05/mat-bang-tang-11-19-21-35-toa-g3-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/05/mat-bang-tang-11-19-21-35-toa-g3-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 519486,
+   "sha256": "a5b5ea458815baee2778a60e448406039c7960a5eca7e51b64760903263e1046",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/05/mat-bang-tang-2-10-toa-g1-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/05/mat-bang-tang-2-10-toa-g1-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 518989,
+   "sha256": "2e6be9faa6961302c1507ec3f6bf5e3a676c7666e7bbbbda11055057b32548a1",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/05/mat-bang-tang-2-10-toa-g3-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/05/mat-bang-tang-2-10-toa-g3-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 518081,
+   "sha256": "96bc1f5f7d0b820cedd7837afca73d1e800e04f2729409dd6913d51603c0a7af",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/05/mat-bang-tang-20-toa-g1-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/05/mat-bang-tang-20-toa-g1-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 442648,
+   "sha256": "7faf748f9f40852e030129607ba4ed4526f0f48f4b60783c353e05950778599a",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/05/mat-bang-tang-20-toa-g3-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/05/mat-bang-tang-20-toa-g3-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 445525,
+   "sha256": "a855f1815075c70f62938040701d5ad80991b490fc4be5b1495ca6f93f88546b",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/05/mat-bang-toa-p19-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2024/05/mat-bang-toa-p19-vinhomes-smart-city.jpg",
+   "bytes": 596731,
+   "sha256": "9c08c92c5c83be6ed60e69edcf71290d7422cf5c178d7ee4467eb391e1be1a2c",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/08/mat-bang-tang-11-19-21-35-toa-g2-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/08/mat-bang-tang-11-19-21-35-toa-g2-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 391877,
+   "sha256": "795171df06545554780a9197d478c5efd4a50574cd45479e19d80b28aeca6e10",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/08/mat-bang-tang-11-19-21-38-toa-gs5-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2024/08/mat-bang-tang-11-19-21-38-toa-gs5-vinhomes-smart-city.jpg",
+   "bytes": 372760,
+   "sha256": "e686cad9f3474a3c19b80ba360b280695d91b67aef7b203f20ff6bbcdea5bd93",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/08/mat-bang-tang-2-10-toa-g2-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/08/mat-bang-tang-2-10-toa-g2-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 390629,
+   "sha256": "82974ec8f1b4223c37d0e946ec9731913913571531cfa87eb2c3676882ee31e4",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/08/mat-bang-tang-2-toa-gs5-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2024/08/mat-bang-tang-2-toa-gs5-vinhomes-smart-city.jpg",
+   "bytes": 412385,
+   "sha256": "5d6ab54151fab4e38e4ab8f1b8ed8b3484943dca0ce4cc83ee2842d6f280c8a2",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/08/mat-bang-tang-20-toa-g2-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/08/mat-bang-tang-20-toa-g2-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 337120,
+   "sha256": "ecc26e8134b9e4ecfac9ff762276ef052797c08c34bbd27b0f9ab633a947c913",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/08/mat-bang-tang-20-toa-gs5-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2024/08/mat-bang-tang-20-toa-gs5-vinhomes-smart-city.jpg",
+   "bytes": 237891,
+   "sha256": "284907f30de2811b22c8fec889da425066be9616685a3851d2491596625c75c3",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/08/mat-bang-tang-3-10-toa-gs5-vinhomes-smart-city.jpg": {
+   "file": "plans/vl/2024/08/mat-bang-tang-3-10-toa-gs5-vinhomes-smart-city.jpg",
+   "bytes": 371904,
+   "sha256": "c2c1a7641a264c4aa34886204636f0f90ca50b76b71d8305f721eb25dc44a9d3",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/09/mat-bang-tang-2-10-toa-v2-imperia-smart-city-the-victoria.jpg": {
+   "file": "plans/vl/2024/09/mat-bang-tang-2-10-toa-v2-imperia-smart-city-the-victoria.jpg",
+   "bytes": 371811,
+   "sha256": "b9c001194f39079e743bcc2eefdf9b5966c3fbda56c658e1bdfd38a114391222",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/09/mat-bang-tang-2-10-toa-v3-imperia-smart-city-the-victoria.jpg": {
+   "file": "plans/vl/2024/09/mat-bang-tang-2-10-toa-v3-imperia-smart-city-the-victoria.jpg",
+   "bytes": 353842,
+   "sha256": "58f5f7c2d756be31309e02a29a71d6a9b71145a91503c5d2e5de73e3a4b7ac85",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/09/mat-bang-tang-2-19-toa-v1-imperia-smart-city-the-victoria.jpg": {
+   "file": "plans/vl/2024/09/mat-bang-tang-2-19-toa-v1-imperia-smart-city-the-victoria.jpg",
+   "bytes": 303193,
+   "sha256": "f3d57148c049eacb3536e357c892bb79da4cf483e67ed807d15e78c07dc1e936",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/10/mat-bang-tong-the-imperia-smart-city.jpg": {
+   "file": "plans/vl/2024/10/mat-bang-tong-the-imperia-smart-city.jpg",
+   "bytes": 704748,
+   "sha256": "80534d8d68b08c079fa614ffca59edf37174e193538b4c862b13bf01ad00d99e",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-15-19-21-39-toa-g5-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/12/mat-bang-tang-15-19-21-39-toa-g5-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 367961,
+   "sha256": "be6c56230b2223d4ef766a3fd4aa490c62b0aa0a9f5545c4336260fa9424941a",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-15-19-21-39-toa-g6-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/12/mat-bang-tang-15-19-21-39-toa-g6-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 387515,
+   "sha256": "b5379aa94dea3090ba6b731290201412bbaca95be99a3f97f15c5ef0b079645d",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-20-toa-g5-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/12/mat-bang-tang-20-toa-g5-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 338929,
+   "sha256": "82ef3904cf79f0db7ae9ebd562524a15928f5338bfc229fbf9a48e8477177c0e",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-20-toa-g6-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/12/mat-bang-tang-20-toa-g6-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 355928,
+   "sha256": "13b8df11c7fd76ca745b692df9a914a716f8f1ff96d58746626d26a7231e74e9",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tong-the-imperia-smart-city-the-sola-park.jpg": {
+   "file": "plans/vl/2024/12/mat-bang-tong-the-imperia-smart-city-the-sola-park.jpg",
+   "bytes": 1178593,
+   "sha256": "5062f84b49e7dd11799d13ace65f0ed213fba3e9f3ea42f5b803569d231f58dd",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2025/01/mat-bang-toa-i1-imperia-smart-city.jpg": {
+   "file": "plans/vl/2025/01/mat-bang-toa-i1-imperia-smart-city.jpg",
+   "bytes": 344230,
+   "sha256": "816191db9805d80059387d30838f1ba8af9480b3469e234f5953770d14f300af",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2025/01/mat-bang-toa-i2-imperia-smart-city.jpg": {
+   "file": "plans/vl/2025/01/mat-bang-toa-i2-imperia-smart-city.jpg",
+   "bytes": 335562,
+   "sha256": "14568dc1d73600f793837fab9ad438e46bc8d6fac265c3cac7bad33383ec87a4",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2025/01/mat-bang-toa-i3-imperia-smart-city.jpg": {
+   "file": "plans/vl/2025/01/mat-bang-toa-i3-imperia-smart-city.jpg",
+   "bytes": 373984,
+   "sha256": "e9db0607c7663c55de6e29cf45dda2eec2c5980114428ebb1bc343d220d039eb",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2025/01/mat-bang-toa-i4-imperia-smart-city.jpg": {
+   "file": "plans/vl/2025/01/mat-bang-toa-i4-imperia-smart-city.jpg",
+   "bytes": 353588,
+   "sha256": "d3ab12c3cddb6791e39cf643c07de017c3286b83fef2f796ec2c4c3bf587674e",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2025/01/mat-bang-toa-i5-imperia-smart-city.jpg": {
+   "file": "plans/vl/2025/01/mat-bang-toa-i5-imperia-smart-city.jpg",
+   "bytes": 353256,
+   "sha256": "83799d727625de7a8451253d6258b568c2f008f1ba555a143044f12edb3d4688",
+   "fetched": "2026-12-21"
+  },
+  "https://vinhomesland.vn/wp-content/uploads/2025/03/mat-bang-tong-the-imperia-smart-city-the-victoria.jpg": {
+   "file": "plans/vl/2025/03/mat-bang-tong-the-imperia-smart-city-the-victoria.jpg",
+   "bytes": 527306,
+   "sha256": "3ab615ccc59a73fda5d820ee63a2ca95cd3c13d513ac2f0d3fec1cab89e10a9a",
    "fetched": "2026-12-21"
   },
   "https://vinhomesland.vn/wp-content/uploads/2025/09/mat-bang-phan-khu-the-palma-lumiere-orient-pearl.jpg": {

@@ -27,7 +27,9 @@ import { initPlanImages, planImage } from '/src/planimg.js';
 const RAD = Math.PI / 180, W = 1000, NS = 'http://www.w3.org/2000/svg';
 const q = new URLSearchParams(location.search);
 const [code, nth] = (q.get('t') || 'S1.05').split('@');
-const data = await (await fetch('/data/ocp1.json')).json();
+// khu: thêm &khu=smartcity để làm việc với khu khác (mặc định Ocean Park 1)
+const KHU = (new URLSearchParams(location.search).get('khu') || 'ocp1').replace(/[^a-z0-9-]/g, '');
+const data = await (await fetch(`/data/${KHU}.json`, { cache: 'no-cache' })).json();
 const t = data.towers.find((x) => x.inOCP && x.code === code);
 const nFloors = (spec) => spec === '*' ? 999 : spec.split(',').reduce((n, p) => { const [a, b] = p.split('-').map(Number); return n + (b ? b - a + 1 : 1); }, 0);
 const idx = nth != null ? +nth : t.plans.reduce((b, p, i) => (nFloors(p[0]) > nFloors(t.plans[b][0]) ? i : b), 0);

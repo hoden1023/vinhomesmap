@@ -1,0 +1,247 @@
+{
+ "_comment": "Danh sách cửa hàng từ hệ thống của hãng, tải ngày 22/12/2026, đã lọc theo hai khu. aeon: aeonmaxvalu.aeon.com.vn/Home/GetStores (districtId 3, 4, 8). winmart: api-crownx.winmart.vn store-by-lat-long; isOpen luôn là true và danh sách chưa đủ cửa hàng nên không dùng để kết luận mở / đóng.",
+ "aeon": [
+  {
+   "Name": "AEON MaxValu Ruby",
+   "Address": " Tầng 1, tòa R1.02, phân khu Ruby, Khu đô thị Vinhomes Ocean Park, Xã Gia Lâm, TP. Hà Nội.  Hotline: 0966 577 741. Thời gian hoạt đông: 6:00 AM - 11:00 PM các ngày trong tuần",
+   "Latitude": "21.001883206111973",
+   "Longitude": "105.94244052208921",
+   "Active": true,
+   "CreatedDate": "2026-10-20T15:21:41.903"
+  },
+  {
+   "Name": "AEON MaxValu WEST HEIGHTS",
+   "Address": "Tầng 1, tòa West A, phân khu Masteri West Heights, Khu đô thị Vinhomes Smart City, phường Tây Mỗ, TP. Hà Nội",
+   "Latitude": "21.00172116897594",
+   "Longitude": "105.73927593524247",
+   "Active": true,
+   "CreatedDate": "2026-11-28T14:58:20.27"
+  },
+  {
+   "Name": "AEON MaxValu Ocean Park",
+   "Address": "Sàn thương mại 01S12-12A-26 tầng 1, tòa U26 (S2.03), dự án khu đô thị Gia Lâm - Vinhomes Ocean Park, xã Đa Tốn, huyện Gia Lâm, Hà Nội - Hotline: 0328.653.998.       Thời gian hoạt động: 6:00 AM - 10:00 PM các ngày trong tuần",
+   "Latitude": "20.994821414460148",
+   "Longitude": "105.93996787517237",
+   "Active": true,
+   "CreatedDate": "2022-04-14T13:34:17.303"
+  },
+  {
+   "Name": "AEON MaxValu Zenpark",
+   "Address": "AEON Maxvalu Zenpark - Tầng 1, Zenpark R1.01, khu đô thị Vinhomes Ocean Park, Trâu Quỳ, Gia Lâm, Hà Nội. Hotline: 0337.666.127",
+   "Latitude": "21.0014386",
+   "Longitude": "105.9429254",
+   "Active": true,
+   "CreatedDate": "2023-02-20T10:44:16.57"
+  },
+  {
+   "Name": "AEON MaxValu Ocean Park Sapphire",
+   "Address": "Tầng 1 tòa S2.06, Vinhomes Ocean Park, xã Đa Tốn, huyện Gia Lâm, thành phố Hà Nội - Hotline: 0357 018 998",
+   "Latitude": "20.9922505",
+   "Longitude": "105.9405437",
+   "Active": true,
+   "CreatedDate": "2024-10-24T14:08:56.537"
+  },
+  {
+   "Name": "AEON MaxValu Masteri",
+   "Address": "Tầng 1, tòa M2, Vinhomes Oceanpark Masteri - xã Đa Tốn, huyện Gia Lâm, thành phố Hà Nội. Hotline: 033 457 5068",
+   "Latitude": "20.993329",
+   "Longitude": "105.9417161",
+   "Active": true,
+   "CreatedDate": "2025-04-11T09:50:44.883"
+  },
+  {
+   "Name": "AEON MaxValu Hawaii ",
+   "Address": "Tầng 1, tòa H1, phân khu Masteri Waterfront, Khu đô thị Ocean Park, Gia Lâm, Hà Nội. Hotline: 0343 129 998",
+   "Latitude": "20.9942641",
+   "Longitude": "105.9418805",
+   "Active": true,
+   "CreatedDate": "2025-10-13T10:32:23.94"
+  },
+  {
+   "Name": "AEON MaxValu Zurich",
+   "Address": "Tầng 1, Tòa ZR1, Phân khu Zurich, Vinhomes Ocean Park, Gia Lâm, Hà Nội. Hotline: 0345 770 799. Thời gian hoạt đông: 6:00 AM - 10:00 PM các ngày trong tuần.",
+   "Latitude": "20.995646844329347",
+   "Longitude": "105.93728426615219",
+   "Active": true,
+   "CreatedDate": "2026-07-21T11:36:37.68"
+  },
+  {
+   "Name": "AEON MaxValu Pavilion P4",
+   "Address": "Tầng 1, Tòa P4, Phân khu Pavilion, Khu đô thị Vinhomes Ocean Park, Xã Gia Lâm, Hotline: 0369 994 186. TP. Hà Nội. Thời gian hoạt động: 6:00 AM - 10:00 PM các ngày trong tuần",
+   "Latitude": "21.00234052510298",
+   "Longitude": "105.94650577791077",
+   "Active": true,
+   "CreatedDate": "2026-09-10T13:53:08.177"
+  },
+  {
+   "Name": "AEON Masteri Smart City",
+   "Address": "Tầng 1, Tòa C, Masteri West Heights, Khu đô thị Vinhomes Park, phường Tây Mỗ (cũ), Hà Nội. Hotline: 0346 610 968. Thời gian hoạt đông: 6:00 AM - 11:00 PM các ngày trong tuần",
+   "Latitude": "20.9957044",
+   "Longitude": "105.7387654",
+   "Active": true,
+   "CreatedDate": "2025-11-22T11:30:26.49"
+  },
+  {
+   "Name": "AEON MaxValu West Point",
+   "Address": "Tầng 1, tòa West 3, Vinhomes West Point, Phạm Hùng, Từ Liêm, Hà Nội. Hotline: 0346 636 179. Thời gian hoạt động: 6:00 AM - 10:00 PM các ngày trong tuần                                                                                                                                                                                                                                                                                                                                          ",
+   "Latitude": "21.01117336755103 ",
+   "Longitude": "105.78489582024142",
+   "Active": true,
+   "CreatedDate": "2025-12-25T15:53:34.95"
+  },
+  {
+   "Name": "AEON MaxValu Sakura",
+   "Address": "Tầng 1, Tòa SA5, Phân khu Sakura, Khu đô thị Vinhomes Smart City, Phường Tây Mỗ, Hà Nội. Hotline: 0349 888 461. Thời gian hoạt đông: 6:00 AM - 10:00 PM các ngày trong tuần.",
+   "Latitude": "21.003055496597785",
+   "Longitude": "105.73538905581908",
+   "Active": true,
+   "CreatedDate": "2026-07-30T15:25:12.067"
+  },
+  {
+   "Name": "AEON MaxValu Miami",
+   "Address": "Tầng 1, Tòa GS5, Phân khu Miami, Khu đô thị Vinhomes Smart City, Phường Tây Mỗ, Hà Nội. Hotline: 0968 799 975. Thời gian hoạt đông: 6:00 AM - 10:00 PM các ngày trong tuần.",
+   "Latitude": "21.00473436266283",
+   "Longitude": "105.73625618465526",
+   "Active": true,
+   "CreatedDate": "2026-07-31T11:53:21.367"
+  }
+ ],
+ "winmart": [
+  {
+   "storeCode": "2AR5",
+   "storeName": "WM+ HNI R1.05 Ocean Park",
+   "officeAddress": "Căn 01S16, Tầng 1, Tòa R1.05, Khu đô thị Vinhomes Ocean Park Thị trấn Trâu Quỳ, Huyện Gia Lâm TP. Hà Nội Việt Nam",
+   "latitude": 21.00143,
+   "longitude": 105.94405,
+   "isOpen": true
+  },
+  {
+   "storeCode": "1699",
+   "storeName": "WM VMM HNI Ocean Park",
+   "officeAddress": "Tầng 2 và Tầng 3, TTTM Vincom Mega Mall Ocean Park, Lô đất số CCTP-10 thuộc DA KĐT Gia Lâm, TT Trâu Quỳ và các xã Dương Xá, Kiêu Kỵ, Hà Nội Việt Nam",
+   "latitude": 20.993734,
+   "longitude": 105.95952,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5636",
+   "storeName": "WM+ HNI S1.09 Ocean Park",
+   "officeAddress": "1S18, Tầng 1 Tòa nhà số S1.09, Dự án Vinhomes Ocean Park, Xã Đa Tốn, Huyện Gia Lâm, Thành phố Hà Nội Việt Nam",
+   "latitude": 20.9954,
+   "longitude": 105.94357,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5622",
+   "storeName": "WM+ HNI S1.11 Ocean Park",
+   "officeAddress": "1S02, Tầng 1 Tòa nhà số S1.11, Dự án Vinhomes Ocean Park, Xã Đa Tốn, Huyện Gia Lâm, Thành phố Hà Nội Việt Nam",
+   "latitude": 20.99606,
+   "longitude": 105.944275,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5621",
+   "storeName": "WM+ HNI S2.10 Ocean Park",
+   "officeAddress": "1S17, Tầng 1 Tòa nhà số S2.10, Dự án Vinhomes Ocean Park, Xã Đa Tốn, Huyện Gia Lâm, Thành phố Hà Nội Việt Nam",
+   "latitude": 20.992205,
+   "longitude": 105.94297,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5605",
+   "storeName": "WM+ HNI S2.09 Ocean Park",
+   "officeAddress": "1S09, Tầng 1 Tòa nhà số S2.09, Dự án Vinhomes Ocean Park, Xã Đa Tốn, Huyện Gia Lâm, TP. Hà Nội Việt Nam",
+   "latitude": 20.99257,
+   "longitude": 105.942024,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5635",
+   "storeName": "WM+ HNI S1.05 Ocean Park",
+   "officeAddress": "1S12, Tầng 1 Tòa nhà số S1.05, Dự án Vinhomes Ocean Park, Xã Đa Tốn, Huyện Gia Lâm, Thành phố Hà Nội Việt Nam",
+   "latitude": 20.99491,
+   "longitude": 105.94096,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5582",
+   "storeName": "WM+ HNI S2.06 Ocean Park",
+   "officeAddress": "1S5A, Tầng 1 Tòa nhà số P06, Dự án Vinhomes Ocean Park, Thị trấn Trâu Quỳ, Huyện Gia Lâm, Hà Nội Việt Nam",
+   "latitude": 20.992807,
+   "longitude": 105.94075,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5609",
+   "storeName": "WM+ HNI S2.16 Ocean Park",
+   "officeAddress": "1S5A, Tầng 1 Tòa nhà số S2.16, Dự án Vinhomes Ocean Park, Xã Đa Tốn, Huyện Gia Lâm, Hà Nội Việt Nam",
+   "latitude": 20.99035,
+   "longitude": 105.942795,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5616",
+   "storeName": "WM+ HNI S2.03 Ocean Park",
+   "officeAddress": "1S02, Tầng 1 Tòa nhà số S2.03, Dự án Vinhomes Ocean Park, Xã Đa Tốn, Huyện Gia Lâm, TP. Hà Nội Việt Nam",
+   "latitude": 20.991379,
+   "longitude": 105.93952,
+   "isOpen": true
+  },
+  {
+   "storeCode": "1698",
+   "storeName": "WM VMM HNI Smart City",
+   "officeAddress": "Tầng 1, TTTM Vincom Mega Mall Smart City, Khu vực ô GS-CCTP1 thuộc DA KĐTM Tây Mỗ - Đại Mỗ - Vinhomes P. Tây Mỗ, Q. Nam Từ Liêm, TP. Hà Nội TP. Hà Nội Việt Nam",
+   "latitude": 21.005589,
+   "longitude": 105.75289,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5097",
+   "storeName": "WM+ HNI 55 Cầu Cốc",
+   "officeAddress": "55 Cầu Cốc, Phường Tây Mỗ, Nam Từ Liêm, TP. Hà Nội Việt Nam",
+   "latitude": 21.004173,
+   "longitude": 105.74273,
+   "isOpen": true
+  },
+  {
+   "storeCode": "6095",
+   "storeName": "WM+ HNI S3.03 Vinhomes Tây Mỗ",
+   "officeAddress": "01SH02-02SH02, Tòa S3.03 – DA KĐT mới Tây Mỗ, Đại Mỗ - Vinhomes Park,  P. Tây Mỗ, Q. Nam Từ Liêm, TP. Hà Nội Việt Nam",
+   "latitude": 21.00111,
+   "longitude": 105.73864,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5800",
+   "storeName": "WM+ HNI S2.03 Vinhomes Tây Mỗ",
+   "officeAddress": "01SH01-02 SH01, Tòa S2.03 – Z34.1(F1-CH03-1) Vinhomes Smart City, P. Tây Mỗ, Q. Nam Từ Liêm TP. Hà Nội Việt Nam",
+   "latitude": 21.006067,
+   "longitude": 105.738,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5290",
+   "storeName": "WM+ HNI 71 Ngõ 180 Tây Mỗ",
+   "officeAddress": "71 Ngõ 180 Tây Mỗ, Quận Nam Từ Liêm, TP. Hà Nội Việt Nam",
+   "latitude": 21.0016,
+   "longitude": 105.748,
+   "isOpen": true
+  },
+  {
+   "storeCode": "6116",
+   "storeName": "WM+ HNI S1.06 Vinhomes Tây Mỗ",
+   "officeAddress": "01 SH02 - 02 SH02, Tòa S1.06 (Z34M.1) - Vinhomes Park, P. Tây Mỗ, Q. Nam Từ Liêm, TP. Hà Nội Việt Nam",
+   "latitude": 21.008556,
+   "longitude": 105.73763,
+   "isOpen": true
+  },
+  {
+   "storeCode": "5675",
+   "storeName": "WM+ HNI S1.01 VinHomes Tây Mỗ",
+   "officeAddress": "Căn 01-02 SH12, tầng 1 + tầng 2 tòa nhà S1.01(Z34.2) lô F1-Ch01, thuộc dự án KĐTM Tây Mỗ Đại Mỗ - Vinhomes Park, Q. Nam Từ Liêm TP. Hà Nội Việt Nam",
+   "latitude": 21.009077,
+   "longitude": 105.73839,
+   "isOpen": true
+  }
+ ]
+}

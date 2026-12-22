@@ -1,0 +1,6288 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T02:41:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 6648228631,
+  "lat": 20.9956907,
+  "lon": 105.7459674,
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:housenumber": "153",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đường Hữu Hưng",
+    "branch:type": "VinMart",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6684445897,
+  "lat": 21.0142629,
+  "lon": 105.7685443,
+  "tags": {
+    "addr:district": "quận Nam Từ Liêm",
+    "addr:housenumber": "2",
+    "addr:province": "thành phố Hà Nội",
+    "addr:street": "Ngách 8/11 Lê Quang Đạo",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6684445993,
+  "lat": 21.0052896,
+  "lon": 105.7199113,
+  "tags": {
+    "addr:district": "Huyện Hoài Đức",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đường An Khánh",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6684446285,
+  "lat": 21.0214842,
+  "lon": 105.7598746,
+  "tags": {
+    "addr:housenumber": "39",
+    "addr:street": "Đỗ Xuân Hợp",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6684446590,
+  "lat": 21.0062977,
+  "lon": 105.7695282,
+  "tags": {
+    "addr:street": "Đại lộ Thăng Long",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "brand:wikipedia": "vi:VinMart",
+    "description": "Tầng 1, toà Pearl 1, chung cư Mỹ Đình Pearl",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6684446696,
+  "lat": 20.9983571,
+  "lon": 105.7214769,
+  "tags": {
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6684447087,
+  "lat": 20.9951438,
+  "lon": 105.7580895,
+  "tags": {
+    "addr:city": "Phường Đại Mỗ",
+    "addr:district": "Nam Từ Liêm",
+    "addr:housenumber": "299",
+    "addr:province": "Hà Nội",
+    "addr:street": "Đường Đại Mỗ",
+    "addr:subdistrict": "Đại Mỗ",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "check_date": "2026-10-24",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6684448089,
+  "lat": 21.0050395,
+  "lon": 105.7281994,
+  "tags": {
+    "addr:district": "Huyện Hoài Đức",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đường Lê Trọng Tấn",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, Toà 18T1",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6696155685,
+  "lat": 20.9903157,
+  "lon": 105.7254327,
+  "tags": {
+    "addr:district": "Huyện Hoài Đức",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đường Chùa Tổng",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6696264985,
+  "lat": 20.9955626,
+  "lon": 105.7540947,
+  "tags": {
+    "addr:city": "Phường Đại Mỗ",
+    "addr:district": "Nam Từ Liêm",
+    "addr:housenumber": "451",
+    "addr:street": "Đường Đại Mỗ",
+    "addr:subdistrict": "Đại Mỗ",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "check_date": "2026-10-24",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6758450685,
+  "lat": 21.0079065,
+  "lon": 105.7305321,
+  "tags": {
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6758465385,
+  "lat": 21.0063247,
+  "lon": 105.7268414,
+  "tags": {
+    "addr:district": "Huyện Hoài Đức",
+    "addr:province": "Thành phố Hà Nội",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, Toà 18T2",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6758514285,
+  "lat": 20.9861504,
+  "lon": 105.7676259,
+  "tags": {
+    "addr:housenumber": "79",
+    "addr:street": "Đường Đại Mỗ",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6776142185,
+  "lat": 21.0090392,
+  "lon": 105.7214343,
+  "tags": {
+    "addr:district": "Huyện Hoài Đức",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đường An Khánh",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, Khối đế giữa T1 và T2",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6813726385,
+  "lat": 21.0080295,
+  "lon": 105.7665948,
+  "tags": {
+    "addr:city": "Phường Phú Đô",
+    "addr:district": "Nam Từ Liêm",
+    "addr:province": "Hà Nội",
+    "addr:street": "Phố Phú Đô",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6919550087,
+  "lat": 21.0041054,
+  "lon": 105.7427357,
+  "tags": {
+    "addr:housenumber": "55",
+    "addr:street": "Phố Cầu Cốc",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "check_date": "2026-10-24",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6952977085,
+  "lat": 21.0018244,
+  "lon": 105.7582382,
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:housenumber": "83",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đường Quang Tiến",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "check_date": "2026-10-24",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 6953131185,
+  "lat": 21.0165644,
+  "lon": 105.7394771,
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:housenumber": "61",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Phố Do Nha",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 9593560395,
+  "lat": 21.0159966,
+  "lon": 105.7230641,
+  "tags": {
+    "name": "K-Market - Splendora",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 9811836130,
+  "lat": 21.0091352,
+  "lon": 105.7383620,
+  "tags": {
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 9811836141,
+  "lat": 21.0082198,
+  "lon": 105.7374138,
+  "tags": {
+    "name": "Sakuko Japanese Store",
+    "shop": "supermarket",
+    "website": "https://sakukostore.com.vn/"
+  }
+},
+{
+  "type": "node",
+  "id": 9811836143,
+  "lat": 21.0079794,
+  "lon": 105.7379071,
+  "tags": {
+    "name": "Daily Mart",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 9811836144,
+  "lat": 21.0047245,
+  "lon": 105.7398919,
+  "tags": {
+    "name": "Green Mart",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 10223164766,
+  "lat": 21.0160616,
+  "lon": 105.7221254,
+  "tags": {
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 11104405708,
+  "lat": 21.0078430,
+  "lon": 105.7379437,
+  "tags": {
+    "brand": "Circle K",
+    "brand:wikidata": "Q3268010",
+    "level": "0",
+    "name": "Circle K",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 11389436632,
+  "lat": 21.0047574,
+  "lon": 105.7397825,
+  "tags": {
+    "name": "Vital Mart",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 11389436633,
+  "lat": 21.0046513,
+  "lon": 105.7399788,
+  "tags": {
+    "name": "Seven Mart",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 11389436635,
+  "lat": 21.0062137,
+  "lon": 105.7379850,
+  "tags": {
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 11389436638,
+  "lat": 21.0045345,
+  "lon": 105.7402779,
+  "tags": {
+    "name": "Vital Mart",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 11389939281,
+  "lat": 21.0080335,
+  "lon": 105.7321817,
+  "tags": {
+    "addr:block": "A19",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:housenumber": "25-26",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Red Bean Kindergarten",
+    "website": "https://redbeankindergarten.edu.vn/"
+  }
+},
+{
+  "type": "node",
+  "id": 11395688196,
+  "lat": 21.0052498,
+  "lon": 105.7331109,
+  "tags": {
+    "addr:block": "A35",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:housenumber": "2",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "info@viethome.edu.vn",
+    "name": "Mầm non VietHome",
+    "phone": "+84 918 168 783;+84 39 6688 396",
+    "website": "https://viethome.edu.vn/"
+  }
+},
+{
+  "type": "node",
+  "id": 11395688197,
+  "lat": 21.0051280,
+  "lon": 105.7330400,
+  "tags": {
+    "addr:block": "A35",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:housenumber": "1",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Lapland Hà Nội",
+    "name:en": "Lapland Preschool",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11395688198,
+  "lat": 21.0051332,
+  "lon": 105.7337171,
+  "tags": {
+    "addr:block": "A35",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Finland Preschool",
+    "preschool": "yes",
+    "website": "https://www.finlandpreschool.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 11395688199,
+  "lat": 21.0052203,
+  "lon": 105.7338429,
+  "tags": {
+    "addr:block": "A35",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Little Friends 5 Preschool",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11395688304,
+  "lat": 21.0076518,
+  "lon": 105.7309521,
+  "tags": {
+    "addr:block": "A7",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:housenumber": "4",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Mầm non Edison",
+    "name:en": "Edison Bilingual Preschool"
+  }
+},
+{
+  "type": "node",
+  "id": 11591853849,
+  "lat": 21.0018973,
+  "lon": 105.7512096,
+  "tags": {
+    "addr:housenumber": "11",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Ngõ 27 Đường Tây Mỗ",
+    "addr:subdistrict": "Phường Tây Mỗ",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Trạm y tế phường Tây Mỗ (Cơ sở 2)",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 11882973176,
+  "lat": 21.0040429,
+  "lon": 105.7496348,
+  "tags": {
+    "addr:city": "Phường Tây Mỗ",
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:housenumber": "68",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Tây Mỗ, phường Tây Mỗ, quận Nam Từ Liêm, Hà Nội",
+    "addr:subdistrict": "Phường Tây Mỗ",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Bệnh viện Hữu nghị Quốc tế Hà Nội",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12055522287,
+  "lat": 21.0103063,
+  "lon": 105.7668870,
+  "tags": {
+    "addr:city": "Phường Phú Đô",
+    "addr:district": "Nam Từ Liêm",
+    "addr:province": "Hà Nội",
+    "addr:street": "Ngách 8 Lê Quang Đạo",
+    "addr:subdistrict": "Phú Đô",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12072961919,
+  "lat": 21.0016210,
+  "lon": 105.7478258,
+  "tags": {
+    "addr:housenumber": "71",
+    "addr:street": "Ngõ 180 Tây Mỗ",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12143537378,
+  "lat": 20.9911803,
+  "lon": 105.7556225,
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đường 70 mới",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, Toà HH3.1, FLC Garden City",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12152916236,
+  "lat": 20.9917682,
+  "lon": 105.7394382,
+  "tags": {
+    "addr:district": "Quận Hà Đông",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Ngõ 73 Phố La Dương",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12152916237,
+  "lat": 20.9892723,
+  "lon": 105.7218332,
+  "tags": {
+    "addr:district": "Huyện Hoài Đức",
+    "addr:housenumber": "Thôn Ngãi Cầu",
+    "addr:province": "Thành phố Hà Nội",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12177747381,
+  "lat": 21.0011459,
+  "lon": 105.7387146,
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đại Việt 4",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "check_date": "2026-10-25",
+    "description": "Tầng 1, Toà S3.03, Vinhomes Smart City",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12189519279,
+  "lat": 21.0224158,
+  "lon": 105.7719095,
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:housenumber": "87",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Ngõ 322 Mỹ Đình",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12213546993,
+  "lat": 21.0085200,
+  "lon": 105.7375995,
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đường Vạn Xuân",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, Toà S1.06, Vinhomes Smart City",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12235748991,
+  "lat": 21.0109946,
+  "lon": 105.7685323,
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Ngõ 54 Đường Lê Quang Đạo",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12432303401,
+  "lat": 21.0247631,
+  "lon": 105.7715702,
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Nam Từ Liêm",
+    "addr:housenumber": "D7",
+    "addr:street": "Đường nội khu CC 789",
+    "addr:subdistrict": "Mỹ Đình 1",
+    "amenity": "clinic",
+    "contact:facebook": "https://www.facebook.com/taimuihong789?_rdr",
+    "email": "taimuihong789@gmail.com",
+    "healthcare": "clinic",
+    "healthcare:speciality": "otolaryngology",
+    "name": "Phòng khám Tai Mũi Họng 789",
+    "name:en": "ENT Clinic - 789 Apartment complex",
+    "opening_hours": "Mo-Su 16:00-20:00",
+    "phone": "0368021398"
+  }
+},
+{
+  "type": "node",
+  "id": 12472982370,
+  "lat": 20.9960523,
+  "lon": 105.7404825,
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:province": "Thành phố Hà Nội",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, Toà West C, Vinhomes Smart City",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12508564054,
+  "lat": 21.0030745,
+  "lon": 105.7507524,
+  "tags": {
+    "addr:street": "Ngõ 15 Đường Tây Mỗ",
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Cao đẳng Y Hà Nội (cơ sở Phú Thứ)"
+  }
+},
+{
+  "type": "node",
+  "id": 12791049122,
+  "lat": 21.0102777,
+  "lon": 105.7218514,
+  "tags": {
+    "addr:district": "Huyện Hoài Đức",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đại lộ Thăng Long",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, Thăng Long Capital",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12830544368,
+  "lat": 20.9995038,
+  "lon": 105.7399344,
+  "tags": {
+    "addr:street": "Đường Đại Việt",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, tòa I2",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12955585420,
+  "lat": 21.0030129,
+  "lon": 105.7353956,
+  "tags": {
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, tòa SA5",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 12999257910,
+  "lat": 20.9954672,
+  "lon": 105.7560256,
+  "tags": {
+    "addr:housenumber": "371",
+    "addr:province": "thành phố Hà Nội",
+    "addr:street": "Đường Đại Mỗ",
+    "addr:subdistrict": "phường Tây Mỗ",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Trạm y tế phường Tây Mỗ (Cơ sở 1)"
+  }
+},
+{
+  "type": "node",
+  "id": 13128218496,
+  "lat": 20.9970514,
+  "lon": 105.7504321,
+  "tags": {
+    "addr:street": "Ngõ 74 Hữu Hưng",
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Mầm non Nắng Xuân"
+  }
+},
+{
+  "type": "node",
+  "id": 13264406091,
+  "lat": 21.0041225,
+  "lon": 105.7359468,
+  "tags": {
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, toà SA1",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 13394449399,
+  "lat": 20.9960996,
+  "lon": 105.7403347,
+  "tags": {
+    "name": "Aeon MaxValu Express",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 13401656240,
+  "lat": 21.0230526,
+  "lon": 105.7385865,
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "Trường Cao đẳng Dược Hà Nội"
+  }
+},
+{
+  "type": "node",
+  "id": 13401656241,
+  "lat": 21.0254025,
+  "lon": 105.7383481,
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "Trường Cao đẳng Kỹ thuật Y dược Hà Nội"
+  }
+},
+{
+  "type": "node",
+  "id": 13526721428,
+  "lat": 20.9961311,
+  "lon": 105.7398570,
+  "tags": {
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 13607659619,
+  "lat": 21.0166279,
+  "lon": 105.7480523,
+  "tags": {
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "description": "Tầng 1, tòa CT3",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 13626916105,
+  "lat": 21.0071028,
+  "lon": 105.7370522,
+  "tags": {
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 13830113911,
+  "lat": 21.0200779,
+  "lon": 105.7378654,
+  "tags": {
+    "addr:housenumber": "129",
+    "addr:street": "Ngõ 40 Phố Do Nha",
+    "brand": "WinMart+",
+    "brand:wikidata": "Q113236478",
+    "name": "WinMart+",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 13900175364,
+  "lat": 20.9972925,
+  "lon": 105.7395155,
+  "tags": {
+    "name": "FujiMart",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 136271003,
+  "bounds": {
+    "minlat": 21.0226367,
+    "minlon": 105.7611582,
+    "maxlat": 21.0236068,
+    "maxlon": 105.7617952
+  },
+  "nodes": [
+    1495125269,
+    1495125270,
+    1495125266,
+    1495125265,
+    1495125261,
+    1495125260,
+    1495125259,
+    1495125257,
+    1495125253,
+    1495125252,
+    1495125250,
+    1495125249,
+    1495125244,
+    1495125243,
+    1495125241,
+    1495125242,
+    1495125245,
+    1495125246,
+    1495125247,
+    1495125248,
+    1495125251,
+    1495125254,
+    1495125258,
+    1495125262,
+    1495125263,
+    1495125264,
+    1495125269
+  ],
+  "geometry": [
+    { "lat": 21.0235666, "lon": 105.7617952 },
+    { "lat": 21.0236068, "lon": 105.7616347 },
+    { "lat": 21.0233721, "lon": 105.7615389 },
+    { "lat": 21.0233654, "lon": 105.7611606 },
+    { "lat": 21.0232156, "lon": 105.7611582 },
+    { "lat": 21.0232067, "lon": 105.7612994 },
+    { "lat": 21.0231843, "lon": 105.7613186 },
+    { "lat": 21.0231553, "lon": 105.7613258 },
+    { "lat": 21.0231262, "lon": 105.7613234 },
+    { "lat": 21.0230904, "lon": 105.7613138 },
+    { "lat": 21.0230726, "lon": 105.7612923 },
+    { "lat": 21.0230703, "lon": 105.7611677 },
+    { "lat": 21.0229206, "lon": 105.7611606 },
+    { "lat": 21.0229139, "lon": 105.7615126 },
+    { "lat": 21.0226367, "lon": 105.7616156 },
+    { "lat": 21.0227060, "lon": 105.7617952 },
+    { "lat": 21.0229586, "lon": 105.7617185 },
+    { "lat": 21.0230055, "lon": 105.7616970 },
+    { "lat": 21.0230323, "lon": 105.7617090 },
+    { "lat": 21.0230524, "lon": 105.7617209 },
+    { "lat": 21.0230882, "lon": 105.7617353 },
+    { "lat": 21.0231307, "lon": 105.7617425 },
+    { "lat": 21.0231821, "lon": 105.7617305 },
+    { "lat": 21.0232380, "lon": 105.7617209 },
+    { "lat": 21.0232648, "lon": 105.7617042 },
+    { "lat": 21.0232894, "lon": 105.7616922 },
+    { "lat": 21.0235666, "lon": 105.7617952 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "building": "hospital",
+    "check_date": "2026-03-14",
+    "healthcare": "hospital",
+    "name": "Bệnh viện Thể thao Việt Nam"
+  }
+},
+{
+  "type": "way",
+  "id": 533838254,
+  "bounds": {
+    "minlat": 21.0193518,
+    "minlon": 105.7626877,
+    "maxlat": 21.0216446,
+    "maxlon": 105.7651667
+  },
+  "nodes": [
+    5178518630,
+    6908462080,
+    6908469191,
+    5178518629,
+    6908462081,
+    5178518628,
+    11399523818,
+    6908462082,
+    5178518627,
+    11399584396,
+    5178518626,
+    11399584424,
+    6908469188,
+    11399584397,
+    5178518625,
+    6908462083,
+    11399584390,
+    5178518624,
+    6908462084,
+    11399584421,
+    5178518623,
+    5178518622,
+    11399584385,
+    6908469185,
+    6908469186,
+    5178518621,
+    10011249846,
+    6908462064,
+    5178518514,
+    5178518513,
+    6908462065,
+    5178518512,
+    11399584444,
+    6908462066,
+    5178518516,
+    5178518511,
+    6908462067,
+    5178518510,
+    11399584402,
+    6908469192,
+    10011249865,
+    5178518502,
+    6908462068,
+    10011249864,
+    11399523840,
+    6908462069,
+    5178518501,
+    11399584418,
+    5178518500,
+    11399523848,
+    6908469193,
+    11399523849,
+    5178518499,
+    11399584414,
+    11399523856,
+    5178518498,
+    6908462070,
+    11399523857,
+    5178518497,
+    6908462071,
+    5178518496,
+    6908462072,
+    11399523839,
+    5178518495,
+    5178518520,
+    10011249870,
+    6908462073,
+    11399584408,
+    6908462074,
+    5178518506,
+    6908462075,
+    5178518505,
+    6908462076,
+    11399584510,
+    5178518508,
+    6908462077,
+    5178518504,
+    6908462078,
+    5178518503,
+    11399584406,
+    6908462079,
+    10011249856,
+    5178518630
+  ],
+  "geometry": [
+    { "lat": 21.0196933, "lon": 105.7630304 },
+    { "lat": 21.0197552, "lon": 105.7629317 },
+    { "lat": 21.0198391, "lon": 105.7628590 },
+    { "lat": 21.0199142, "lon": 105.7628185 },
+    { "lat": 21.0199968, "lon": 105.7627791 },
+    { "lat": 21.0201001, "lon": 105.7627390 },
+    { "lat": 21.0201617, "lon": 105.7627249 },
+    { "lat": 21.0202246, "lon": 105.7627104 },
+    { "lat": 21.0203298, "lon": 105.7626952 },
+    { "lat": 21.0203442, "lon": 105.7626943 },
+    { "lat": 21.0204238, "lon": 105.7626889 },
+    { "lat": 21.0204911, "lon": 105.7626883 },
+    { "lat": 21.0205444, "lon": 105.7626877 },
+    { "lat": 21.0206244, "lon": 105.7626941 },
+    { "lat": 21.0206685, "lon": 105.7626976 },
+    { "lat": 21.0207666, "lon": 105.7627222 },
+    { "lat": 21.0208058, "lon": 105.7627333 },
+    { "lat": 21.0208618, "lon": 105.7627492 },
+    { "lat": 21.0209450, "lon": 105.7627773 },
+    { "lat": 21.0209769, "lon": 105.7627905 },
+    { "lat": 21.0210339, "lon": 105.7628141 },
+    { "lat": 21.0211130, "lon": 105.7628556 },
+    { "lat": 21.0211502, "lon": 105.7628792 },
+    { "lat": 21.0212024, "lon": 105.7629123 },
+    { "lat": 21.0212568, "lon": 105.7629561 },
+    { "lat": 21.0213093, "lon": 105.7630280 },
+    { "lat": 21.0212398, "lon": 105.7631984 },
+    { "lat": 21.0213375, "lon": 105.7632726 },
+    { "lat": 21.0214322, "lon": 105.7633599 },
+    { "lat": 21.0215284, "lon": 105.7634965 },
+    { "lat": 21.0215870, "lon": 105.7636282 },
+    { "lat": 21.0216333, "lon": 105.7637866 },
+    { "lat": 21.0216437, "lon": 105.7639269 },
+    { "lat": 21.0216446, "lon": 105.7639392 },
+    { "lat": 21.0216196, "lon": 105.7641328 },
+    { "lat": 21.0215574, "lon": 105.7642921 },
+    { "lat": 21.0214931, "lon": 105.7643937 },
+    { "lat": 21.0214135, "lon": 105.7644956 },
+    { "lat": 21.0213167, "lon": 105.7645794 },
+    { "lat": 21.0213077, "lon": 105.7645872 },
+    { "lat": 21.0212216, "lon": 105.7646470 },
+    { "lat": 21.0212986, "lon": 105.7648289 },
+    { "lat": 21.0212129, "lon": 105.7649198 },
+    { "lat": 21.0211665, "lon": 105.7649532 },
+    { "lat": 21.0211516, "lon": 105.7649640 },
+    { "lat": 21.0211284, "lon": 105.7649806 },
+    { "lat": 21.0210381, "lon": 105.7650344 },
+    { "lat": 21.0209917, "lon": 105.7650555 },
+    { "lat": 21.0209313, "lon": 105.7650829 },
+    { "lat": 21.0208127, "lon": 105.7651216 },
+    { "lat": 21.0207385, "lon": 105.7651458 },
+    { "lat": 21.0205959, "lon": 105.7651591 },
+    { "lat": 21.0205142, "lon": 105.7651667 },
+    { "lat": 21.0204888, "lon": 105.7651653 },
+    { "lat": 21.0203818, "lon": 105.7651592 },
+    { "lat": 21.0203462, "lon": 105.7651571 },
+    { "lat": 21.0202121, "lon": 105.7651325 },
+    { "lat": 21.0201677, "lon": 105.7651229 },
+    { "lat": 21.0200992, "lon": 105.7651080 },
+    { "lat": 21.0200031, "lon": 105.7650726 },
+    { "lat": 21.0199112, "lon": 105.7650383 },
+    { "lat": 21.0198289, "lon": 105.7649897 },
+    { "lat": 21.0198244, "lon": 105.7649861 },
+    { "lat": 21.0197430, "lon": 105.7649208 },
+    { "lat": 21.0196787, "lon": 105.7648238 },
+    { "lat": 21.0197664, "lon": 105.7646419 },
+    { "lat": 21.0196809, "lon": 105.7646034 },
+    { "lat": 21.0196625, "lon": 105.7645886 },
+    { "lat": 21.0195962, "lon": 105.7645351 },
+    { "lat": 21.0195075, "lon": 105.7644280 },
+    { "lat": 21.0194387, "lon": 105.7642984 },
+    { "lat": 21.0193860, "lon": 105.7641540 },
+    { "lat": 21.0193596, "lon": 105.7640073 },
+    { "lat": 21.0193557, "lon": 105.7639311 },
+    { "lat": 21.0193518, "lon": 105.7638560 },
+    { "lat": 21.0193778, "lon": 105.7637043 },
+    { "lat": 21.0194276, "lon": 105.7635577 },
+    { "lat": 21.0194930, "lon": 105.7634447 },
+    { "lat": 21.0195971, "lon": 105.7633151 },
+    { "lat": 21.0196571, "lon": 105.7632638 },
+    { "lat": 21.0196935, "lon": 105.7632326 },
+    { "lat": 21.0197617, "lon": 105.7631919 },
+    { "lat": 21.0196933, "lon": 105.7630304 }
+  ],
+  "tags": {
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:housenumber": "1",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Đường Lê Đức Thọ",
+    "addr:subdistrict": "Phường Mỹ Đình 1",
+    "description": "Sân vận động đa chức năng thuộc Khu liên hợp Thể thao Quốc gia, sân nhà chính của Đội tuyển bóng đá quốc gia Việt Nam.",
+    "description:en": "Multi-purpose stadium operated by the National Sports Complex, home to the Vietnam national football team.",
+    "leisure": "stadium",
+    "name": "Sân vận động Quốc gia Mỹ Đình",
+    "name:ar": "ملعب ماي دينه الوطني",
+    "name:de": "Mỹ-Đình-Nationalstadion",
+    "name:en": "My Dinh National Stadium",
+    "name:es": "Estadio Nacional Mỹ Đình",
+    "name:fa": "ورزشگاه ملی می دین",
+    "name:fr": "Stade national Mỹ Đình",
+    "name:id": "Stadion Nasional Mỹ Đình",
+    "name:ja": "ミーディン国立競技場",
+    "name:ko": "미딘 국립경기장",
+    "name:ms": "Stadium Nasional My Dinh",
+    "name:my": "မိုင်ဒင်း အမျိုးသားအားကစားကွင်း",
+    "name:nl": "Mỹ Đình Nationaal Stadion",
+    "name:pl": "Stadion Narodowy Mỹ Đình",
+    "name:th": "สนามกีฬาแห่งชาติหมีดิ่ญ",
+    "name:zh": "美亭國家體育場",
+    "operator": "Khu Liên hợp Thể thao Quốc gia",
+    "sport": "multi;soccer;running;athletics",
+    "start_date": "2003-09-02",
+    "wikidata": "Q1150956",
+    "wikimedia_commons": "Category:My Dinh National Stadium",
+    "wikipedia": "vi:Sân vận động Quốc gia Mỹ Đình"
+  }
+},
+{
+  "type": "way",
+  "id": 548268837,
+  "bounds": {
+    "minlat": 21.0003449,
+    "minlon": 105.7304023,
+    "maxlat": 21.0014873,
+    "maxlon": 105.7323618
+  },
+  "nodes": [
+    5296773495,
+    5296773496,
+    5296773497,
+    5296773498,
+    5296773495
+  ],
+  "geometry": [
+    { "lat": 21.0014608, "lon": 105.7304023 },
+    { "lat": 21.0014873, "lon": 105.7320854 },
+    { "lat": 21.0007624, "lon": 105.7323618 },
+    { "lat": 21.0003449, "lon": 105.7304836 },
+    { "lat": 21.0014608, "lon": 105.7304023 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 550034566,
+  "bounds": {
+    "minlat": 21.0251445,
+    "minlon": 105.7440010,
+    "maxlat": 21.0271722,
+    "maxlon": 105.7465517
+  },
+  "nodes": [
+    5313012498,
+    6665805312,
+    5313012499,
+    5313012500,
+    5313012501,
+    6665804180,
+    5313012503,
+    5313012504,
+    5313012505,
+    5313012506,
+    5313012507,
+    5313012498
+  ],
+  "geometry": [
+    { "lat": 21.0266339, "lon": 105.7440653 },
+    { "lat": 21.0271538, "lon": 105.7443665 },
+    { "lat": 21.0271722, "lon": 105.7443738 },
+    { "lat": 21.0259128, "lon": 105.7465222 },
+    { "lat": 21.0258402, "lon": 105.7465517 },
+    { "lat": 21.0251445, "lon": 105.7461114 },
+    { "lat": 21.0256475, "lon": 105.7451838 },
+    { "lat": 21.0258377, "lon": 105.7452589 },
+    { "lat": 21.0259830, "lon": 105.7450108 },
+    { "lat": 21.0261107, "lon": 105.7446407 },
+    { "lat": 21.0264937, "lon": 105.7440010 },
+    { "lat": 21.0266339, "lon": 105.7440653 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 550034572,
+  "bounds": {
+    "minlat": 21.0247876,
+    "minlon": 105.7437335,
+    "maxlat": 21.0257239,
+    "maxlon": 105.7444584
+  },
+  "nodes": [
+    6665955454,
+    5313012662,
+    6665955446,
+    6665955449,
+    5313012659,
+    6665940253,
+    6665955454
+  ],
+  "geometry": [
+    { "lat": 21.0251406, "lon": 105.7437335 },
+    { "lat": 21.0257239, "lon": 105.7441111 },
+    { "lat": 21.0255174, "lon": 105.7444584 },
+    { "lat": 21.0247876, "lon": 105.7439682 },
+    { "lat": 21.0248514, "lon": 105.7438408 },
+    { "lat": 21.0249905, "lon": 105.7437636 },
+    { "lat": 21.0251406, "lon": 105.7437335 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 550034579,
+  "bounds": {
+    "minlat": 21.0241814,
+    "minlon": 105.7447791,
+    "maxlat": 21.0250280,
+    "maxlon": 105.7454697
+  },
+  "nodes": [
+    6676116255,
+    6676116256,
+    6676116257,
+    6676116253,
+    6676116254,
+    6676116258,
+    6676116255
+  ],
+  "geometry": [
+    { "lat": 21.0243090, "lon": 105.7447791 },
+    { "lat": 21.0250280, "lon": 105.7452725 },
+    { "lat": 21.0249132, "lon": 105.7454697 },
+    { "lat": 21.0245807, "lon": 105.7452594 },
+    { "lat": 21.0244823, "lon": 105.7451928 },
+    { "lat": 21.0241814, "lon": 105.7449890 },
+    { "lat": 21.0243090, "lon": 105.7447791 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 560585089,
+  "bounds": {
+    "minlat": 21.0217774,
+    "minlon": 105.7678976,
+    "maxlat": 21.0224192,
+    "maxlon": 105.7692413
+  },
+  "nodes": [
+    5406185872,
+    5406185869,
+    5406185870,
+    5406185871,
+    9433173606,
+    9433173607,
+    5406185858,
+    5406185859,
+    5406185860,
+    8144644121,
+    8144644120,
+    8144644119,
+    9433173608,
+    9433173609,
+    5406185872
+  ],
+  "geometry": [
+    { "lat": 21.0221508, "lon": 105.7684978 },
+    { "lat": 21.0221477, "lon": 105.7678976 },
+    { "lat": 21.0218169, "lon": 105.7678996 },
+    { "lat": 21.0218195, "lon": 105.7683862 },
+    { "lat": 21.0217774, "lon": 105.7683864 },
+    { "lat": 21.0217781, "lon": 105.7685154 },
+    { "lat": 21.0218171, "lon": 105.7685151 },
+    { "lat": 21.0218211, "lon": 105.7692413 },
+    { "lat": 21.0223985, "lon": 105.7692375 },
+    { "lat": 21.0223955, "lon": 105.7686998 },
+    { "lat": 21.0224192, "lon": 105.7686997 },
+    { "lat": 21.0224185, "lon": 105.7685772 },
+    { "lat": 21.0221900, "lon": 105.7685786 },
+    { "lat": 21.0221896, "lon": 105.7684975 },
+    { "lat": 21.0221508, "lon": 105.7684978 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "height": "8",
+    "leisure": "sports_hall",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 740919090,
+  "bounds": {
+    "minlat": 20.9880746,
+    "minlon": 105.7496937,
+    "maxlat": 20.9907908,
+    "maxlon": 105.7527357
+  },
+  "nodes": [
+    6936743052,
+    6936743053,
+    6936743054,
+    7265881696,
+    7265881697,
+    7265881698,
+    7265881699,
+    7265881700,
+    7265881695,
+    6936743055,
+    6936743056,
+    6936743057,
+    7256924216,
+    6936743052
+  ],
+  "geometry": [
+    { "lat": 20.9880746, "lon": 105.7499928 },
+    { "lat": 20.9889231, "lon": 105.7496937 },
+    { "lat": 20.9889924, "lon": 105.7499148 },
+    { "lat": 20.9892892, "lon": 105.7500678 },
+    { "lat": 20.9893580, "lon": 105.7499149 },
+    { "lat": 20.9900385, "lon": 105.7502660 },
+    { "lat": 20.9899376, "lon": 105.7504903 },
+    { "lat": 20.9903728, "lon": 105.7507149 },
+    { "lat": 20.9902828, "lon": 105.7509150 },
+    { "lat": 20.9907908, "lon": 105.7524367 },
+    { "lat": 20.9900099, "lon": 105.7527357 },
+    { "lat": 20.9895433, "lon": 105.7513383 },
+    { "lat": 20.9883074, "lon": 105.7506607 },
+    { "lat": 20.9880746, "lon": 105.7499928 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Hà Đông",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "Dương Nội",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "AEON Mall Hà Đông",
+    "operator": "AEON",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 839663172,
+  "bounds": {
+    "minlat": 21.0052163,
+    "minlon": 105.7530703,
+    "maxlat": 21.0065669,
+    "maxlon": 105.7557089
+  },
+  "nodes": [
+    7835293353,
+    12304556201,
+    12304045342,
+    12304039737,
+    12304052544,
+    12304045446,
+    12304052543,
+    12304045346,
+    12304045347,
+    12304046126,
+    7835293354,
+    12306531805,
+    12304546207,
+    12304046125,
+    12304039791,
+    7835293355,
+    12304039731,
+    12304047004,
+    12304039735,
+    12304045617,
+    12304045339,
+    12304045333,
+    12304039732,
+    12304045337,
+    12304045334,
+    12304045619,
+    12304046121,
+    12304039733,
+    12304039748,
+    12306630801,
+    12304546252,
+    12304047010,
+    12304045445,
+    12304045414,
+    12304556214,
+    12304045373,
+    12304547035,
+    12306630704,
+    12306630503,
+    12304047013,
+    12304556129,
+    12304047014,
+    12304045618,
+    12304556636,
+    12304047016,
+    12304045640,
+    12304547026,
+    12306630411,
+    12304045638,
+    12304052906,
+    7846192674,
+    12304045430,
+    12306531846,
+    7846192675,
+    12304046180,
+    12304546244,
+    7846192676,
+    7846192677,
+    12304556123,
+    7846192678,
+    12304546243,
+    7846192679,
+    12304046179,
+    12304046173,
+    12304546240,
+    7846192680,
+    7846192681,
+    12304039763,
+    7846192682,
+    12304045389,
+    7846192683,
+    7835293356,
+    12304046171,
+    7846192684,
+    7846192685,
+    12304046168,
+    7846192686,
+    12306630433,
+    12304556626,
+    12304046116,
+    7846192687,
+    7846192688,
+    9967948706,
+    12304546233,
+    12306630808,
+    12304556121,
+    12306630437,
+    12304045384,
+    12306630438,
+    12306630439,
+    12304052530,
+    12304052804,
+    12306630442,
+    12306630727,
+    7835293357,
+    12304045383,
+    12306630443,
+    12304546231,
+    12306630728,
+    12304045382,
+    12304039775,
+    12304045633,
+    9967948831,
+    12304046147,
+    9967948866,
+    12306630445,
+    12304546230,
+    12304045903,
+    12304039774,
+    9967948858,
+    9967948856,
+    12304556611,
+    12304045361,
+    12304039790,
+    12304045364,
+    12304556604,
+    12304039747,
+    12304546218,
+    9967948849,
+    12306630733,
+    12304401918,
+    12304045616,
+    12306630734,
+    12304401919,
+    9967948832,
+    12304547057,
+    12304401921,
+    12304395312,
+    12304052525,
+    12037357204,
+    12304045654,
+    12304039744,
+    12304046133,
+    12306531807,
+    12037357203,
+    12304046134,
+    12304052528,
+    12304039736,
+    12306531810,
+    7835293353
+  ],
+  "geometry": [
+    { "lat": 21.0065669, "lon": 105.7533376 },
+    { "lat": 21.0065054, "lon": 105.7533089 },
+    { "lat": 21.0064215, "lon": 105.7532698 },
+    { "lat": 21.0063910, "lon": 105.7532557 },
+    { "lat": 21.0063901, "lon": 105.7532552 },
+    { "lat": 21.0063031, "lon": 105.7532147 },
+    { "lat": 21.0063022, "lon": 105.7532143 },
+    { "lat": 21.0062132, "lon": 105.7531728 },
+    { "lat": 21.0061927, "lon": 105.7531633 },
+    { "lat": 21.0061920, "lon": 105.7531627 },
+    { "lat": 21.0059932, "lon": 105.7530703 },
+    { "lat": 21.0059203, "lon": 105.7532517 },
+    { "lat": 21.0059054, "lon": 105.7532888 },
+    { "lat": 21.0058993, "lon": 105.7533039 },
+    { "lat": 21.0058680, "lon": 105.7533818 },
+    { "lat": 21.0058466, "lon": 105.7534350 },
+    { "lat": 21.0058245, "lon": 105.7534283 },
+    { "lat": 21.0057995, "lon": 105.7534303 },
+    { "lat": 21.0057766, "lon": 105.7534413 },
+    { "lat": 21.0057578, "lon": 105.7534615 },
+    { "lat": 21.0057491, "lon": 105.7534916 },
+    { "lat": 21.0057538, "lon": 105.7535262 },
+    { "lat": 21.0057657, "lon": 105.7535550 },
+    { "lat": 21.0057144, "lon": 105.7536797 },
+    { "lat": 21.0057406, "lon": 105.7536945 },
+    { "lat": 21.0057119, "lon": 105.7537837 },
+    { "lat": 21.0057488, "lon": 105.7538031 },
+    { "lat": 21.0057501, "lon": 105.7538038 },
+    { "lat": 21.0057205, "lon": 105.7538703 },
+    { "lat": 21.0056976, "lon": 105.7539245 },
+    { "lat": 21.0056974, "lon": 105.7539251 },
+    { "lat": 21.0056920, "lon": 105.7539379 },
+    { "lat": 21.0056553, "lon": 105.7540249 },
+    { "lat": 21.0056442, "lon": 105.7540513 },
+    { "lat": 21.0056343, "lon": 105.7540748 },
+    { "lat": 21.0056208, "lon": 105.7541068 },
+    { "lat": 21.0055881, "lon": 105.7541843 },
+    { "lat": 21.0055567, "lon": 105.7542587 },
+    { "lat": 21.0055563, "lon": 105.7542596 },
+    { "lat": 21.0055546, "lon": 105.7542636 },
+    { "lat": 21.0055210, "lon": 105.7543434 },
+    { "lat": 21.0055199, "lon": 105.7543460 },
+    { "lat": 21.0055042, "lon": 105.7543831 },
+    { "lat": 21.0054876, "lon": 105.7544226 },
+    { "lat": 21.0054866, "lon": 105.7544250 },
+    { "lat": 21.0054533, "lon": 105.7545039 },
+    { "lat": 21.0054393, "lon": 105.7545371 },
+    { "lat": 21.0054305, "lon": 105.7545579 },
+    { "lat": 21.0054201, "lon": 105.7545826 },
+    { "lat": 21.0054200, "lon": 105.7545829 },
+    { "lat": 21.0053813, "lon": 105.7546747 },
+    { "lat": 21.0053973, "lon": 105.7546986 },
+    { "lat": 21.0054111, "lon": 105.7547192 },
+    { "lat": 21.0054150, "lon": 105.7547250 },
+    { "lat": 21.0053840, "lon": 105.7547501 },
+    { "lat": 21.0053788, "lon": 105.7547543 },
+    { "lat": 21.0053463, "lon": 105.7547807 },
+    { "lat": 21.0052913, "lon": 105.7548493 },
+    { "lat": 21.0052691, "lon": 105.7548955 },
+    { "lat": 21.0052493, "lon": 105.7549368 },
+    { "lat": 21.0052402, "lon": 105.7549702 },
+    { "lat": 21.0052283, "lon": 105.7550126 },
+    { "lat": 21.0052279, "lon": 105.7550156 },
+    { "lat": 21.0052212, "lon": 105.7550612 },
+    { "lat": 21.0052202, "lon": 105.7550679 },
+    { "lat": 21.0052163, "lon": 105.7550951 },
+    { "lat": 21.0052209, "lon": 105.7552158 },
+    { "lat": 21.0052334, "lon": 105.7552617 },
+    { "lat": 21.0052426, "lon": 105.7552959 },
+    { "lat": 21.0052559, "lon": 105.7553343 },
+    { "lat": 21.0052665, "lon": 105.7553649 },
+    { "lat": 21.0053145, "lon": 105.7554383 },
+    { "lat": 21.0054238, "lon": 105.7555140 },
+    { "lat": 21.0055008, "lon": 105.7555621 },
+    { "lat": 21.0055344, "lon": 105.7555825 },
+    { "lat": 21.0056013, "lon": 105.7555994 },
+    { "lat": 21.0056403, "lon": 105.7556092 },
+    { "lat": 21.0056719, "lon": 105.7556076 },
+    { "lat": 21.0056747, "lon": 105.7556075 },
+    { "lat": 21.0056857, "lon": 105.7556069 },
+    { "lat": 21.0057038, "lon": 105.7556060 },
+    { "lat": 21.0057795, "lon": 105.7555984 },
+    { "lat": 21.0058034, "lon": 105.7556499 },
+    { "lat": 21.0058137, "lon": 105.7556522 },
+    { "lat": 21.0058188, "lon": 105.7556533 },
+    { "lat": 21.0058327, "lon": 105.7556564 },
+    { "lat": 21.0058556, "lon": 105.7556615 },
+    { "lat": 21.0059099, "lon": 105.7556736 },
+    { "lat": 21.0059153, "lon": 105.7556748 },
+    { "lat": 21.0059768, "lon": 105.7556885 },
+    { "lat": 21.0059807, "lon": 105.7556893 },
+    { "lat": 21.0059813, "lon": 105.7556895 },
+    { "lat": 21.0060295, "lon": 105.7557002 },
+    { "lat": 21.0060308, "lon": 105.7557005 },
+    { "lat": 21.0060687, "lon": 105.7557089 },
+    { "lat": 21.0060801, "lon": 105.7556547 },
+    { "lat": 21.0060871, "lon": 105.7556208 },
+    { "lat": 21.0060967, "lon": 105.7555758 },
+    { "lat": 21.0060981, "lon": 105.7555694 },
+    { "lat": 21.0061011, "lon": 105.7555549 },
+    { "lat": 21.0061187, "lon": 105.7554709 },
+    { "lat": 21.0061365, "lon": 105.7553861 },
+    { "lat": 21.0061383, "lon": 105.7553776 },
+    { "lat": 21.0061599, "lon": 105.7552748 },
+    { "lat": 21.0061717, "lon": 105.7552186 },
+    { "lat": 21.0061962, "lon": 105.7551023 },
+    { "lat": 21.0062231, "lon": 105.7549741 },
+    { "lat": 21.0062255, "lon": 105.7549628 },
+    { "lat": 21.0062429, "lon": 105.7548800 },
+    { "lat": 21.0062604, "lon": 105.7547966 },
+    { "lat": 21.0062725, "lon": 105.7547390 },
+    { "lat": 21.0063260, "lon": 105.7544844 },
+    { "lat": 21.0063306, "lon": 105.7544624 },
+    { "lat": 21.0063484, "lon": 105.7543780 },
+    { "lat": 21.0063657, "lon": 105.7542952 },
+    { "lat": 21.0063699, "lon": 105.7542752 },
+    { "lat": 21.0063794, "lon": 105.7542304 },
+    { "lat": 21.0064020, "lon": 105.7541226 },
+    { "lat": 21.0064077, "lon": 105.7540955 },
+    { "lat": 21.0064102, "lon": 105.7540838 },
+    { "lat": 21.0064105, "lon": 105.7540824 },
+    { "lat": 21.0064153, "lon": 105.7540593 },
+    { "lat": 21.0064195, "lon": 105.7540390 },
+    { "lat": 21.0064198, "lon": 105.7540377 },
+    { "lat": 21.0064241, "lon": 105.7540171 },
+    { "lat": 21.0064270, "lon": 105.7540034 },
+    { "lat": 21.0064272, "lon": 105.7540026 },
+    { "lat": 21.0064395, "lon": 105.7539436 },
+    { "lat": 21.0064460, "lon": 105.7539127 },
+    { "lat": 21.0064542, "lon": 105.7538738 },
+    { "lat": 21.0064552, "lon": 105.7538688 },
+    { "lat": 21.0064579, "lon": 105.7538564 },
+    { "lat": 21.0064792, "lon": 105.7537554 },
+    { "lat": 21.0064820, "lon": 105.7537418 },
+    { "lat": 21.0064960, "lon": 105.7536750 },
+    { "lat": 21.0065095, "lon": 105.7536110 },
+    { "lat": 21.0065126, "lon": 105.7535961 },
+    { "lat": 21.0065302, "lon": 105.7535125 },
+    { "lat": 21.0065327, "lon": 105.7535007 },
+    { "lat": 21.0065669, "lon": 105.7533376 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Nam Từ Liêm",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "Tây Mỗ",
+    "air_conditioning": "yes",
+    "brand": "Vincom",
+    "building": "yes",
+    "building:levels": "3",
+    "email": "v.cskh-vmmsmartcity@vincom.com.vn",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "#Vincom - S-wifi Free",
+    "name": "Vincom Mega Mall Smart City",
+    "opening_hours": "Mo-Su 10:00-21:30",
+    "operator": "Vincom Retail",
+    "phone": "+84 862238766",
+    "shop": "mall",
+    "start_date": "2022-04-28",
+    "stroller": "yes",
+    "toilets": "yes",
+    "website": "https://vincom.com.vn/vincom-mega-mall-smart-city",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 839663173,
+  "bounds": {
+    "minlat": 21.0023734,
+    "minlon": 105.7534754,
+    "maxlat": 21.0050011,
+    "maxlon": 105.7565821
+  },
+  "nodes": [
+    7835293358,
+    11098849659,
+    11098849658,
+    7835293359,
+    11098849716,
+    7846192692,
+    11098849672,
+    11098849673,
+    7249576588,
+    7835293360,
+    7249576587,
+    7249576586,
+    7835293362,
+    11098849743,
+    7249576585,
+    7249576584,
+    7846666430,
+    7249576583,
+    11098849744,
+    11098869588,
+    11098849668,
+    9967948710,
+    7835293365,
+    7835293366,
+    11090865496,
+    11090865495,
+    11098849669,
+    7835293367,
+    7835293368,
+    11090865468,
+    7835293358
+  ],
+  "geometry": [
+    { "lat": 21.0044170, "lon": 105.7552812 },
+    { "lat": 21.0046724, "lon": 105.7546836 },
+    { "lat": 21.0049826, "lon": 105.7539579 },
+    { "lat": 21.0050011, "lon": 105.7539147 },
+    { "lat": 21.0048622, "lon": 105.7538208 },
+    { "lat": 21.0048160, "lon": 105.7537896 },
+    { "lat": 21.0048327, "lon": 105.7537190 },
+    { "lat": 21.0043070, "lon": 105.7535706 },
+    { "lat": 21.0040596, "lon": 105.7535054 },
+    { "lat": 21.0039437, "lon": 105.7534754 },
+    { "lat": 21.0035491, "lon": 105.7535757 },
+    { "lat": 21.0029037, "lon": 105.7538405 },
+    { "lat": 21.0027202, "lon": 105.7541443 },
+    { "lat": 21.0026159, "lon": 105.7543108 },
+    { "lat": 21.0023734, "lon": 105.7546977 },
+    { "lat": 21.0024242, "lon": 105.7552655 },
+    { "lat": 21.0024682, "lon": 105.7555669 },
+    { "lat": 21.0025164, "lon": 105.7565821 },
+    { "lat": 21.0030899, "lon": 105.7562900 },
+    { "lat": 21.0032558, "lon": 105.7562154 },
+    { "lat": 21.0032933, "lon": 105.7561985 },
+    { "lat": 21.0038544, "lon": 105.7559433 },
+    { "lat": 21.0038863, "lon": 105.7558944 },
+    { "lat": 21.0038938, "lon": 105.7557525 },
+    { "lat": 21.0039469, "lon": 105.7556235 },
+    { "lat": 21.0040019, "lon": 105.7555342 },
+    { "lat": 21.0040131, "lon": 105.7555210 },
+    { "lat": 21.0040780, "lon": 105.7554446 },
+    { "lat": 21.0042691, "lon": 105.7552995 },
+    { "lat": 21.0042919, "lon": 105.7552969 },
+    { "lat": 21.0044170, "lon": 105.7552812 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Vườn Nhật",
+    "name:en": "Japanese Garden",
+    "operator": "Vingroup"
+  }
+},
+{
+  "type": "way",
+  "id": 840876878,
+  "bounds": {
+    "minlat": 21.0048160,
+    "minlon": 105.7502115,
+    "maxlat": 21.0063308,
+    "maxlon": 105.7539147
+  },
+  "nodes": [
+    7835293359,
+    11098849716,
+    7846192692,
+    11098849672,
+    7249576589,
+    11098897039,
+    11098897038,
+    11098897037,
+    11098897036,
+    11098897035,
+    7249576590,
+    11248521727,
+    11248521728,
+    9931819886,
+    11371521394,
+    7846192693,
+    11098916228,
+    7846192695,
+    11098916227,
+    11098916219,
+    11098903218,
+    7846192696,
+    11098916207,
+    11098903219,
+    11098916111,
+    11098903274,
+    11098897049,
+    10269656434,
+    11098897048,
+    9967948711,
+    7835293359
+  ],
+  "geometry": [
+    { "lat": 21.0050011, "lon": 105.7539147 },
+    { "lat": 21.0048622, "lon": 105.7538208 },
+    { "lat": 21.0048160, "lon": 105.7537896 },
+    { "lat": 21.0048327, "lon": 105.7537190 },
+    { "lat": 21.0048912, "lon": 105.7534718 },
+    { "lat": 21.0049598, "lon": 105.7531814 },
+    { "lat": 21.0050454, "lon": 105.7529457 },
+    { "lat": 21.0051854, "lon": 105.7526897 },
+    { "lat": 21.0052417, "lon": 105.7524234 },
+    { "lat": 21.0056631, "lon": 105.7505982 },
+    { "lat": 21.0055007, "lon": 105.7505490 },
+    { "lat": 21.0055035, "lon": 105.7505370 },
+    { "lat": 21.0055775, "lon": 105.7502257 },
+    { "lat": 21.0055809, "lon": 105.7502115 },
+    { "lat": 21.0063073, "lon": 105.7503926 },
+    { "lat": 21.0063308, "lon": 105.7503985 },
+    { "lat": 21.0063306, "lon": 105.7504195 },
+    { "lat": 21.0063286, "lon": 105.7506897 },
+    { "lat": 21.0063236, "lon": 105.7507097 },
+    { "lat": 21.0063064, "lon": 105.7507793 },
+    { "lat": 21.0062360, "lon": 105.7510626 },
+    { "lat": 21.0062097, "lon": 105.7511682 },
+    { "lat": 21.0061558, "lon": 105.7512941 },
+    { "lat": 21.0060710, "lon": 105.7514921 },
+    { "lat": 21.0055479, "lon": 105.7527140 },
+    { "lat": 21.0053173, "lon": 105.7532525 },
+    { "lat": 21.0051362, "lon": 105.7536756 },
+    { "lat": 21.0051262, "lon": 105.7536989 },
+    { "lat": 21.0051169, "lon": 105.7537206 },
+    { "lat": 21.0050470, "lon": 105.7538839 },
+    { "lat": 21.0050011, "lon": 105.7539147 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 840876883,
+  "bounds": {
+    "minlat": 21.0052162,
+    "minlon": 105.7470658,
+    "maxlat": 21.0060598,
+    "maxlon": 105.7483774
+  },
+  "nodes": [
+    7846192734,
+    9034493505,
+    6670833230,
+    9034493504,
+    9034493503,
+    7846192735,
+    7846192736,
+    9034493521,
+    7846192737,
+    11248521697,
+    11248521698,
+    7846192738,
+    9034493509,
+    9034493508,
+    6670833231,
+    9034493507,
+    9034493506,
+    7846192734
+  ],
+  "geometry": [
+    { "lat": 21.0059224, "lon": 105.7472695 },
+    { "lat": 21.0058858, "lon": 105.7472398 },
+    { "lat": 21.0058785, "lon": 105.7472040 },
+    { "lat": 21.0058731, "lon": 105.7471776 },
+    { "lat": 21.0058931, "lon": 105.7471406 },
+    { "lat": 21.0058816, "lon": 105.7470658 },
+    { "lat": 21.0052162, "lon": 105.7473107 },
+    { "lat": 21.0052231, "lon": 105.7473681 },
+    { "lat": 21.0053596, "lon": 105.7483774 },
+    { "lat": 21.0055302, "lon": 105.7483432 },
+    { "lat": 21.0059408, "lon": 105.7482603 },
+    { "lat": 21.0060598, "lon": 105.7482362 },
+    { "lat": 21.0060437, "lon": 105.7481583 },
+    { "lat": 21.0060007, "lon": 105.7481369 },
+    { "lat": 21.0059929, "lon": 105.7480943 },
+    { "lat": 21.0059831, "lon": 105.7480400 },
+    { "lat": 21.0060168, "lon": 105.7479896 },
+    { "lat": 21.0059224, "lon": 105.7472695 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Tiểu học Tây Mỗ"
+  }
+},
+{
+  "type": "way",
+  "id": 840876905,
+  "bounds": {
+    "minlat": 21.0060730,
+    "minlon": 105.7439333,
+    "maxlat": 21.0071666,
+    "maxlon": 105.7452509
+  },
+  "nodes": [
+    7846192891,
+    7846192892,
+    7846192893,
+    9034493478,
+    9034493477,
+    5680787087,
+    9034493476,
+    7846192894,
+    7846192895,
+    7846192899,
+    7846192891
+  ],
+  "geometry": [
+    { "lat": 21.0071666, "lon": 105.7450544 },
+    { "lat": 21.0066324, "lon": 105.7452509 },
+    { "lat": 21.0064806, "lon": 105.7452151 },
+    { "lat": 21.0063214, "lon": 105.7447846 },
+    { "lat": 21.0063287, "lon": 105.7447163 },
+    { "lat": 21.0063064, "lon": 105.7446341 },
+    { "lat": 21.0062846, "lon": 105.7445795 },
+    { "lat": 21.0062405, "lon": 105.7445946 },
+    { "lat": 21.0060730, "lon": 105.7441503 },
+    { "lat": 21.0068597, "lon": 105.7439333 },
+    { "lat": 21.0071666, "lon": 105.7450544 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "6-9",
+    "name": "Trường Trung học cơ sở Tây Mỗ",
+    "phone": "+842438390045"
+  }
+},
+{
+  "type": "way",
+  "id": 840934114,
+  "bounds": {
+    "minlat": 20.9972005,
+    "minlon": 105.7401505,
+    "maxlat": 21.0026196,
+    "maxlon": 105.7430544
+  },
+  "nodes": [
+    7846666390,
+    7846643319,
+    8564954460,
+    7846643320,
+    8564954411,
+    8564954410,
+    8564954386,
+    8564954387,
+    7846643321,
+    7835293377,
+    7835293379,
+    7835293378,
+    7835293380,
+    7249576601,
+    7846666390
+  ],
+  "geometry": [
+    { "lat": 21.0026196, "lon": 105.7407004 },
+    { "lat": 21.0012543, "lon": 105.7401668 },
+    { "lat": 21.0009922, "lon": 105.7401505 },
+    { "lat": 20.9972005, "lon": 105.7412832 },
+    { "lat": 20.9972753, "lon": 105.7414393 },
+    { "lat": 20.9973684, "lon": 105.7416337 },
+    { "lat": 20.9974037, "lon": 105.7417075 },
+    { "lat": 20.9979535, "lon": 105.7428551 },
+    { "lat": 20.9980490, "lon": 105.7430544 },
+    { "lat": 21.0001469, "lon": 105.7419518 },
+    { "lat": 21.0005897, "lon": 105.7417022 },
+    { "lat": 21.0010325, "lon": 105.7414739 },
+    { "lat": 21.0012330, "lon": 105.7413740 },
+    { "lat": 21.0025204, "lon": 105.7407609 },
+    { "lat": 21.0026196, "lon": 105.7407004 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Công viên Trung tâm",
+    "name:en": "Central Park"
+  }
+},
+{
+  "type": "way",
+  "id": 840934121,
+  "bounds": {
+    "minlat": 21.0025204,
+    "minlon": 105.7407004,
+    "maxlat": 21.0043743,
+    "maxlon": 105.7420815
+  },
+  "nodes": [
+    7846666388,
+    8564954360,
+    8564954361,
+    7846666389,
+    7249576600,
+    7835293381,
+    7249576601,
+    7846666390,
+    7846666391,
+    7846666392,
+    10083749962,
+    10083749963,
+    10083749964,
+    7846666388
+  ],
+  "geometry": [
+    { "lat": 21.0043743, "lon": 105.7416752 },
+    { "lat": 21.0041884, "lon": 105.7419437 },
+    { "lat": 21.0041133, "lon": 105.7418506 },
+    { "lat": 21.0036841, "lon": 105.7420815 },
+    { "lat": 21.0030992, "lon": 105.7414000 },
+    { "lat": 21.0028240, "lon": 105.7410812 },
+    { "lat": 21.0025204, "lon": 105.7407609 },
+    { "lat": 21.0026196, "lon": 105.7407004 },
+    { "lat": 21.0041056, "lon": 105.7412709 },
+    { "lat": 21.0041435, "lon": 105.7413277 },
+    { "lat": 21.0041817, "lon": 105.7414681 },
+    { "lat": 21.0042220, "lon": 105.7415337 },
+    { "lat": 21.0042875, "lon": 105.7416136 },
+    { "lat": 21.0043743, "lon": 105.7416752 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Công viên Thể thao"
+  }
+},
+{
+  "type": "way",
+  "id": 840934123,
+  "bounds": {
+    "minlat": 21.0020378,
+    "minlon": 105.7567097,
+    "maxlat": 21.0032294,
+    "maxlon": 105.7579347
+  },
+  "nodes": [
+    7846666415,
+    7846666416,
+    7846666417,
+    11863850864,
+    11863904475,
+    11863904478,
+    11863904471,
+    11863904474,
+    11863850859,
+    7846666423,
+    7846666425,
+    11387638660,
+    7846666426,
+    7846666427,
+    7846666428,
+    7846666429,
+    7846666415
+  ],
+  "geometry": [
+    { "lat": 21.0032294, "lon": 105.7571472 },
+    { "lat": 21.0030342, "lon": 105.7567097 },
+    { "lat": 21.0025523, "lon": 105.7569312 },
+    { "lat": 21.0020727, "lon": 105.7571636 },
+    { "lat": 21.0020378, "lon": 105.7572946 },
+    { "lat": 21.0021503, "lon": 105.7575381 },
+    { "lat": 21.0022312, "lon": 105.7576610 },
+    { "lat": 21.0022899, "lon": 105.7576894 },
+    { "lat": 21.0023286, "lon": 105.7576701 },
+    { "lat": 21.0023973, "lon": 105.7578274 },
+    { "lat": 21.0025964, "lon": 105.7579347 },
+    { "lat": 21.0028470, "lon": 105.7578192 },
+    { "lat": 21.0029830, "lon": 105.7577463 },
+    { "lat": 21.0029026, "lon": 105.7575408 },
+    { "lat": 21.0030465, "lon": 105.7574759 },
+    { "lat": 21.0029643, "lon": 105.7572667 },
+    { "lat": 21.0032294, "lon": 105.7571472 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "6-9",
+    "name": "Trường Trung học cơ sở Nguyễn Quý Đức"
+  }
+},
+{
+  "type": "way",
+  "id": 840934124,
+  "bounds": {
+    "minlat": 21.0015477,
+    "minlon": 105.7554063,
+    "maxlat": 21.0025164,
+    "maxlon": 105.7568443
+  },
+  "nodes": [
+    7846666432,
+    7846666433,
+    7846666436,
+    7846666442,
+    11897947516,
+    7846666437,
+    7249576582,
+    7249576583,
+    7846666430,
+    7846666432
+  ],
+  "geometry": [
+    { "lat": 21.0021876, "lon": 105.7555003 },
+    { "lat": 21.0015477, "lon": 105.7554063 },
+    { "lat": 21.0016069, "lon": 105.7564778 },
+    { "lat": 21.0016248, "lon": 105.7565636 },
+    { "lat": 21.0016391, "lon": 105.7566452 },
+    { "lat": 21.0017145, "lon": 105.7568290 },
+    { "lat": 21.0019324, "lon": 105.7568443 },
+    { "lat": 21.0025164, "lon": 105.7565821 },
+    { "lat": 21.0024682, "lon": 105.7555669 },
+    { "lat": 21.0021876, "lon": 105.7555003 }
+  ],
+  "tags": {
+    "addr:street": "Ngõ 8 Đường Quang Tiến",
+    "amenity": "school",
+    "education": "school",
+    "grades": "10-12",
+    "name": "Trường Trung học phổ thông Đại Mỗ",
+    "website": "http://thptdaimo.edu.vn"
+  }
+},
+{
+  "type": "way",
+  "id": 896414891,
+  "bounds": {
+    "minlat": 21.0031972,
+    "minlon": 105.7384077,
+    "maxlat": 21.0047120,
+    "maxlon": 105.7400210
+  },
+  "nodes": [
+    8332966759,
+    8332966760,
+    10648115266,
+    10648115267,
+    8332966761,
+    11347894328,
+    11347894327,
+    11347894329,
+    11200062933,
+    11347894326,
+    11347894325,
+    7846643366,
+    7846643365,
+    11347894320,
+    11347894323,
+    11347894324,
+    11347894322,
+    11347894321,
+    8332966759
+  ],
+  "geometry": [
+    { "lat": 21.0047120, "lon": 105.7388076 },
+    { "lat": 21.0043049, "lon": 105.7400210 },
+    { "lat": 21.0038006, "lon": 105.7398232 },
+    { "lat": 21.0035267, "lon": 105.7397158 },
+    { "lat": 21.0031972, "lon": 105.7395866 },
+    { "lat": 21.0032086, "lon": 105.7395548 },
+    { "lat": 21.0032456, "lon": 105.7395455 },
+    { "lat": 21.0032561, "lon": 105.7395161 },
+    { "lat": 21.0032747, "lon": 105.7394647 },
+    { "lat": 21.0033101, "lon": 105.7393623 },
+    { "lat": 21.0032900, "lon": 105.7393256 },
+    { "lat": 21.0036051, "lon": 105.7384394 },
+    { "lat": 21.0036803, "lon": 105.7384077 },
+    { "lat": 21.0041681, "lon": 105.7386003 },
+    { "lat": 21.0041979, "lon": 105.7386669 },
+    { "lat": 21.0043004, "lon": 105.7387060 },
+    { "lat": 21.0044587, "lon": 105.7387669 },
+    { "lat": 21.0045169, "lon": 105.7387332 },
+    { "lat": 21.0047120, "lon": 105.7388076 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "6-9",
+    "name": "Trường Trung học Vinschool",
+    "name:en": "Vinschool Secondary",
+    "website": "https://vinschool.edu.vn/vinschool-smart-city/"
+  }
+},
+{
+  "type": "way",
+  "id": 935868508,
+  "bounds": {
+    "minlat": 20.9984833,
+    "minlon": 105.7594634,
+    "maxlat": 21.0004016,
+    "maxlon": 105.7617300
+  },
+  "nodes": [
+    8672304385,
+    8672304386,
+    8672304387,
+    8672304388,
+    8672304389,
+    8672304390,
+    8672304385
+  ],
+  "geometry": [
+    { "lat": 20.9991921, "lon": 105.7594634 },
+    { "lat": 21.0004016, "lon": 105.7600018 },
+    { "lat": 20.9997698, "lon": 105.7616724 },
+    { "lat": 20.9996565, "lon": 105.7617300 },
+    { "lat": 20.9985143, "lon": 105.7613450 },
+    { "lat": 20.9984833, "lon": 105.7612980 },
+    { "lat": 20.9991921, "lon": 105.7594634 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 935868523,
+  "bounds": {
+    "minlat": 20.9999712,
+    "minlon": 105.7612632,
+    "maxlat": 21.0020044,
+    "maxlon": 105.7620619
+  },
+  "nodes": [
+    8672321760,
+    8672321761,
+    8672321762,
+    8672321763,
+    8672321764,
+    8672321765,
+    11387707276,
+    8672321766,
+    8672321767,
+    11387707287,
+    8672321768,
+    8672321769,
+    8672321770,
+    8672321771,
+    8672321772,
+    8672321773,
+    8672321774,
+    8672321775,
+    8672321776,
+    8672321777,
+    8672321778,
+    8672321779,
+    8672321780,
+    8672321760
+  ],
+  "geometry": [
+    { "lat": 21.0020044, "lon": 105.7614584 },
+    { "lat": 21.0018960, "lon": 105.7612849 },
+    { "lat": 21.0018317, "lon": 105.7612632 },
+    { "lat": 21.0010527, "lon": 105.7617009 },
+    { "lat": 21.0009574, "lon": 105.7617519 },
+    { "lat": 21.0008764, "lon": 105.7617825 },
+    { "lat": 21.0008342, "lon": 105.7617888 },
+    { "lat": 21.0007907, "lon": 105.7617953 },
+    { "lat": 21.0007144, "lon": 105.7617978 },
+    { "lat": 21.0006784, "lon": 105.7617943 },
+    { "lat": 21.0006370, "lon": 105.7617902 },
+    { "lat": 21.0000772, "lon": 105.7616103 },
+    { "lat": 21.0000081, "lon": 105.7616332 },
+    { "lat": 20.9999712, "lon": 105.7617174 },
+    { "lat": 21.0000164, "lon": 105.7618336 },
+    { "lat": 21.0005834, "lon": 105.7620147 },
+    { "lat": 21.0007037, "lon": 105.7620479 },
+    { "lat": 21.0008228, "lon": 105.7620619 },
+    { "lat": 21.0009324, "lon": 105.7620581 },
+    { "lat": 21.0010503, "lon": 105.7620402 },
+    { "lat": 21.0011611, "lon": 105.7620020 },
+    { "lat": 21.0013005, "lon": 105.7619254 },
+    { "lat": 21.0019806, "lon": 105.7615452 },
+    { "lat": 21.0020044, "lon": 105.7614584 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 941188198,
+  "bounds": {
+    "minlat": 21.0068617,
+    "minlon": 105.7345067,
+    "maxlat": 21.0079616,
+    "maxlon": 105.7356362
+  },
+  "nodes": [
+    8716653494,
+    8716653495,
+    14472447393,
+    8716653496,
+    8716653497,
+    8716653498,
+    11395488790,
+    11395488791,
+    8716653499,
+    8716653494
+  ],
+  "geometry": [
+    { "lat": 21.0079551, "lon": 105.7345067 },
+    { "lat": 21.0079616, "lon": 105.7356362 },
+    { "lat": 21.0072518, "lon": 105.7354297 },
+    { "lat": 21.0068617, "lon": 105.7353162 },
+    { "lat": 21.0068878, "lon": 105.7346425 },
+    { "lat": 21.0071255, "lon": 105.7346490 },
+    { "lat": 21.0071287, "lon": 105.7345071 },
+    { "lat": 21.0071673, "lon": 105.7345070 },
+    { "lat": 21.0071679, "lon": 105.7345734 },
+    { "lat": 21.0079551, "lon": 105.7345067 }
+  ],
+  "tags": {
+    "addr:block": "A26",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "school",
+    "education": "school",
+    "email": "lienhe@alphaschool.edu.vn",
+    "grades": "1-12",
+    "name": "Alpha School",
+    "phone": "+84 1900 7330",
+    "website": "https://alphaschool.edu.vn/"
+  }
+},
+{
+  "type": "way",
+  "id": 958803264,
+  "bounds": {
+    "minlat": 20.9881128,
+    "minlon": 105.7228915,
+    "maxlat": 20.9893978,
+    "maxlon": 105.7243770
+  },
+  "nodes": [
+    8871758743,
+    8871758744,
+    8871758764,
+    8871758745,
+    8871758765,
+    8871758746,
+    8871758743
+  ],
+  "geometry": [
+    { "lat": 20.9891587, "lon": 105.7228915 },
+    { "lat": 20.9893978, "lon": 105.7239754 },
+    { "lat": 20.9885546, "lon": 105.7242823 },
+    { "lat": 20.9883002, "lon": 105.7243770 },
+    { "lat": 20.9881621, "lon": 105.7234661 },
+    { "lat": 20.9881128, "lon": 105.7231405 },
+    { "lat": 20.9891587, "lon": 105.7228915 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "10-12",
+    "isced:level": "3",
+    "name": "Trường Trung học phổ thông Hoài Đức B",
+    "name:en": "Hoai Duc B High School",
+    "website": "https://c3hoaiducb.edu.vn"
+  }
+},
+{
+  "type": "way",
+  "id": 965788864,
+  "bounds": {
+    "minlat": 21.0186802,
+    "minlon": 105.7381200,
+    "maxlat": 21.0200320,
+    "maxlon": 105.7393278
+  },
+  "nodes": [
+    8934758362,
+    8934520093,
+    9034493568,
+    8934520094,
+    9034493567,
+    8934758361,
+    8934758362
+  ],
+  "geometry": [
+    { "lat": 21.0200320, "lon": 105.7389323 },
+    { "lat": 21.0189254, "lon": 105.7393278 },
+    { "lat": 21.0187939, "lon": 105.7388942 },
+    { "lat": 21.0186802, "lon": 105.7385192 },
+    { "lat": 21.0190668, "lon": 105.7383717 },
+    { "lat": 21.0197768, "lon": 105.7381200 },
+    { "lat": 21.0200320, "lon": 105.7389323 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "isced:level": "1",
+    "name": "Trường Tiểu học Xuân Phương (phân hiệu 1)",
+    "old_name": "Trường Tiểu học Lý Nam Đế"
+  }
+},
+{
+  "type": "way",
+  "id": 965815444,
+  "bounds": {
+    "minlat": 21.0255814,
+    "minlon": 105.7376720,
+    "maxlat": 21.0264055,
+    "maxlon": 105.7389941
+  },
+  "nodes": [
+    8934768743,
+    8934768744,
+    8934768745,
+    8934768746,
+    12622859219,
+    12622859218,
+    8934768747,
+    12622859217,
+    8934768748,
+    8934768749,
+    12622859216,
+    8934768750,
+    8934768751,
+    8934768752,
+    8934768754,
+    12622859220,
+    8934768755,
+    9034493155,
+    8934768743
+  ],
+  "geometry": [
+    { "lat": 21.0256935, "lon": 105.7389941 },
+    { "lat": 21.0263543, "lon": 105.7387419 },
+    { "lat": 21.0263128, "lon": 105.7386165 },
+    { "lat": 21.0263953, "lon": 105.7385250 },
+    { "lat": 21.0264055, "lon": 105.7384819 },
+    { "lat": 21.0263953, "lon": 105.7384138 },
+    { "lat": 21.0263249, "lon": 105.7382241 },
+    { "lat": 21.0263939, "lon": 105.7381884 },
+    { "lat": 21.0264000, "lon": 105.7380916 },
+    { "lat": 21.0262931, "lon": 105.7377521 },
+    { "lat": 21.0262447, "lon": 105.7376720 },
+    { "lat": 21.0260663, "lon": 105.7377216 },
+    { "lat": 21.0257772, "lon": 105.7378417 },
+    { "lat": 21.0257797, "lon": 105.7383179 },
+    { "lat": 21.0257530, "lon": 105.7384635 },
+    { "lat": 21.0257118, "lon": 105.7385402 },
+    { "lat": 21.0255814, "lon": 105.7386889 },
+    { "lat": 21.0256178, "lon": 105.7387735 },
+    { "lat": 21.0256935, "lon": 105.7389941 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Tiểu học Xuân Phương"
+  }
+},
+{
+  "type": "way",
+  "id": 965816271,
+  "bounds": {
+    "minlat": 21.0197768,
+    "minlon": 105.7378908,
+    "maxlat": 21.0211455,
+    "maxlon": 105.7389323
+  },
+  "nodes": [
+    8934758361,
+    8934758362,
+    8934758363,
+    8934758364,
+    8934758365,
+    8934758366,
+    5707231450,
+    8934758361
+  ],
+  "geometry": [
+    { "lat": 21.0197768, "lon": 105.7381200 },
+    { "lat": 21.0200320, "lon": 105.7389323 },
+    { "lat": 21.0211455, "lon": 105.7385502 },
+    { "lat": 21.0209818, "lon": 105.7380789 },
+    { "lat": 21.0206444, "lon": 105.7379733 },
+    { "lat": 21.0204156, "lon": 105.7378908 },
+    { "lat": 21.0202140, "lon": 105.7379632 },
+    { "lat": 21.0197768, "lon": 105.7381200 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "isced:level": "2",
+    "name": "Trường Trung học cơ sở Xuân Phương (phân hiệu 2)",
+    "name:en": "Xuan Phuong Secondary School (campus 2)",
+    "old_name": "Trường Trung học cơ sở Lý Nam Đế"
+  }
+},
+{
+  "type": "way",
+  "id": 966204400,
+  "bounds": {
+    "minlat": 20.9878502,
+    "minlon": 105.7443972,
+    "maxlat": 20.9889316,
+    "maxlon": 105.7456264
+  },
+  "nodes": [
+    5683681718,
+    8939007183,
+    8939007184,
+    8939007185,
+    8939007186,
+    8939007187,
+    8939007188,
+    8939007189,
+    8939007190,
+    8939007191,
+    8939007192,
+    5683681718
+  ],
+  "geometry": [
+    { "lat": 20.9882984, "lon": 105.7446229 },
+    { "lat": 20.9882655, "lon": 105.7446453 },
+    { "lat": 20.9882076, "lon": 105.7446382 },
+    { "lat": 20.9878602, "lon": 105.7448968 },
+    { "lat": 20.9878502, "lon": 105.7449558 },
+    { "lat": 20.9883548, "lon": 105.7456264 },
+    { "lat": 20.9884136, "lon": 105.7456251 },
+    { "lat": 20.9889316, "lon": 105.7451921 },
+    { "lat": 20.9886639, "lon": 105.7443972 },
+    { "lat": 20.9883556, "lon": 105.7445739 },
+    { "lat": 20.9883490, "lon": 105.7445934 },
+    { "lat": 20.9882984, "lon": 105.7446229 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Hà Đông",
+    "addr:subdistrict": "Dương Nội",
+    "amenity": "school",
+    "education": "school",
+    "grades": "1-5",
+    "name": "Trường Tiểu học Trần Quốc Toản"
+  }
+},
+{
+  "type": "way",
+  "id": 967020813,
+  "bounds": {
+    "minlat": 21.0165542,
+    "minlon": 105.7389701,
+    "maxlat": 21.0173632,
+    "maxlon": 105.7396062
+  },
+  "nodes": [
+    8946589746,
+    8946589747,
+    14173396697,
+    14173396696,
+    14173396695,
+    8946589748,
+    14173396694,
+    14173396693,
+    8946589749,
+    8946589746
+  ],
+  "geometry": [
+    { "lat": 21.0171822, "lon": 105.7389701 },
+    { "lat": 21.0173632, "lon": 105.7394005 },
+    { "lat": 21.0172277, "lon": 105.7395512 },
+    { "lat": 21.0170299, "lon": 105.7396062 },
+    { "lat": 21.0169886, "lon": 105.7394680 },
+    { "lat": 21.0168755, "lon": 105.7395202 },
+    { "lat": 21.0168234, "lon": 105.7393903 },
+    { "lat": 21.0166569, "lon": 105.7394680 },
+    { "lat": 21.0165542, "lon": 105.7391826 },
+    { "lat": 21.0171822, "lon": 105.7389701 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Nam Từ Liêm",
+    "old_name": "Trường Mầm non Tây Mỗ B"
+  }
+},
+{
+  "type": "way",
+  "id": 967022598,
+  "bounds": {
+    "minlat": 21.0153319,
+    "minlon": 105.7373459,
+    "maxlat": 21.0160211,
+    "maxlon": 105.7381834
+  },
+  "nodes": [
+    8946594127,
+    8946594128,
+    8946594129,
+    8946594130,
+    8946594127
+  ],
+  "geometry": [
+    { "lat": 21.0157800, "lon": 105.7373459 },
+    { "lat": 21.0160211, "lon": 105.7380033 },
+    { "lat": 21.0155681, "lon": 105.7381834 },
+    { "lat": 21.0153319, "lon": 105.7375651 },
+    { "lat": 21.0157800, "lon": 105.7373459 }
+  ],
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Chợ làng Miêu Nha"
+  }
+},
+{
+  "type": "way",
+  "id": 973038813,
+  "bounds": {
+    "minlat": 20.9919257,
+    "minlon": 105.7681295,
+    "maxlat": 20.9931951,
+    "maxlon": 105.7694794
+  },
+  "nodes": [
+    9006185739,
+    9006185740,
+    9006185741,
+    9006185742,
+    9006185743,
+    9006185744,
+    9006185745,
+    9006185746,
+    9006185739
+  ],
+  "geometry": [
+    { "lat": 20.9924680, "lon": 105.7681295 },
+    { "lat": 20.9931951, "lon": 105.7687966 },
+    { "lat": 20.9926491, "lon": 105.7694794 },
+    { "lat": 20.9919257, "lon": 105.7688158 },
+    { "lat": 20.9921567, "lon": 105.7685268 },
+    { "lat": 20.9922054, "lon": 105.7685224 },
+    { "lat": 20.9922866, "lon": 105.7684051 },
+    { "lat": 20.9922805, "lon": 105.7683638 },
+    { "lat": 20.9924680, "lon": 105.7681295 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Nam Từ Liêm",
+    "addr:subdistrict": "Đại Mỗ",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Đại Mỗ B",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 973038814,
+  "bounds": {
+    "minlat": 20.9913525,
+    "minlon": 105.7688158,
+    "maxlat": 20.9926491,
+    "maxlon": 105.7701169
+  },
+  "nodes": [
+    9006185742,
+    9006185741,
+    9006185748,
+    9006185749,
+    9006185742
+  ],
+  "geometry": [
+    { "lat": 20.9919257, "lon": 105.7688158 },
+    { "lat": 20.9926491, "lon": 105.7694794 },
+    { "lat": 20.9921099, "lon": 105.7701169 },
+    { "lat": 20.9913525, "lon": 105.7694796 },
+    { "lat": 20.9919257, "lon": 105.7688158 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "6-9",
+    "name": "Trường Trung học cơ sở Đại Mỗ"
+  }
+},
+{
+  "type": "way",
+  "id": 973038815,
+  "bounds": {
+    "minlat": 20.9946250,
+    "minlon": 105.7519509,
+    "maxlat": 20.9956021,
+    "maxlon": 105.7527762
+  },
+  "nodes": [
+    9006185763,
+    9006185754,
+    9006185756,
+    9006185757,
+    9006185760,
+    9006185784,
+    9006185758,
+    9006185759,
+    9006185761,
+    9006185762,
+    9006185764,
+    9006185769,
+    9006185763
+  ],
+  "geometry": [
+    { "lat": 20.9956021, "lon": 105.7520323 },
+    { "lat": 20.9951485, "lon": 105.7519509 },
+    { "lat": 20.9946250, "lon": 105.7521249 },
+    { "lat": 20.9946657, "lon": 105.7522509 },
+    { "lat": 20.9946488, "lon": 105.7526279 },
+    { "lat": 20.9946504, "lon": 105.7526457 },
+    { "lat": 20.9946616, "lon": 105.7527762 },
+    { "lat": 20.9948230, "lon": 105.7527487 },
+    { "lat": 20.9948444, "lon": 105.7526207 },
+    { "lat": 20.9950878, "lon": 105.7526728 },
+    { "lat": 20.9955210, "lon": 105.7526871 },
+    { "lat": 20.9955688, "lon": 105.7526880 },
+    { "lat": 20.9956021, "lon": 105.7520323 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Nam Từ Liêm",
+    "addr:subdistrict": "Đại Mỗ",
+    "amenity": "school",
+    "education": "school",
+    "grades": "1-5",
+    "name": "Trường Tiểu học Đại Mỗ"
+  }
+},
+{
+  "type": "way",
+  "id": 973038821,
+  "bounds": {
+    "minlat": 20.9919770,
+    "minlon": 105.7548012,
+    "maxlat": 20.9929403,
+    "maxlon": 105.7556104
+  },
+  "nodes": [
+    9006185785,
+    9006185786,
+    9006185787,
+    9006185788,
+    9006185789,
+    9006185794,
+    9006185790,
+    9006185791,
+    9006185792,
+    9006185785
+  ],
+  "geometry": [
+    { "lat": 20.9923816, "lon": 105.7548012 },
+    { "lat": 20.9925416, "lon": 105.7549665 },
+    { "lat": 20.9926492, "lon": 105.7551039 },
+    { "lat": 20.9927986, "lon": 105.7550693 },
+    { "lat": 20.9929403, "lon": 105.7552874 },
+    { "lat": 20.9926633, "lon": 105.7555158 },
+    { "lat": 20.9925741, "lon": 105.7555894 },
+    { "lat": 20.9923205, "lon": 105.7556104 },
+    { "lat": 20.9919770, "lon": 105.7551018 },
+    { "lat": 20.9923816, "lon": 105.7548012 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Nam Từ Liêm",
+    "addr:subdistrict": "Đại Mỗ",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Đại Mỗ A",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 973038860,
+  "bounds": {
+    "minlat": 20.9863060,
+    "minlon": 105.7514748,
+    "maxlat": 20.9893747,
+    "maxlon": 105.7535739
+  },
+  "nodes": [
+    9006185993,
+    13711392451,
+    7053674224,
+    7053674225,
+    9006185994,
+    9006186009,
+    13711392450,
+    9006185995,
+    9006185996,
+    9006185997,
+    9006186006,
+    8332798666,
+    9006185998,
+    9006185993
+  ],
+  "geometry": [
+    { "lat": 20.9882297, "lon": 105.7514748 },
+    { "lat": 20.9886160, "lon": 105.7519581 },
+    { "lat": 20.9893537, "lon": 105.7528808 },
+    { "lat": 20.9893747, "lon": 105.7529800 },
+    { "lat": 20.9893348, "lon": 105.7530120 },
+    { "lat": 20.9880189, "lon": 105.7532822 },
+    { "lat": 20.9870361, "lon": 105.7534840 },
+    { "lat": 20.9865984, "lon": 105.7535739 },
+    { "lat": 20.9863060, "lon": 105.7531999 },
+    { "lat": 20.9863213, "lon": 105.7531385 },
+    { "lat": 20.9871918, "lon": 105.7523532 },
+    { "lat": 20.9877298, "lon": 105.7518678 },
+    { "lat": 20.9881634, "lon": 105.7514766 },
+    { "lat": 20.9882297, "lon": 105.7514748 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Hà Đông",
+    "addr:subdistrict": "Dương Nội",
+    "amenity": "school",
+    "education": "school",
+    "grades": "1-12",
+    "name": "Trường Phổ thông Quốc tế Việt Nam",
+    "name:en": "Vietnam International School (VIS)"
+  }
+},
+{
+  "type": "way",
+  "id": 974924299,
+  "bounds": {
+    "minlat": 20.9995283,
+    "minlon": 105.7370613,
+    "maxlat": 21.0008289,
+    "maxlon": 105.7387319
+  },
+  "nodes": [
+    9022175201,
+    11347894316,
+    9022175202,
+    11099468598,
+    9022175203,
+    11099468597,
+    11347894313,
+    9022175204,
+    11347894315,
+    11347894314,
+    11347894312,
+    11347894311,
+    11347894310,
+    9022175205,
+    9022175201
+  ],
+  "geometry": [
+    { "lat": 21.0007783, "lon": 105.7372701 },
+    { "lat": 21.0003053, "lon": 105.7370928 },
+    { "lat": 21.0002215, "lon": 105.7370613 },
+    { "lat": 20.9999674, "lon": 105.7378413 },
+    { "lat": 20.9995283, "lon": 105.7379572 },
+    { "lat": 20.9997122, "lon": 105.7387319 },
+    { "lat": 21.0004098, "lon": 105.7385262 },
+    { "lat": 21.0003691, "lon": 105.7385135 },
+    { "lat": 21.0004003, "lon": 105.7384238 },
+    { "lat": 21.0006551, "lon": 105.7376941 },
+    { "lat": 21.0006852, "lon": 105.7376079 },
+    { "lat": 21.0007178, "lon": 105.7376199 },
+    { "lat": 21.0007525, "lon": 105.7375840 },
+    { "lat": 21.0008289, "lon": 105.7373517 },
+    { "lat": 21.0007783, "lon": 105.7372701 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Vinschool",
+    "name:en": "Vinschool Kindergarten",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 976255132,
+  "bounds": {
+    "minlat": 21.0230378,
+    "minlon": 105.7348215,
+    "maxlat": 21.0257797,
+    "maxlon": 105.7390951
+  },
+  "nodes": [
+    9034493139,
+    9034493140,
+    9034493141,
+    10917684844,
+    10917684845,
+    9034493144,
+    9034493145,
+    9034493146,
+    9034493147,
+    9034493148,
+    9034493149,
+    9034493150,
+    9034493151,
+    9034493152,
+    9034493153,
+    9034493154,
+    9034493155,
+    8934768755,
+    12622859220,
+    8934768754,
+    8934768752,
+    8934768751,
+    9034493156,
+    9034493157,
+    9034493158,
+    9034493159,
+    9034493139
+  ],
+  "geometry": [
+    { "lat": 21.0249671, "lon": 105.7348215 },
+    { "lat": 21.0236102, "lon": 105.7367155 },
+    { "lat": 21.0236879, "lon": 105.7367833 },
+    { "lat": 21.0236850, "lon": 105.7368804 },
+    { "lat": 21.0236936, "lon": 105.7369643 },
+    { "lat": 21.0236879, "lon": 105.7370266 },
+    { "lat": 21.0235470, "lon": 105.7370297 },
+    { "lat": 21.0234320, "lon": 105.7375378 },
+    { "lat": 21.0231100, "lon": 105.7383140 },
+    { "lat": 21.0230639, "lon": 105.7386044 },
+    { "lat": 21.0230378, "lon": 105.7387304 },
+    { "lat": 21.0241735, "lon": 105.7390605 },
+    { "lat": 21.0249908, "lon": 105.7390951 },
+    { "lat": 21.0251738, "lon": 105.7390928 },
+    { "lat": 21.0253133, "lon": 105.7390555 },
+    { "lat": 21.0254701, "lon": 105.7389551 },
+    { "lat": 21.0256178, "lon": 105.7387735 },
+    { "lat": 21.0255814, "lon": 105.7386889 },
+    { "lat": 21.0257118, "lon": 105.7385402 },
+    { "lat": 21.0257530, "lon": 105.7384635 },
+    { "lat": 21.0257797, "lon": 105.7383179 },
+    { "lat": 21.0257772, "lon": 105.7378417 },
+    { "lat": 21.0257490, "lon": 105.7375430 },
+    { "lat": 21.0257642, "lon": 105.7350946 },
+    { "lat": 21.0255290, "lon": 105.7350316 },
+    { "lat": 21.0250994, "lon": 105.7348738 },
+    { "lat": 21.0249671, "lon": 105.7348215 }
+  ],
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "Trường Đào tạo và Phát triển Nguồn nhân lực VietinBank",
+    "operator": "VietinBank",
+    "operator:type": "bank"
+  }
+},
+{
+  "type": "way",
+  "id": 1004201151,
+  "bounds": {
+    "minlat": 21.0244205,
+    "minlon": 105.7713026,
+    "maxlat": 21.0247995,
+    "maxlon": 105.7718248
+  },
+  "nodes": [
+    9265533713,
+    9265533714,
+    9265569074,
+    9265533715,
+    9265533716,
+    9265533713
+  ],
+  "geometry": [
+    { "lat": 21.0245534, "lon": 105.7713026 },
+    { "lat": 21.0247867, "lon": 105.7716170 },
+    { "lat": 21.0247995, "lon": 105.7717711 },
+    { "lat": 21.0247540, "lon": 105.7718248 },
+    { "lat": 21.0244205, "lon": 105.7713822 },
+    { "lat": 21.0245534, "lon": 105.7713026 }
+  ],
+  "tags": {
+    "amenity": "clinic",
+    "building": "house",
+    "healthcare": "clinic",
+    "name": "Dãy Nhà D - Chung cư 789"
+  }
+},
+{
+  "type": "way",
+  "id": 1011384362,
+  "bounds": {
+    "minlat": 21.0068037,
+    "minlon": 105.7464456,
+    "maxlat": 21.0088315,
+    "maxlon": 105.7481642
+  },
+  "nodes": [
+    11104383588,
+    9331348865,
+    9331348870,
+    11379083982,
+    9331348871,
+    9331348872,
+    11379083983,
+    12299624544,
+    9331348873,
+    12299624529,
+    9331348874,
+    12299624530,
+    9331348875,
+    9331348876,
+    12299624531,
+    11379083984,
+    11379083985,
+    12299624525,
+    9331348878,
+    11379083986,
+    12299624528,
+    9331348879,
+    9331348880,
+    11104383589,
+    12299624524,
+    12299624526,
+    11104383588
+  ],
+  "geometry": [
+    { "lat": 21.0088315, "lon": 105.7464456 },
+    { "lat": 21.0069453, "lon": 105.7465421 },
+    { "lat": 21.0069859, "lon": 105.7469290 },
+    { "lat": 21.0069724, "lon": 105.7471437 },
+    { "lat": 21.0069657, "lon": 105.7472502 },
+    { "lat": 21.0069017, "lon": 105.7475389 },
+    { "lat": 21.0068932, "lon": 105.7475803 },
+    { "lat": 21.0068856, "lon": 105.7476216 },
+    { "lat": 21.0068645, "lon": 105.7477364 },
+    { "lat": 21.0068406, "lon": 105.7477540 },
+    { "lat": 21.0068037, "lon": 105.7479391 },
+    { "lat": 21.0068156, "lon": 105.7480313 },
+    { "lat": 21.0068594, "lon": 105.7481146 },
+    { "lat": 21.0069058, "lon": 105.7481642 },
+    { "lat": 21.0073704, "lon": 105.7480151 },
+    { "lat": 21.0074117, "lon": 105.7480018 },
+    { "lat": 21.0078153, "lon": 105.7478780 },
+    { "lat": 21.0080112, "lon": 105.7478149 },
+    { "lat": 21.0081858, "lon": 105.7477289 },
+    { "lat": 21.0082728, "lon": 105.7476753 },
+    { "lat": 21.0082928, "lon": 105.7476570 },
+    { "lat": 21.0085012, "lon": 105.7474645 },
+    { "lat": 21.0086292, "lon": 105.7472969 },
+    { "lat": 21.0087178, "lon": 105.7471435 },
+    { "lat": 21.0087974, "lon": 105.7469568 },
+    { "lat": 21.0088005, "lon": 105.7469093 },
+    { "lat": 21.0088315, "lon": 105.7464456 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Nam Từ Liêm",
+    "addr:province": "Hà Nội",
+    "addr:street": "Đường Tây Mỗ",
+    "addr:subdistrict": "Tây Mỗ",
+    "amenity": "hospital",
+    "contact:facebook": "https://www.facebook.com/Vinmec/",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Bệnh viện Đa khoa Quốc tế Vinmec Smart City",
+    "name:en": "Vinmec Smart City International Hospital",
+    "operator": "Công ty Cổ phần Bệnh viện Đa khoa Quốc tế Vinmec",
+    "operator:type": "private",
+    "phone": "+84 24 3208 5678",
+    "start_date": "2024-10-21",
+    "website": "https://www.vinmec.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1030860268,
+  "bounds": {
+    "minlat": 21.0192981,
+    "minlon": 105.7708788,
+    "maxlat": 21.0197105,
+    "maxlon": 105.7714225
+  },
+  "nodes": [
+    9502123206,
+    9502166621,
+    9502123207,
+    9502123208,
+    9502123209,
+    9502123210,
+    11400031765,
+    9502123212,
+    9502123206
+  ],
+  "geometry": [
+    { "lat": 21.0196228, "lon": 105.7708788 },
+    { "lat": 21.0196850, "lon": 105.7710368 },
+    { "lat": 21.0197105, "lon": 105.7711014 },
+    { "lat": 21.0197030, "lon": 105.7714045 },
+    { "lat": 21.0194826, "lon": 105.7713991 },
+    { "lat": 21.0193249, "lon": 105.7714225 },
+    { "lat": 21.0192981, "lon": 105.7713353 },
+    { "lat": 21.0193067, "lon": 105.7710441 },
+    { "lat": 21.0196228, "lon": 105.7708788 }
+  ],
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Trạm y tế phường Mỹ Đình 1"
+  }
+},
+{
+  "type": "way",
+  "id": 1044486077,
+  "bounds": {
+    "minlat": 20.9845609,
+    "minlon": 105.7383364,
+    "maxlat": 20.9860394,
+    "maxlon": 105.7391883
+  },
+  "nodes": [
+    9610894110,
+    9610894111,
+    9610894112,
+    9610894113,
+    9610894114,
+    9610894110
+  ],
+  "geometry": [
+    { "lat": 20.9845609, "lon": 105.7386733 },
+    { "lat": 20.9847252, "lon": 105.7391883 },
+    { "lat": 20.9860394, "lon": 105.7383879 },
+    { "lat": 20.9860234, "lon": 105.7383364 },
+    { "lat": 20.9851820, "lon": 105.7384931 },
+    { "lat": 20.9845609, "lon": 105.7386733 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Vườn hoa"
+  }
+},
+{
+  "type": "way",
+  "id": 1068888906,
+  "bounds": {
+    "minlat": 21.0075011,
+    "minlon": 105.7377353,
+    "maxlat": 21.0089388,
+    "maxlon": 105.7389964
+  },
+  "nodes": [
+    11381970125,
+    9811836127,
+    11381970121,
+    9811836128,
+    11381970122,
+    11381970123,
+    11381970124,
+    11381970125
+  ],
+  "geometry": [
+    { "lat": 21.0086020, "lon": 105.7389964 },
+    { "lat": 21.0089388, "lon": 105.7380260 },
+    { "lat": 21.0082090, "lon": 105.7377353 },
+    { "lat": 21.0081681, "lon": 105.7377578 },
+    { "lat": 21.0079508, "lon": 105.7383843 },
+    { "lat": 21.0076086, "lon": 105.7382481 },
+    { "lat": 21.0075011, "lon": 105.7385580 },
+    { "lat": 21.0086020, "lon": 105.7389964 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1077029464,
+  "bounds": {
+    "minlat": 21.0192463,
+    "minlon": 105.7489756,
+    "maxlat": 21.0218338,
+    "maxlon": 105.7510723
+  },
+  "nodes": [
+    9875849039,
+    9875849040,
+    9875849041,
+    9875849042,
+    9875849043,
+    9875849044,
+    9875849045,
+    9875849046,
+    12622843389,
+    9875849039
+  ],
+  "geometry": [
+    { "lat": 21.0218338, "lon": 105.7491058 },
+    { "lat": 21.0211764, "lon": 105.7509978 },
+    { "lat": 21.0210727, "lon": 105.7510723 },
+    { "lat": 21.0192463, "lon": 105.7503577 },
+    { "lat": 21.0197478, "lon": 105.7489756 },
+    { "lat": 21.0209628, "lon": 105.7490083 },
+    { "lat": 21.0211683, "lon": 105.7491230 },
+    { "lat": 21.0212326, "lon": 105.7490450 },
+    { "lat": 21.0217904, "lon": 105.7490240 },
+    { "lat": 21.0218338, "lon": 105.7491058 }
+  ],
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "Trường Cao đẳng Công nghệ cao Hà Nội (Cơ sở 1)"
+  }
+},
+{
+  "type": "way",
+  "id": 1087033032,
+  "bounds": {
+    "minlat": 21.0189122,
+    "minlon": 105.7623128,
+    "maxlat": 21.0249604,
+    "maxlon": 105.7695753
+  },
+  "nodes": [
+    9959935071,
+    11400031516,
+    9959935072,
+    9959935073,
+    9959935074,
+    9959935075,
+    13476302313,
+    9959935076,
+    9959935077,
+    9959935078,
+    9959935079,
+    9959935080,
+    9959935081,
+    9959935082,
+    9959935083,
+    5406185876,
+    5406185877,
+    14276392011,
+    5406185873,
+    14276392013,
+    14254784042,
+    5406185874,
+    13333027241,
+    3516749616,
+    14254696087,
+    3516749617,
+    9959935084,
+    9959935085,
+    9959935086,
+    11400031518,
+    9959935087,
+    11400031517,
+    9959935088,
+    9959935071
+  ],
+  "geometry": [
+    { "lat": 21.0195143, "lon": 105.7623420 },
+    { "lat": 21.0194908, "lon": 105.7624508 },
+    { "lat": 21.0194310, "lon": 105.7626326 },
+    { "lat": 21.0192693, "lon": 105.7630151 },
+    { "lat": 21.0189796, "lon": 105.7636647 },
+    { "lat": 21.0189122, "lon": 105.7638704 },
+    { "lat": 21.0189165, "lon": 105.7642840 },
+    { "lat": 21.0189173, "lon": 105.7643611 },
+    { "lat": 21.0189661, "lon": 105.7649512 },
+    { "lat": 21.0191649, "lon": 105.7654871 },
+    { "lat": 21.0192042, "lon": 105.7658525 },
+    { "lat": 21.0192034, "lon": 105.7660132 },
+    { "lat": 21.0195554, "lon": 105.7660136 },
+    { "lat": 21.0205752, "lon": 105.7659499 },
+    { "lat": 21.0210616, "lon": 105.7659441 },
+    { "lat": 21.0210053, "lon": 105.7676895 },
+    { "lat": 21.0209804, "lon": 105.7695696 },
+    { "lat": 21.0218905, "lon": 105.7695725 },
+    { "lat": 21.0227978, "lon": 105.7695753 },
+    { "lat": 21.0229673, "lon": 105.7689972 },
+    { "lat": 21.0234432, "lon": 105.7673739 },
+    { "lat": 21.0234677, "lon": 105.7672904 },
+    { "lat": 21.0237321, "lon": 105.7666044 },
+    { "lat": 21.0238645, "lon": 105.7662610 },
+    { "lat": 21.0239191, "lon": 105.7660901 },
+    { "lat": 21.0245544, "lon": 105.7641020 },
+    { "lat": 21.0249604, "lon": 105.7628086 },
+    { "lat": 21.0239320, "lon": 105.7625668 },
+    { "lat": 21.0231501, "lon": 105.7624346 },
+    { "lat": 21.0224791, "lon": 105.7623353 },
+    { "lat": 21.0221935, "lon": 105.7623128 },
+    { "lat": 21.0215702, "lon": 105.7623316 },
+    { "lat": 21.0207795, "lon": 105.7623159 },
+    { "lat": 21.0195143, "lon": 105.7623420 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Khu liên hợp Thể thao Quốc gia",
+    "name:en": "National Sports Complex"
+  }
+},
+{
+  "type": "way",
+  "id": 1101783086,
+  "bounds": {
+    "minlat": 21.0034247,
+    "minlon": 105.7565668,
+    "maxlat": 21.0039021,
+    "maxlon": 105.7571277
+  },
+  "nodes": [
+    10082354474,
+    10082354475,
+    10082354476,
+    10082354477,
+    10082395368,
+    10082354478,
+    10082354479,
+    10082354480,
+    10082395369,
+    10082354481,
+    10082354482,
+    10082354483,
+    10082354484,
+    10082354516,
+    10082354474
+  ],
+  "geometry": [
+    { "lat": 21.0038384, "lon": 105.7565668 },
+    { "lat": 21.0038738, "lon": 105.7565835 },
+    { "lat": 21.0038934, "lon": 105.7566072 },
+    { "lat": 21.0039021, "lon": 105.7566412 },
+    { "lat": 21.0038706, "lon": 105.7567953 },
+    { "lat": 21.0038063, "lon": 105.7571095 },
+    { "lat": 21.0037973, "lon": 105.7571213 },
+    { "lat": 21.0037833, "lon": 105.7571277 },
+    { "lat": 21.0036285, "lon": 105.7570585 },
+    { "lat": 21.0035820, "lon": 105.7570376 },
+    { "lat": 21.0035599, "lon": 105.7570194 },
+    { "lat": 21.0035469, "lon": 105.7570001 },
+    { "lat": 21.0034247, "lon": 105.7567769 },
+    { "lat": 21.0035597, "lon": 105.7567083 },
+    { "lat": 21.0038384, "lon": 105.7565668 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1117407768,
+  "bounds": {
+    "minlat": 21.0171347,
+    "minlon": 105.7231111,
+    "maxlat": 21.0189885,
+    "maxlon": 105.7270123
+  },
+  "nodes": [
+    10219833718,
+    14253371393,
+    10219833725,
+    10219833724,
+    10219833723,
+    14387922991,
+    10219833722,
+    14253371394,
+    10219833781,
+    10219833737,
+    10219833719,
+    10219833736,
+    10219833720,
+    10219833728,
+    14253371391,
+    14253371390,
+    14253371389,
+    14396069758,
+    14253371388,
+    14253371387,
+    14253371386,
+    10219833758,
+    13771042044,
+    10219833721,
+    10219833718
+  ],
+  "geometry": [
+    { "lat": 21.0189885, "lon": 105.7245118 },
+    { "lat": 21.0188381, "lon": 105.7245023 },
+    { "lat": 21.0188407, "lon": 105.7242832 },
+    { "lat": 21.0188935, "lon": 105.7231451 },
+    { "lat": 21.0179466, "lon": 105.7231111 },
+    { "lat": 21.0179024, "lon": 105.7240580 },
+    { "lat": 21.0178946, "lon": 105.7242256 },
+    { "lat": 21.0178888, "lon": 105.7243285 },
+    { "lat": 21.0178830, "lon": 105.7244439 },
+    { "lat": 21.0177536, "lon": 105.7244365 },
+    { "lat": 21.0172052, "lon": 105.7244024 },
+    { "lat": 21.0171522, "lon": 105.7252710 },
+    { "lat": 21.0171347, "lon": 105.7256257 },
+    { "lat": 21.0173166, "lon": 105.7256391 },
+    { "lat": 21.0175921, "lon": 105.7256552 },
+    { "lat": 21.0175773, "lon": 105.7259282 },
+    { "lat": 21.0175240, "lon": 105.7269859 },
+    { "lat": 21.0178796, "lon": 105.7270080 },
+    { "lat": 21.0179799, "lon": 105.7270123 },
+    { "lat": 21.0180270, "lon": 105.7259604 },
+    { "lat": 21.0181015, "lon": 105.7259657 },
+    { "lat": 21.0181190, "lon": 105.7256819 },
+    { "lat": 21.0183226, "lon": 105.7256989 },
+    { "lat": 21.0189204, "lon": 105.7257396 },
+    { "lat": 21.0189885, "lon": 105.7245118 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:province": "thành phố Hà Nội",
+    "addr:subdistrict": "Xã Sơn Đồng",
+    "amenity": "school",
+    "education": "school",
+    "grades": "1-12",
+    "name": "St. Paul American School Hanoi",
+    "name:vi": "Trường Quốc tế Mỹ St. Paul",
+    "religion": "none",
+    "website": "https://www.stpaulhanoi.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1117758768,
+  "bounds": {
+    "minlat": 21.0165449,
+    "minlon": 105.7220663,
+    "maxlat": 21.0169966,
+    "maxlon": 105.7222775
+  },
+  "nodes": [
+    10223097010,
+    10223097011,
+    10223097012,
+    10223097013,
+    10223097010
+  ],
+  "geometry": [
+    { "lat": 21.0169966, "lon": 105.7220907 },
+    { "lat": 21.0165539, "lon": 105.7220663 },
+    { "lat": 21.0165449, "lon": 105.7222530 },
+    { "lat": 21.0169876, "lon": 105.7222775 },
+    { "lat": 21.0169966, "lon": 105.7220907 }
+  ],
+  "tags": {
+    "amenity": "marketplace"
+  }
+},
+{
+  "type": "way",
+  "id": 1117758769,
+  "bounds": {
+    "minlat": 21.0158222,
+    "minlon": 105.7220354,
+    "maxlat": 21.0164441,
+    "maxlon": 105.7222426
+  },
+  "nodes": [
+    10223097014,
+    10223097015,
+    10223097016,
+    10223103317,
+    10223097014
+  ],
+  "geometry": [
+    { "lat": 21.0164441, "lon": 105.7220662 },
+    { "lat": 21.0164364, "lon": 105.7222426 },
+    { "lat": 21.0158222, "lon": 105.7222120 },
+    { "lat": 21.0158299, "lon": 105.7220354 },
+    { "lat": 21.0164441, "lon": 105.7220662 }
+  ],
+  "tags": {
+    "amenity": "marketplace"
+  }
+},
+{
+  "type": "way",
+  "id": 1143839539,
+  "bounds": {
+    "minlat": 21.0029398,
+    "minlon": 105.7395866,
+    "maxlat": 21.0038006,
+    "maxlon": 105.7406331
+  },
+  "nodes": [
+    8332966761,
+    10648115269,
+    10648115263,
+    10648115264,
+    10648115265,
+    10648115266,
+    10648115267,
+    8332966761
+  ],
+  "geometry": [
+    { "lat": 21.0031972, "lon": 105.7395866 },
+    { "lat": 21.0031348, "lon": 105.7397677 },
+    { "lat": 21.0029398, "lon": 105.7403337 },
+    { "lat": 21.0029779, "lon": 105.7404207 },
+    { "lat": 21.0035217, "lon": 105.7406331 },
+    { "lat": 21.0038006, "lon": 105.7398232 },
+    { "lat": 21.0035267, "lon": 105.7397158 },
+    { "lat": 21.0031972, "lon": 105.7395866 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1190941790,
+  "bounds": {
+    "minlat": 21.0257943,
+    "minlon": 105.7640769,
+    "maxlat": 21.0267132,
+    "maxlon": 105.7655414
+  },
+  "nodes": [
+    11057815466,
+    11057815467,
+    11057815468,
+    11057815469,
+    11057815470,
+    11057815471,
+    11057815472,
+    11057815473,
+    11057815474,
+    11057815475,
+    11057815476,
+    11057815466
+  ],
+  "geometry": [
+    { "lat": 21.0267132, "lon": 105.7642486 },
+    { "lat": 21.0263376, "lon": 105.7655119 },
+    { "lat": 21.0262725, "lon": 105.7655414 },
+    { "lat": 21.0257943, "lon": 105.7653858 },
+    { "lat": 21.0259295, "lon": 105.7649755 },
+    { "lat": 21.0259896, "lon": 105.7649755 },
+    { "lat": 21.0260497, "lon": 105.7649406 },
+    { "lat": 21.0260948, "lon": 105.7648413 },
+    { "lat": 21.0263026, "lon": 105.7641198 },
+    { "lat": 21.0263551, "lon": 105.7640769 },
+    { "lat": 21.0266831, "lon": 105.7641842 },
+    { "lat": 21.0267132, "lon": 105.7642486 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Phổ thông Năng khiếu Thể dục thể thao Hà Nội"
+  }
+},
+{
+  "type": "way",
+  "id": 1196731954,
+  "bounds": {
+    "minlat": 21.0060281,
+    "minlon": 105.7371330,
+    "maxlat": 21.0072485,
+    "maxlon": 105.7383389
+  },
+  "nodes": [
+    11104405757,
+    11104405758,
+    11104405759,
+    11104405765,
+    8771187034,
+    8771187035,
+    8771187032,
+    8771187033,
+    11104405766,
+    11104405760,
+    11104405761,
+    11104405762,
+    11104405764,
+    11104405751,
+    11104405752,
+    11104405753,
+    11104405754,
+    11104405750,
+    11104405749,
+    11104405748,
+    11104405747,
+    11104405712,
+    11104405757
+  ],
+  "geometry": [
+    { "lat": 21.0072485, "lon": 105.7373770 },
+    { "lat": 21.0072112, "lon": 105.7374855 },
+    { "lat": 21.0071401, "lon": 105.7374565 },
+    { "lat": 21.0071176, "lon": 105.7374483 },
+    { "lat": 21.0070874, "lon": 105.7375428 },
+    { "lat": 21.0069034, "lon": 105.7374720 },
+    { "lat": 21.0067157, "lon": 105.7380312 },
+    { "lat": 21.0068998, "lon": 105.7381021 },
+    { "lat": 21.0068651, "lon": 105.7382023 },
+    { "lat": 21.0068827, "lon": 105.7382086 },
+    { "lat": 21.0069478, "lon": 105.7382354 },
+    { "lat": 21.0069128, "lon": 105.7383389 },
+    { "lat": 21.0062875, "lon": 105.7380970 },
+    { "lat": 21.0063367, "lon": 105.7379531 },
+    { "lat": 21.0062415, "lon": 105.7379182 },
+    { "lat": 21.0063216, "lon": 105.7376876 },
+    { "lat": 21.0060281, "lon": 105.7375740 },
+    { "lat": 21.0060790, "lon": 105.7374220 },
+    { "lat": 21.0063704, "lon": 105.7375302 },
+    { "lat": 21.0064598, "lon": 105.7372681 },
+    { "lat": 21.0065579, "lon": 105.7373050 },
+    { "lat": 21.0066166, "lon": 105.7371330 },
+    { "lat": 21.0072485, "lon": 105.7373770 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1198061247,
+  "bounds": {
+    "minlat": 21.0098657,
+    "minlon": 105.7705986,
+    "maxlat": 21.0102144,
+    "maxlon": 105.7709303
+  },
+  "nodes": [
+    11114524695,
+    11114524696,
+    11114524697,
+    11114524698,
+    11114524695
+  ],
+  "geometry": [
+    { "lat": 21.0101304, "lon": 105.7705986 },
+    { "lat": 21.0098657, "lon": 105.7708090 },
+    { "lat": 21.0099496, "lon": 105.7709303 },
+    { "lat": 21.0102144, "lon": 105.7707200 },
+    { "lat": 21.0101304, "lon": 105.7705986 }
+  ],
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Trạm y tế phường Phú Đô"
+  }
+},
+{
+  "type": "way",
+  "id": 1198061250,
+  "bounds": {
+    "minlat": 21.0083160,
+    "minlon": 105.7683601,
+    "maxlat": 21.0092704,
+    "maxlon": 105.7690651
+  },
+  "nodes": [
+    11114566409,
+    11114566410,
+    11114566411,
+    10831718501,
+    10831718500,
+    11114566412,
+    11114566413,
+    11114566414,
+    11114566415,
+    11114566416,
+    11114566409
+  ],
+  "geometry": [
+    { "lat": 21.0092704, "lon": 105.7685066 },
+    { "lat": 21.0085529, "lon": 105.7690651 },
+    { "lat": 21.0083160, "lon": 105.7687401 },
+    { "lat": 21.0088220, "lon": 105.7683601 },
+    { "lat": 21.0088741, "lon": 105.7684438 },
+    { "lat": 21.0089319, "lon": 105.7684290 },
+    { "lat": 21.0090085, "lon": 105.7684164 },
+    { "lat": 21.0090919, "lon": 105.7684137 },
+    { "lat": 21.0091710, "lon": 105.7684281 },
+    { "lat": 21.0092300, "lon": 105.7684579 },
+    { "lat": 21.0092704, "lon": 105.7685066 }
+  ],
+  "tags": {
+    "leisure": "garden"
+  }
+},
+{
+  "type": "way",
+  "id": 1223384698,
+  "bounds": {
+    "minlat": 20.9970039,
+    "minlon": 105.7384501,
+    "maxlat": 20.9977270,
+    "maxlon": 105.7393418
+  },
+  "nodes": [
+    11347894448,
+    11347894449,
+    11347894450,
+    11347894451,
+    11347894448
+  ],
+  "geometry": [
+    { "lat": 20.9975390, "lon": 105.7384501 },
+    { "lat": 20.9977270, "lon": 105.7391846 },
+    { "lat": 20.9971919, "lon": 105.7393418 },
+    { "lat": 20.9970039, "lon": 105.7386072 },
+    { "lat": 20.9975390, "lon": 105.7384501 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Tonkin's park",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 1226236362,
+  "bounds": {
+    "minlat": 20.9966742,
+    "minlon": 105.7361669,
+    "maxlat": 20.9973731,
+    "maxlon": 105.7375584
+  },
+  "nodes": [
+    11371521415,
+    11371521416,
+    11386968350,
+    13371286129,
+    13371286127,
+    11371521417,
+    11371521418,
+    11371521415
+  ],
+  "geometry": [
+    { "lat": 20.9970636, "lon": 105.7361670 },
+    { "lat": 20.9969283, "lon": 105.7361669 },
+    { "lat": 20.9966975, "lon": 105.7366414 },
+    { "lat": 20.9966742, "lon": 105.7372499 },
+    { "lat": 20.9966775, "lon": 105.7374152 },
+    { "lat": 20.9967184, "lon": 105.7375584 },
+    { "lat": 20.9973731, "lon": 105.7373587 },
+    { "lat": 20.9970636, "lon": 105.7361670 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "6-9",
+    "name": "Trường Trung học cơ sở Tây Mỗ 3"
+  }
+},
+{
+  "type": "way",
+  "id": 1228784692,
+  "bounds": {
+    "minlat": 21.0064970,
+    "minlon": 105.7329377,
+    "maxlat": 21.0071082,
+    "maxlon": 105.7336857
+  },
+  "nodes": [
+    11395456964,
+    11395456965,
+    11395456966,
+    11395456967,
+    11395456968,
+    11395488669,
+    11395488670,
+    11395488671,
+    11395456964
+  ],
+  "geometry": [
+    { "lat": 21.0070629, "lon": 105.7329757 },
+    { "lat": 21.0071082, "lon": 105.7336546 },
+    { "lat": 21.0070834, "lon": 105.7336857 },
+    { "lat": 21.0067704, "lon": 105.7336850 },
+    { "lat": 21.0066146, "lon": 105.7335795 },
+    { "lat": 21.0064970, "lon": 105.7331744 },
+    { "lat": 21.0065381, "lon": 105.7330887 },
+    { "lat": 21.0070076, "lon": 105.7329377 },
+    { "lat": 21.0070629, "lon": 105.7329757 }
+  ],
+  "tags": {
+    "addr:block": "A28",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "mobile": "+84 97 180 2340",
+    "name": "Trường Mầm non Lômônôxốp An Khánh",
+    "phone": "+84 24 6326 5917",
+    "preschool": "yes",
+    "website": "https://lomonoxop.vn/"
+  }
+},
+{
+  "type": "way",
+  "id": 1228784703,
+  "bounds": {
+    "minlat": 21.0072386,
+    "minlon": 105.7332730,
+    "maxlat": 21.0073874,
+    "maxlon": 105.7334429
+  },
+  "nodes": [
+    11395488740,
+    11395488741,
+    11395488742,
+    11395488743,
+    11395488744,
+    11395488745,
+    11395488746,
+    11395488747,
+    11395488740
+  ],
+  "geometry": [
+    { "lat": 21.0072386, "lon": 105.7332841 },
+    { "lat": 21.0073763, "lon": 105.7332730 },
+    { "lat": 21.0073813, "lon": 105.7333440 },
+    { "lat": 21.0073428, "lon": 105.7333470 },
+    { "lat": 21.0073441, "lon": 105.7333649 },
+    { "lat": 21.0073825, "lon": 105.7333618 },
+    { "lat": 21.0073874, "lon": 105.7334319 },
+    { "lat": 21.0072497, "lon": 105.7334429 },
+    { "lat": 21.0072386, "lon": 105.7332841 }
+  ],
+  "tags": {
+    "addr:block": "A27",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:housenumber": "18",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "education": "kindergarten",
+    "name": "Mầm non RECO Kids"
+  }
+},
+{
+  "type": "way",
+  "id": 1228784706,
+  "bounds": {
+    "minlat": 21.0072832,
+    "minlon": 105.7339625,
+    "maxlat": 21.0074320,
+    "maxlon": 105.7341324
+  },
+  "nodes": [
+    11395488764,
+    11395488765,
+    11395488766,
+    11395488767,
+    11395488768,
+    11395488769,
+    11395488770,
+    11395488771,
+    11395488764
+  ],
+  "geometry": [
+    { "lat": 21.0072832, "lon": 105.7339735 },
+    { "lat": 21.0074209, "lon": 105.7339625 },
+    { "lat": 21.0074259, "lon": 105.7340334 },
+    { "lat": 21.0073874, "lon": 105.7340365 },
+    { "lat": 21.0073887, "lon": 105.7340543 },
+    { "lat": 21.0074271, "lon": 105.7340512 },
+    { "lat": 21.0074320, "lon": 105.7341213 },
+    { "lat": 21.0072943, "lon": 105.7341324 },
+    { "lat": 21.0072832, "lon": 105.7339735 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "education": "kindergarten",
+    "name": "CapoKids"
+  }
+},
+{
+  "type": "way",
+  "id": 1228784711,
+  "bounds": {
+    "minlat": 21.0067777,
+    "minlon": 105.7338364,
+    "maxlat": 21.0069320,
+    "maxlon": 105.7339908
+  },
+  "nodes": [
+    11395488808,
+    11395488809,
+    11395488810,
+    11395488811,
+    11395488812,
+    11395488813,
+    11395488814,
+    11395488815,
+    11395488808
+  ],
+  "geometry": [
+    { "lat": 21.0067834, "lon": 105.7338364 },
+    { "lat": 21.0067777, "lon": 105.7339842 },
+    { "lat": 21.0068440, "lon": 105.7339872 },
+    { "lat": 21.0068456, "lon": 105.7339459 },
+    { "lat": 21.0068623, "lon": 105.7339466 },
+    { "lat": 21.0068607, "lon": 105.7339879 },
+    { "lat": 21.0069263, "lon": 105.7339908 },
+    { "lat": 21.0069320, "lon": 105.7338430 },
+    { "lat": 21.0067834, "lon": 105.7338364 }
+  ],
+  "tags": {
+    "addr:block": "A29",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:housenumber": "3",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "education": "kindergarten",
+    "name": "Nhóm trẻ mẫu giáo độc lập Nhật An",
+    "name:en": "Nhat An Preschool"
+  }
+},
+{
+  "type": "way",
+  "id": 1228784713,
+  "bounds": {
+    "minlat": 21.0067713,
+    "minlon": 105.7340083,
+    "maxlat": 21.0069260,
+    "maxlon": 105.7341632
+  },
+  "nodes": [
+    11395488824,
+    11395488825,
+    11395488826,
+    11395488827,
+    11395488828,
+    11395488829,
+    11395488830,
+    11395488831,
+    11395488824
+  ],
+  "geometry": [
+    { "lat": 21.0067713, "lon": 105.7341561 },
+    { "lat": 21.0067774, "lon": 105.7340083 },
+    { "lat": 21.0068437, "lon": 105.7340114 },
+    { "lat": 21.0068420, "lon": 105.7340527 },
+    { "lat": 21.0068587, "lon": 105.7340535 },
+    { "lat": 21.0068604, "lon": 105.7340122 },
+    { "lat": 21.0069260, "lon": 105.7340153 },
+    { "lat": 21.0069199, "lon": 105.7341632 },
+    { "lat": 21.0067713, "lon": 105.7341561 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "education": "kindergarten",
+    "name": "Lớp mầm non độc lập Tomoe",
+    "name:en": "Tomoe Kindergarten"
+  }
+},
+{
+  "type": "way",
+  "id": 1228784714,
+  "bounds": {
+    "minlat": 21.0065580,
+    "minlon": 105.7340014,
+    "maxlat": 21.0067127,
+    "maxlon": 105.7341563
+  },
+  "nodes": [
+    11395488832,
+    11395488833,
+    11395488834,
+    11395488835,
+    11395488836,
+    11395488837,
+    11395488838,
+    11395488839,
+    11395488832
+  ],
+  "geometry": [
+    { "lat": 21.0065580, "lon": 105.7341493 },
+    { "lat": 21.0065641, "lon": 105.7340014 },
+    { "lat": 21.0066304, "lon": 105.7340046 },
+    { "lat": 21.0066287, "lon": 105.7340459 },
+    { "lat": 21.0066454, "lon": 105.7340466 },
+    { "lat": 21.0066471, "lon": 105.7340054 },
+    { "lat": 21.0067127, "lon": 105.7340085 },
+    { "lat": 21.0067066, "lon": 105.7341563 },
+    { "lat": 21.0065580, "lon": 105.7341493 }
+  ],
+  "tags": {
+    "addr:block": "A29",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:housenumber": "6-7",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Những Cánh Diều Bay",
+    "name:en": "Flying Kites Kindergarten"
+  }
+},
+{
+  "type": "way",
+  "id": 1228784720,
+  "bounds": {
+    "minlat": 21.0061304,
+    "minlon": 105.7334227,
+    "maxlat": 21.0062925,
+    "maxlon": 105.7336447
+  },
+  "nodes": [
+    11395488860,
+    11395488861,
+    11395488865,
+    11395488864,
+    11395488862,
+    11395488863,
+    11395488860
+  ],
+  "geometry": [
+    { "lat": 21.0062925, "lon": 105.7336074 },
+    { "lat": 21.0062416, "lon": 105.7334227 },
+    { "lat": 21.0061918, "lon": 105.7334384 },
+    { "lat": 21.0061985, "lon": 105.7334626 },
+    { "lat": 21.0061304, "lon": 105.7334842 },
+    { "lat": 21.0061746, "lon": 105.7336447 },
+    { "lat": 21.0062925, "lon": 105.7336074 }
+  ],
+  "tags": {
+    "addr:block": "A31",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:housenumber": "9",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "education": "kindergarten",
+    "name": "Lớp mẫu giáo độc lập Thế Giới Tuổi Thơ",
+    "name:en": "Kid's World Preschool",
+    "operator": "Babylons Singapore International Preschool",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 1228784727,
+  "bounds": {
+    "minlat": 21.0062152,
+    "minlon": 105.7337892,
+    "maxlat": 21.0065454,
+    "maxlon": 105.7341825
+  },
+  "nodes": [
+    11395488875,
+    11395488876,
+    11395488877,
+    11395488878,
+    11395488879,
+    11395488880,
+    11395488875
+  ],
+  "geometry": [
+    { "lat": 21.0062152, "lon": 105.7338911 },
+    { "lat": 21.0062843, "lon": 105.7341338 },
+    { "lat": 21.0063104, "lon": 105.7341618 },
+    { "lat": 21.0063374, "lon": 105.7341735 },
+    { "lat": 21.0065285, "lon": 105.7341825 },
+    { "lat": 21.0065454, "lon": 105.7337892 },
+    { "lat": 21.0062152, "lon": 105.7338911 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1228803800,
+  "bounds": {
+    "minlat": 21.0052641,
+    "minlon": 105.7336534,
+    "maxlat": 21.0054395,
+    "maxlon": 105.7338488
+  },
+  "nodes": [
+    11395670942,
+    11395670943,
+    11395670944,
+    11395670945,
+    11395670946,
+    11395670947,
+    11395670948,
+    11395670949,
+    11395670942
+  ],
+  "geometry": [
+    { "lat": 21.0054395, "lon": 105.7338058 },
+    { "lat": 21.0053073, "lon": 105.7338488 },
+    { "lat": 21.0052881, "lon": 105.7337806 },
+    { "lat": 21.0053249, "lon": 105.7337687 },
+    { "lat": 21.0053201, "lon": 105.7337516 },
+    { "lat": 21.0052832, "lon": 105.7337636 },
+    { "lat": 21.0052641, "lon": 105.7336963 },
+    { "lat": 21.0053964, "lon": 105.7336534 },
+    { "lat": 21.0054395, "lon": 105.7338058 }
+  ],
+  "tags": {
+    "addr:block": "A35",
+    "addr:city": "Hà Nội",
+    "addr:district": "Hoài Đức",
+    "addr:housenumber": "7",
+    "addr:place": "Khu đô thị Geleximco",
+    "addr:province": "Hà Nội",
+    "addr:subdistrict": "An Khánh",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "education": "kindergarten",
+    "email": "info@scholarvietnam.edu.vn",
+    "name": "Trường Mầm non Nhật Bản Haruki",
+    "name:en": "Haruki Kindergarten",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+84385802268",
+    "website": "https://harukischool.edu.vn/"
+  }
+},
+{
+  "type": "way",
+  "id": 1228803820,
+  "bounds": {
+    "minlat": 21.0073278,
+    "minlon": 105.7306336,
+    "maxlat": 21.0079127,
+    "maxlon": 105.7309366
+  },
+  "nodes": [
+    11395688289,
+    11395688290,
+    11395688291,
+    11395688292,
+    11395688293,
+    11395688294,
+    11395688295,
+    11395688296,
+    11395688297,
+    11395688298,
+    11395688301,
+    11395688299,
+    11395688300,
+    11395688289
+  ],
+  "geometry": [
+    { "lat": 21.0078466, "lon": 105.7306817 },
+    { "lat": 21.0078740, "lon": 105.7306910 },
+    { "lat": 21.0078996, "lon": 105.7307006 },
+    { "lat": 21.0079127, "lon": 105.7307140 },
+    { "lat": 21.0079127, "lon": 105.7307325 },
+    { "lat": 21.0079085, "lon": 105.7307497 },
+    { "lat": 21.0078954, "lon": 105.7307644 },
+    { "lat": 21.0073278, "lon": 105.7309366 },
+    { "lat": 21.0073606, "lon": 105.7308920 },
+    { "lat": 21.0073995, "lon": 105.7308378 },
+    { "lat": 21.0074381, "lon": 105.7307769 },
+    { "lat": 21.0074718, "lon": 105.7307114 },
+    { "lat": 21.0075071, "lon": 105.7306336 },
+    { "lat": 21.0078466, "lon": 105.7306817 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1229270379,
+  "bounds": {
+    "minlat": 21.0192076,
+    "minlon": 105.7704865,
+    "maxlat": 21.0195693,
+    "maxlon": 105.7709434
+  },
+  "nodes": [
+    11400031759,
+    11400031760,
+    11400031761,
+    11400031762,
+    11400031759
+  ],
+  "geometry": [
+    { "lat": 21.0194238, "lon": 105.7704865 },
+    { "lat": 21.0192076, "lon": 105.7705881 },
+    { "lat": 21.0193532, "lon": 105.7709434 },
+    { "lat": 21.0195693, "lon": 105.7708418 },
+    { "lat": 21.0194238, "lon": 105.7704865 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "height": "4",
+    "leisure": "sports_hall"
+  }
+},
+{
+  "type": "way",
+  "id": 1229451578,
+  "bounds": {
+    "minlat": 21.0093525,
+    "minlon": 105.7697269,
+    "maxlat": 21.0109446,
+    "maxlon": 105.7708281
+  },
+  "nodes": [
+    11400910733,
+    11400910734,
+    11400910735,
+    11400910736,
+    11400910737,
+    11400910738,
+    11400910739,
+    11400910740,
+    11400910741,
+    11400910742,
+    11400910743,
+    11400910744,
+    11400910745,
+    11400910746,
+    11400910747,
+    11400910748,
+    11400910749,
+    11400910750,
+    11400910751,
+    11400910752,
+    11400910753,
+    11400910754,
+    11400910733
+  ],
+  "geometry": [
+    { "lat": 21.0109446, "lon": 105.7704112 },
+    { "lat": 21.0109190, "lon": 105.7703596 },
+    { "lat": 21.0108688, "lon": 105.7703101 },
+    { "lat": 21.0107763, "lon": 105.7702521 },
+    { "lat": 21.0107066, "lon": 105.7702182 },
+    { "lat": 21.0106663, "lon": 105.7702093 },
+    { "lat": 21.0106246, "lon": 105.7702100 },
+    { "lat": 21.0105738, "lon": 105.7701988 },
+    { "lat": 21.0104639, "lon": 105.7701638 },
+    { "lat": 21.0103727, "lon": 105.7701183 },
+    { "lat": 21.0102712, "lon": 105.7700520 },
+    { "lat": 21.0101967, "lon": 105.7699805 },
+    { "lat": 21.0102350, "lon": 105.7698225 },
+    { "lat": 21.0099200, "lon": 105.7697269 },
+    { "lat": 21.0093525, "lon": 105.7701934 },
+    { "lat": 21.0097675, "lon": 105.7707712 },
+    { "lat": 21.0100705, "lon": 105.7705225 },
+    { "lat": 21.0102604, "lon": 105.7704645 },
+    { "lat": 21.0103489, "lon": 105.7706701 },
+    { "lat": 21.0104050, "lon": 105.7706616 },
+    { "lat": 21.0104483, "lon": 105.7706869 },
+    { "lat": 21.0105742, "lon": 105.7708281 },
+    { "lat": 21.0109446, "lon": 105.7704112 }
+  ],
+  "tags": {
+    "access": "customers",
+    "leisure": "garden"
+  }
+},
+{
+  "type": "way",
+  "id": 1255682983,
+  "bounds": {
+    "minlat": 21.0057745,
+    "minlon": 105.7397836,
+    "maxlat": 21.0068298,
+    "maxlon": 105.7407780
+  },
+  "nodes": [
+    11672958827,
+    11672958828,
+    11672958825,
+    11672958826,
+    11672958827
+  ],
+  "geometry": [
+    { "lat": 21.0068298, "lon": 105.7401002 },
+    { "lat": 21.0065883, "lon": 105.7407780 },
+    { "lat": 21.0057745, "lon": 105.7404530 },
+    { "lat": 21.0060149, "lon": 105.7397836 },
+    { "lat": 21.0068298, "lon": 105.7401002 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Tây Mỗ",
+    "old_name": "Trường Mầm non Tây Mỗ 3"
+  }
+},
+{
+  "type": "way",
+  "id": 1278002262,
+  "bounds": {
+    "minlat": 20.9862741,
+    "minlon": 105.7425589,
+    "maxlat": 20.9870864,
+    "maxlon": 105.7435508
+  },
+  "nodes": [
+    11864439124,
+    11864439125,
+    11864439126,
+    11864439127,
+    11864439128,
+    11864439129,
+    11864439124
+  ],
+  "geometry": [
+    { "lat": 20.9870617, "lon": 105.7433028 },
+    { "lat": 20.9867770, "lon": 105.7435508 },
+    { "lat": 20.9862741, "lon": 105.7429085 },
+    { "lat": 20.9868662, "lon": 105.7425589 },
+    { "lat": 20.9870864, "lon": 105.7432317 },
+    { "lat": 20.9870370, "lon": 105.7432744 },
+    { "lat": 20.9870617, "lon": 105.7433028 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Froebel",
+    "name:en": "Froebel Preschool"
+  }
+},
+{
+  "type": "way",
+  "id": 1278002274,
+  "bounds": {
+    "minlat": 20.9939496,
+    "minlon": 105.7325426,
+    "maxlat": 20.9945220,
+    "maxlon": 105.7330387
+  },
+  "nodes": [
+    11864439173,
+    11864439174,
+    11864439175,
+    11864439176,
+    11864439177,
+    11864439178,
+    11864439179,
+    11864439173
+  ],
+  "geometry": [
+    { "lat": 20.9945220, "lon": 105.7328677 },
+    { "lat": 20.9939496, "lon": 105.7330387 },
+    { "lat": 20.9939740, "lon": 105.7326998 },
+    { "lat": 20.9939927, "lon": 105.7326720 },
+    { "lat": 20.9940373, "lon": 105.7326489 },
+    { "lat": 20.9943883, "lon": 105.7325426 },
+    { "lat": 20.9944443, "lon": 105.7325765 },
+    { "lat": 20.9945220, "lon": 105.7328677 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Tân Thời Đại - Fun Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 1278002275,
+  "bounds": {
+    "minlat": 20.9939240,
+    "minlon": 105.7328677,
+    "maxlat": 20.9945541,
+    "maxlon": 105.7334423
+  },
+  "nodes": [
+    11864439173,
+    11864439180,
+    11864439181,
+    11864439182,
+    11864439183,
+    11864439184,
+    11864439174,
+    11864439173
+  ],
+  "geometry": [
+    { "lat": 20.9945220, "lon": 105.7328677 },
+    { "lat": 20.9945541, "lon": 105.7330080 },
+    { "lat": 20.9942227, "lon": 105.7334423 },
+    { "lat": 20.9939633, "lon": 105.7333559 },
+    { "lat": 20.9939371, "lon": 105.7333209 },
+    { "lat": 20.9939240, "lon": 105.7332859 },
+    { "lat": 20.9939496, "lon": 105.7330387 },
+    { "lat": 20.9945220, "lon": 105.7328677 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1278002284,
+  "bounds": {
+    "minlat": 21.0020438,
+    "minlon": 105.7190346,
+    "maxlat": 21.0029434,
+    "maxlon": 105.7206611
+  },
+  "nodes": [
+    11864439246,
+    11864439247,
+    11864439248,
+    11864439249,
+    11864439246
+  ],
+  "geometry": [
+    { "lat": 21.0028375, "lon": 105.7205637 },
+    { "lat": 21.0024304, "lon": 105.7206611 },
+    { "lat": 21.0020438, "lon": 105.7193073 },
+    { "lat": 21.0029434, "lon": 105.7190346 },
+    { "lat": 21.0028375, "lon": 105.7205637 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "6-9",
+    "name": "Trường Trung học cơ sở An Khánh"
+  }
+},
+{
+  "type": "way",
+  "id": 1288280935,
+  "bounds": {
+    "minlat": 21.0057457,
+    "minlon": 105.7201580,
+    "maxlat": 21.0065905,
+    "maxlon": 105.7208753
+  },
+  "nodes": [
+    11947298794,
+    11947298807,
+    11947298800,
+    11947298808,
+    11947298809,
+    11947298810,
+    11947298811,
+    11947298812,
+    11947298813,
+    11947298814,
+    11947298815,
+    11947298852,
+    11947298851,
+    11947298816,
+    11947298805,
+    11947298794
+  ],
+  "geometry": [
+    { "lat": 21.0065905, "lon": 105.7202645 },
+    { "lat": 21.0064999, "lon": 105.7208753 },
+    { "lat": 21.0060135, "lon": 105.7207558 },
+    { "lat": 21.0059183, "lon": 105.7207015 },
+    { "lat": 21.0057713, "lon": 105.7206638 },
+    { "lat": 21.0057971, "lon": 105.7205558 },
+    { "lat": 21.0057457, "lon": 105.7205387 },
+    { "lat": 21.0057989, "lon": 105.7203490 },
+    { "lat": 21.0058800, "lon": 105.7203605 },
+    { "lat": 21.0058953, "lon": 105.7202637 },
+    { "lat": 21.0059780, "lon": 105.7202719 },
+    { "lat": 21.0059858, "lon": 105.7202334 },
+    { "lat": 21.0060281, "lon": 105.7202412 },
+    { "lat": 21.0060553, "lon": 105.7201580 },
+    { "lat": 21.0060724, "lon": 105.7201606 },
+    { "lat": 21.0065905, "lon": 105.7202645 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "1-5",
+    "name": "Trường Tiểu học An Khánh A"
+  }
+},
+{
+  "type": "way",
+  "id": 1288280940,
+  "bounds": {
+    "minlat": 21.0052422,
+    "minlon": 105.7252293,
+    "maxlat": 21.0059955,
+    "maxlon": 105.7258469
+  },
+  "nodes": [
+    11947298847,
+    11947298848,
+    11947298849,
+    11947298842,
+    11947298840,
+    11947298850,
+    11947298847
+  ],
+  "geometry": [
+    { "lat": 21.0052422, "lon": 105.7255814 },
+    { "lat": 21.0058601, "lon": 105.7258469 },
+    { "lat": 21.0059955, "lon": 105.7255053 },
+    { "lat": 21.0057959, "lon": 105.7254171 },
+    { "lat": 21.0054074, "lon": 105.7252482 },
+    { "lat": 21.0053612, "lon": 105.7252293 },
+    { "lat": 21.0052422, "lon": 105.7255814 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non An Khánh C"
+  }
+},
+{
+  "type": "way",
+  "id": 1288280943,
+  "bounds": {
+    "minlat": 21.0070497,
+    "minlon": 105.7195808,
+    "maxlat": 21.0074696,
+    "maxlon": 105.7200076
+  },
+  "nodes": [
+    11947298867,
+    11947298868,
+    11947298869,
+    11947298870,
+    11947298871,
+    11947298872,
+    11947298873,
+    11947298874,
+    11947298865,
+    11947298864,
+    11947298875,
+    11947298876,
+    11947298857,
+    11947298877,
+    11947298878,
+    11947298867
+  ],
+  "geometry": [
+    { "lat": 21.0074567, "lon": 105.7197626 },
+    { "lat": 21.0074696, "lon": 105.7196178 },
+    { "lat": 21.0071086, "lon": 105.7195808 },
+    { "lat": 21.0071014, "lon": 105.7197441 },
+    { "lat": 21.0070755, "lon": 105.7197488 },
+    { "lat": 21.0070770, "lon": 105.7197780 },
+    { "lat": 21.0070497, "lon": 105.7197842 },
+    { "lat": 21.0070597, "lon": 105.7200060 },
+    { "lat": 21.0070736, "lon": 105.7200076 },
+    { "lat": 21.0071594, "lon": 105.7200045 },
+    { "lat": 21.0072064, "lon": 105.7199999 },
+    { "lat": 21.0072153, "lon": 105.7199327 },
+    { "lat": 21.0073917, "lon": 105.7199496 },
+    { "lat": 21.0074063, "lon": 105.7199506 },
+    { "lat": 21.0074265, "lon": 105.7197595 },
+    { "lat": 21.0074567, "lon": 105.7197626 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non An Khánh A"
+  }
+},
+{
+  "type": "way",
+  "id": 1288280945,
+  "bounds": {
+    "minlat": 20.9918730,
+    "minlon": 105.7225616,
+    "maxlat": 20.9928180,
+    "maxlon": 105.7235419
+  },
+  "nodes": [
+    11947298890,
+    11947298891,
+    11947298892,
+    11947298893,
+    11947298894,
+    11947298895,
+    11947298896,
+    11947298897,
+    11947298898,
+    11947298899,
+    11947298890
+  ],
+  "geometry": [
+    { "lat": 20.9928180, "lon": 105.7226200 },
+    { "lat": 20.9927685, "lon": 105.7235065 },
+    { "lat": 20.9927288, "lon": 105.7235419 },
+    { "lat": 20.9921126, "lon": 105.7234977 },
+    { "lat": 20.9920481, "lon": 105.7234658 },
+    { "lat": 20.9918730, "lon": 105.7227474 },
+    { "lat": 20.9918978, "lon": 105.7226766 },
+    { "lat": 20.9922993, "lon": 105.7225722 },
+    { "lat": 20.9925239, "lon": 105.7225616 },
+    { "lat": 20.9927866, "lon": 105.7225793 },
+    { "lat": 20.9928180, "lon": 105.7226200 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non An Khánh B"
+  }
+},
+{
+  "type": "way",
+  "id": 1288280946,
+  "bounds": {
+    "minlat": 21.0025254,
+    "minlon": 105.7176552,
+    "maxlat": 21.0030341,
+    "maxlon": 105.7181800
+  },
+  "nodes": [
+    11947298900,
+    11947298901,
+    11947298902,
+    11947298903,
+    11947298880,
+    11947298879,
+    11947298889,
+    11947298900
+  ],
+  "geometry": [
+    { "lat": 21.0030341, "lon": 105.7177264 },
+    { "lat": 21.0029751, "lon": 105.7176674 },
+    { "lat": 21.0029087, "lon": 105.7176552 },
+    { "lat": 21.0025254, "lon": 105.7176898 },
+    { "lat": 21.0025859, "lon": 105.7181800 },
+    { "lat": 21.0030038, "lon": 105.7181343 },
+    { "lat": 21.0030285, "lon": 105.7178082 },
+    { "lat": 21.0030341, "lon": 105.7177264 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non An Khánh C"
+  }
+},
+{
+  "type": "way",
+  "id": 1288280952,
+  "bounds": {
+    "minlat": 20.9872736,
+    "minlon": 105.7187544,
+    "maxlat": 20.9882395,
+    "maxlon": 105.7198435
+  },
+  "nodes": [
+    11947298907,
+    11947298906,
+    11947298905,
+    11947298926,
+    11947298927,
+    11947298928,
+    11947298929,
+    11947298930,
+    11947298931,
+    11947298907
+  ],
+  "geometry": [
+    { "lat": 20.9879782, "lon": 105.7189358 },
+    { "lat": 20.9882395, "lon": 105.7195848 },
+    { "lat": 20.9881562, "lon": 105.7196233 },
+    { "lat": 20.9876619, "lon": 105.7198435 },
+    { "lat": 20.9872736, "lon": 105.7190286 },
+    { "lat": 20.9877942, "lon": 105.7187544 },
+    { "lat": 20.9878676, "lon": 105.7189177 },
+    { "lat": 20.9879050, "lon": 105.7188945 },
+    { "lat": 20.9879324, "lon": 105.7189570 },
+    { "lat": 20.9879782, "lon": 105.7189358 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Tiểu học An Khánh B"
+  }
+},
+{
+  "type": "way",
+  "id": 1291683358,
+  "bounds": {
+    "minlat": 20.9891407,
+    "minlon": 105.7224304,
+    "maxlat": 20.9894324,
+    "maxlon": 105.7227872
+  },
+  "nodes": [
+    11974892778,
+    11974892779,
+    11974892780,
+    11974892781,
+    11974892778
+  ],
+  "geometry": [
+    { "lat": 20.9893661, "lon": 105.7224304 },
+    { "lat": 20.9894324, "lon": 105.7227335 },
+    { "lat": 20.9892108, "lon": 105.7227872 },
+    { "lat": 20.9891407, "lon": 105.7224868 },
+    { "lat": 20.9893661, "lon": 105.7224304 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Trung tâm Giáo dục nghề nghiệp-Giáo dục thường xuyên huyện Hoài Đức (cơ sở 2)"
+  }
+},
+{
+  "type": "way",
+  "id": 1296661239,
+  "bounds": {
+    "minlat": 21.0029988,
+    "minlon": 105.7506502,
+    "maxlat": 21.0033472,
+    "maxlon": 105.7509876
+  },
+  "nodes": [
+    12015187011,
+    12015187012,
+    12015187013,
+    12015187014,
+    12015187015,
+    12015187016,
+    12015187017,
+    12015187018,
+    12015187011
+  ],
+  "geometry": [
+    { "lat": 21.0032242, "lon": 105.7509876 },
+    { "lat": 21.0030970, "lon": 105.7509269 },
+    { "lat": 21.0031554, "lon": 105.7507948 },
+    { "lat": 21.0029988, "lon": 105.7507155 },
+    { "lat": 21.0030217, "lon": 105.7506638 },
+    { "lat": 21.0031202, "lon": 105.7507138 },
+    { "lat": 21.0031483, "lon": 105.7506502 },
+    { "lat": 21.0033472, "lon": 105.7507512 },
+    { "lat": 21.0032242, "lon": 105.7509876 }
+  ],
+  "tags": {
+    "addr:city": "Phường Tây Mỗ",
+    "addr:district": "Quận Nam Từ Liêm",
+    "addr:housenumber": "9",
+    "addr:province": "Thành phố Hà Nội",
+    "addr:street": "Ngõ 15 Đường Tây Mỗ",
+    "addr:subdistrict": "Phường Tây Mỗ",
+    "amenity": "college",
+    "education": "college",
+    "name": "Trường Trung cấp Kinh tế Kỹ thuật Thương mại Hà Nội"
+  }
+},
+{
+  "type": "way",
+  "id": 1313027039,
+  "bounds": {
+    "minlat": 21.0080248,
+    "minlon": 105.7365064,
+    "maxlat": 21.0095270,
+    "maxlon": 105.7375631
+  },
+  "nodes": [
+    11386968364,
+    13371286125,
+    12153696020,
+    12153696021,
+    12153696022,
+    11386968361,
+    12153696025,
+    11386968364
+  ],
+  "geometry": [
+    { "lat": 21.0080928, "lon": 105.7365064 },
+    { "lat": 21.0080248, "lon": 105.7369684 },
+    { "lat": 21.0080742, "lon": 105.7370582 },
+    { "lat": 21.0093699, "lon": 105.7375631 },
+    { "lat": 21.0094727, "lon": 105.7374949 },
+    { "lat": 21.0095270, "lon": 105.7367739 },
+    { "lat": 21.0091967, "lon": 105.7366791 },
+    { "lat": 21.0080928, "lon": 105.7365064 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "1-5",
+    "name": "Trường Tiểu học Tây Mỗ 3"
+  }
+},
+{
+  "type": "way",
+  "id": 1320956049,
+  "bounds": {
+    "minlat": 20.9997122,
+    "minlon": 105.7385262,
+    "maxlat": 21.0004098,
+    "maxlon": 105.7388995
+  },
+  "nodes": [
+    11347894313,
+    12224081820,
+    12224081821,
+    12224081822,
+    12224081823,
+    12224081824,
+    11099468597,
+    11347894313
+  ],
+  "geometry": [
+    { "lat": 21.0004098, "lon": 105.7385262 },
+    { "lat": 21.0003754, "lon": 105.7386308 },
+    { "lat": 21.0003449, "lon": 105.7386775 },
+    { "lat": 21.0003101, "lon": 105.7387139 },
+    { "lat": 21.0002664, "lon": 105.7387418 },
+    { "lat": 20.9997520, "lon": 105.7388995 },
+    { "lat": 20.9997122, "lon": 105.7387319 },
+    { "lat": 21.0004098, "lon": 105.7385262 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1328336046,
+  "bounds": {
+    "minlat": 21.0062952,
+    "minlon": 105.7691855,
+    "maxlat": 21.0071456,
+    "maxlon": 105.7700858
+  },
+  "nodes": [
+    12289765894,
+    12289765895,
+    12289765896,
+    12289765897,
+    12289765898,
+    12289765899,
+    12289765900,
+    12289774901,
+    12289765894
+  ],
+  "geometry": [
+    { "lat": 21.0071436, "lon": 105.7696243 },
+    { "lat": 21.0071456, "lon": 105.7695946 },
+    { "lat": 21.0068377, "lon": 105.7691855 },
+    { "lat": 21.0063315, "lon": 105.7695932 },
+    { "lat": 21.0063044, "lon": 105.7696399 },
+    { "lat": 21.0062952, "lon": 105.7696987 },
+    { "lat": 21.0063044, "lon": 105.7697440 },
+    { "lat": 21.0065582, "lon": 105.7700858 },
+    { "lat": 21.0071436, "lon": 105.7696243 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1329845845,
+  "bounds": {
+    "minlat": 21.0059303,
+    "minlon": 105.7538842,
+    "maxlat": 21.0063322,
+    "maxlon": 105.7548498
+  },
+  "nodes": [
+    12304046140,
+    12304046141,
+    12304046142,
+    12304046143,
+    12304045359,
+    12304046149,
+    12304046151,
+    12304045369,
+    12304045370,
+    12304045412,
+    12304045360,
+    12304046144,
+    12304556612,
+    12304039745,
+    9967948858,
+    9967948856,
+    12304045361,
+    12304039746,
+    12304547016,
+    12304039789,
+    12304556112,
+    12304045362,
+    12304045363,
+    12304046002,
+    12304046145,
+    12304045409,
+    12304046140
+  ],
+  "geometry": [
+    { "lat": 21.0063289, "lon": 105.7539567 },
+    { "lat": 21.0062695, "lon": 105.7539439 },
+    { "lat": 21.0061419, "lon": 105.7538842 },
+    { "lat": 21.0059761, "lon": 105.7542752 },
+    { "lat": 21.0060311, "lon": 105.7543027 },
+    { "lat": 21.0060130, "lon": 105.7543892 },
+    { "lat": 21.0059951, "lon": 105.7544746 },
+    { "lat": 21.0059764, "lon": 105.7545635 },
+    { "lat": 21.0059583, "lon": 105.7546499 },
+    { "lat": 21.0059398, "lon": 105.7547384 },
+    { "lat": 21.0059303, "lon": 105.7547835 },
+    { "lat": 21.0062038, "lon": 105.7548498 },
+    { "lat": 21.0062154, "lon": 105.7547951 },
+    { "lat": 21.0062176, "lon": 105.7547848 },
+    { "lat": 21.0062604, "lon": 105.7547966 },
+    { "lat": 21.0062725, "lon": 105.7547390 },
+    { "lat": 21.0063306, "lon": 105.7544624 },
+    { "lat": 21.0062901, "lon": 105.7544522 },
+    { "lat": 21.0063020, "lon": 105.7543943 },
+    { "lat": 21.0063073, "lon": 105.7543681 },
+    { "lat": 21.0063136, "lon": 105.7543373 },
+    { "lat": 21.0063241, "lon": 105.7542856 },
+    { "lat": 21.0062876, "lon": 105.7542772 },
+    { "lat": 21.0063012, "lon": 105.7542114 },
+    { "lat": 21.0063322, "lon": 105.7540613 },
+    { "lat": 21.0063083, "lon": 105.7540552 },
+    { "lat": 21.0063289, "lon": 105.7539567 }
+  ],
+  "tags": {
+    "air_conditioning": "yes",
+    "brand": "WinMart",
+    "brand:wikidata": "Q60245505",
+    "indoor": "room",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "level": "0",
+    "name": "WinMart",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:jcb": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "ref": "L1-04",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "way",
+  "id": 1329911729,
+  "bounds": {
+    "minlat": 21.0058888,
+    "minlon": 105.7530703,
+    "maxlat": 21.0063021,
+    "maxlon": 105.7536328
+  },
+  "nodes": [
+    12304556103,
+    12304556104,
+    12304547005,
+    12304556105,
+    12304045441,
+    12304039740,
+    12304556302,
+    12304546206,
+    12304546207,
+    7835293354,
+    12304045347,
+    12304045346,
+    12304039739,
+    12304556301,
+    12304546205,
+    12304546204,
+    12304556103
+  ],
+  "geometry": [
+    { "lat": 21.0061557, "lon": 105.7536328 },
+    { "lat": 21.0058909, "lon": 105.7535074 },
+    { "lat": 21.0059072, "lon": 105.7534688 },
+    { "lat": 21.0058888, "lon": 105.7534614 },
+    { "lat": 21.0059130, "lon": 105.7534043 },
+    { "lat": 21.0059462, "lon": 105.7533270 },
+    { "lat": 21.0059402, "lon": 105.7533241 },
+    { "lat": 21.0059456, "lon": 105.7533103 },
+    { "lat": 21.0059054, "lon": 105.7532888 },
+    { "lat": 21.0059932, "lon": 105.7530703 },
+    { "lat": 21.0061927, "lon": 105.7531633 },
+    { "lat": 21.0062132, "lon": 105.7531728 },
+    { "lat": 21.0061973, "lon": 105.7532113 },
+    { "lat": 21.0062804, "lon": 105.7532511 },
+    { "lat": 21.0062721, "lon": 105.7532727 },
+    { "lat": 21.0063021, "lon": 105.7532875 },
+    { "lat": 21.0061557, "lon": 105.7536328 }
+  ],
+  "tags": {
+    "indoor": "room",
+    "level": "1",
+    "name": "Kohnan",
+    "ref": "L2-34",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 1384713638,
+  "bounds": {
+    "minlat": 20.9985749,
+    "minlon": 105.7438510,
+    "maxlat": 20.9994062,
+    "maxlon": 105.7444686
+  },
+  "nodes": [
+    12820422814,
+    12820422815,
+    12820422816,
+    12820422817,
+    12820422814
+  ],
+  "geometry": [
+    { "lat": 20.9985749, "lon": 105.7440461 },
+    { "lat": 20.9986728, "lon": 105.7444686 },
+    { "lat": 20.9994062, "lon": 105.7442736 },
+    { "lat": 20.9993082, "lon": 105.7438510 },
+    { "lat": 20.9985749, "lon": 105.7440461 }
+  ],
+  "tags": {
+    "addr:street": "Ngõ 193 Cầu Cốc",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Tây Mỗ A"
+  }
+},
+{
+  "type": "way",
+  "id": 1388569280,
+  "bounds": {
+    "minlat": 21.0012856,
+    "minlon": 105.7349399,
+    "maxlat": 21.0025987,
+    "maxlon": 105.7368493
+  },
+  "nodes": [
+    12853596200,
+    12853604201,
+    12853604202,
+    12853604203,
+    12853604204,
+    12853604205,
+    12853604206,
+    12853596200
+  ],
+  "geometry": [
+    { "lat": 21.0025341, "lon": 105.7351351 },
+    { "lat": 21.0025987, "lon": 105.7352579 },
+    { "lat": 21.0020645, "lon": 105.7367945 },
+    { "lat": 21.0019466, "lon": 105.7368493 },
+    { "lat": 21.0012856, "lon": 105.7365827 },
+    { "lat": 21.0018500, "lon": 105.7349439 },
+    { "lat": 21.0020118, "lon": 105.7349399 },
+    { "lat": 21.0025341, "lon": 105.7351351 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Tiểu học Vinschool Smart City"
+  }
+},
+{
+  "type": "way",
+  "id": 1409954820,
+  "bounds": {
+    "minlat": 20.9959183,
+    "minlon": 105.7300832,
+    "maxlat": 20.9962788,
+    "maxlon": 105.7308732
+  },
+  "nodes": [
+    12955656997,
+    12955656998,
+    12955656999,
+    12955657000,
+    12955668601,
+    12955668602,
+    12955668603,
+    12955668604,
+    12955656997
+  ],
+  "geometry": [
+    { "lat": 20.9962788, "lon": 105.7300832 },
+    { "lat": 20.9961077, "lon": 105.7300832 },
+    { "lat": 20.9959266, "lon": 105.7301072 },
+    { "lat": 20.9959183, "lon": 105.7304488 },
+    { "lat": 20.9959906, "lon": 105.7308688 },
+    { "lat": 20.9961160, "lon": 105.7308732 },
+    { "lat": 20.9961750, "lon": 105.7306784 },
+    { "lat": 20.9962356, "lon": 105.7304400 },
+    { "lat": 20.9962788, "lon": 105.7300832 }
+  ],
+  "tags": {
+    "addr:district": "huyện Hoài Đức",
+    "addr:province": "thành phố Hà Nội",
+    "addr:street": "Ngõ 132 Đường An Trường",
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Tiểu học An Khánh B (Khu B)"
+  }
+},
+{
+  "type": "way",
+  "id": 1412509585,
+  "bounds": {
+    "minlat": 21.0244694,
+    "minlon": 105.7286548,
+    "maxlat": 21.0256277,
+    "maxlon": 105.7304211
+  },
+  "nodes": [
+    12980172072,
+    12980172073,
+    12980172074,
+    12980172075,
+    12980172076,
+    12980172077,
+    12980172078,
+    12980172079,
+    12980172080,
+    12980172081,
+    12980172072
+  ],
+  "geometry": [
+    { "lat": 21.0251152, "lon": 105.7286815 },
+    { "lat": 21.0250478, "lon": 105.7286548 },
+    { "lat": 21.0245675, "lon": 105.7288383 },
+    { "lat": 21.0244694, "lon": 105.7290470 },
+    { "lat": 21.0245514, "lon": 105.7293184 },
+    { "lat": 21.0246920, "lon": 105.7297137 },
+    { "lat": 21.0249219, "lon": 105.7303490 },
+    { "lat": 21.0250200, "lon": 105.7304211 },
+    { "lat": 21.0255911, "lon": 105.7301858 },
+    { "lat": 21.0256277, "lon": 105.7300870 },
+    { "lat": 21.0251152, "lon": 105.7286815 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Center Musical Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1416778183,
+  "bounds": {
+    "minlat": 20.9894761,
+    "minlon": 105.7430731,
+    "maxlat": 20.9903287,
+    "maxlon": 105.7439442
+  },
+  "nodes": [
+    13019313221,
+    13019313222,
+    13019313223,
+    13019313224,
+    13019313221
+  ],
+  "geometry": [
+    { "lat": 20.9894761, "lon": 105.7435456 },
+    { "lat": 20.9897697, "lon": 105.7439442 },
+    { "lat": 20.9903287, "lon": 105.7434717 },
+    { "lat": 20.9900350, "lon": 105.7430731 },
+    { "lat": 20.9894761, "lon": 105.7435456 }
+  ],
+  "tags": {
+    "addr:street": "Đường Tiền Thành",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Sen Hồng"
+  }
+},
+{
+  "type": "way",
+  "id": 1456862254,
+  "bounds": {
+    "minlat": 20.9815998,
+    "minlon": 105.7377114,
+    "maxlat": 20.9861742,
+    "maxlon": 105.7386433
+  },
+  "nodes": [
+    13361165125,
+    13361165126,
+    13361165127,
+    13361165128,
+    13361165125
+  ],
+  "geometry": [
+    { "lat": 20.9815998, "lon": 105.7385767 },
+    { "lat": 20.9816522, "lon": 105.7386433 },
+    { "lat": 20.9861742, "lon": 105.7377541 },
+    { "lat": 20.9861632, "lon": 105.7377114 },
+    { "lat": 20.9815998, "lon": 105.7385767 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1461489510,
+  "bounds": {
+    "minlat": 20.9868974,
+    "minlon": 105.7439376,
+    "maxlat": 20.9886868,
+    "maxlon": 105.7450523
+  },
+  "nodes": [
+    13404134603,
+    13404134604,
+    13404134605,
+    13404134606,
+    13404134607,
+    13404134608,
+    13404134603
+  ],
+  "geometry": [
+    { "lat": 20.9885764, "lon": 105.7439376 },
+    { "lat": 20.9879860, "lon": 105.7441584 },
+    { "lat": 20.9875518, "lon": 105.7443332 },
+    { "lat": 20.9868974, "lon": 105.7448938 },
+    { "lat": 20.9870150, "lon": 105.7450523 },
+    { "lat": 20.9886868, "lon": 105.7441454 },
+    { "lat": 20.9885764, "lon": 105.7439376 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1461508562,
+  "bounds": {
+    "minlat": 20.9860502,
+    "minlon": 105.7461016,
+    "maxlat": 20.9870185,
+    "maxlon": 105.7472965
+  },
+  "nodes": [
+    13404308965,
+    13404308966,
+    13404308967,
+    13404308968,
+    13404308965
+  ],
+  "geometry": [
+    { "lat": 20.9864597, "lon": 105.7461016 },
+    { "lat": 20.9870185, "lon": 105.7468529 },
+    { "lat": 20.9864996, "lon": 105.7472965 },
+    { "lat": 20.9860502, "lon": 105.7467179 },
+    { "lat": 20.9864597, "lon": 105.7461016 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1481770886,
+  "bounds": {
+    "minlat": 20.9983690,
+    "minlon": 105.7426741,
+    "maxlat": 20.9991119,
+    "maxlon": 105.7434309
+  },
+  "nodes": [
+    13589719313,
+    13589719314,
+    13589719315,
+    13589719316,
+    13589719313
+  ],
+  "geometry": [
+    { "lat": 20.9991119, "lon": 105.7431257 },
+    { "lat": 20.9985734, "lon": 105.7434309 },
+    { "lat": 20.9983690, "lon": 105.7430004 },
+    { "lat": 20.9989881, "lon": 105.7426741 },
+    { "lat": 20.9991119, "lon": 105.7431257 }
+  ],
+  "tags": {
+    "addr:street": "Phố Cầu Cốc",
+    "amenity": "marketplace",
+    "name": "Chợ Tây Mỗ"
+  }
+},
+{
+  "type": "way",
+  "id": 1505113128,
+  "bounds": {
+    "minlat": 21.0159054,
+    "minlon": 105.7174249,
+    "maxlat": 21.0173858,
+    "maxlon": 105.7193722
+  },
+  "nodes": [
+    13771042434,
+    13771042436,
+    13771042438,
+    13771042439,
+    13771042440,
+    13771042441,
+    13771042442,
+    13771042443,
+    13771042444,
+    13771042434
+  ],
+  "geometry": [
+    { "lat": 21.0159054, "lon": 105.7193722 },
+    { "lat": 21.0172963, "lon": 105.7193476 },
+    { "lat": 21.0173284, "lon": 105.7185805 },
+    { "lat": 21.0173858, "lon": 105.7175061 },
+    { "lat": 21.0165343, "lon": 105.7174569 },
+    { "lat": 21.0161212, "lon": 105.7174249 },
+    { "lat": 21.0160684, "lon": 105.7174347 },
+    { "lat": 21.0160202, "lon": 105.7174741 },
+    { "lat": 21.0160041, "lon": 105.7175306 },
+    { "lat": 21.0159054, "lon": 105.7193722 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1514726261,
+  "bounds": {
+    "minlat": 21.0026753,
+    "minlon": 105.7357673,
+    "maxlat": 21.0040839,
+    "maxlon": 105.7369901
+  },
+  "nodes": [
+    13836157511,
+    13836157512,
+    13836157513,
+    13836157514,
+    13836157515,
+    13836157516,
+    13836157517,
+    13836157518,
+    13836157511
+  ],
+  "geometry": [
+    { "lat": 21.0038561, "lon": 105.7361088 },
+    { "lat": 21.0029716, "lon": 105.7357673 },
+    { "lat": 21.0026753, "lon": 105.7366478 },
+    { "lat": 21.0035620, "lon": 105.7369901 },
+    { "lat": 21.0036747, "lon": 105.7366553 },
+    { "lat": 21.0040175, "lon": 105.7367877 },
+    { "lat": 21.0040839, "lon": 105.7365905 },
+    { "lat": 21.0037388, "lon": 105.7364572 },
+    { "lat": 21.0038561, "lon": 105.7361088 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Sakura Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1514726262,
+  "bounds": {
+    "minlat": 21.0028876,
+    "minlon": 105.7360867,
+    "maxlat": 21.0032461,
+    "maxlon": 105.7365592
+  },
+  "nodes": [
+    13836157519,
+    13836157520,
+    13836157521,
+    13836157522,
+    13836157523,
+    13836157524,
+    13836157525,
+    13836157526,
+    13836157527,
+    13836157528,
+    13836157529,
+    13836157530,
+    13836157531,
+    13836157532,
+    13836157533,
+    13836157534,
+    13836157535,
+    13836157536,
+    13836157537,
+    13836157538,
+    13836157519
+  ],
+  "geometry": [
+    { "lat": 21.0031626, "lon": 105.7364973 },
+    { "lat": 21.0032048, "lon": 105.7364415 },
+    { "lat": 21.0032329, "lon": 105.7363716 },
+    { "lat": 21.0032461, "lon": 105.7363000 },
+    { "lat": 21.0032370, "lon": 105.7362230 },
+    { "lat": 21.0032147, "lon": 105.7361637 },
+    { "lat": 21.0031717, "lon": 105.7361150 },
+    { "lat": 21.0031329, "lon": 105.7360965 },
+    { "lat": 21.0030842, "lon": 105.7360867 },
+    { "lat": 21.0030363, "lon": 105.7361009 },
+    { "lat": 21.0029834, "lon": 105.7361363 },
+    { "lat": 21.0029355, "lon": 105.7361894 },
+    { "lat": 21.0029016, "lon": 105.7362584 },
+    { "lat": 21.0028876, "lon": 105.7363345 },
+    { "lat": 21.0028917, "lon": 105.7364212 },
+    { "lat": 21.0029190, "lon": 105.7364822 },
+    { "lat": 21.0029545, "lon": 105.7365309 },
+    { "lat": 21.0029966, "lon": 105.7365530 },
+    { "lat": 21.0030462, "lon": 105.7365592 },
+    { "lat": 21.0031123, "lon": 105.7365389 },
+    { "lat": 21.0031626, "lon": 105.7364973 }
+  ],
+  "tags": {
+    "building": "yes",
+    "leisure": "sports_hall",
+    "name": "Bể bơi bốn mùa The Sakura",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 1516389781,
+  "bounds": {
+    "minlat": 21.0105572,
+    "minlon": 105.7625204,
+    "maxlat": 21.0113886,
+    "maxlon": 105.7633577
+  },
+  "nodes": [
+    13845622824,
+    13845622825,
+    13845622826,
+    13845622827,
+    13845622824
+  ],
+  "geometry": [
+    { "lat": 21.0113886, "lon": 105.7633577 },
+    { "lat": 21.0108031, "lon": 105.7625204 },
+    { "lat": 21.0105572, "lon": 105.7626642 },
+    { "lat": 21.0107201, "lon": 105.7633189 },
+    { "lat": 21.0113886, "lon": 105.7633577 }
+  ],
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Chợ dân sinh Phú Đô"
+  }
+},
+{
+  "type": "way",
+  "id": 1566458539,
+  "bounds": {
+    "minlat": 21.0085945,
+    "minlon": 105.7292810,
+    "maxlat": 21.0093995,
+    "maxlon": 105.7301179
+  },
+  "nodes": [
+    14264035159,
+    14264035158,
+    14264035157,
+    14264035156,
+    14264035155,
+    14264035154,
+    14264035153,
+    14264035152,
+    14264035151,
+    14264035150,
+    14264035149,
+    14264035159
+  ],
+  "geometry": [
+    { "lat": 21.0093995, "lon": 105.7293829 },
+    { "lat": 21.0093807, "lon": 105.7298081 },
+    { "lat": 21.0092430, "lon": 105.7299931 },
+    { "lat": 21.0088261, "lon": 105.7301179 },
+    { "lat": 21.0087986, "lon": 105.7301165 },
+    { "lat": 21.0087760, "lon": 105.7300897 },
+    { "lat": 21.0085945, "lon": 105.7294393 },
+    { "lat": 21.0087134, "lon": 105.7292971 },
+    { "lat": 21.0087510, "lon": 105.7292810 },
+    { "lat": 21.0093657, "lon": 105.7293199 },
+    { "lat": 21.0093932, "lon": 105.7293414 },
+    { "lat": 21.0093995, "lon": 105.7293829 }
+  ],
+  "tags": {
+    "leisure": "park"
+  }
+},
+{
+  "type": "way",
+  "id": 1582003609,
+  "bounds": {
+    "minlat": 21.0149965,
+    "minlon": 105.7241176,
+    "maxlat": 21.0152472,
+    "maxlon": 105.7241935
+  },
+  "nodes": [
+    14396069737,
+    14396069738,
+    14396069739,
+    14396069740,
+    14396069741,
+    14396069742,
+    14396069743,
+    14396069744,
+    14396069745,
+    14396069746,
+    14396069747,
+    14396069748,
+    14396069749,
+    14396069750,
+    14396069751,
+    14396069752,
+    14396069737
+  ],
+  "geometry": [
+    { "lat": 21.0150314, "lon": 105.7241176 },
+    { "lat": 21.0150173, "lon": 105.7241188 },
+    { "lat": 21.0150042, "lon": 105.7241258 },
+    { "lat": 21.0149987, "lon": 105.7241363 },
+    { "lat": 21.0149965, "lon": 105.7241468 },
+    { "lat": 21.0150009, "lon": 105.7241643 },
+    { "lat": 21.0150107, "lon": 105.7241725 },
+    { "lat": 21.0150303, "lon": 105.7241806 },
+    { "lat": 21.0150478, "lon": 105.7241841 },
+    { "lat": 21.0152221, "lon": 105.7241935 },
+    { "lat": 21.0152363, "lon": 105.7241876 },
+    { "lat": 21.0152472, "lon": 105.7241701 },
+    { "lat": 21.0152450, "lon": 105.7241526 },
+    { "lat": 21.0152450, "lon": 105.7241374 },
+    { "lat": 21.0152341, "lon": 105.7241293 },
+    { "lat": 21.0152178, "lon": 105.7241281 },
+    { "lat": 21.0150314, "lon": 105.7241176 }
+  ],
+  "tags": {
+    "leisure": "garden"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895645,
+  "bounds": {
+    "minlat": 21.0052643,
+    "minlon": 105.7692110,
+    "maxlat": 21.0100352,
+    "maxlon": 105.7734204
+  },
+  "nodes": [
+    14276123567,
+    8265938761,
+    8265938762,
+    8265938763,
+    8265938764,
+    8265938765,
+    8265938766,
+    14276123548,
+    8265938767,
+    14276123547,
+    8265938753,
+    14276123590,
+    14282346302,
+    8265938754,
+    14282727353,
+    12037353974,
+    12037353994,
+    12037353997,
+    12037354045,
+    14282320887,
+    14282320882,
+    12037354046,
+    12037353998,
+    12037354003,
+    14276016691,
+    8265938755,
+    14276016690,
+    14276016689,
+    8265938756,
+    8265938757,
+    8265938758,
+    8265938759,
+    8265938760,
+    14276123566,
+    12037357081,
+    14276123567
+  ],
+  "geometry": [
+    { "lat": 21.0077092, "lon": 105.7734169 },
+    { "lat": 21.0076260, "lon": 105.7734077 },
+    { "lat": 21.0073694, "lon": 105.7733708 },
+    { "lat": 21.0053762, "lon": 105.7730083 },
+    { "lat": 21.0053128, "lon": 105.7729884 },
+    { "lat": 21.0052667, "lon": 105.7728785 },
+    { "lat": 21.0052643, "lon": 105.7727433 },
+    { "lat": 21.0054970, "lon": 105.7714764 },
+    { "lat": 21.0055720, "lon": 105.7713055 },
+    { "lat": 21.0056569, "lon": 105.7711458 },
+    { "lat": 21.0057723, "lon": 105.7710020 },
+    { "lat": 21.0060943, "lon": 105.7707432 },
+    { "lat": 21.0078637, "lon": 105.7692967 },
+    { "lat": 21.0079498, "lon": 105.7692241 },
+    { "lat": 21.0080066, "lon": 105.7692110 },
+    { "lat": 21.0080684, "lon": 105.7692262 },
+    { "lat": 21.0081667, "lon": 105.7693580 },
+    { "lat": 21.0088697, "lon": 105.7703210 },
+    { "lat": 21.0088947, "lon": 105.7703551 },
+    { "lat": 21.0089221, "lon": 105.7703920 },
+    { "lat": 21.0090675, "lon": 105.7705879 },
+    { "lat": 21.0090938, "lon": 105.7706262 },
+    { "lat": 21.0091261, "lon": 105.7706676 },
+    { "lat": 21.0095462, "lon": 105.7712615 },
+    { "lat": 21.0100198, "lon": 105.7718883 },
+    { "lat": 21.0100341, "lon": 105.7719127 },
+    { "lat": 21.0100352, "lon": 105.7719530 },
+    { "lat": 21.0099951, "lon": 105.7722416 },
+    { "lat": 21.0099816, "lon": 105.7722729 },
+    { "lat": 21.0088044, "lon": 105.7730630 },
+    { "lat": 21.0086202, "lon": 105.7726210 },
+    { "lat": 21.0078183, "lon": 105.7729600 },
+    { "lat": 21.0079484, "lon": 105.7734004 },
+    { "lat": 21.0077732, "lon": 105.7734174 },
+    { "lat": 21.0077416, "lon": 105.7734204 },
+    { "lat": 21.0077092, "lon": 105.7734169 }
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Công viên Mễ Trì",
+    "name:en": "Mễ Trì Park",
+    "name:ko": "메찌공원",
+    "operator": "The Matrix One"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895652,
+  "bounds": {
+    "minlat": 21.0029783,
+    "minlon": 105.7573826,
+    "maxlat": 21.0039752,
+    "maxlon": 105.7584030
+  },
+  "nodes": [
+    13307602519,
+    13307602520,
+    13307602515,
+    11387638662,
+    11248521639,
+    13481551770,
+    13307602518,
+    13307602519
+  ],
+  "geometry": [
+    { "lat": 21.0039752, "lon": 105.7576261 },
+    { "lat": 21.0039258, "lon": 105.7575455 },
+    { "lat": 21.0033422, "lon": 105.7573826 },
+    { "lat": 21.0030394, "lon": 105.7580885 },
+    { "lat": 21.0029783, "lon": 105.7582309 },
+    { "lat": 21.0037319, "lon": 105.7584030 },
+    { "lat": 21.0038024, "lon": 105.7583572 },
+    { "lat": 21.0039752, "lon": 105.7576261 }
+  ],
+  "tags": {
+    "addr:street": "Đường Quang Tiến",
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Tiểu học Đại Mỗ 3"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895674,
+  "bounds": {
+    "minlat": 21.0124665,
+    "minlon": 105.7689868,
+    "maxlat": 21.0135829,
+    "maxlon": 105.7700285
+  },
+  "nodes": [
+    5718932155,
+    9034493443,
+    9034493444,
+    9034493445,
+    14262545833,
+    9034493446,
+    14262545834,
+    14262545843,
+    9034493447,
+    5718932155
+  ],
+  "geometry": [
+    { "lat": 21.0129308, "lon": 105.7691657 },
+    { "lat": 21.0135064, "lon": 105.7689868 },
+    { "lat": 21.0135829, "lon": 105.7691056 },
+    { "lat": 21.0134204, "lon": 105.7697601 },
+    { "lat": 21.0131012, "lon": 105.7700121 },
+    { "lat": 21.0130502, "lon": 105.7700207 },
+    { "lat": 21.0130015, "lon": 105.7700285 },
+    { "lat": 21.0127314, "lon": 105.7696859 },
+    { "lat": 21.0124665, "lon": 105.7693409 },
+    { "lat": 21.0129308, "lon": 105.7691657 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Tiểu học Phú Đô"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895735,
+  "bounds": {
+    "minlat": 21.0117171,
+    "minlon": 105.7694130,
+    "maxlat": 21.0128425,
+    "maxlon": 105.7706382
+  },
+  "nodes": [
+    9034493471,
+    9034493472,
+    9034493473,
+    9034493474,
+    9034493475,
+    9034493468,
+    9034493469,
+    9034493470,
+    14262699964,
+    9034493471
+  ],
+  "geometry": [
+    { "lat": 21.0123619, "lon": 105.7694268 },
+    { "lat": 21.0122337, "lon": 105.7694130 },
+    { "lat": 21.0117171, "lon": 105.7698120 },
+    { "lat": 21.0117214, "lon": 105.7699049 },
+    { "lat": 21.0122011, "lon": 105.7706382 },
+    { "lat": 21.0123497, "lon": 105.7706210 },
+    { "lat": 21.0128404, "lon": 105.7702063 },
+    { "lat": 21.0128425, "lon": 105.7700908 },
+    { "lat": 21.0126271, "lon": 105.7697945 },
+    { "lat": 21.0123619, "lon": 105.7694268 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Trường Trung học cơ sở Phú Đô"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895742,
+  "bounds": {
+    "minlat": 21.0124264,
+    "minlon": 105.7582623,
+    "maxlat": 21.0192841,
+    "maxlon": 105.7668461
+  },
+  "nodes": [
+    5406185934,
+    7119384396,
+    7119384397,
+    7119384412,
+    7298913731,
+    7119384394,
+    8869800023,
+    8869800024,
+    8869800025,
+    8869800026,
+    8869800027,
+    4048412943,
+    4048412947,
+    7119384395,
+    8038851790,
+    14256940121,
+    5406185937,
+    8038851791,
+    5406185938,
+    14256808099,
+    5406185939,
+    14256808093,
+    7298913734,
+    14256808092,
+    5406185940,
+    5406185941,
+    5406185942,
+    9959935070,
+    5406185934
+  ],
+  "geometry": [
+    { "lat": 21.0174114, "lon": 105.7624456 },
+    { "lat": 21.0170742, "lon": 105.7618327 },
+    { "lat": 21.0168184, "lon": 105.7615668 },
+    { "lat": 21.0144848, "lon": 105.7582623 },
+    { "lat": 21.0125490, "lon": 105.7607195 },
+    { "lat": 21.0124264, "lon": 105.7609875 },
+    { "lat": 21.0128324, "lon": 105.7615813 },
+    { "lat": 21.0125284, "lon": 105.7618193 },
+    { "lat": 21.0127327, "lon": 105.7621628 },
+    { "lat": 21.0126266, "lon": 105.7622463 },
+    { "lat": 21.0147411, "lon": 105.7651913 },
+    { "lat": 21.0150543, "lon": 105.7649017 },
+    { "lat": 21.0163240, "lon": 105.7668461 },
+    { "lat": 21.0164169, "lon": 105.7666519 },
+    { "lat": 21.0165551, "lon": 105.7664369 },
+    { "lat": 21.0167221, "lon": 105.7662731 },
+    { "lat": 21.0167994, "lon": 105.7661972 },
+    { "lat": 21.0171416, "lon": 105.7660407 },
+    { "lat": 21.0176028, "lon": 105.7660598 },
+    { "lat": 21.0179408, "lon": 105.7662189 },
+    { "lat": 21.0181185, "lon": 105.7662132 },
+    { "lat": 21.0186517, "lon": 105.7661142 },
+    { "lat": 21.0191645, "lon": 105.7659606 },
+    { "lat": 21.0190052, "lon": 105.7655210 },
+    { "lat": 21.0186656, "lon": 105.7643578 },
+    { "lat": 21.0187780, "lon": 105.7633602 },
+    { "lat": 21.0192841, "lon": 105.7623401 },
+    { "lat": 21.0182819, "lon": 105.7623776 },
+    { "lat": 21.0174114, "lon": 105.7624456 }
+  ],
+  "tags": {
+    "area": "yes",
+    "highway": "raceway",
+    "leisure": "sports_centre",
+    "name": "Trường đua đường phố Hà Nội",
+    "name:en": "Hanoi Street Circuit",
+    "sport": "motor"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895804,
+  "bounds": {
+    "minlat": 21.0082721,
+    "minlon": 105.7682142,
+    "maxlat": 21.0106769,
+    "maxlon": 105.7702162
+  },
+  "nodes": [
+    10831718503,
+    11400910747,
+    11400910746,
+    10831718496,
+    10831718497,
+    10831718498,
+    10831718499,
+    10831718500,
+    10831718501,
+    11114566411,
+    10831718502,
+    14282739737,
+    14282714883,
+    10831718503
+  ],
+  "geometry": [
+    { "lat": 21.0093248, "lon": 105.7702162 },
+    { "lat": 21.0093525, "lon": 105.7701934 },
+    { "lat": 21.0099200, "lon": 105.7697269 },
+    { "lat": 21.0106769, "lon": 105.7691047 },
+    { "lat": 21.0093087, "lon": 105.7684867 },
+    { "lat": 21.0091004, "lon": 105.7682142 },
+    { "lat": 21.0090123, "lon": 105.7683408 },
+    { "lat": 21.0088741, "lon": 105.7684438 },
+    { "lat": 21.0088220, "lon": 105.7683601 },
+    { "lat": 21.0083160, "lon": 105.7687401 },
+    { "lat": 21.0082721, "lon": 105.7687736 },
+    { "lat": 21.0085031, "lon": 105.7690901 },
+    { "lat": 21.0085643, "lon": 105.7691740 },
+    { "lat": 21.0093248, "lon": 105.7702162 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:housenumber": "8",
+    "addr:province": "Hà Nội",
+    "addr:street": "Đường Châu Văn Liêm",
+    "addr:subdistrict": "Từ Liêm",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Bệnh viện Đa khoa Hồng Ngọc - Phúc Trường Minh",
+    "website": "https://hongngochospital.vn/"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895823,
+  "bounds": {
+    "minlat": 21.0189216,
+    "minlon": 105.7703853,
+    "maxlat": 21.0196228,
+    "maxlon": 105.7714521
+  },
+  "nodes": [
+    11400031763,
+    11400031764,
+    9502123210,
+    11400031765,
+    9502123212,
+    9502123206,
+    9502166630,
+    14275743809,
+    11400031763
+  ],
+  "geometry": [
+    { "lat": 21.0189216, "lon": 105.7706400 },
+    { "lat": 21.0192397, "lon": 105.7714521 },
+    { "lat": 21.0193249, "lon": 105.7714225 },
+    { "lat": 21.0192981, "lon": 105.7713353 },
+    { "lat": 21.0193067, "lon": 105.7710441 },
+    { "lat": 21.0196228, "lon": 105.7708788 },
+    { "lat": 21.0194150, "lon": 105.7703853 },
+    { "lat": 21.0191844, "lon": 105.7704955 },
+    { "lat": 21.0189216, "lon": 105.7706400 }
+  ],
+  "tags": {
+    "leisure": "sports_centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895850,
+  "bounds": {
+    "minlat": 21.0153410,
+    "minlon": 105.7679741,
+    "maxlat": 21.0180481,
+    "maxlon": 105.7724716
+  },
+  "nodes": [
+    8733096822,
+    5406185917,
+    5406185927,
+    5406185926,
+    5406185925,
+    14256905492,
+    14257807352,
+    14257807344,
+    8733096817,
+    8733096818,
+    8947753149,
+    8947753133,
+    8733096819,
+    8947753135,
+    8733096820,
+    8733096821,
+    8733096822
+  ],
+  "geometry": [
+    { "lat": 21.0164924, "lon": 105.7721433 },
+    { "lat": 21.0180481, "lon": 105.7708632 },
+    { "lat": 21.0178979, "lon": 105.7702135 },
+    { "lat": 21.0168567, "lon": 105.7701905 },
+    { "lat": 21.0168781, "lon": 105.7679741 },
+    { "lat": 21.0157332, "lon": 105.7688628 },
+    { "lat": 21.0156969, "lon": 105.7688879 },
+    { "lat": 21.0156492, "lon": 105.7689208 },
+    { "lat": 21.0154786, "lon": 105.7690508 },
+    { "lat": 21.0153410, "lon": 105.7691919 },
+    { "lat": 21.0153917, "lon": 105.7699587 },
+    { "lat": 21.0153931, "lon": 105.7703460 },
+    { "lat": 21.0153858, "lon": 105.7715237 },
+    { "lat": 21.0158777, "lon": 105.7721244 },
+    { "lat": 21.0161620, "lon": 105.7724716 },
+    { "lat": 21.0163253, "lon": 105.7723283 },
+    { "lat": 21.0164924, "lon": 105.7721433 }
+  ],
+  "tags": {
+    "addr:city": "Hà Nội",
+    "addr:district": "Nam Từ Liêm",
+    "addr:province": "Hà Nội",
+    "addr:street": "Đường Lê Quang Đạo",
+    "addr:subdistrict": "Phú Đô",
+    "leisure": "sports_centre",
+    "name": "Liên đoàn Bóng đá Việt Nam",
+    "name:en": "Vietnam Football Federation",
+    "website": "https://vff.org.vn/"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895856,
+  "bounds": {
+    "minlat": 21.0209804,
+    "minlon": 105.7670743,
+    "maxlat": 21.0234677,
+    "maxlon": 105.7695753
+  },
+  "nodes": [
+    14254784042,
+    5406185874,
+    5406185875,
+    14254784038,
+    5406185876,
+    8144644125,
+    5719171665,
+    8144644124,
+    5406185877,
+    14276392011,
+    5406185873,
+    14276392013,
+    14254784042
+  ],
+  "geometry": [
+    { "lat": 21.0234432, "lon": 105.7673739 },
+    { "lat": 21.0234677, "lon": 105.7672904 },
+    { "lat": 21.0219820, "lon": 105.7670743 },
+    { "lat": 21.0215102, "lon": 105.7673858 },
+    { "lat": 21.0210053, "lon": 105.7676895 },
+    { "lat": 21.0210310, "lon": 105.7683722 },
+    { "lat": 21.0209956, "lon": 105.7685237 },
+    { "lat": 21.0210135, "lon": 105.7686944 },
+    { "lat": 21.0209804, "lon": 105.7695696 },
+    { "lat": 21.0218905, "lon": 105.7695725 },
+    { "lat": 21.0227978, "lon": 105.7695753 },
+    { "lat": 21.0229673, "lon": 105.7689972 },
+    { "lat": 21.0234432, "lon": 105.7673739 }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Cung Thể thao dưới nước Mỹ Đình",
+    "name:en": "My Dinh Aquatic Sports Palace",
+    "sport": "swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 1582895864,
+  "bounds": {
+    "minlat": 21.0252591,
+    "minlon": 105.7710894,
+    "maxlat": 21.0265218,
+    "maxlon": 105.7733951
+  },
+  "nodes": [
+    13911587153,
+    1495126471,
+    13911587154,
+    13911587143,
+    13911587150,
+    13911587151,
+    13911587155,
+    9034493380,
+    1495126468,
+    5710297112,
+    1495126469,
+    14238310117,
+    1495126472,
+    13911587145,
+    13911587156,
+    13911587148,
+    13911587153
+  ],
+  "geometry": [
+    { "lat": 21.0261545, "lon": 105.7731119 },
+    { "lat": 21.0259889, "lon": 105.7733613 },
+    { "lat": 21.0258351, "lon": 105.7733951 },
+    { "lat": 21.0258255, "lon": 105.7732247 },
+    { "lat": 21.0257542, "lon": 105.7731646 },
+    { "lat": 21.0257611, "lon": 105.7730698 },
+    { "lat": 21.0256908, "lon": 105.7727988 },
+    { "lat": 21.0256707, "lon": 105.7724959 },
+    { "lat": 21.0252591, "lon": 105.7724972 },
+    { "lat": 21.0252626, "lon": 105.7717723 },
+    { "lat": 21.0252763, "lon": 105.7710894 },
+    { "lat": 21.0263589, "lon": 105.7714947 },
+    { "lat": 21.0264422, "lon": 105.7715261 },
+    { "lat": 21.0265060, "lon": 105.7717912 },
+    { "lat": 21.0265218, "lon": 105.7719071 },
+    { "lat": 21.0265024, "lon": 105.7720266 },
+    { "lat": 21.0261545, "lon": 105.7731119 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "grades": "6-12",
+    "isced:level": "2;3",
+    "name": "Trường Trung học cơ sở - Trung học phổ thông Trần Quốc Tuấn",
+    "name:etymology:wikidata": "Q511375",
+    "operator": "Học viện Khoa học Quân sự"
+  }
+},
+{
+  "type": "way",
+  "id": 1592331056,
+  "bounds": {
+    "minlat": 21.0070520,
+    "minlon": 105.7354297,
+    "maxlat": 21.0080525,
+    "maxlon": 105.7369381
+  },
+  "nodes": [
+    14472447394,
+    14472447395,
+    14311752958,
+    8716653495,
+    14472447393,
+    14311752959,
+    14472447394
+  ],
+  "geometry": [
+    { "lat": 21.0078270, "lon": 105.7369381 },
+    { "lat": 21.0078851, "lon": 105.7368910 },
+    { "lat": 21.0080525, "lon": 105.7356649 },
+    { "lat": 21.0079616, "lon": 105.7356362 },
+    { "lat": 21.0072518, "lon": 105.7354297 },
+    { "lat": 21.0070520, "lon": 105.7366377 },
+    { "lat": 21.0078270, "lon": 105.7369381 }
+  ],
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Trường Mầm non Tây Mỗ - Phân hiệu"
+  }
+},
+{
+  "type": "relation",
+  "id": 21254343,
+  "bounds": {
+    "minlat": 21.0241843,
+    "minlon": 105.7603020,
+    "maxlat": 21.0297601,
+    "maxlon": 105.7676715
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 1582895936,
+      "role": "outer",
+      "geometry": [
+         { "lat": 21.0242153, "lon": 105.7661876 },
+         { "lat": 21.0252201, "lon": 105.7630812 },
+         { "lat": 21.0253945, "lon": 105.7629544 },
+         { "lat": 21.0276065, "lon": 105.7637434 },
+         { "lat": 21.0276969, "lon": 105.7637756 },
+         { "lat": 21.0286822, "lon": 105.7641270 },
+         { "lat": 21.0288424, "lon": 105.7644703 },
+         { "lat": 21.0288487, "lon": 105.7644840 },
+         { "lat": 21.0288324, "lon": 105.7645370 },
+         { "lat": 21.0285967, "lon": 105.7652990 },
+         { "lat": 21.0285457, "lon": 105.7654624 },
+         { "lat": 21.0285256, "lon": 105.7655270 },
+         { "lat": 21.0281726, "lon": 105.7666592 },
+         { "lat": 21.0281523, "lon": 105.7667281 },
+         { "lat": 21.0272204, "lon": 105.7664050 },
+         { "lat": 21.0268494, "lon": 105.7676715 },
+         { "lat": 21.0262850, "lon": 105.7674770 },
+         { "lat": 21.0261151, "lon": 105.7671934 },
+         { "lat": 21.0260582, "lon": 105.7671726 },
+         { "lat": 21.0259758, "lon": 105.7671424 },
+         { "lat": 21.0258827, "lon": 105.7671083 },
+         { "lat": 21.0258006, "lon": 105.7670743 },
+         { "lat": 21.0257821, "lon": 105.7670996 },
+         { "lat": 21.0257613, "lon": 105.7671156 },
+         { "lat": 21.0257210, "lon": 105.7671059 },
+         { "lat": 21.0242951, "lon": 105.7665266 },
+         { "lat": 21.0241843, "lon": 105.7662897 },
+         { "lat": 21.0242153, "lon": 105.7661876 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1582895935,
+      "role": "outer",
+      "geometry": [
+         { "lat": 21.0277335, "lon": 105.7633510 },
+         { "lat": 21.0255899, "lon": 105.7625807 },
+         { "lat": 21.0254684, "lon": 105.7623230 },
+         { "lat": 21.0261187, "lon": 105.7603020 },
+         { "lat": 21.0283647, "lon": 105.7610545 },
+         { "lat": 21.0283819, "lon": 105.7611418 },
+         { "lat": 21.0285478, "lon": 105.7611938 },
+         { "lat": 21.0285966, "lon": 105.7611453 },
+         { "lat": 21.0297077, "lon": 105.7615242 },
+         { "lat": 21.0297601, "lon": 105.7616020 },
+         { "lat": 21.0293605, "lon": 105.7628786 },
+         { "lat": 21.0293475, "lon": 105.7629203 },
+         { "lat": 21.0293206, "lon": 105.7630050 },
+         { "lat": 21.0292961, "lon": 105.7630844 },
+         { "lat": 21.0291551, "lon": 105.7635350 },
+         { "lat": 21.0288121, "lon": 105.7637200 },
+         { "lat": 21.0279193, "lon": 105.7634095 },
+         { "lat": 21.0277335, "lon": 105.7633510 }
+      ]
+    }
+  ],
+  "tags": {
+    "leisure": "sports_centre",
+    "name": "Trung tâm Huấn luyện và Thi đấu thể thao Hà Nội",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

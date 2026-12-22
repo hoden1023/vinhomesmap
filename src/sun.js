@@ -4,7 +4,10 @@ import * as THREE from 'three';
 const RAD = Math.PI / 180;
 
 /** Trả về {az, el} (radian). az tính từ hướng Bắc theo chiều kim đồng hồ. */
-export function sunPosition(dayOfYear, hour, lat = 20.9945, lon = 105.9435, tz = 7) {
+// Vị trí tính mặt trời: tâm của khu đang xem (meta.center), main.js đặt lại khi nạp dữ liệu.
+const SITE = { lat: 20.9945, lon: 105.9435 };
+export function setSunSite(center) { SITE.lat = center.lat; SITE.lon = center.lon; }
+export function sunPosition(dayOfYear, hour, lat = SITE.lat, lon = SITE.lon, tz = 7) {
   const B = (2 * Math.PI * (dayOfYear - 81)) / 364;
   const eot = 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B); // phút
   const solar = hour + (4 * (lon - 15 * tz) + eot) / 60;

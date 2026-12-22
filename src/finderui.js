@@ -38,6 +38,8 @@ export class Finder {
       </details>
       <p id="f-status" class="f-note"></p>
       <ol id="f-results"></ol>`;
+    // khu chưa có dữ liệu căn hộ: ẩn ô lọc loại căn (lọc sẽ không ra kết quả nào)
+    if (!data.towers.some((t) => t.units)) root.querySelector('#f-types').closest('.f-field').style.display = 'none';
     const $ = (s) => root.querySelector(s);
     this.$ = $;
     const dirBox = $('#f-dirs');
@@ -162,10 +164,10 @@ export class Finder {
         }
       }
       const view = el('button', 'fr-view', 'Xem view');
-      view.type = 'button'; view.title = `Vào xem view từ tầng ${r.bestFloor}, mặt ${r.name}${r.standUnit ? `, đứng ở căn ${r.standUnit.code} (${r.standUnit.type})` : ''}`;
+      view.type = 'button'; view.title = `Vào xem view từ tầng ${r.viewFloor}, mặt ${r.name}${r.standUnit ? `, đứng ở căn ${r.standUnit.code} (${r.standUnit.type})` : ''}`;
       view.addEventListener('click', (e) => { e.stopPropagation(); this.pick(r, li, true); });
       tags.append(view);
-      li.title = `${t.name} – mặt hướng ${r.name} (${r.deg}°), số liệu ở tầng ${r.bestFloor}:\nthấy hồ ${Math.round(m.water * 100)}% góc nhìn, cây xanh ${Math.round(m.green * 100)}%, vật chắn ngang tầm mắt cách ${m.open >= OPEN_CAP - 1 ? 'hơn ' + OPEN_CAP : Math.round(m.open)} m\nđường lớn gần nhất${m.roadName ? ` (${m.roadName})` : ''} cách ${Math.round(m.roadDist)} m\nnắng trực tiếp: tháng 6 sáng ${fmt1(m.sunSummerAM)} h, chiều (sau 14h) ${fmt1(m.sunSummerPM)} h; tháng 12 ${fmt1(m.sunWinter)} h`;
+      li.title = `${t.name} – mặt hướng ${r.name} (${r.deg}°), số liệu ở tầng ${r.viewFloor}:\nthấy hồ ${Math.round(m.water * 100)}% góc nhìn, cây xanh ${Math.round(m.green * 100)}%, vật chắn ngang tầm mắt cách ${m.open >= OPEN_CAP - 1 ? 'hơn ' + OPEN_CAP : Math.round(m.open)} m\nđường lớn gần nhất${m.roadName ? ` (${m.roadName})` : ''} cách ${Math.round(m.roadDist)} m\nnắng trực tiếp: tháng 6 sáng ${fmt1(m.sunSummerAM)} h, chiều (sau 14h) ${fmt1(m.sunSummerPM)} h; tháng 12 ${fmt1(m.sunWinter)} h`;
       li.append(head, ...(unitLine ? [unitLine] : []), ...(menhLine ? [menhLine] : []), tags);
       li.addEventListener('click', () => this.pick(r, li, false));
       li.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.pick(r, li, false); } });

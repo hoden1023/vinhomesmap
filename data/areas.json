@@ -1,0 +1,243 @@
+{
+ "_comment": "Các khu vực của bản đồ. Mỗi khu có hệ toạ độ mét cục bộ riêng quanh `center`, một tệp dữ liệu thô `raw` và một tệp dựng sẵn public/data/<khoá>.json. scripts/fetch-osm.mjs và scripts/build-data.mjs nhận khoá khu làm tham số (không ghi = mọi khu). `boundaryWay`: way landuse=residential trên OSM bao quanh dự án. `dataDir`: thư mục chứa overrides.json, extra-towers.json, floorplans.json, units.json của khu (tệp nào thiếu coi như rỗng). `groups`: phân khu theo thứ tự hiển thị; `match` là biểu thức chính quy thử trên tên OSM của tòa, `kind` thử trên loại công trình; `code` / `label` (dùng $1, $2 của `match`) đặt lại mã và tên tòa. `matchInsideOnly`: chỉ xếp phân khu cho tòa nằm trong ranh giới dự án. `skipGroupZones`: bỏ nhãn vùng OSM trùng tên phân khu (phân khu đã có nhãn theo cụm tòa). `outside`: quy tắc chỉ áp cho tòa nằm ngoài ranh giới (dự án lân cận có tên).",
+ "areas": {
+  "ocp1": {
+   "title": "Vinhomes Ocean Park 1",
+   "place": "Gia Lâm, Hà Nội",
+   "bbox": "20.972,105.918,21.014,105.972",
+   "center": {
+    "lat": 20.9945,
+    "lon": 105.9435
+   },
+   "boundaryWay": 761986888,
+   "raw": "data/raw/osm.json",
+   "dataDir": "data",
+   "short": "Ocean Park 1",
+   "unitExample": "ZR2.1409",
+   "otherInside": "Khác trong Ocean Park",
+   "zoneSuffix": " Vinhomes Ocean Park",
+   "matchInsideOnly": false,
+   "home": {
+    "pos": [
+     -650,
+     780,
+     1250
+    ],
+    "target": [
+     -20,
+     0,
+     -60
+    ]
+   },
+   "groups": [
+    {
+     "name": "Sapphire 1",
+     "color": "#3f7fbf",
+     "match": "S1\\.\\d+"
+    },
+    {
+     "name": "Sapphire 2",
+     "color": "#2a9d8f",
+     "match": "S2\\.\\d+"
+    },
+    {
+     "name": "Masteri Waterfront",
+     "color": "#e08a3c",
+     "match": "Masteri Waterfront"
+    },
+    {
+     "name": "The Zenpark",
+     "color": "#c8554f",
+     "match": "Zenpark|R1\\.\\d+"
+    },
+    {
+     "name": "The Pavilion",
+     "color": "#8a63b8",
+     "match": "Pavilion"
+    },
+    {
+     "name": "The Zurich",
+     "color": "#4f9a5f",
+     "match": "Zurich"
+    },
+    {
+     "name": "The Paris",
+     "color": "#cf6f9a",
+     "match": "Paris"
+    },
+    {
+     "name": "The London",
+     "color": "#6f7fd0",
+     "match": "London"
+    },
+    {
+     "name": "The Beverly",
+     "color": "#c9a23f",
+     "match": "Beverly"
+    },
+    {
+     "name": "Masteri Lakeside",
+     "color": "#b5651d"
+    },
+    {
+     "name": "LUMIÈRE Orient Pearl",
+     "color": "#1f9aa8"
+    },
+    {
+     "name": "The Senique Hanoi",
+     "color": "#a0527a"
+    },
+    {
+     "name": "Techno Park",
+     "color": "#2f5f8f",
+     "match": "Techno Park"
+    },
+    {
+     "name": "VinUni",
+     "color": "#b0483a",
+     "match": "VinUni",
+     "kind": "university"
+    },
+    {
+     "name": "Khác trong Ocean Park",
+     "color": "#7d8790"
+    },
+    {
+     "name": "Lân cận",
+     "color": "#8d9299"
+    },
+    {
+     "name": "Ecopark (lân cận)",
+     "color": "#8d9299",
+     "match": "Rừng Cọ"
+    }
+   ]
+  },
+  "smartcity": {
+   "title": "Vinhomes Smart City",
+   "place": "Nam Từ Liêm, Hà Nội",
+   "bbox": "20.986,105.718,21.026,105.772",
+   "center": {
+    "lat": 21.003,
+    "lon": 105.742
+   },
+   "boundaryWay": 1582895897,
+   "raw": "data/raw/osm-smartcity.json",
+   "dataDir": "data/smartcity",
+   "short": "Smart City",
+   "unitExample": "GS1.1409",
+   "otherInside": "Khác trong Smart City",
+   "zoneSuffix": " Vinhomes Smart City",
+   "matchInsideOnly": true,
+   "home": {
+    "pos": [
+     -650,
+     780,
+     1250
+    ],
+    "target": [
+     -20,
+     0,
+     -60
+    ]
+   },
+   "groups": [
+    {
+     "name": "Sapphire 1",
+     "color": "#3f7fbf",
+     "match": "^(S1\\.\\d+)$",
+     "label": "Sapphire $1"
+    },
+    {
+     "name": "Sapphire 2",
+     "color": "#2a9d8f",
+     "match": "^(S2\\.\\d+)$",
+     "label": "Sapphire $1"
+    },
+    {
+     "name": "Sapphire 3",
+     "color": "#4f9a5f",
+     "match": "^(S3\\.\\d+)$",
+     "label": "Sapphire $1"
+    },
+    {
+     "name": "Sapphire 4",
+     "color": "#6f7fd0",
+     "match": "^(S4\\.\\d+)$",
+     "label": "Sapphire $1"
+    },
+    {
+     "name": "The Miami",
+     "color": "#c9a23f",
+     "match": "^(GS\\d)$",
+     "label": "The Miami $1"
+    },
+    {
+     "name": "The Sakura",
+     "color": "#cf6f9a",
+     "match": "^(SA\\d)$",
+     "label": "The Sakura $1"
+    },
+    {
+     "name": "The Victoria",
+     "color": "#8a63b8",
+     "match": "^(V\\d)$",
+     "label": "The Victoria $1"
+    },
+    {
+     "name": "The Tonkin",
+     "color": "#b0483a",
+     "match": "^(TK\\d)$",
+     "label": "The Tonkin $1"
+    },
+    {
+     "name": "The Canopy Residences",
+     "color": "#2f8f5f",
+     "match": "^(TC\\d)$",
+     "label": "The Canopy $1"
+    },
+    {
+     "name": "Imperia Smart City",
+     "color": "#c8554f",
+     "match": "^(I\\d)$",
+     "label": "Imperia $1"
+    },
+    {
+     "name": "Imperia The Sola Park",
+     "color": "#e08a3c",
+     "match": "^(G\\d)$",
+     "label": "The Sola Park $1"
+    },
+    {
+     "name": "Masteri West Heights",
+     "color": "#b5651d",
+     "match": "^(West [A-D])$",
+     "label": "Masteri $1"
+    },
+    {
+     "name": "Lumière Evergreen",
+     "color": "#1f9aa8",
+     "match": "^(A\\d) - (The \\w+)$",
+     "code": "$1",
+     "label": "Lumière Evergreen $1 ($2)"
+    },
+    {
+     "name": "Khác trong Smart City",
+     "color": "#7d8790"
+    },
+    {
+     "name": "Lumi Hà Nội (lân cận)",
+     "color": "#8d9299",
+     "match": "^(S[1-6]|E[12]|P[12])$",
+     "label": "Lumi $1",
+     "outside": true
+    },
+    {
+     "name": "Lân cận",
+     "color": "#8d9299"
+    }
+   ],
+   "skipGroupZones": true
+  }
+ }
+}

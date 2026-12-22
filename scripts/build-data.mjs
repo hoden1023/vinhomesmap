@@ -1,22 +1,41 @@
-// Chuyển dữ liệu OpenStreetMap thô (data/raw/osm.json) thành dữ liệu 3D gọn nhẹ
-// theo hệ toạ độ mét cục bộ (x = Đông, y = Bắc) cho trang web: public/data/ocp1.json
+// Chuyển dữ liệu OpenStreetMap thô của từng khu (data/areas.json) thành dữ liệu 3D gọn nhẹ
+// theo hệ toạ độ mét cục bộ (x = Đông, y = Bắc) cho trang web: public/data/<khoá khu>.json
+// Dùng: node scripts/build-data.mjs [khoá khu…]   (không ghi khoá = dựng mọi khu)
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const osm = JSON.parse(readFileSync(resolve(ROOT, 'data/raw/osm.json'), 'utf8'));
-const OV = JSON.parse(readFileSync(resolve(ROOT, 'data/overrides.json'), 'utf8'));
-const EXTRA = JSON.parse(readFileSync(resolve(ROOT, 'data/extra-towers.json'), 'utf8'));
-const FP = JSON.parse(readFileSync(resolve(ROOT, 'data/floorplans.json'), 'utf8'));
-const UNITS = JSON.parse(readFileSync(resolve(ROOT, 'data/units.json'), 'utf8')).towers;
+const AREAS = JSON.parse(readFileSync(resolve(ROOT, 'data/areas.json'), 'utf8')).areas;
+const readJson = (path, fallback) => (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : fallback);
+const APT = { floorH: 3.3, groundH: 4.5, roofH: 3.5 }; // chung cư: tầng điển hình / tầng 1 / tum mái
+
+const keys = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(AREAS);
+for (const key of keys) {
+  if (!AREAS[key]) { console.error(`Không có khu "${key}" trong data/areas.json`); process.exitCode = 1; continue; }
+  if (!existsSync(resolve(ROOT, AREAS[key].raw))) { console.error(`[${key}] chưa có ${AREAS[key].raw} – chạy \`node scripts/fetch-osm.mjs ${key}\` trước`); process.exitCode = 1; continue; }
+  console.log(`\n===== ${key}: ${AREAS[key].title} =====`);
+  buildArea(key, AREAS[key]);
+}
+// danh mục khu cho nút chuyển khu trên trang: chỉ gồm những khu đã dựng xong
+const built = Object.entries(AREAS).filter(([k]) => existsSync(resolve(ROOT, `public/data/${k}.json`)));
+writeFileSync(resolve(ROOT, 'public/data/areas.json'), JSON.stringify(built.map(([key, a]) => ({ key, name: a.title, short: a.short, place: a.place }))));
+console.log('\n→ public/data/areas.json:', built.map(([k]) => k).join(', '));
+
+function buildArea(KEY, AREA) {
+const dataFile = (name) => resolve(ROOT, AREA.dataDir, name);
+const osm = JSON.parse(readFileSync(resolve(ROOT, AREA.raw), 'utf8'));
+const OV = readJson(dataFile('overrides.json'), { sources: {}, groups: {}, towers: {} });
+const EXTRA = readJson(dataFile('extra-towers.json'), { projects: [] });
+const FP = readJson(dataFile('floorplans.json'), { sources: {}, towers: {}, groups: {} });
+const UNITS = readJson(dataFile('units.json'), { towers: {} }).towers;
+const AMEN = readJson(dataFile('amenities.json'), { items: [] }).items; // tiện ích: bệnh viện, trường, siêu thị, công viên…
 const fpUrl = (ref) => { const i = ref.indexOf(':'), s = FP.sources[ref.slice(0, i)]; return [s.base + ref.slice(i + 1), s.label]; };
 const srcRef = (key) => (key && OV.sources[key] ? OV.sources[key] : null);
 
 // ---- Tham số mô hình ----
-const CENTER = { lat: 20.9945, lon: 105.9435 }; // giữa Sapphire 1
-const APT = { floorH: 3.3, groundH: 4.5, roofH: 3.5 }; // chung cư: tầng điển hình / tầng 1 / tum mái
-const OCP_WAY_ID = 761986888; // landuse=residential "Vinhomes Ocean Park"
+const CENTER = AREA.center;
+const OCP_WAY_ID = AREA.boundaryWay; // landuse=residential bao quanh dự án
 
 const M_LAT = 110574;
 const M_LON = 111320 * Math.cos((CENTER.lat * Math.PI) / 180);
@@ -164,21 +183,21 @@ for (const p of parts) {
   if (host) host.parts.push(p); else p.orphan = true;
 }
 
-function groupOf(name, isInOCP, kind) {
+// Phân khu của một tòa theo tên OSM (data/areas.json → groups). Trả về { group, code, name }.
+const GROUP_RULES = AREA.groups.filter((g) => g.match || g.kind).map((g) => ({ ...g, re: g.match ? new RegExp(g.match) : null }));
+const fill = (tpl, m) => tpl.replace(/\$(\d)/g, (_, i) => m[+i] ?? '');
+function classify(name, isInOCP, kind) {
   const n = name || '';
-  if (/S1\.\d+/.test(n)) return 'Sapphire 1';
-  if (/S2\.\d+/.test(n)) return 'Sapphire 2';
-  if (/Zenpark|R1\.\d+/.test(n)) return 'The Zenpark';
-  if (/Pavilion/.test(n)) return 'The Pavilion';
-  if (/Masteri Waterfront/.test(n)) return 'Masteri Waterfront';
-  if (/Zurich/.test(n)) return 'The Zurich';
-  if (/Paris/.test(n)) return 'The Paris';
-  if (/London/.test(n)) return 'The London';
-  if (/Beverly/.test(n)) return 'The Beverly';
-  if (/Techno Park/.test(n)) return 'Techno Park';
-  if (/VinUni/.test(n) || kind === 'university') return 'VinUni';
-  if (/Rừng Cọ/.test(n)) return 'Ecopark (lân cận)';
-  return isInOCP ? 'Khác trong Ocean Park' : 'Lân cận';
+  {
+    for (const g of GROUP_RULES) {
+      if (g.outside ? isInOCP : !isInOCP && AREA.matchInsideOnly) continue;
+      const m = g.re ? g.re.exec(n) : null;
+      if (!m && !(g.kind && g.kind === kind)) continue;
+      const code = m && (g.code || g.label) ? fill(g.code || '$1', m) : codeOf(name);
+      return { group: g.name, code, name: m && g.label ? fill(g.label, m) : name };
+    }
+  }
+  return { group: isInOCP ? AREA.otherInside : 'Lân cận', code: codeOf(name), name };
 }
 function codeOf(name) {
   const last = (name || '').split(' ').pop();
@@ -187,6 +206,7 @@ function codeOf(name) {
 
 const LOW_DEFAULT = { house: 10, terrace: 13, detached: 10, school: 13, university: 14, kindergarten: 9, industrial: 9, warehouse: 9, greenhouse: 4, roof: 4, carport: 3, hospital: 18, commercial: 10, retail: 9, temple: 7, dormitory: 16, office: 20, gatehouse: 3.5, grandstand: 8, construction: 12 };
 
+const UNNAMED = { hospital: 'Bệnh viện', office: 'Tòa văn phòng', hotel: 'Khách sạn', parking: 'Nhà để xe', commercial: 'Tòa thương mại', retail: 'Trung tâm thương mại' };
 const towers = [];
 const low = []; // [flatRing, height, minHeight, kind]
 const isTowerCandidate = (b, levels, height) => {
@@ -214,15 +234,17 @@ for (const b of outlines) {
   if (t.location === 'underground') continue;
   let levels = num(t['building:levels']);
   let height = num(t.height);
-  const name = t.name || null;
-  const within = inOCP(b.c);
+  const fix = OV.byId?.[b.id]; // sửa riêng cho công trình không có mã tòa
+  const within = !fix?.outside && inOCP(b.c);
+  const cls = classify(t.name || null, within, t.building);
+  const name = fix?.name || cls.name || null;
   const area = Math.abs(ringArea(b.outer));
   if (isTowerCandidate(b, levels, height) && area > 120) {
     let source = levels ? 'osm' : null;
     const osmLevels = levels;
-    const group = groupOf(name, within, t.building), code = codeOf(name) || '—';
+    const group = cls.group, code = cls.code || '—';
     // số liệu công bố (data/overrides.json) được ưu tiên hơn OSM
-    const ov = within ? OV.towers[code] : null;
+    const ov = fix || (within ? OV.towers[code] : null);
     const gov = within ? OV.groups[group] : null;
     if (ov?.levels) { levels = ov.levels; source = ov.source; }
     let pieces;
@@ -252,7 +274,7 @@ for (const b of outlines) {
     }
     const lon = b.c[0] / M_LON + CENTER.lon, lat = b.c[1] / M_LAT + CENTER.lat;
     towers.push({
-      id: b.id, name: name || 'Chung cư (chưa có tên trên OSM)', code, group, kind: t.building,
+      id: b.id, name: name || `${UNNAMED[t.building] || 'Chung cư'} (chưa có tên trên OSM)`, code, group, kind: t.building,
       inOCP: within, levels, levelsSource: source, levelsRef: srcRef(ov?.ref), levelsRange: ov?.range || null, levelsNote: ov?.note || null,
       osmLevels: osmLevels && osmLevels !== levels ? osmLevels : null,
       height: r1(height), heightSource, floorH, floorHSource, floorHRef: srcRef(gov?.floorHRef), floorHNote: gov?.floorHNote || null,
@@ -333,7 +355,7 @@ for (const t of towers) {
   if (fp.cal) t.planCal = fp.cal;
   t.plansPage = fp.page || null;
   const un = UNITS[t.code];
-  if (un) t.units = { sheet: un.sheet, list: un.units };
+  if (un) t.units = { sheet: un.sheet, list: un.units, ...(un.floors ? { floors: un.floors } : {}), ...(un.missing ? { missing: un.missing } : {}) }; // floors: các tầng cùng bố trí căn khi tòa có nhiều tờ cho từng dải tầng
   nPlans++;
 }
 const groupPlans = {};
@@ -372,6 +394,7 @@ const AREA_CLASS = (t) => {
 };
 const areas = [];
 const labels = [];
+const groupNames = new Set(AREA.groups.map((g) => g.name)); // phân khu đã có nhãn riêng theo cụm tòa (src/world.js)
 const seenLabel = new Set();
 for (const p of collectPolygons((t) => AREA_CLASS(t) != null)) {
   const cls = AREA_CLASS(p.tags);
@@ -382,7 +405,7 @@ for (const p of collectPolygons((t) => AREA_CLASS(t) != null)) {
   if (!name || seenLabel.has(name)) continue;
   const c = centroid(p.outer);
   if (cls === 'water' && a > 8000) { labels.push({ t: 'water', name, p: [r1(c[0]), r1(c[1])], a: Math.round(a) }); seenLabel.add(name); }
-  else if (cls === 'residential' && inOCP(c) && p.id !== 'w' + OCP_WAY_ID) { labels.push({ t: 'zone', name: name.replace(/ Vinhomes Ocean Park$/, ''), p: [r1(c[0]), r1(c[1])], a: Math.round(a) }); seenLabel.add(name); }
+  else if (cls === 'residential' && inOCP(c) && p.id !== 'w' + OCP_WAY_ID && !(AREA.skipGroupZones && groupNames.has(name))) { labels.push({ t: 'zone', name: (name.endsWith(AREA.zoneSuffix) ? name.slice(0, -AREA.zoneSuffix.length) : name), p: [r1(c[0]), r1(c[1])], a: Math.round(a) }); seenLabel.add(name); }
   else if (cls === 'park' && a > 6000 && inOCP(c)) { labels.push({ t: 'park', name, p: [r1(c[0]), r1(c[1])], a: Math.round(a) }); seenLabel.add(name); }
 }
 // công trình thấp tầng có tên trong Ocean Park (TTTM, trường học…)
@@ -392,6 +415,62 @@ for (const b of outlines) {
   if (Math.abs(ringArea(b.outer)) < 1500) continue;
   labels.push({ t: 'poi', name: n, p: [r1(b.c[0]), r1(b.c[1])], a: Math.round(Math.abs(ringArea(b.outer))) });
   seenLabel.add(n);
+}
+
+// ---- Tiện ích (bệnh viện, trường học, siêu thị, công viên…) ----
+// Danh sách soạn tay ở <dataDir>/amenities.json; hình khu đất lấy từ OSM (data/raw/poi-<khoá>.json) để tính khoảng cách tới mép khu đất.
+const AMEN_CATS = ['hospital', 'clinic', 'university', 'school', 'kindergarten', 'mall', 'supermarket', 'minimart', 'park', 'pool', 'parking'];
+const amenities = [];
+{
+  const poi = new Map(readJson(resolve(ROOT, `data/raw/poi-${KEY}.json`), { elements: [] }).elements.map((e) => [e.type[0] + e.id, e]));
+  const line = (g) => g.map((q) => proj(q.lat, q.lon));
+  // → { p: điểm đặt ghim, r: các đường bao (nếu là khu đất) }
+  const shape = (ref) => {
+    const e = poi.get(ref);
+    if (e?.type === 'node') return { p: proj(e.lat, e.lon) };
+    let rings;
+    if (e?.type === 'way') rings = [line(e.geometry)];
+    else if (e?.type === 'relation') rings = e.members.filter((m) => m.type === 'way' && m.role !== 'inner').map((m) => line(m.geometry));
+    else if (ref[0] === 'w' && ways.has(+ref.slice(1))) rings = [wayPts(ways.get(+ref.slice(1)))];
+    else return null;
+    const main = rings.length === 1 ? cleanRing(rings[0]) : null;
+    let p;
+    if (main) {
+      p = centroid(main);
+      // khu đất ôm quanh hồ hay hình chữ L: trọng tâm rơi ra ngoài thì lấy đỉnh gần nhất
+      if (!pointInRing(p, main)) p = main.reduce((b, q) => (Math.hypot(q[0] - p[0], q[1] - p[1]) < Math.hypot(b[0] - p[0], b[1] - p[1]) ? q : b));
+    } else {
+      const all = rings.flat(), xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
+      p = [(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2];
+    }
+    return { p: p.map(r1), r: rings.map(flat) };
+  };
+  const used = new Set();
+  for (const a of AMEN) {
+    const bad = (why) => { throw new Error(`[${KEY}] amenities.json: "${a.name}" ${why}`); };
+    if (!AMEN_CATS.includes(a.cat)) bad(`có loại lạ "${a.cat}"`);
+    let s;
+    if (a.osm) { s = shape(a.osm) || bad(`không tìm thấy ${a.osm} trong dữ liệu OSM đã lưu`); used.add(a.osm); }
+    else if (a.tower) { const t = towers.find((x) => x.code === a.tower) || bad(`không tìm thấy tòa ${a.tower}`); s = { p: t.c.map(r1) }; }
+    else if (a.lat > 0 && a.lon > 0) s = { p: proj(a.lat, a.lon) };
+    else bad('thiếu vị trí');
+    amenities.push({ n: a.name, c: a.cat, ...s, s: a.status, note: a.note, in: inOCP(s.p) || undefined });
+  }
+  // tòa bệnh viện chưa có tên trên OSM nhưng nằm trong khu đất bệnh viện đã biết: lấy tên của bệnh viện
+  for (const t of towers) {
+    if (t.kind !== 'hospital' || !t.name.includes('chưa có tên')) continue;
+    const h = amenities.find((a) => a.c === 'hospital' && !a.s && a.r?.length === 1 && pointInRing(t.c, a.r[0].reduce((o, v, i, l) => (i % 2 ? o : [...o, [v, l[i + 1]]]), [])));
+    if (h) t.name = h.n;
+  }
+  // công viên nội khu chưa có tên trên OSM: chỉ dùng để tính "công viên gần nhất", không ghim sẵn trên bản đồ (q)
+  for (const [ref, e] of poi) {
+    if (e.type !== 'way' || e.tags.leisure !== 'park' || e.tags.name || used.has(ref)) continue;
+    const s = shape(ref);
+    if (inOCP(s.p) && Math.abs(ringArea(cleanRing(line(e.geometry)))) >= 3000) amenities.push({ n: 'Công viên nội khu', c: 'park', ...s, note: 'Chưa có tên trên OpenStreetMap.', in: true, q: true });
+  }
+  // ghim thay cho nhãn OSM của cùng chỗ đó
+  const pinned = new Set(AMEN.flatMap((a) => [a.name, ...(a.osmNames || [])]).map((n) => n.toLowerCase()));
+  for (let i = labels.length - 1; i >= 0; i--) if (['park', 'poi'].includes(labels[i].t) && pinned.has(labels[i].name.toLowerCase())) labels.splice(i, 1);
 }
 
 // ---- Đường & kênh ----
@@ -470,7 +549,8 @@ towers.sort((a, b) => a.group.localeCompare(b.group, 'vi') || a.name.localeCompa
 const out = {
   meta: {
     groupPlans, planLocal,
-    title: 'Vinhomes Ocean Park 1 (Gia Lâm, Hà Nội)',
+    key: KEY, title: `${AREA.title} (${AREA.place})`, name: AREA.title, short: AREA.short, place: AREA.place, unitExample: AREA.unitExample,
+    groups: AREA.groups.map((g) => ({ name: g.name, color: g.color })), otherInside: AREA.otherInside, home: AREA.home,
     center: CENTER, mPerDegLat: M_LAT, mPerDegLon: M_LON,
     apt: APT,
     osmTimestamp: osm.osm3s?.timestamp_osm_base,
@@ -478,16 +558,17 @@ const out = {
     built: new Date().toISOString(),
   },
   boundary: flat(ocpRing),
-  towers, low, areas, roads, streams, trees, labels,
+  towers, low, areas, roads, streams, trees, labels, amenities,
 };
-const dest = resolve(ROOT, 'public/data/ocp1.json');
+const dest = resolve(ROOT, `public/data/${KEY}.json`);
 mkdirSync(dirname(dest), { recursive: true });
 writeFileSync(dest, JSON.stringify(out));
 
 const kb = (JSON.stringify(out).length / 1024).toFixed(0);
 console.log(`→ ${dest} (${kb} KB)`);
-console.log(`towers ${towers.length} (trong OCP: ${towers.filter((t) => t.inOCP).length}), thấp tầng ${low.length}, vùng ${areas.length}, đường ${roads.length}, kênh ${streams.length}, cây ${trees.length / 2}, nhãn ${labels.length}`);
+console.log(`towers ${towers.length} (trong OCP: ${towers.filter((t) => t.inOCP).length}), thấp tầng ${low.length}, vùng ${areas.length}, đường ${roads.length}, kênh ${streams.length}, cây ${trees.length / 2}, nhãn ${labels.length}, tiện ích ${amenities.length}`);
 const byGroup = {};
 for (const t of towers) (byGroup[t.group] ??= []).push(`${t.code}:${t.levels}${{ official: '✓', web: '~', estimate: '?', osm: '' }[t.levelsSource]}${t.osmLevels ? `(osm ${t.osmLevels})` : ''} ${t.height}m`);
 for (const [g, l] of Object.entries(byGroup)) console.log(`  ${g}: ${l.join(' ')}`);
 console.log('nhãn:', labels.map((l) => `${l.t}:${l.name}`).join(' | '));
+}

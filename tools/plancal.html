@@ -29,7 +29,9 @@
 const RAD = Math.PI / 180, W = 1000, NS = 'http://www.w3.org/2000/svg';
 const q = new URLSearchParams(location.search);
 const cols = +(q.get('cols') || 3), boxH = +(q.get('h') || 400), showGrid = q.get('grid') !== '0';
-const data = await (await fetch('/data/ocp1.json')).json();
+// khu: thêm &khu=smartcity để làm việc với khu khác (mặc định Ocean Park 1)
+const KHU = (new URLSearchParams(location.search).get('khu') || 'ocp1').replace(/[^a-z0-9-]/g, '');
+const data = await (await fetch(`/data/${KHU}.json`, { cache: 'no-cache' })).json();
 const { initPlanImages, planImage } = await import('/src/planimg.js');
 initPlanImages(data.meta);
 const byCode = new Map(data.towers.filter((t) => t.inOCP).map((t) => [t.code, t]));
@@ -37,8 +39,9 @@ const el = (tag, attrs = {}, text) => { const e = document.createElementNS(NS, t
 const ring = (t) => { const r = []; for (let i = 0; i < t.ring.length; i += 2) r.push([t.ring[i], t.ring[i + 1]]); return r; };
 const nFloors = (spec) => spec === '*' ? 999 : spec.split(',').reduce((n, p) => { const [a, b] = p.split('-').map(Number); return n + (b ? b - a + 1 : 1); }, 0);
 
-window.CAL = JSON.parse(localStorage.getItem('plancal') || '{}'); // kết quả giữ qua các lần tải trang
-const persist = () => localStorage.setItem('plancal', JSON.stringify(window.CAL));
+const CAL_KEY = KHU === 'ocp1' ? 'plancal' : `plancal.${KHU}`; // riêng từng khu: nhiều mã tòa trùng nhau (S2.03…)
+window.CAL = JSON.parse(localStorage.getItem(CAL_KEY) || '{}'); // kết quả giữ qua các lần tải trang
+const persist = () => localStorage.setItem(CAL_KEY, JSON.stringify(window.CAL));
 const cells = [];
 const toWorld = (t, cal, p) => {
   const cs = Math.cos(cal.rot * RAD), sn = Math.sin(cal.rot * RAD), a = p[0] - t.c[0], b = -(p[1] - t.c[1]);

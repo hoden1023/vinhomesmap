@@ -1,0 +1,176 @@
+{
+ "_comment": "Số liệu công bố của các tòa Vinhomes Smart City, dùng thay cho số tầng trên OpenStreetMap (cùng định dạng với data/overrides.json của Ocean Park 1). Mọi số ở đây lấy từ báo chí / trang dự án (source 'web'), đã mở từng trang để đối chiếu ngày 21/12/2026. Tòa không có mục ở đây (Sapphire 1–4, The Tonkin, Imperia I1–I5, West A/B/D, Lumière Evergreen) dùng số tầng trên OpenStreetMap: chưa tìm được nguồn công bố mở được để đối chiếu. Chưa tìm được chiều cao tầng / trần của phân khu nào nên dùng mặc định 3,3 m.",
+ "sources": {
+  "vl-sa1": {
+   "label": "Vinhomesland – mặt bằng tòa SA1 (chú giải ghi tầng 21–37)",
+   "url": "https://vinhomesland.vn/toa-sa1-vinhomes-smart-city/"
+  },
+  "vt-victoria": {
+   "label": "VietTimes – MIK Group cất nóc The Victoria (6/2/2026)",
+   "url": "https://viettimes.vn/mik-group-cat-noc-phan-khu-imperia-smart-city-the-victoria-vuot-tien-do-post204029.html"
+  },
+  "bdt-gs1": {
+   "label": "Báo Đấu thầu – Vinhomes mở bán GS1, The Miami (10/8/2021)",
+   "url": "https://baodauthau.vn/vinhomes-mo-ban-gs1-toa-thap-can-ho-cua-ngo-cua-phan-khu-the-miami-post111211.html"
+  },
+  "vne-miami5": {
+   "label": "VnEconomy – tòa cuối cùng phân khu The Miami (15/8/2024)",
+   "url": "https://vneconomy.vn/chuan-bi-ra-mat-toa-can-ho-cuoi-cung-phan-khu-the-miami.htm"
+  },
+  "cl-miami": {
+   "label": "CafeLand – phân khu The Miami",
+   "url": "https://cafeland.vn/du-an/phan-khu-the-miami-vinhomes-smart-city-3039.html"
+  },
+  "nqs-sola": {
+   "label": "Người Quan Sát – cất nóc G5, G6 The Sola Park (31/7/2026)",
+   "url": "https://nguoiquansat.vn/ricons-cat-noc-2-toa-thap-gan-40-tang-giua-luc-bi-nhac-ten-tai-san-bay-long-thanh-307512.html"
+  },
+  "vne-sola": {
+   "label": "VnEconomy – The Sola Park (2/7/2024)",
+   "url": "https://vneconomy.vn/the-sola-park-tai-dinh-nghia-chat-song-nang-dong.htm"
+  },
+  "cl-westc": {
+   "label": "CafeLand – West C, Masteri West Heights",
+   "url": "https://cafeland.vn/du-an/west-c-du-an-can-ho-tai-masteri-west-heights-3898.html"
+  },
+  "cl-canopy": {
+   "label": "CafeLand – The Canopy Residences",
+   "url": "https://cafeland.vn/du-an/the-canopy-residences-du-an-can-ho-tai-khu-do-thi-vinhomes-smart-city-4194.html"
+  },
+  "cl-sakura": {
+   "label": "CafeLand – phân khu The Sakura",
+   "url": "https://cafeland.vn/du-an/du-an-phan-khu-the-sakura-vinhomes-smart-city-ha-noi-3263.html"
+  }
+ },
+ "groups": {
+  "Masteri West Heights": {
+   "basements": 2
+  },
+  "Imperia The Sola Park": {
+   "basements": 2
+  }
+ },
+ "towers": {
+  "V1": {
+   "levels": 38,
+   "source": "web",
+   "ref": "vt-victoria",
+   "note": "Bài báo ghi chung “3 tòa tháp cao 38 tầng” cho cả phân khu; cất nóc 6/2/2026, dự kiến bàn giao năm 2028."
+  },
+  "V2": {
+   "levels": 38,
+   "source": "web",
+   "ref": "vt-victoria",
+   "note": "Bài báo ghi chung “3 tòa tháp cao 38 tầng” cho cả phân khu; cất nóc 6/2/2026, dự kiến bàn giao năm 2028."
+  },
+  "V3": {
+   "levels": 38,
+   "source": "web",
+   "ref": "vt-victoria",
+   "note": "Bài báo ghi chung “3 tòa tháp cao 38 tầng” cho cả phân khu; cất nóc 6/2/2026, dự kiến bàn giao năm 2028."
+  },
+  "GS1": {
+   "levels": 39,
+   "source": "web",
+   "ref": "bdt-gs1"
+  },
+  "GS2": {
+   "levels": 38,
+   "source": "web",
+   "ref": "cl-miami",
+   "note": "Trang dự án ghi chung 38 tầng cho cả 5 tòa (riêng GS1 báo chí ghi 39 tầng)."
+  },
+  "GS3": {
+   "levels": 38,
+   "source": "web",
+   "ref": "cl-miami",
+   "note": "Trang dự án ghi chung 38 tầng cho cả 5 tòa; OpenStreetMap ghi 39 tầng."
+  },
+  "GS5": {
+   "levels": 38,
+   "source": "web",
+   "ref": "vne-miami5",
+   "note": "Bài báo gọi là “The Miami 5”, không ghi mã GS5."
+  },
+  "GS6": {
+   "levels": 38,
+   "source": "web",
+   "ref": "cl-miami",
+   "note": "Trang dự án ghi chung 38 tầng cho cả 5 tòa."
+  },
+  "G1": {
+   "levels": 35,
+   "source": "web",
+   "ref": "vne-sola",
+   "note": "Bài năm 2024 ghi chung “5 tòa tháp, cao 35 tầng” cho cả phân khu."
+  },
+  "G2": {
+   "levels": 35,
+   "source": "web",
+   "ref": "vne-sola",
+   "note": "Bài năm 2024 ghi chung “5 tòa tháp, cao 35 tầng” cho cả phân khu."
+  },
+  "G3": {
+   "levels": 35,
+   "source": "web",
+   "ref": "vne-sola",
+   "note": "Bài năm 2024 ghi chung “5 tòa tháp, cao 35 tầng” cho cả phân khu."
+  },
+  "G5": {
+   "levels": 39,
+   "source": "web",
+   "ref": "nqs-sola",
+   "note": "Tin cất nóc 7/2026 ghi hai tòa G5, G6 cao 39 tầng, 2 tầng hầm (bài năm 2024 ghi chung 35 tầng cho cả phân khu)."
+  },
+  "G6": {
+   "levels": 39,
+   "source": "web",
+   "ref": "nqs-sola",
+   "note": "Tin cất nóc 7/2026 ghi hai tòa G5, G6 cao 39 tầng, 2 tầng hầm (bài năm 2024 ghi chung 35 tầng cho cả phân khu)."
+  },
+  "West C": {
+   "levels": 38,
+   "source": "web",
+   "ref": "cl-westc"
+  },
+  "TC1": {
+   "levels": 38,
+   "source": "web",
+   "ref": "cl-canopy",
+   "note": "Trang dự án ghi chung 38 tầng cho 3 tòa (Vista, Summit, Harmony), không ghi tòa nào ứng với mã nào."
+  },
+  "TC2": {
+   "levels": 38,
+   "source": "web",
+   "ref": "cl-canopy",
+   "note": "Trang dự án ghi chung 38 tầng cho 3 tòa (Vista, Summit, Harmony), không ghi tòa nào ứng với mã nào."
+  },
+  "TC3": {
+   "levels": 38,
+   "source": "web",
+   "ref": "cl-canopy",
+   "note": "Trang dự án ghi chung 38 tầng cho 3 tòa (Vista, Summit, Harmony), không ghi tòa nào ứng với mã nào."
+  },
+  "SA1": {
+   "levels": 37,
+   "source": "web",
+   "ref": "vl-sa1",
+   "note": "Bản vẽ mặt bằng tòa ghi các tầng tới 37; OpenStreetMap ghi 38 tầng, trang dự án ghi chung 37–39 tầng cho cả 4 tòa."
+  },
+  "SA2": {
+   "range": "37–39",
+   "ref": "cl-sakura",
+   "note": "Chỉ tìm được khoảng 37–39 tầng cho cả 4 tòa; số tầng riêng lấy theo OpenStreetMap."
+  },
+  "SA3": {
+   "range": "37–39",
+   "ref": "cl-sakura",
+   "note": "Chỉ tìm được khoảng 37–39 tầng cho cả 4 tòa; số tầng riêng lấy theo OpenStreetMap."
+  },
+  "SA5": {
+   "range": "37–39",
+   "ref": "cl-sakura",
+   "note": "Chỉ tìm được khoảng 37–39 tầng cho cả 4 tòa; số tầng riêng lấy theo OpenStreetMap."
+  }
+ }
+}

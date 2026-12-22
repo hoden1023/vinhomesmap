@@ -1,5 +1,5 @@
 // Đọc mã căn hộ kiểu "ZR2.1409" (tòa ZR2, tầng 14, căn 09) → tòa, tầng và căn trên mặt bằng.
-// Mã căn = tên tòa + số tầng (1–2 chữ số, có thể kèm A: 12A = tầng 13) + số căn (1–2 chữ số, có thể kèm A: 05A, 12A).
+// Mã căn = tên tòa + số tầng (1–2 chữ số, có thể kèm A: 12A = tầng 13) + số căn (1–2 chữ số, có thể kèm A hoặc B: 05A, 12B).
 // Người dùng gõ kiểu nào cũng nhận: "zr2 1409", "ZR2-14-09", "s2171215a", "zurich 2 1409", "tòa ZR2 tầng 14 căn 9";
 // đọc được thì trả về mã đã chuẩn hoá ("ZR2.1409"). Chưa đọc được thì trả lời bằng lời thường kèm các gợi ý bấm được:
 // tòa gần đúng, các căn có thật ở tầng đó, hoặc vài mã mẫu.
@@ -11,8 +11,7 @@ const tokens = (s) => strip(s).replace(/(?<![a-z])(toa nha|toa|tang|lau|can ho|c
 const norm = (s) => tokens(s).join('');
 const pad2 = (n) => String(n).padStart(2, '0');
 const byCode = (a, b) => parseInt(a, 10) - parseInt(b, 10) || a.localeCompare(b);
-const MAX_SUGG = 6, MAX_GROUP = 18;
-const EXAMPLE = 'Mã căn gồm tên tòa, số tầng và số căn. Ví dụ ZR2.1409 là tòa ZR2, tầng 14, căn 09.';
+const MAX_SUGG = 6, MAX_GROUP = 30;
 
 /** '2PN+1' → '2 phòng ngủ + 1 phòng nhỏ'. */
 export const plainType = (type) => type.replace(/(\d)PN/, '$1 phòng ngủ').replace('+1', ' + 1 phòng nhỏ');
@@ -20,21 +19,34 @@ export const plainType = (type) => type.replace(/(\d)PN/, '$1 phòng ngủ').rep
 export const unitCodeText = (tower, floor, unit) => `${tower.code}${/[.\s]/.test(tower.code) ? '-' : '.'}${pad2(floor)}${unit.code ?? unit}`; // S2.17-1215A
 
 const cache = new WeakMap();
+/** Câu giải thích cách ghi mã căn, theo ví dụ của từng khu (meta.unitExample, khai báo trong data/areas.json). */
+export const unitExample = (data) => {
+  const code = data.meta.unitExample, m = code?.match(/^(.+)[.-](\d{2})(\d{2}A?)$/);
+  if (!m) return 'Mã căn gồm tên tòa, số tầng và số căn.'; // khu chưa khai báo ví dụ
+  const [, tower, floor, unit] = m;
+  return `Mã căn gồm tên tòa, số tầng và số căn. Ví dụ ${code} là tòa ${tower}, tầng ${floor}, căn ${unit}.`;
+};
 /** Bảng tra tên tòa: alias = các cách gọi một tòa (tên dài trước; strict = tên gọi bằng chữ, phải kết thúc đúng chỗ người dùng
  *  ngắt chữ, để "zurich 1409" không bị hiểu thành "Zurich 1" + "409"), codes = chỉ mã tòa, groups = tên phân khu → các tòa. */
 function index(data) {
   if (cache.has(data)) return cache.get(data);
   const map = new Map(), dup = new Set(), codes = [], groups = new Map(), strict = new Set();
   const add = (key, t, isName = false) => { if (!key || dup.has(key)) return; if (map.has(key) && map.get(key) !== t) { map.delete(key); dup.add(key); } else { map.set(key, t); if (isName) strict.add(key); } };
-  const addGroup = (key, t) => { if (key.length >= 4) (groups.get(key) || groups.set(key, []).get(key)).push(t); };
+  const addGroup = (key, t) => { if (key.length < 4) return; const l = groups.get(key) || groups.set(key, []).get(key); if (!l.includes(t)) l.push(t); };
   for (const t of data.towers) {
     if (!t.inOCP || !t.code || t.code === '—' || !unitsOf(t)) continue;
     add(norm(t.code), t); codes.push([norm(t.code), t]); // ZR2, S217 (S2.17), PALMA1
     add(norm(t.name), t, true);
+    const trade = t.name.match(/\(([^)]+)\)$/); // tên thương mại: "Lumière Evergreen A1 (The Aqua)" → "The Aqua", "Aqua"
+    if (trade) { add(norm(trade[1]), t, true); add(norm(trade[1].replace(/^The /, '')), t, true); }
     const words = (t.group || '').split(/\s+/), last = norm(words[words.length - 1] || '');
     const m = t.code.match(/^[A-Za-z]+(\d+)$/); // ZR2 → "Zurich 2", "The Zurich 2"
+    // phần tên đứng trước mã tòa: "The Sola Park G1" → "The Sola Park", "Sola Park"
+    const label = t.name.replace(/ \([^)]*\)$/, ''), brand = label.endsWith(' ' + t.code) ? label.slice(0, -t.code.length).trim() : '';
+    for (const w of new Set([norm(brand), norm(brand.replace(/^The /, ''))])) if (/^[A-Z]+$/.test(w)) { addGroup(w, t); if (m) add(w + m[1], t, true); }
     if (m && t.group) { add(last + m[1], t, true); add(norm(t.group) + m[1], t, true); }
-    if (t.group) { addGroup(norm(t.group), t); if (/^[A-Z]+$/.test(last)) addGroup(last, t); } // "Zurich" → ZR1, ZR2, ZR3
+    const word = t.code.match(/^([A-Za-z]{4,}) [A-Z]$/); if (word) addGroup(norm(word[1]), t); // "West" → West A, West B…
+    if (t.group) { addGroup(norm(t.group), t); const first = norm(words[/^the$/i.test(words[0]) ? 1 : 0] || ''); for (const w of new Set([last, first])) if (/^[A-Z]+$/.test(w)) addGroup(w, t); } // "Zurich" → ZR1, ZR2, ZR3; "Masteri", "Canopy"
   }
   for (const [c] of codes) strict.delete(c);
   const out = { alias: [...map].sort((a, b) => b[0].length - a[0].length).map(([key, t]) => [key, t, strict.has(key)]), codes, groups: [...groups].sort((a, b) => b[0].length - a[0].length) };
@@ -46,14 +58,14 @@ function index(data) {
 function splits(rest) {
   const out = [];
   for (const fl of [2, 1]) {
-    const m = rest.match(new RegExp(`^(\\d{${fl}})(A?)(\\d{1,2})(A?)$`));
+    const m = rest.match(new RegExp(`^(\\d{${fl}})(A?)(\\d{1,2})([AB]?)$`));
     if (m) out.push({ floorText: m[1].replace(/^0/, '') + m[2], floor: +m[1] + (m[2] ? 1 : 0), unit: m[3].padStart(2, '0') + m[4], exact: m[3].length === 2 }); // 12A = tầng 13
   }
   return out;
 }
-const unitChips = (t, us, floor) => us.units.map((u) => u.code).sort(byCode).map((c) => ({ label: c, text: unitCodeText(t, floor, c), full: true }));
+const unitChips = (t, us, floor) => us.units.filter((u) => us.has(u, floor)).map((u) => u.code).sort(byCode).map((c) => ({ label: c, text: unitCodeText(t, floor, c), full: true }));
 /** Một tầng có mặt bằng điển hình của tòa, để làm mã mẫu. */
-const sampleFloor = (t, us) => [10, 12, 15, 8, 6, 5, 3, 2].find((f) => f <= t.levels && us.onFloor(f)) || Math.min(10, t.levels);
+const sampleFloor = (t, us) => [10, 12, 15, 8, 6, 5, 3, 2, ...Array.from({ length: t.levels }, (_, i) => i + 1)].find((f) => f <= t.levels && us.onFloor(f)) || Math.min(10, t.levels);
 const samples = (t, us, n = 3) => { const f = sampleFloor(t, us); return us.units.map((u) => u.code).sort(byCode).slice(0, n).map((c) => ({ label: unitCodeText(t, f, c), text: unitCodeText(t, f, c), full: true })); };
 
 /** Đọc phần đuôi (tầng + căn) cho một tòa đã biết. */
@@ -67,7 +79,7 @@ function readRest(t, rest) {
     return fail({ msg: `Tòa ${t.code} có ${t.levels} tầng, không có tầng ${floorOnly[1]}${floorOnly[2]}. Ví dụ mã đúng:`, sugg: samples(t, us) });
   }
   const sp = splits(rest);
-  const valid = sp.map((s) => ({ ...s, u: us.units.find((u) => u.code === s.unit) })).filter((s) => s.u && s.floor >= 1 && s.floor <= t.levels)
+  const valid = sp.map((s) => ({ ...s, u: us.units.find((u) => u.code === s.unit) })).filter((s) => s.u && us.has(s.u, s.floor) && s.floor >= 1 && s.floor <= t.levels)
     .sort((a, b) => (b.exact - a.exact) || (us.onFloor(b.floor) - us.onFloor(a.floor)));
   if (valid.length) {
     const [best, ...others] = valid;
@@ -77,6 +89,7 @@ function readRest(t, rest) {
     };
   }
   const inRange = sp.find((s) => s.floor >= 1 && s.floor <= t.levels);
+  if (inRange && us.units.some((u) => u.code === inRange.unit)) return fail({ msg: `Theo bản vẽ, tầng ${inRange.floor} của tòa ${t.code} không có căn ${inRange.unit} (chỗ này không phải căn hộ). Các căn ở tầng ${inRange.floor}:`, sugg: unitChips(t, us, inRange.floor) });
   if (inRange) return fail({ msg: `Tòa ${t.code} không có căn số ${inRange.unit}. Các căn ở tầng ${inRange.floor}:`, sugg: unitChips(t, us, inRange.floor) });
   if (sp.length) {
     const u = us.units.find((x) => x.code === sp[0].unit);
@@ -113,9 +126,16 @@ export function parseUnitCode(data, text) {
     }
     return out.sort((a, b) => b.full - a.full).slice(0, max);
   };
-  for (const [key, towers] of ix.groups) {
-    if (!q.startsWith(key)) continue;
-    return { ok: false, partial: q.length === key.length, msg: `${towers[0].group} có ${towers.length} tòa. Chọn đúng tòa:`, sugg: forTowers(towers, [q.slice(key.length)], MAX_GROUP) };
+  // ưu tiên tên kết thúc đúng chỗ ngắt chữ: "sapphire 1409" là Sapphire + 1409, không phải "Sapphire 1" + "409"
+  const byName = ix.groups.filter(([key]) => q.startsWith(key)).sort((a, b) => ends.has(b[0].length) - ends.has(a[0].length));
+  // tên phân khu rồi mới tới mã tòa: "Lumière Evergreen A1 2001", "Miami GS1 2001"
+  for (const [key, towers] of byName) {
+    const rest = q.slice(key.length), named = ix.codes.filter(([c, t]) => rest.startsWith(c) && towers.includes(t)).sort((a, b) => b[0].length - a[0].length);
+    const tries = named.map(([c, t]) => readRest(t, rest.slice(c.length)));
+    if (tries.length) return tries.find((r) => r.ok) || tries[0];
+  }
+  for (const [key, towers] of byName.slice(0, 1)) {
+    return { ok: false, partial: q.length === key.length, msg: `${new Set(towers.map((t) => t.group)).size > 1 ? `Có ${towers.length} tòa tên gần giống.` : `${towers[0].group} có ${towers.length} tòa.`} Chọn đúng tòa:`, sugg: forTowers(towers, [q.slice(key.length)], MAX_GROUP) };
   }
   if (/^[A-Z]{3,}$/.test(q)) { // đang gõ dở tên phân khu ("master", "sapph")
     const towers = [...new Set(ix.groups.filter(([key]) => key.startsWith(q)).flatMap(([, ts]) => ts))];
@@ -130,7 +150,7 @@ export function parseUnitCode(data, text) {
     const rests = [0, 1, 2, 3].map((k) => q.slice(best + k)).filter(Boolean);
     return { ok: false, partial: q.length <= 2, msg: `Chưa có tòa nào tên như trong “${text.trim()}”. Có phải bạn muốn tìm:`, sugg: forTowers(near, rests) };
   }
-  return { ok: false, partial: q.length < 3, msg: `Chưa nhận ra tên tòa trong “${text.trim()}”. ${EXAMPLE}`, sugg: [] };
+  return { ok: false, partial: q.length < 3, msg: `Chưa nhận ra tên tòa trong “${text.trim()}” ở ${data.meta.short}. ${unitExample(data)}`, sugg: [] };
 }
 
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -151,7 +171,7 @@ export function unitHint(hit, onPick) {
   if (hit.ok) {
     const p = el('p', 'uc-ok'); p.append(el('b', null, `✓ ${hit.code}`), ` · ${unitSummary(hit)}`);
     out.push(p);
-    if (!hit.typical) out.push(el('p', 'uc-warn', `Lưu ý: tầng ${hit.floor} của tòa này dùng mặt bằng khác tầng điển hình, nên vị trí căn ${hit.unit.code} có thể không đúng.`));
+    if (!hit.typical) out.push(el('p', 'uc-warn', `Lưu ý: ${unitsOf(hit.tower).floorNote(hit.floor)}.`));
     if (hit.alts.length) out.push(el('p', 'uc-msg', 'Hoặc ý bạn là:'), chips(hit.alts, onPick));
   } else if (hit.msg) {
     out.push(el('p', 'uc-msg', hit.msg));

@@ -1,15 +1,17 @@
 // Dựng toàn bộ cảnh 3D từ dữ liệu: mặt đất, đường, nước, nhà thấp tầng, tòa cao tầng, cây, nhãn.
 import * as THREE from 'three';
+import { AMEN } from './amenities.js';
 import { CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
 import { MeshBuilder, toRing, floorElevation, COMPASS, COMPASS_SHORT } from './geo.js';
 
-export const GROUP_ORDER = ['Sapphire 1', 'Sapphire 2', 'Masteri Waterfront', 'The Zenpark', 'The Pavilion', 'The Zurich', 'The Paris', 'The London', 'The Beverly', 'Masteri Lakeside', 'LUMIÈRE Orient Pearl', 'The Senique Hanoi', 'Techno Park', 'VinUni', 'Khác trong Ocean Park', 'Lân cận', 'Ecopark (lân cận)'];
-export const GROUP_COLOR = {
-  'Sapphire 1': '#3f7fbf', 'Sapphire 2': '#2a9d8f', 'Masteri Waterfront': '#e08a3c', 'The Zenpark': '#c8554f',
-  'The Pavilion': '#8a63b8', 'The Zurich': '#4f9a5f', 'The Paris': '#cf6f9a', 'The London': '#6f7fd0',
-  'The Beverly': '#c9a23f', 'Masteri Lakeside': '#b5651d', 'LUMIÈRE Orient Pearl': '#1f9aa8', 'The Senique Hanoi': '#a0527a', 'Techno Park': '#2f5f8f', VinUni: '#b0483a',
-  'Khác trong Ocean Park': '#7d8790', 'Lân cận': '#8d9299', 'Ecopark (lân cận)': '#8d9299',
-};
+// Phân khu của khu đang xem (thứ tự hiển thị và màu) – nạp từ meta.groups của tệp dữ liệu, xem data/areas.json.
+export const GROUP_ORDER = [];
+export const GROUP_COLOR = {};
+export function setGroups(groups) {
+  GROUP_ORDER.length = 0;
+  for (const k of Object.keys(GROUP_COLOR)) delete GROUP_COLOR[k];
+  for (const g of groups) { GROUP_ORDER.push(g.name); GROUP_COLOR[g.name] = g.color; }
+}
 
 const AREA_STYLE = {
   residential: { color: '#e3ded2', order: 1 }, industrial: { color: '#d2d0cb', order: 1 }, construction: { color: '#d9cdb5', order: 1 },
@@ -144,7 +146,7 @@ export function buildWorld(data, scene) {
     const label = makeLabel(t.code && t.code !== '—' ? t.code : t.name, 'tower');
     label.element.style.setProperty('--c', GROUP_COLOR[t.group] || '#888');
     label.position.set(t.c[0], t.height + 6, -t.c[1]);
-    label.userData = { type: 'tower', tower: t };
+    label.userData = { type: 'tower', tower: t, pinned: !!data.amenities?.some((a) => a.n === t.name) }; // pinned: đã có ghim tiện ích cùng tên
     scene.add(label);
     world.labels.push(label);
 
@@ -190,6 +192,29 @@ export function buildWorld(data, scene) {
     l.position.set(lb.p[0], lb.t === 'water' ? 2 : 24, -lb.p[1]);
     l.userData = { type: lb.t, p: lb.p, area: lb.a };
     scene.add(l); world.labels.push(l);
+  }
+  // ---------- Ghim tiện ích (bệnh viện, trường, siêu thị, công viên…) ----------
+  world.amenityLabels = [];
+  for (const a of data.amenities || []) {
+    const el = document.createElement('div');
+    el.className = `lbl amen ${a.c}${a.s ? ' later' : ''}`;
+    const pin = document.createElement('button');
+    pin.type = 'button';
+    pin.className = 'amen-pin';
+    pin.setAttribute('aria-label', `${AMEN[a.c].name}: ${a.n}`);
+    const ic = document.createElement('i'); ic.textContent = AMEN[a.c].icon;
+    const nm = document.createElement('span'); nm.textContent = a.n;
+    pin.append(ic, nm);
+    el.append(pin);
+    const l = new CSS2DObject(el);
+    // cửa hàng ở chân đế: treo ghim xuống dưới điểm đặt, để khi nhìn từ trên xuống không bị nhãn của tòa che
+    const atTower = data.towers.some((t) => Math.hypot(t.c[0] - a.p[0], t.c[1] - a.p[1]) < 25);
+    // nhà để xe trùng chỗ với bể bơi / phòng khám nằm trong nó: cũng treo xuống dưới, để hai ghim không đè nhau
+    const shared = a.c === 'parking' && data.amenities.some((b) => b !== a && !b.q && Math.hypot(b.p[0] - a.p[0], b.p[1] - a.p[1]) < 12);
+    l.center.set(0.5, atTower || shared ? -0.15 : 1);
+    l.position.set(a.p[0], 10, -a.p[1]);
+    l.userData = { type: 'amen', amen: a, p: a.p };
+    scene.add(l); world.labels.push(l); world.amenityLabels.push(l);
   }
 
   // ---------- Dải đánh dấu tầng đang chọn ----------

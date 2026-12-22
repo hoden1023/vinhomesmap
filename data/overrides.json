@@ -1,5 +1,8 @@
 {
-  "_comment": "Số liệu công bố của từng tòa, dùng thay cho số tầng trên OpenStreetMap. Khóa trong 'towers' là mã tòa (S1.05, H2, ZR1…). source: 'official' = kênh của chủ đầu tư (Vinhomes Market, hệ thống hỗ trợ bán hàng Ocean City); 'web' = trang dự án / môi giới; 'estimate' = ước tính trong khoảng đã công bố. 'groups' đặt chiều cao tầng (sàn tới sàn, mét) và số tầng hầm cho cả phân khu. Sửa file này rồi chạy `npm run data`.",
+  "_comment": "Số liệu công bố của từng tòa, dùng thay cho số tầng trên OpenStreetMap. Khóa trong 'towers' là mã tòa (S1.05, H2, ZR1…). source: 'official' = kênh của chủ đầu tư (Vinhomes Market, hệ thống hỗ trợ bán hàng Ocean City); 'web' = trang dự án / môi giới; 'estimate' = ước tính trong khoảng đã công bố. 'groups' đặt chiều cao tầng (sàn tới sàn, mét) và số tầng hầm cho cả phân khu. Sửa file này rồi chạy `npm run data`. 'byId' sửa theo mã OSM (w…) cho công trình không có mã tòa; outside: true = nằm trong ranh giới nhưng không thuộc dự án.",
+  "byId": {
+    "w1194927130": { "name": "Chung cư công vụ quân đội", "outside": true, "levels": 11, "source": "estimate", "note": "Khoảng 11 tầng, theo bài báo về khu nhà công vụ; không thuộc các tòa của Vinhomes." }
+  },
   "sources": {
     "vm-s1": { "label": "Vinhomes Market – Sapphire 1 có bao nhiêu tầng", "url": "https://market.vinhomes.vn/blog/toa-nha-tai-phan-khu-sapphire-1-vinhomes-ocean-park-gia-lam-co-bao-nhieu-tang" },
     "vm-s201": { "label": "Vinhomes Market – tòa S2.01", "url": "https://market.vinhomes.vn/toa-nha/s2-01-vinhomes-ocean-park" },

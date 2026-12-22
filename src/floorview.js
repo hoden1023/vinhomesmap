@@ -102,22 +102,34 @@ export class FloorView {
   }
 
   _bindPointer() {
-    const el = this.dom;
-    let drag = null;
+    // Một ngón (hoặc chuột): kéo để quay nhìn quanh. Hai ngón: chụm / mở để thu / phóng (đổi góc nhìn).
+    // Mỗi ngón giữ vị trí riêng, nếu không hai ngón sẽ lấy vị trí của nhau làm mốc và cảnh bị giật.
+    const el = this.dom, pts = new Map();
+    let pinch = 0;
+    const gap = () => { const [a, b] = pts.values(); return Math.hypot(a.x - b.x, a.y - b.y); };
     el.addEventListener('pointerdown', (e) => {
       if (!this.active) return;
-      drag = { x: e.clientX, y: e.clientY };
-      el.setPointerCapture(e.pointerId);
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      try { el.setPointerCapture(e.pointerId); } catch { /* ngón đã nhấc */ }
+      pinch = pts.size === 2 ? gap() : 0;
     });
     el.addEventListener('pointermove', (e) => {
-      if (!this.active || !drag) return;
-      const k = (this.fov / el.clientHeight) * 1.1; // độ / pixel
-      this.yaw = (((this.yaw - (e.clientX - drag.x) * k) % 360) + 360) % 360;
-      this.pitch = Math.min(70, Math.max(-88, this.pitch + (e.clientY - drag.y) * k));
-      drag = { x: e.clientX, y: e.clientY };
-      this.apply();
+      const p = pts.get(e.pointerId);
+      if (!this.active || !p) return;
+      if (pts.size === 1) {
+        const k = (this.fov / el.clientHeight) * 1.1; // độ / pixel
+        this.yaw = (((this.yaw - (e.clientX - p.x) * k) % 360) + 360) % 360;
+        this.pitch = Math.min(70, Math.max(-88, this.pitch + (e.clientY - p.y) * k));
+      }
+      p.x = e.clientX; p.y = e.clientY;
+      if (pts.size === 2) {
+        const d = gap();
+        if (pinch > 0 && d > 0) this.fov = Math.min(95, Math.max(18, this.fov * (pinch / d)));
+        pinch = d;
+      }
+      if (pts.size <= 2) this.apply();
     });
-    const end = () => { drag = null; };
+    const end = (e) => { pts.delete(e.pointerId); pinch = pts.size === 2 ? gap() : 0; };
     el.addEventListener('pointerup', end);
     el.addEventListener('pointercancel', end);
     el.addEventListener('wheel', (e) => {

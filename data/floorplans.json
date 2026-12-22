@@ -60,80 +60,80 @@
  },
  "towers": {
   "S1.01": {
-   "cal": {"s": 0.010945, "rot": -31.8, "x": 0.5835, "y": 0.4614},
+   "cal": {"s": 0.011254, "rot": -31.8, "x": 0.5801, "y": 0.4448},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2019/07/mat-bang-toa-S1.01.jpg"]
+    ["3-27", "voc:2019/07/mat-bang-toa-S1.01.jpg"]
    ]
   },
   "S1.02": {
-   "cal": {"s": 0.01079, "rot": -31.8, "x": 0.5055, "y": 0.3953},
+   "cal": {"s": 0.010093, "rot": -31.8, "x": 0.4787, "y": 0.3968},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2020/07/mat-bang-toa-S1-02-vinhomes-ocean-park.jpg"]
+    ["3-27", "voc:2020/07/mat-bang-toa-S1-02-vinhomes-ocean-park.jpg"]
    ]
   },
   "S1.03": {
-   "cal": {"s": 0.01069, "rot": -31.8, "x": 0.4439, "y": 0.4558},
+   "cal": {"s": 0.011095, "rot": -31.8, "x": 0.4621, "y": 0.4562},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2019/07/mat-bang-toa-S1.03.jpg"]
+    ["2-28", "voc:2019/07/mat-bang-toa-S1.03.jpg"]
    ]
   },
   "S1.05": {
    "cal": {"s": 0.009233, "rot": -30.8, "x": 0.6137, "y": 0.395},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2020/06/mat-bang-toa-S1-05-vinhomes-ocean-park.jpg"]
+    ["3-27", "voc:2020/06/mat-bang-toa-S1-05-vinhomes-ocean-park.jpg"]
    ]
   },
   "S1.06": {
    "cal": {"s": 0.009722, "rot": -31.9, "x": 0.5487, "y": 0.3697},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2019/07/mat-bang-toa-S1.06.jpg"]
+    ["3-27", "voc:2019/07/mat-bang-toa-S1.06.jpg"]
    ]
   },
   "S1.07": {
-   "cal": {"s": 0.010785, "rot": -30.3, "x": 0.4963, "y": 0.5154},
+   "cal": {"s": 0.012463, "rot": -30.3, "x": 0.5002, "y": 0.5218},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2020/06/mat-bang-toa-s1-07-vinhomes-ocean-park.jpg"]
+    ["2-27", "voc:2020/06/mat-bang-toa-s1-07-vinhomes-ocean-park.jpg"]
    ]
   },
   "S1.08": {
    "cal": {"s": 0.009695, "rot": -30.0, "x": 0.5038, "y": 0.3784},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2019/07/mat-bang-toa-S1.08.jpg"]
+    ["2-26", "voc:2019/07/mat-bang-toa-S1.08.jpg"]
    ]
   },
   "S1.09": {
-   "cal": {"s": 0.00917, "rot": -30.5, "x": 0.6484, "y": 0.313},
+   "cal": {"s": 0.009461, "rot": -30.5, "x": 0.6647, "y": 0.3177},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2019/10/mat-bang-toa-s1-09-sapphire-1.jpg"]
+    ["2-26", "voc:2019/10/mat-bang-toa-s1-09-sapphire-1.jpg"]
    ]
   },
   "S1.10": {
    "cal": {"s": 0.009825, "rot": -32.1, "x": 0.6148, "y": 0.424},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2019/07/mat-bang-toa-S1.10.jpg"]
+    ["2-26", "voc:2019/07/mat-bang-toa-S1.10.jpg"]
    ]
   },
   "S1.11": {
-   "cal": {"s": 0.015365, "rot": -31.6, "x": 0.6656, "y": 0.6572},
+   "cal": {"s": 0.01472, "rot": -31.6, "x": 0.6681, "y": 0.659},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2019/07/mat-bang-toa-S1.11.jpg"]
+    ["2-28", "voc:2019/07/mat-bang-toa-S1.11.jpg"]
    ]
   },
   "S1.12": {
    "cal": {"s": 0.01017, "rot": -31.4, "x": 0.6625, "y": 0.2746},
    "page": "https://vinhomeoceanpark.com.vn/the-sapphire.html",
    "plans": [
-    ["*", "voc:2019/10/mat-bang-toa-S1.12-final.jpg"]
+    ["3-27", "voc:2019/10/mat-bang-toa-S1.12-final.jpg"]
    ]
   },
   "S2.01": {
@@ -193,7 +193,7 @@
    ]
   },
   "S2.10": {
-   "cal": {"s": 0.015544, "rot": -30.4, "x": 0.4706, "y": 0.5476},
+   "cal": {"s": 0.014889, "rot": -30.4, "x": 0.5037, "y": 0.5468},
    "page": "https://vinhomesland.vn/toa-s210-vinhomes-ocean-park/",
    "plans": [
     ["3-26", "vl:2022/09/mat-bang-toa-s210-vinhomes-ocean-park.jpg"]
@@ -231,7 +231,7 @@
    "cal": {"s": 0.016007, "rot": -30.5, "x": 0.5744, "y": 0.6402},
    "page": "https://vinhomeoceanpark.com.vn/toa-s2-17-the-s-vista",
    "plans": [
-    ["*", "voc:2024/11/mat-bang-toa-s2-17-the-s-vista-vinhomes-ocean-park.jpg"]
+    ["3-25", "voc:2024/11/mat-bang-toa-s2-17-the-s-vista-vinhomes-ocean-park.jpg"]
    ]
   },
   "S2.18": {
@@ -249,84 +249,84 @@
    ]
   },
   "R1.01": {
-   "cal": {"s": 0.006818, "rot": -53.9, "x": 0.4025, "y": 0.2316},
+   "cal": {"s": 0.00653, "rot": -53.9, "x": 0.3815, "y": 0.2273},
    "page": "https://vinhomeoceanpark.com.vn/toa-r1-01-the-zenpark.html",
    "plans": [
-    ["*", "voc:2023/11/mat-bang-toa-chung-cu-r1-01-the-zenpark-vinhomes-ocean-park.jpg"]
+    ["3-19,21-31", "voc:2023/11/mat-bang-toa-chung-cu-r1-01-the-zenpark-vinhomes-ocean-park.jpg"]
    ]
   },
   "R1.02": {
    "cal": {"s": 0.010194, "rot": 36.6, "x": 0.5407, "y": 0.3234},
    "page": "https://vinhomeoceanpark.com.vn/toa-r1-02-the-zenpark.html",
    "plans": [
-    ["*", "voc:2023/03/mat-bang-toa-r1-02-the-zenpark-vinhomes-ocean-park.jpg"]
+    ["2-31", "voc:2023/03/mat-bang-toa-r1-02-the-zenpark-vinhomes-ocean-park.jpg"]
    ]
   },
   "R1.03": {
    "cal": {"s": 0.00854, "rot": -53.7, "x": 0.4837, "y": 0.3602},
    "page": "https://vinhomeoceanpark.com.vn/toa-r1-03-the-zenpark.html",
    "plans": [
-    ["*", "voc:2023/03/mat-bang-toa-r1-03-the-zenpark-vinhomes-ocean-park.jpg"]
+    ["3-19,21-31", "voc:2023/03/mat-bang-toa-r1-03-the-zenpark-vinhomes-ocean-park.jpg"]
    ]
   },
   "R1.05": {
    "cal": {"s": 0.0088, "rot": -53.8, "x": 0.5059, "y": 0.4049},
    "page": "https://vinhomeoceanpark.com.vn/toa-r1-05-the-zenpark.html",
    "plans": [
-    ["*", "voc:2020/02/mat-bang-toa-R105.jpg"]
+    ["3-31", "voc:2020/02/mat-bang-toa-R105.jpg"]
    ]
   },
   "P1": {
    "cal": {"s": 0.006291, "rot": -53.0, "x": 0.633, "y": 0.3028},
    "page": "https://vinhomeoceanpark.com.vn/the-pavilion",
    "plans": [
-    ["*", "voc:2023/03/mat-bang-toa-p1-pavillion-vinhomes-ocean-park.jpg"]
+    ["3-12,14-31", "voc:2023/03/mat-bang-toa-p1-pavillion-vinhomes-ocean-park.jpg"]
    ]
   },
   "P2": {
    "cal": {"s": 0.008518, "rot": 36.3, "x": 0.6105, "y": 0.2799},
    "page": "https://vinhomeoceanpark.com.vn/the-pavilion",
    "plans": [
-    ["*", "voc:2023/03/mat-bang-toa-p2-pavillion-vinhomes-ocean-park.jpg"]
+    ["3-12,14-30", "voc:2023/03/mat-bang-toa-p2-pavillion-vinhomes-ocean-park.jpg"]
    ]
   },
   "P3": {
-   "cal": {"s": 0.006871, "rot": -53.4, "x": 0.602, "y": 0.2969},
+   "cal": {"s": 0.006687, "rot": -53.4, "x": 0.608, "y": 0.3},
    "page": "https://vinhomeoceanpark.com.vn/the-pavilion",
    "plans": [
-    ["*", "voc:2023/03/mat-bang-toa-p3-pavillion-vinhomes-ocean-park.jpg"]
+    ["3-12,14-32", "voc:2023/03/mat-bang-toa-p3-pavillion-vinhomes-ocean-park.jpg"]
    ]
   },
   "P4": {
    "cal": {"s": 0.010799, "rot": -52.9, "x": 0.6277, "y": 0.4567},
    "page": "https://vinhomeoceanpark.com.vn/the-pavilion",
    "plans": [
-    ["*", "voc:2023/03/mat-bang-toa-p4-pavillion-vinhomes-ocean-park.jpg"]
+    ["3-13,15-30", "voc:2023/03/mat-bang-toa-p4-pavillion-vinhomes-ocean-park.jpg"]
    ]
   },
   "M1": {
-   "cal": {"s": 0.009547, "rot": -31.2, "x": 0.5002, "y": 0.4331},
+   "cal": {"s": 0.00926, "rot": -31.2, "x": 0.4917, "y": 0.4294},
    "page": "https://vinhomeoceanpark.com.vn/masteri-waterfront",
    "plans": [
     ["*", "voc:2024/05/mat-bang-toa-m1-h1-masteri-waterfront-ocean-park.jpg"]
    ]
   },
   "H1": {
-   "cal": {"s": 0.009482, "rot": -31.5, "x": 0.4975, "y": 0.4383},
+   "cal": {"s": 0.009256, "rot": -31.5, "x": 0.4921, "y": 0.4331},
    "page": "https://vinhomeoceanpark.com.vn/masteri-waterfront",
    "plans": [
     ["*", "voc:2024/05/mat-bang-toa-m1-h1-masteri-waterfront-ocean-park.jpg"]
    ]
   },
   "M2": {
-   "cal": {"s": 0.01169, "rot": -32.0, "x": 0.4694, "y": 0.3516},
+   "cal": {"s": 0.011072, "rot": -32, "x": 0.4813, "y": 0.3551},
    "page": "https://vinhomeoceanpark.com.vn/masteri-waterfront",
    "plans": [
     ["*", "voc:2024/05/mat-bang-toa-m2-masteri-waterfront-ocean-park.jpg"]
    ]
   },
   "H2": {
-   "cal": {"s": 0.008734, "rot": -48.6, "x": 0.5071, "y": 0.3697},
+   "cal": {"s": 0.008001, "rot": -48.6, "x": 0.5095, "y": 0.3979},
    "page": "https://vinhomeoceanpark.com.vn/masteri-waterfront",
    "plans": [
     ["*", "voc:2024/05/mat-bang-toa-h2-masteri-waterfront-ocean-park.jpg"]
@@ -360,7 +360,7 @@
    ]
   },
   "ZR2": {
-   "cal": {"s": 0.01086, "rot": 40.7, "x": 0.5283, "y": 0.3702},
+   "cal": {"s": 0.010588, "rot": 40.7, "x": 0.5283, "y": 0.3687},
    "page": "https://vinhomeoceanpark.com.vn/toa-zr2-the-zurich",
    "plans": [
     ["1", "voc:2023/11/mat-bang-tang-1-toa-zr2-the-zurich.jpg"],
@@ -403,7 +403,7 @@
    "cal": {"s": 0.00878, "rot": -52.9, "x": 0.3632, "y": 0.4379},
    "page": "https://vinhomeoceanpark.com.vn/toa-pr3",
    "plans": [
-    ["*", "voc:2025/04/mat-bang-toa-pr3-phan-khu-the-paris-vinhomes-ocean-park.jpg"]
+    ["8-11,13-14,16-18,21", "voc:2025/04/mat-bang-toa-pr3-phan-khu-the-paris-vinhomes-ocean-park.jpg"]
    ]
   },
   "PR5": {
@@ -414,14 +414,14 @@
    ]
   },
   "PR6": {
-   "cal": {"s": 0.008229, "rot": -49.8, "x": 0.5105, "y": 0.2864},
+   "cal": {"s": 0.008423, "rot": -49.8, "x": 0.5135, "y": 0.2866},
    "page": "https://vinhomeoceanpark.com.vn/toa-pr6",
    "plans": [
-    ["*", "voc:2025/05/mat-bang-toa-pr6-vinhomes-ocean-park.jpg"]
+    ["9-11,36,38", "voc:2025/05/mat-bang-toa-pr6-vinhomes-ocean-park.jpg"]
    ]
   },
   "LD1": {
-   "cal": {"s": 0.011272, "rot": -51.2, "x": 0.503, "y": 0.2947},
+   "cal": {"s": 0.012381, "rot": -51.2, "x": 0.5016, "y": 0.295},
    "page": "https://vinhomeoceanpark.com.vn/the-london",
    "plans": [
     ["10-29", "voc:2024/09/mat-bang-tang-10-29-toa-ld1-the-london-vinhomes-ocean-park.jpg"]
@@ -438,7 +438,7 @@
    "cal": {"s": 0.007864, "rot": -51.1, "x": 0.4741, "y": 0.2943},
    "page": "https://vinhomeoceanpark.com.vn/the-london",
    "plans": [
-    ["*", "voc:2024/10/mat-bang-toa-ld3-vinhomes-ocean-park.jpg"]
+    ["5-26", "voc:2024/10/mat-bang-toa-ld3-vinhomes-ocean-park.jpg"]
    ]
   },
   "BE1": {
@@ -446,11 +446,11 @@
    "page": "https://vinhomeoceanpark.com.vn/toa-be1-the-beverly",
    "plans": [
     ["2", "voc:2024/08/mat-bang-toa-be1-tang-2-vinhomes-ocean-park.jpg"],
-    ["*", "voc:2024/07/mat-bang-toa-be1-vinhomes-ocean-park.jpg"]
+    ["3-26", "voc:2024/07/mat-bang-toa-be1-vinhomes-ocean-park.jpg"]
    ]
   },
   "BE2": {
-   "cal": {"s": 0.008426, "rot": -51.2, "x": 0.4993, "y": 0.3222},
+   "cal": {"s": 0.008889, "rot": -51.2, "x": 0.4963, "y": 0.3211},
    "page": "https://vinhomeoceanpark.com.vn/toa-be2-the-beverly",
    "plans": [
     ["1", "voc:2024/05/mat-bang-tang-1-toa-be2-phan-khu-the-beverly-vinhomes-ocean-park.jpg"],
@@ -459,23 +459,23 @@
    ]
   },
   "BE3": {
-   "cal": {"s": 0.008599, "rot": -51.2, "x": 0.454, "y": 0.367},
+   "cal": {"s": 0.008906, "rot": -51.2, "x": 0.4497, "y": 0.3655},
    "page": "https://vinhomeoceanpark.com.vn/toa-be3-the-beverly",
    "plans": [
     ["1", "voc:2024/05/mat-bang-tang-1-toa-be3-the-beverly-vinhomes-ocean-park.jpg"],
     ["2", "voc:2024/05/mat-bang-tang-2-toa-be3-the-beverly-vinhomes-ocean-park.jpg"],
-    ["3-24", "voc:2024/05/mat-bang-tang-3-24-toa-be3-the-beverly-vinhomes-ocean-park.jpg"]
+    ["3-25", "voc:2024/05/mat-bang-tang-3-24-toa-be3-the-beverly-vinhomes-ocean-park.jpg"]
    ]
   },
   "BE4": {
-   "cal": {"s": 0.008426, "rot": -51.2, "x": 0.4486, "y": 0.3407},
+   "cal": {"s": 0.008889, "rot": -51.2, "x": 0.4506, "y": 0.3407},
    "page": "https://vinhomeoceanpark.com.vn/toa-be4-the-beverly",
    "plans": [
-    ["*", "voc:2024/08/mat-bang-toa-be4-the-beverly-vinhomes-ocean-park.jpg"]
+    ["3-25", "voc:2024/08/mat-bang-toa-be4-the-beverly-vinhomes-ocean-park.jpg"]
    ]
   },
   "L1": {
-   "cal": {"s": 0.006971, "rot": 36.0, "x": 0.4818, "y": 0.3537},
+   "cal": {"s": 0.007293, "rot": 36, "x": 0.4818, "y": 0.3512},
    "page": "https://vinhomeoceanpark.com.vn/masteri-lakeside",
    "plans": [
     ["1", "voc:2024/11/mat-bang-tang-1-toa-l1-masteri-lakeside.jpg"],
@@ -537,7 +537,7 @@
    ]
   },
   "Senique 2": {
-   "cal": {"s": 0.008446, "rot": 36.9, "x": 0.449, "y": 0.3291},
+   "cal": {"s": 0.008694, "rot": 36.9, "x": 0.4526, "y": 0.3322},
    "page": "https://vinhomeoceanpark.com.vn/the-senique-2",
    "plans": [
     ["2,4,6,8,10,12,14,16,18", "voc:2024/10/mat-bang-tang-2-4-6-8-10-12-14-16-18-toa-the-senique-2-ocean-park-1.jpg"],
@@ -552,7 +552,7 @@
    ]
   },
   "Premier": {
-   "cal": {"s": 0.00974, "rot": 37.0, "x": 0.4917, "y": 0.3423},
+   "cal": {"s": 0.009123, "rot": 37, "x": 0.4928, "y": 0.3433},
    "page": "https://vinhomeoceanpark.com.vn/the-senique-hanoi",
    "plans": [
     ["2,4,6,8,10,12,14,16,18", "voc:2024/10/mat-bang-tang-2-4-6-8-10-12-14-16-18-toa-the-senique-premier-ocean-park.jpg"],

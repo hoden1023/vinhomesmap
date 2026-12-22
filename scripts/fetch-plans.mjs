@@ -1,4 +1,5 @@
-// Tải ảnh mặt bằng (data/floorplans.json + ảnh tổng mặt bằng trong data/extra-towers.json) về public/plans/
+// Tải ảnh mặt bằng của mọi khu trong data/areas.json (floorplans.json + ảnh tổng mặt bằng trong extra-towers.json
+// ở thư mục `dataDir` của từng khu) về public/plans/
 // để trang không phụ thuộc vào việc trang nguồn còn giữ ảnh hay không.
 //   node scripts/fetch-plans.mjs            tải những ảnh chưa có
 //   node scripts/fetch-plans.mjs --check    chỉ so lại bản đã lưu với manifest (không tải)
@@ -11,25 +12,35 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const FP = JSON.parse(readFileSync(resolve(ROOT, 'data/floorplans.json'), 'utf8'));
-const EXTRA = JSON.parse(readFileSync(resolve(ROOT, 'data/extra-towers.json'), 'utf8'));
+const AREAS = JSON.parse(readFileSync(resolve(ROOT, 'data/areas.json'), 'utf8')).areas;
+const readJson = (path, fallback) => (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : fallback);
 const MAN_PATH = resolve(ROOT, 'data/plans-manifest.json');
 const OUT = resolve(ROOT, 'public');
 const args = new Set(process.argv.slice(2));
 const UA = 'osm-3d-viewer/0.1';
 
 /** URL ảnh gốc → đường dẫn lưu (tương đối so với public/): plans/<nguồn>/<đường dẫn sau base>. */
-function localPath(url, sources = FP.sources) {
+function localPath(url, sources = SOURCES) {
   for (const [key, s] of Object.entries(sources)) if (url.startsWith(s.base)) return `plans/${key}/${decodeURIComponent(url.slice(s.base.length))}`;
   const u = new URL(url);
   return `plans/${u.hostname}${decodeURIComponent(u.pathname)}`;
 }
 
-const fpUrl = (ref) => { const i = ref.indexOf(':'), s = FP.sources[ref.slice(0, i)]; return s.base + ref.slice(i + 1); };
+// Gom ảnh của mọi khu. Khoá nguồn (voc, ml, …) cũng là tên thư mục lưu nên hai khu dùng chung một khoá phải chung `base`.
+const SOURCES = {};
 const urls = new Set();
-for (const g of Object.values(FP.groups)) { if (g.site) urls.add(fpUrl(g.site)); for (const t of g.types || []) urls.add(fpUrl(t[1])); }
-for (const t of Object.values(FP.towers)) for (const p of t.plans) urls.add(fpUrl(p[1]));
-JSON.stringify(EXTRA, (k, v) => { if (k === 'planImage' && typeof v === 'string') urls.add(v); return v; });
+for (const [key, area] of Object.entries(AREAS)) {
+  const FP = readJson(resolve(ROOT, area.dataDir, 'floorplans.json'), { sources: {}, towers: {}, groups: {} });
+  const EXTRA = readJson(resolve(ROOT, area.dataDir, 'extra-towers.json'), {});
+  for (const [k, src] of Object.entries(FP.sources)) {
+    if (SOURCES[k] && SOURCES[k].base !== src.base) { console.error(`Nguồn "${k}" của khu ${key} trùng khoá nhưng khác base với khu khác – đổi khoá.`); process.exit(1); }
+    SOURCES[k] = src;
+  }
+  const fpUrl = (ref) => { const i = ref.indexOf(':'), s = FP.sources[ref.slice(0, i)]; if (!s) throw new Error(`[${key}] không có nguồn "${ref.slice(0, i)}" (${ref})`); return s.base + ref.slice(i + 1); };
+  for (const g of Object.values(FP.groups)) { if (g.site) urls.add(fpUrl(g.site)); for (const t of g.types || []) urls.add(fpUrl(t[1])); }
+  for (const t of Object.values(FP.towers)) for (const p of t.plans) urls.add(fpUrl(p[1]));
+  JSON.stringify(EXTRA, (k, v) => { if (k === 'planImage' && typeof v === 'string') urls.add(v); return v; });
+}
 
 const kind = (b) => (b[0] === 0xff && b[1] === 0xd8 ? 'jpeg' : b.subarray(0, 4).toString('latin1') === '\x89PNG' ? 'png'
   : b.subarray(0, 4).toString('latin1') === 'RIFF' && b.subarray(8, 12).toString('latin1') === 'WEBP' ? 'webp' : b.subarray(0, 3).toString('latin1') === 'GIF' ? 'gif' : null);

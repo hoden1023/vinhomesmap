@@ -1,6 +1,6 @@
-# Vinhomes Ocean Park 1 – bản đồ 3D & view theo tầng
+# Vinhomes Ocean Park 1 & Smart City – bản đồ 3D & view theo tầng
 
-Trang web dựng 3D khu Vinhomes Ocean Park 1 (Gia Lâm, Hà Nội) từ dữ liệu OpenStreetMap và cho xem thử view từ từng tầng của mỗi tòa.
+Trang web dựng 3D các khu chung cư Vinhomes Ocean Park 1 (Gia Lâm) và Vinhomes Smart City (Nam Từ Liêm, Hà Nội) từ dữ liệu OpenStreetMap và cho xem thử view từ từng tầng của mỗi tòa.
 
 ```bash
 npm install
@@ -8,12 +8,36 @@ npm run dev          # mở http://localhost:5173
 npm run build        # bản tĩnh trong dist/
 ```
 
+## Các khu vực
+
+Mỗi khu là một bản đồ riêng (hệ toạ độ mét riêng quanh tâm khu, phạm vi khoảng 5 × 4 km quanh dự án), không dựng dải đất nối giữa các khu. Khai báo ở [data/areas.json](data/areas.json): phạm vi tải OSM, tâm, way ranh giới dự án, danh sách phân khu (tên, màu, quy tắc nhận tòa theo tên OSM), góc nhìn *Tổng quan*.
+
+| Khoá | Khu | Dữ liệu thô | Số liệu riêng | Tệp trang dùng |
+|---|---|---|---|---|
+| `ocp1` | Vinhomes Ocean Park 1 | `data/raw/osm.json` | `data/*.json` | `public/data/ocp1.json` |
+| `smartcity` | Vinhomes Smart City | `data/raw/osm-smartcity.json` | `data/smartcity/*.json` | `public/data/smartcity.json` |
+
+- **Chuyển khu**: hai nút *Ocean Park 1 / Smart City* ở đầu khung (cả hai chế độ). Bấm là tải lại trang với dữ liệu khu kia; trình duyệt nhớ khu đã chọn (`localStorage ocp1.area`).
+- **Link**: địa chỉ luôn mang khu đang xem (`?khu=ocp1`, `?khu=smartcity`, ví dụ `?khu=smartcity#tower=GS1&floor=23`) nên bấm Quay lại hay gửi link đi vẫn đúng khu. Link không ghi khu mà có `#tower=…` là link Ocean Park 1 kiểu cũ nên luôn mở Ocean Park 1, kể cả khi lần trước đang xem Smart City.
+- **Smart City hiện có**: 49 tòa chung cư trong 13 phân khu (Sapphire 1–4, The Miami – tên cũ The Grand Sapphire, The Sakura, The Victoria, The Tonkin, The Canopy Residences, Imperia Smart City, Imperia The Sola Park, Masteri West Heights, Lumière Evergreen), mặt bằng tòa lấy từ OSM, xem view theo tầng, tìm theo hướng / tầng / tầm nhìn / nắng / yên tĩnh / phong thủy.
+- **Số tầng Smart City**: 18 tòa lấy theo báo chí / trang dự án / bản vẽ ([data/smartcity/overrides.json](data/smartcity/overrides.json): The Victoria, The Miami, The Sola Park, The Canopy, West C, SA1), 31 tòa còn lại theo OpenStreetMap; trong đó Sapphire 1, 3, 4, S2.01–S2.03, SA2, SA3, SA5 khớp với tầng cao nhất ghi trong chú giải mặt bằng. Chưa tìm được chiều cao tầng công bố nên dùng mặc định 3,3 m. Lumi Hà Nội (9 tòa của chủ đầu tư khác ở góc tây bắc) được xếp là dự án lân cận, không đưa vào tìm kiếm.
+- **Mặt bằng tầng Smart City**: đủ 49/49 tòa, 95 ảnh (83 ảnh mặt bằng tầng + 12 tổng mặt bằng phân khu) từ vinhomesland.vn, masteriseland.vn và chungcudep.net, đã tải về `public/plans/` và căn sẵn với hình tòa. Hướng Bắc đọc từ mũi tên trên từng bản vẽ rồi đối chiếu với hình tòa OSM; các tòa gần như đối xứng (xoay nửa vòng trông như nhau) được đối chiếu thêm với số căn ghi trên tổng mặt bằng phân khu.
+- **Dữ liệu căn Smart City** ([data/smartcity/units.json](data/smartcity/units.json)): 1.080 căn của 49 tòa, mỗi tòa một lượt đọc và một lượt kiểm tra độc lập. Các điểm cần biết:
+  - *Chưa có bản vẽ cho mọi tầng*: The Victoria V1 chỉ có tầng 2–19, V2 và V3 tầng 2–10; The Canopy TC1 tầng 11–19; Lumière A1, A2 tầng 21–39; Sola Park G5, G6 từ tầng 15 (tầng dưới là văn phòng); Imperia I4, I5 tầng 11–19 và 21–38; S2.05 tầng 3–29; GS6 không ghi tầng 20; Masteri West A, West B, The Tonkin TK1, TK2, S1.05, S4.03, SA3 không có tầng 2. Lọc theo loại căn chỉ tính các tầng có bản vẽ; tìm mã căn ở tầng khác vẫn mở được kèm lời nhắc.
+  - *Căn không có ở một số tầng* (`missing` trong units.json): tầng 20 có khu lánh nạn nên thường thiếu 3–7 căn, tầng 2 của nhiều tòa chỉ có vài căn. Đọc từ bảng diện tích trên bản vẽ của 23 tòa; bộ lọc bỏ qua các căn này và ô tìm mã căn báo rõ. Các tờ không có bảng theo tầng (I1–I3, S2.05…) thì chưa biết. Masteri West Heights đánh số căn khác ở tầng 20 và các tầng trên cùng nên các tầng đó chỉ có ảnh, kèm lời nhắc.
+  - *Loại căn suy từ chú giải màu hoặc số phòng vẽ* (bản vẽ không ghi chữ trên từng căn): S1.05, GS5, I1–I5, G1–G6, V1–V3. Ở S1.02, các căn 01, 08, 11 được in là “1 BR / 1 BR+1” nhưng chỉ rộng 28–32 m² và vẽ một phòng, nên ghi là Studio như các tòa cùng mẫu.
+  - *Diện tích* là thông thủy; riêng I1–I5 bản vẽ chỉ in một con số, không ghi rõ thông thủy hay tim tường. West C căn 08 không có diện tích vì chữ bị cắt trên ảnh; TK2 căn 07–09 đọc từ dòng chữ bị cắt một phần, khớp với các căn đối xứng ở TK1.
+  - *S1.02, S2.03, S2.05, G5, G6*: hình tòa trên OSM dày hơn bản vẽ khoảng 15–25%, nên ảnh mặt bằng được căn theo chiều dài tòa; mép trước và sau của tòa lệch vài mét so với bản vẽ.
+- **Thêm khu mới**: thêm một mục vào `data/areas.json`, chạy `node scripts/fetch-osm.mjs <khoá>` rồi `npm run data`. Trang tự có thêm nút chuyển khu (danh mục ở `public/data/areas.json` do bước dựng ghi ra).
+
 ## Dữ liệu
 
-- `npm run data:fetch` – tải lại OSM (Overpass) vào `data/raw/osm.json` rồi dựng lại `public/data/ocp1.json`.
+Các lệnh dưới đây chạy cho mọi khu; thêm khoá khu để chỉ chạy một khu (`node scripts/fetch-osm.mjs smartcity`, `node scripts/build-data.mjs ocp1`). Phần mô tả tệp số liệu là của Ocean Park 1; Smart City dùng các tệp cùng tên trong `data/smartcity/` (tệp nào chưa có coi như rỗng).
+
+- `npm run data:fetch` – tải lại OSM (Overpass) vào tệp thô của từng khu rồi dựng lại `public/data/<khoá>.json`. Máy chủ Overpass công cộng hay báo bận; lệnh tự thử lại 3 lượt trên 3 máy chủ.
 - `npm run data` – chỉ dựng lại từ dữ liệu thô sẵn có.
 - `data/overrides.json` – số liệu công bố của từng tòa (số tầng, nguồn, chiều cao tầng theo phân khu), được ưu tiên hơn OSM. Sửa ở đây khi có số liệu chính xác hơn.
-- `data/floorplans.json` – link ảnh mặt bằng tầng công bố của từng tòa (theo tầng hoặc mặt bằng điển hình) và tổng mặt bằng phân khu. Ảnh được **tải về `public/plans/`** (139 ảnh, khoảng 63 MB) nên trang không phụ thuộc trang nguồn còn giữ ảnh hay không; link gốc chỉ còn dùng để ghi nguồn và cho nút *Mở ảnh gốc*. Nếu bản lưu của một ảnh bị thiếu, trang tự thử lại ảnh ở trang nguồn.
+- `data/floorplans.json` – link ảnh mặt bằng tầng công bố của từng tòa (theo tầng hoặc mặt bằng điển hình) và tổng mặt bằng phân khu. Ảnh được **tải về `public/plans/`** (234 ảnh của cả hai khu, khoảng 109 MB) nên trang không phụ thuộc trang nguồn còn giữ ảnh hay không; link gốc chỉ còn dùng để ghi nguồn và cho nút *Mở ảnh gốc*. Nếu bản lưu của một ảnh bị thiếu, trang tự thử lại ảnh ở trang nguồn.
 - `npm run plans` – tải những ảnh mặt bằng chưa có (ví dụ sau khi thêm ảnh vào `data/floorplans.json`) rồi dựng lại dữ liệu; `npm run plans:check` so bản lưu với sha256 trong `data/plans-manifest.json`; `node scripts/fetch-plans.mjs --force` tải lại tất cả – ảnh nào trang nguồn đã **đổi nội dung** thì bản cũ được giữ nguyên, bản mới lưu cạnh đó với đuôi `.new` để tự so sánh (thông số căn ảnh và `data/units.json` đang khớp với bản cũ).
 - `data/extra-towers.json` – các tòa đang xây / sắp xây chưa có trên OSM (Masteri Lakeside, LUMIÈRE Orient Pearl, The Senique Hanoi). Mặt bằng dò theo pixel trên ảnh mặt bằng tổng thể của dự án, mỗi dự án có một phép neo (`plan`) vào góc lô đất trên OSM; vị trí chỉ xấp xỉ (sai số cỡ 10–15 m). Khi OSM vẽ các tòa này thì xoá khỏi tệp để tránh trùng.
 - `tools/trace.html` – trang phụ trợ khi chạy `npm run dev` (`/tools/trace.html?lat=…&lon=…&z=19`): ảnh vệ tinh kèm lưới mét cục bộ và đường bao các tòa, dùng để kiểm tra vị trí mặt bằng.
@@ -26,6 +50,18 @@ Trong màn xem view, góc phải trên có hai nút:
 - **Ẩn bảng chọn** (phím `H`) – ẩn mọi bảng điều khiển, chỉ để lại cảnh nhìn, dòng tên tòa / tầng / hướng, bản đồ nhỏ và la bàn ở góc phải dưới. Bấm “Hiện bảng chọn” (hoặc `H`, `Esc`) để hiện lại.
 
 Link cảnh nhìn: `#tower=S1.05&floor=18&dir=135&x=…&y=…` (tòa, tầng, hướng nhìn theo độ tính từ Bắc, chỗ đứng theo mét; thêm `pitch`, `zoom` nếu người gửi đã ngẩng / cúi hoặc phóng to). Link cũ chỉ có `tower`, `floor`, `dir` vẫn dùng được: đứng giữa mặt tòa quay về hướng đó. Link chỉ có `tower` (không có `dir`) mở tòa đó trên bản đồ ở chế độ nâng cao.
+
+## Tiện ích (bệnh viện, trường học, siêu thị, công viên, nhà để xe)
+
+- Danh sách soạn tay, mỗi khu một tệp: `data/amenities.json` (Ocean Park 1) và `data/smartcity/amenities.json`. Cách ghi từng mục nằm ở `_comment` đầu tệp; mỗi mục có `src` là nguồn. Sửa xong chạy `npm run data`.
+- Hình khu đất lấy từ OSM, lưu ở `data/raw/poi-<khu>.json`; tải lại riêng phần này bằng `node scripts/fetch-osm.mjs --poi`. Danh sách cửa hàng AEON MaxValu lưu ở `data/raw/aeon-maxvalu.txt`.
+- Bản đồ: ghim màu theo loại, bấm để xem thẻ; bật / tắt bằng ô "Tiện ích" (nâng cao, máy tính) hoặc nút "Ẩn tiện ích" (dễ dùng, điện thoại), trình duyệt nhớ lựa chọn (`ocp1.amen`). Siêu thị nhỏ và bể bơi chỉ hiện khi phóng gần. Công viên chưa có tên trên OSM không ghim sẵn, chỉ dùng để tính công viên gần nhất.
+- Bảng tòa liệt kê chỗ đang mở gần nhất của mỗi loại, thẻ ở chế độ dễ dùng có dòng "Gần tòa". Chỗ đang xây, dự kiến hoặc chưa rõ đã mở chưa thì có ghim mờ nhưng không tính là gần nhất.
+- Khoảng cách là đường chim bay từ giữa tòa tới mép khu đất; phút đi bộ ước lượng = khoảng cách × 1,3 ÷ 75 m/phút.
+- Nhà để xe nhiều tầng (`parking`): không ghi số chỗ đỗ và giá vé vì chỉ có nguồn quảng cáo hoặc đã cũ. Vị trí Vinhomes GreenHub theo video môi giới, chưa có nguồn chính thức.
+- Chứng cứ của từng mục (nguồn, ngày, kết quả kiểm tra chéo ngày 22/12/2026) lưu ở `data/raw/amenities-evidence.json`; danh sách cửa hàng của AEON MaxValu và WinMart ở `data/raw/stores-official.json`. Mục nào chưa đủ chứng cứ thì để `status: unknown`.
+- `byId` trong `data/overrides.json` sửa tên, số tầng cho công trình không có mã tòa (theo mã OSM).
+- Chưa có: phòng khám, nhà thuốc và nhóm trẻ tư nhân nhỏ (chỉ có nguồn cũ hoặc không rõ vị trí). Ocean Park 1 chưa có bệnh viện nào đang mở trong khu.
 
 ## Nhìn từ trên xuống (2D)
 
@@ -45,14 +81,18 @@ Thẻ **Tìm theo tiêu chí** ở thanh bên trái lọc các tòa chung cư tr
 - **Phong thủy (Bát trạch)**: nhập năm sinh âm lịch và giới tính → cung mệnh, 4 hướng tốt (Sinh khí, Thiên y, Diên niên, Phục vị); hướng được xét là hướng ban công / mặt thoáng.
 - **Tầng hợp tuổi**: từ năm sinh âm lịch tính mệnh ngũ hành theo nạp âm (ví dụ 1994 Giáp Tuất → Sơn Đầu Hỏa); hành của tầng lấy theo chữ số cuối (1-6 Thủy, 2-7 Hỏa, 3-8 Mộc, 4-9 Kim, 5-0 Thổ). Tầng sinh mệnh và tầng cùng hành là hợp, tầng khắc mệnh là kỵ. Mỗi kết quả ghi các tầng hợp; ô “Chỉ lấy tầng hợp tuổi” (mặc định tắt) lọc bỏ các tầng còn lại; “Xem view” ưu tiên tầng hợp.
 
-Kết quả là danh sách **mặt tòa + dải tầng** thoả tất cả tiêu chí, xếp theo điểm tầm nhìn và độ yên tĩnh. Bấm một dòng để bay tới tòa (đặt sẵn tầng đẹp nhất), bấm **Xem view** để đứng ngay ở mặt đó. Trên bản đồ, tòa không khớp bị làm mờ; mặt tòa khớp được viền vàng theo đúng dải tầng (3D) và viền mép mái (2D).
+Kết quả là danh sách **mặt tòa + dải tầng** thoả tất cả tiêu chí, xếp theo điểm tầm nhìn và độ yên tĩnh. Bấm một dòng để bay tới tòa (đặt sẵn tầng giữa của dải tầng đạt), bấm **Xem view** để đứng ngay ở mặt đó. Trên bản đồ, tòa không khớp bị làm mờ; mặt tòa khớp được viền vàng theo đúng dải tầng (3D) và viền mép mái (2D).
 
 Cách tính ([src/finder.js](src/finder.js)): mỗi mặt tòa lấy tối đa 6 điểm đứng dọc mặt, mỗi điểm bắn 17 tia (±80° quanh pháp tuyến) và ghi lại các vật chắn (tòa cao tầng trong 1,5 km, nhà thấp tầng trong 800 m) cùng các đoạn mặt nước / cây xanh mà tia đi qua; chỉ số từng tầng suy ra từ độ cao mắt của tầng đó.
 
 Giới hạn cần biết:
 
 - Đơn vị kết quả là **mặt tòa và dải tầng**; khi bật *Loại căn* thì có thêm danh sách căn của mặt đó, nhưng chỉ số tầm nhìn / nắng vẫn tính cho cả mặt tòa chứ không riêng từng căn. Muốn xem căn cụ thể: vào *Xem view* → *Mặt bằng* rồi bấm vào căn.
-- Loại căn lấy từ [data/units.json](data/units.json): 1.444 căn của 64 tòa, đọc bằng mắt từ ảnh **mặt bằng tầng điển hình** của từng tòa (loại, diện tích thông thủy, vị trí, phía căn nhìn ra) nên có thể sai lệch nhỏ. Vì vậy khi lọc theo loại căn, chỉ các tầng dùng mặt bằng điển hình đó được xét (ví dụ ZR1: tầng 10–19, 21–37; The Senique: bản vẽ chỉ có các tầng chẵn 2–18), và 3 tòa chưa có ảnh mặt bằng (hai tòa LUMIÈRE chưa mở bán và một tòa chưa rõ tên) bị bỏ qua. Ở các tòa Sapphire 2 mà bản vẽ ghi hai bộ diện tích (tầng thấp / tầng cao, lệch 0,2–0,3 m²), dữ liệu lấy bộ của dải tầng cao.
+- Loại căn lấy từ [data/units.json](data/units.json): 1.444 căn của 64 tòa, đọc bằng mắt từ ảnh **mặt bằng tầng điển hình** của từng tòa (loại, diện tích thông thủy, vị trí, phía căn nhìn ra) nên có thể sai lệch nhỏ. Vì vậy khi lọc theo loại căn, chỉ các tầng dùng mặt bằng điển hình đó được xét (ví dụ ZR1: tầng 10–19, 21–37; The Senique: bản vẽ chỉ có các tầng chẵn 2–18), và 3 tòa chưa có ảnh mặt bằng (hai tòa LUMIÈRE chưa mở bán và một tòa chưa rõ tên) bị bỏ qua. Ở các tòa Sapphire 1 và 2 mà bản vẽ ghi hai bộ diện tích (tầng thấp / tầng cao, lệch 0,2–0,3 m²), dữ liệu lấy bộ của dải tầng cao.
+  - Đã đối chiếu lại toàn bộ 64 tòa với ảnh gốc: sửa 1 mã căn, 2 loại căn, 62 diện tích (hầu hết lệch 0,2–0,5 m²), 71 phía nhìn (phần lớn là đổi mặt chính của căn góc theo phía phòng khách), 80 vị trí và tỉ lệ ảnh của 22 tòa.
+  - Mỗi ảnh chỉ áp cho đúng các tầng in trên bản vẽ; tầng khác hiện “Chưa có dữ liệu mặt bằng tầng này”. Ít tầng nhất là PR6 (9–11, 36, 38) và PR3 (8–11, 13–14, 16–18, 21).
+  - *Hình tòa trên OpenStreetMap khác bản vẽ*: PR6 (khối giữa vẽ hẹp hơn thật nên căn 10, 11, 14, 15 nằm ngoài hình tòa), LD1, LD3, BE1, S1.05, S1.06, S1.07. Ảnh được căn theo chiều dài tòa; chỗ đứng khi xem view có thể lệch vài mét, riêng hai đầu khối giữa của PR6 tới khoảng 17 m. Hướng nhìn không bị ảnh hưởng.
+  - La bàn in trên bản vẽ LD3 bị ngược 180° so với key plan và tổng mặt bằng; dữ liệu dùng hướng theo bản đồ.
 - Căn "+1" (1PN+1, 2PN+1) xếp chung với loại gốc; 3PN+ gồm cả 4PN và duplex. Căn góc được tính cho cả hai mặt tòa.
 - Cây cối không được tính là vật chắn; tòa đang xây dùng chiều cao dự kiến.
 - "Yên tĩnh" chỉ dựa vào khoảng cách tới đường lớn, không có số liệu đo tiếng ồn.
@@ -70,10 +110,21 @@ Link có thể ép chế độ, không đổi lựa chọn đã lưu: `?de-dung`
 - Bấm vào ghim hoặc vào một tòa bất kỳ: bản đồ bay tới, đứng về phía mặt ban công được gợi ý, và khung cuộn tới thẻ của tòa đó. Tòa không nằm trong gợi ý vẫn có thẻ riêng, ghi rõ điểm chưa đạt.
 - Thẻ viết bằng lời thường (“Nhìn ra hồ”, “Yên tĩnh, cách đường lớn khoảng 330 m”, “Buổi chiều mùa hè nắng chiếu vào khoảng 4 tiếng”).
 - Không trả về danh sách rỗng: nếu không căn nào đạt đủ thì bỏ bớt số yêu cầu ít nhất có thể và ghi rõ yêu cầu nào chưa đạt. Loại căn không bao giờ bị bỏ; hướng ban công chỉ bị bỏ sau cùng, khi bỏ một yêu cầu khác không đủ.
+- **Hợp tuổi**: nhập năm sinh là hiện bốn hướng hợp tuổi (Bát trạch) và bốn số cuối tầng hợp tuổi (nạp âm), mặc định chọn hết; bấm từng mục để tắt / chọn lại, hoặc “Tắt hết / Chọn hết”. Đổi năm sinh thì chọn lại từ đầu.
 - “Xem cảnh nhìn từ tầng N” vào **cùng một màn xem view với chế độ nâng cao** (đổi hướng theo từng mặt tòa, dịch chỗ đứng, sơ đồ tầng để bấm chọn căn, bản đồ nhỏ, la bàn; nút to, có chữ). Khác biệt duy nhất: chế độ dễ dùng không có bảng giờ / tháng (ánh nắng, bóng đổ) và nút “Căn chỉnh” ảnh mặt bằng.
 - Trên bản đồ có 4 nút lớn: phóng to, thu nhỏ, xoay, toàn cảnh. “Chữ to hơn / nhỏ hơn” có 3 cỡ, trình duyệt nhớ cỡ đã chọn. “Chế độ nâng cao” chuyển sang giao diện đầy đủ công cụ.
 - Dùng chung bộ tính với thẻ Tìm theo tiêu chí (`src/finder.js`); phần giao diện nằm ở `src/easy.js`. Khung che một phần màn hình nên tâm khung nhìn 3D được dời sang giữa phần bản đồ còn thấy (`applyInset` trong `src/main.js`).
 - Giới hạn: chưa có giá bán và tình trạng còn / hết căn; các yêu cầu đã chọn chưa được lưu vào link.
+
+## Nút thông tin (liên hệ, đặt quảng cáo, ủng hộ)
+
+Nút ⓘ ở góc trên bên phải của trang chính (cả hai chế độ; ẩn khi đang xem view). Email, tài khoản nằm ở `OWNER` đầu tệp `src/about.js`; ảnh QR ở `public/about/qr-tpbank.svg` (để hiện) và `.png` (để lưu về máy), vẽ lại từ nội dung mã VietQR gốc. Đổi ảnh QR thì quét thử lại để chắc chắn đúng số tài khoản.
+
+## Biểu tượng, thẻ chia sẻ và Google
+
+- Biểu tượng: `public/favicon.svg` là bản gốc; `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` xuất từ đó.
+- Ảnh hiện khi gửi link qua Zalo, Facebook: `public/share.jpg` (1200 × 630). Tiêu đề, mô tả nằm ở đầu `index.html`. Các mạng này lưu lại bản cũ khá lâu; đổi ảnh thì nên đổi cả tên tệp.
+- `public/robots.txt`, `public/sitemap.xml`: thêm khu mới thì thêm một dòng `?khu=…` vào sitemap.
 
 ## Tìm view theo mã căn
 
@@ -82,7 +133,7 @@ Gõ mã căn để vào thẳng cảnh nhìn từ căn đó: `ZR2.1409` = tòa Z
 - **Gõ kiểu nào cũng nhận**: hoa / thường, có hay không có dấu chấm, gạch, khoảng trắng, tên phân khu, chữ đệm – `zr2 1409`, `ZR2-14-09`, `s2171215a`, `zurich 2 1409`, `tòa ZR2 tầng 14 căn 9`. Đọc được thì ô nhập tự đổi về dạng chuẩn (`ZR2.1409`; tòa có dấu chấm trong tên thì `S2.17-1215A`).
 - **Chưa đúng thì gợi ý, không chỉ báo lỗi**: mới gõ tòa + tầng → hiện mọi số căn của tầng đó để bấm; sai số căn → liệt kê các căn có thật; sai tên tòa (`ZR5.1409`) hoặc chỉ gõ tên phân khu (`zurich 1409`) → hỏi lại đúng tòa nào; tầng vượt quá số tầng → nói tòa có bao nhiêu tầng.
 - Trong màn xem view, dưới tên tòa có dòng “Căn ZR2.1409 · Studio · 40,8 m²”; đổi tầng thì mã đổi theo, dịch chỗ đứng đi nơi khác thì dòng này mất. Link chia sẻ mang theo số căn (`unit=09`).
-- **Giới hạn**: vị trí căn lấy từ mặt bằng tầng điển hình của tòa (`data/units.json`). Tầng dùng mặt bằng khác (tầng tiện ích, tầng thấp, penthouse) vẫn mở được nhưng có dòng cảnh báo vị trí có thể lệch. Tầng `12A` được hiểu là tầng 13, `3A` là tầng 4. Ba tòa chưa có mặt bằng thì chưa tìm theo mã căn được. Phần đọc mã nằm ở `src/unitcode.js`.
+- **Giới hạn**: vị trí căn lấy từ mặt bằng tầng điển hình của tòa (`data/units.json`). Tầng dùng mặt bằng khác (tầng tiện ích, tầng thấp, penthouse) vẫn mở được nhưng có dòng cảnh báo vị trí có thể lệch. Tầng `12A` được hiểu là tầng 13, `3A` là tầng 4. Ba tòa của Ocean Park 1 chưa có mặt bằng thì chưa tìm theo mã căn được. Phần đọc mã nằm ở `src/unitcode.js`.
 
 ## Chọn căn trên mặt bằng tầng
 

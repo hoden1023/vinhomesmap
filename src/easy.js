@@ -3,9 +3,10 @@
 // (hoặc vào thẻ) để xem, rồi vào xem cảnh nhìn từ căn đó.
 // Dùng lại đúng bộ tính của thẻ "Tìm theo tiêu chí" (finder.js); khác ở cách trình bày, và ở chỗ không bao giờ
 // trả về danh sách rỗng: thiếu kết quả thì bỏ bớt yêu cầu và nói rõ đã bỏ yêu cầu nào.
+import { AMEN, nearAmenities, fmtDist } from './amenities.js';
 import { search, kua, napAm, searchable, KUA_LABELS, OPEN_CAP } from './finder.js';
 import { GROUP_COLOR } from './world.js';
-import { unitHint } from './unitcode.js';
+import { unitHint, unitExample } from './unitcode.js';
 
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const btn = (cls, text) => { const b = el('button', cls, text); b.type = 'button'; return b; };
@@ -37,6 +38,8 @@ const FLOORS = [
 // hướng ban công; v = cung 45° tính từ Bắc theo chiều kim đồng hồ, trùng với facade.sector của finder.js
 const DIR_NAMES = ['Bắc', 'Đông Bắc', 'Đông', 'Đông Nam', 'Nam', 'Tây Nam', 'Tây', 'Tây Bắc'];
 const DIRS = DIR_NAMES.map((t, v) => ({ v, t, d: `Ban công quay về hướng ${t}` }));
+// ý nghĩa thường gắn với bốn hướng tốt (Sinh khí, Thiên y, Diên niên, Phục vị)
+const KUA_MEAN = ['tài lộc', 'sức khỏe', 'hòa thuận', 'bình yên'];
 const sectorOf = (deg) => Math.round(deg / 45) % 8;
 
 /** '2PN+1' → '2 phòng ngủ + 1 phòng nhỏ'. */
@@ -52,6 +55,8 @@ export class EasyMode {
    * @param {object} o.map          điều khiển bản đồ: zoom(f), rotate(deg), home(), focus(tower, sideDeg), clear(), refresh(), setInset(left, bottom)
    * @param {(onProgress: (k: number) => void) => Promise<Map>} o.getProfiles
    * @param {(r: object) => void} o.viewResult  vào xem cảnh ở kết quả r
+   * @param {boolean} o.hasUnits  khu có dữ liệu căn hộ (data/units.json) hay chưa
+   * @param {{ list: object[], current: string, go: (key: string) => void }} o.areas  các khu đô thị và hàm chuyển khu
    * @param {(text: string) => object} o.findUnit  đọc mã căn (unitcode.js)
    * @param {(hit: object) => void} o.viewUnit  vào xem cảnh từ căn vừa đọc được
    * @param {(tower: object, floor: number) => void} o.openPlan
@@ -80,7 +85,7 @@ export class EasyMode {
     try { saved = +localStorage.getItem(SCALE_KEY) || 0; } catch { /* không có localStorage thì dùng cỡ mặc định */ }
     this.setScale(saved, false);
   }
-  _blank() { return { type: '', wishes: new Set(), floor: '', dirs: new Set(), year: '', male: true }; }
+  _blank() { return { type: '', wishes: new Set(), floor: '', dirs: new Set(), year: '', male: true, offDirs: new Set(), offDigits: new Set() }; }
 
   open() {
     if (this.active) return;
@@ -150,9 +155,21 @@ export class EasyMode {
       box.append(g);
     };
     const a = () => this.ans;
-    { // đã biết mã căn: vào thẳng cảnh nhìn của căn đó. Gõ kiểu nào cũng nhận; chưa đúng thì có gợi ý để bấm.
+    if (this.areas.list.length > 1) { // chọn khu đô thị: bấm khu khác là tải bản đồ khu đó
+      const g = el('div', 'ez-group ez-area'), row = el('div', 'ez-chips two');
+      for (const ar of this.areas.list) {
+        const b = btn('ez-chip' + (ar.key === this.areas.current ? ' on' : ''), ar.short);
+        b.title = `${ar.name} (${ar.place})`; b.setAttribute('aria-pressed', ar.key === this.areas.current);
+        b.addEventListener('click', () => this.areas.go(ar.key));
+        row.append(b);
+      }
+      g.append(el('span', 'ez-lab', 'Khu đô thị'), row);
+      if (!this.hasUnits) g.append(el('p', 'ez-help', 'Khu này chưa có dữ liệu mặt bằng căn hộ nên chưa lọc theo số phòng ngủ và chưa tìm theo mã căn được. Hướng, tầng, tầm nhìn, nắng, độ yên tĩnh vẫn dùng bình thường.'));
+      box.append(g);
+    }
+    if (this.hasUnits) { // đã biết mã căn: vào thẳng cảnh nhìn của căn đó. Gõ kiểu nào cũng nhận; chưa đúng thì có gợi ý để bấm.
       const g = el('div', 'ez-group ez-code'), row = el('div', 'ez-age');
-      const input = el('input'); input.type = 'text'; input.placeholder = 'Ví dụ: ZR2.1409'; input.autocomplete = 'off'; input.autocapitalize = 'characters'; input.spellcheck = false; input.maxLength = 40;
+      const input = el('input'); input.type = 'text'; input.placeholder = `Ví dụ: ${this.data.meta.unitExample}`; input.autocomplete = 'off'; input.autocapitalize = 'characters'; input.spellcheck = false; input.maxLength = 40;
       input.setAttribute('aria-label', 'Mã căn hộ'); this.codeInput = input;
       const go = btn('ez-chip ez-go', 'Xem');
       const hint = el('div', 'uc-box ez-hint'); hint.hidden = true; hint.setAttribute('aria-live', 'polite'); this.codeHint = hint;
@@ -170,10 +187,10 @@ export class EasyMode {
       input.addEventListener('keydown', (e) => { if (e.key === 'Enter') submit(); });
       input.addEventListener('input', () => show(false));
       row.append(input, go);
-      g.append(el('span', 'ez-lab', 'Đã biết mã căn? Nhập để xem ngay'), row, hint, el('p', 'ez-help', 'Mã căn gồm tên tòa, số tầng, số căn. ZR2.1409 là tòa ZR2, tầng 14, căn 09.'));
+      g.append(el('span', 'ez-lab', 'Đã biết mã căn? Nhập để xem ngay'), row, hint, el('p', 'ez-help', unitExample(this.data)));
       box.append(g);
     }
-    group('Số phòng ngủ', TYPES, (v) => a().type === v, (v) => { a().type = a().type === v ? '' : v; }, 'four');
+    if (this.hasUnits) group('Số phòng ngủ', TYPES, (v) => a().type === v, (v) => { a().type = a().type === v ? '' : v; }, 'four');
     group('Mong muốn (chọn được nhiều)', WISHES, (v) => a().wishes.has(v), (v) => { if (!a().wishes.delete(v)) a().wishes.add(v); });
     group('Tầng', FLOORS, (v) => a().floor === v, (v) => { a().floor = a().floor === v ? '' : v; }, 'three');
     group('Hướng ban công (chọn được nhiều)', DIRS, (v) => a().dirs.has(v), (v) => { if (!a().dirs.delete(v)) a().dirs.add(v); }, 'four dirs');
@@ -185,17 +202,18 @@ export class EasyMode {
     const seg = el('div', 'ez-seg');
     for (const [male, text] of [[true, 'Nam'], [false, 'Nữ']]) {
       const b = btn('ez-chip', text);
-      b.addEventListener('click', () => { this.ans.male = male; this._update(); });
+      b.addEventListener('click', () => { if (this.ans.male !== male) this.ans.offDirs.clear(); this.ans.male = male; this._update(); });
       this.chips.push([b, () => this.ans.male === male]);
       seg.append(b);
     }
     row.append(input, seg);
     this.yearErr = el('p', 'ez-err'); this.yearErr.hidden = true; this.yearErr.setAttribute('role', 'alert');
-    g.append(this.yearErr, el('p', 'ez-help', 'Năm sinh âm lịch của chủ nhà, ví dụ 1965. Sinh trước Tết thì lấy năm trước.'));
-    input.addEventListener('input', () => { input.value = input.value.replace(/\D/g, '').slice(0, 4); this.ans.year = input.value; this._update(); });
+    this.ageBox = el('div', 'ez-agebox'); this.ageBox.hidden = true; this.ageKey = ''; this.ageChips = [];
+    g.append(this.yearErr, this.ageBox, el('p', 'ez-help', 'Năm sinh âm lịch của chủ nhà, ví dụ 1965. Sinh trước Tết thì lấy năm trước.'));
+    input.addEventListener('input', () => { input.value = input.value.replace(/\D/g, '').slice(0, 4); if (this.ans.year !== input.value) { this.ans.offDirs.clear(); this.ans.offDigits.clear(); } this.ans.year = input.value; this._update(); });
     box.append(g);
     this.clearBtn = btn('ez-btn ez-clear', 'Xoá hết yêu cầu');
-    this.clearBtn.addEventListener('click', () => { this.ans = this._blank(); input.value = ''; this.codeInput.value = ''; this.codeHint.hidden = true; this._update(); });
+    this.clearBtn.addEventListener('click', () => { this.ans = this._blank(); input.value = ''; if (this.codeInput) { this.codeInput.value = ''; this.codeHint.hidden = true; } this._update(); });
     box.append(this.clearBtn);
     this.resBox = el('section', 'ez-res');
     this.main.replaceChildren(box, this.resBox);
@@ -203,12 +221,53 @@ export class EasyMode {
 
   /** Năm sinh đã nhập đủ và hợp lệ, hoặc null. */
   _year() { const y = +this.ans.year; return this.ans.year.length === 4 && y >= 1920 && y <= new Date().getFullYear() ? y : null; }
-  _has() { const a = this.ans; return !!(a.type || a.wishes.size || a.floor || a.dirs.size || this._year()); }
+  _has() { const a = this.ans, g = this._age(); return !!(a.type || a.wishes.size || a.floor || a.dirs.size || g?.dirs.size || g?.digits.size); }
+  /** Cung, mệnh theo năm sinh, kèm các hướng và số cuối tầng hợp tuổi còn đang chọn; null khi chưa có năm sinh hợp lệ. */
+  _age() {
+    const y = this._year(), a = this.ans;
+    if (!y) return null;
+    const k = kua(y, a.male), m = napAm(y);
+    const allDirs = k.dirs.slice(0, 4), allDigits = [...m.digits(0), ...m.digits(1)];
+    return { k, m, allDirs, allDigits, dirs: new Set(allDirs.filter((d) => !a.offDirs.has(d))), digits: new Set(allDigits.filter((d) => !a.offDigits.has(d))) };
+  }
+  /** Khung dưới ô năm sinh: hướng và tầng hợp tuổi, mỗi mục là một nút chọn / tắt. */
+  _ageUpdate() {
+    const g = this._age(), key = g ? `${this.ans.year}${this.ans.male}` : '';
+    this.ageBox.hidden = !g;
+    if (key !== this.ageKey) {
+      this.ageKey = key; this.ageChips = []; this.ageBox.replaceChildren();
+      if (g) {
+        const top = Math.max(...this.data.towers.filter(searchable).map((t) => t.levels));
+        const row = (label, items, off) => {
+          const head = el('div', 'ez-agehead'), all = btn('ez-link'), chips = el('div', 'ez-chips');
+          head.append(el('span', 'ez-lab', label), all);
+          all.addEventListener('click', () => { if (items.some((o) => !off().has(o.v))) for (const o of items) off().add(o.v); else off().clear(); this._update(); });
+          this.ageChips.push(() => { all.textContent = items.some((o) => !off().has(o.v)) ? 'Tắt hết' : 'Chọn hết'; });
+          for (const o of items) {
+            const b = btn('ez-chip'); b.title = 'Bấm để chọn hoặc tắt';
+            b.append(el('b', null, o.t), el('small', null, o.s));
+            b.addEventListener('click', () => { if (!off().delete(o.v)) off().add(o.v); this._update(); });
+            this.ageChips.push(() => { const v = !off().has(o.v); b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); });
+            chips.append(b);
+          }
+          this.ageBox.append(head, chips);
+        };
+        this.ageBox.append(el('p', 'ez-agesum', `Tuổi ${g.m.canChi}, mệnh ${g.m.hanh}, cung ${g.k.name}. Các mục đang sáng được dùng để tìm, bấm vào để tắt hoặc chọn lại.`));
+        row('Hướng ban công hợp tuổi', g.allDirs.map((d, i) => ({ v: d, t: DIR_NAMES[d], s: `${KUA_LABELS[i]} – ${KUA_MEAN[i]}` })), () => this.ans.offDirs);
+        row('Tầng hợp tuổi', g.allDigits.map((d) => {
+          const list = []; for (let n = d; n <= top; n += 10) if (n >= 2) list.push(n);
+          return { v: d, t: `Số cuối ${d}`, s: `tầng ${list.join(', ')}` };
+        }), () => this.ans.offDigits);
+      }
+    }
+    for (const f of this.ageChips) f();
+  }
 
   /** Yêu cầu đổi: tính lại, vẽ lại danh sách và tô lại bản đồ. */
   _update() {
     if (!this.built) return;
     for (const [b, on] of this.chips) { const v = on(); b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); }
+    this._ageUpdate();
     const bad = this.ans.year.length === 4 && !this._year();
     this.yearErr.hidden = !bad;
     if (bad) this.yearErr.textContent = 'Năm sinh chưa đúng. Xin nhập 4 chữ số, ví dụ 1965.';
@@ -223,21 +282,22 @@ export class EasyMode {
 
   // ---------- Tìm ----------
   _criteria(keep) {
-    const a = this.ans, y = this._year(), band = FLOORS.find((f) => f.v === a.floor);
+    const a = this.ans, g = this._age(), band = FLOORS.find((f) => f.v === a.floor);
     return {
       dirs: new Set(keep.has('dirs') ? a.dirs : []), types: new Set(a.type ? [a.type] : []), group: '',
       fMin: keep.has('floor') && band ? band.min : null, fMax: keep.has('floor') && band ? band.max : null,
       water: keep.has('water'), green: keep.has('green'), open: keep.has('open'),
       sun: keep.has('cool') ? 'noWest' : '', quiet: keep.has('quiet') ? 120 : 0,
-      kua: y ? kua(y, a.male) : null, kuaOnly: keep.has('kua'), menh: y ? napAm(y) : null, menhOnly: false,
+      kua: g?.k ?? null, kuaDirs: keep.has('kua') ? g.dirs : null, menh: g?.m ?? null, digits: keep.has('menh') ? g.digits : null,
     };
   }
   /** Tìm với đủ yêu cầu; không ra thì bỏ dần số yêu cầu ít nhất có thể. Cùng số yêu cầu phải bỏ thì ưu tiên giữ
    *  hướng ban công (người mua thường chắc về hướng hơn các mong muốn khác), rồi chọn cách cho nhiều lựa chọn nhất. */
   _search() {
-    const a = this.ans, wishes = [...a.wishes];
+    const a = this.ans, g = this._age(), wishes = [...a.wishes];
     if (a.floor) wishes.push('floor');
-    if (this._year()) wishes.push('kua');
+    if (g?.dirs.size) wishes.push('kua');
+    if (g?.digits.size) wishes.push('menh');
     if (a.dirs.size) wishes.push('dirs');
     const n = wishes.length;
     for (let drop = 0; drop <= n; drop++) {
@@ -258,7 +318,7 @@ export class EasyMode {
   _perTower(res) { const seen = new Set(); return res.filter((r) => !seen.has(r.tower.id) && seen.add(r.tower.id)); }
   /** Mặt tốt nhất của một tòa bất kỳ (khi người dùng bấm vào tòa không nằm trong gợi ý). */
   _bestOf(t) {
-    if (!searchable(t)) return { tower: t, msg: 'Đây không phải tòa chung cư trong khu Ocean Park 1 nên chưa có thông tin căn hộ.' };
+    if (!searchable(t)) return { tower: t, msg: `Đây không phải tòa chung cư trong khu ${this.data.meta.short} nên chưa có thông tin căn hộ.` };
     // thử lần lượt: đủ loại căn + hướng → bỏ hướng → bỏ loại căn → bỏ cả hai; nói rõ đã bỏ gì
     const a = this.ans, typeName = a.type && TYPES.find((x) => x.v === a.type).name, dirName = [...a.dirs].sort().map((v) => DIR_NAMES[v]).join(', ');
     let c, res = [], note = '';
@@ -291,7 +351,7 @@ export class EasyMode {
     kids.push(el('h2', null, !f.list.length ? 'Chưa tìm được tòa phù hợp' : !has ? 'Gợi ý nổi bật' : `Có ${f.list.length} tòa ${f.dropped.length ? 'gần đúng' : 'phù hợp'}`));
     if (f.list.length) kids.push(el('p', 'ez-sum', (has ? '' : 'Chưa chọn yêu cầu nào: đây là các tòa có tầm nhìn đẹp và yên tĩnh nhất. ') + 'Số ở mỗi thẻ ứng với số trên bản đồ.'));
     if (f.dropped.length && f.list.length) {
-      const miss = f.dropped.map((d) => (d === 'floor' ? FLOORS.find((x) => x.v === this.ans.floor).name : d === 'kua' ? 'hướng hợp tuổi' : d === 'dirs' ? 'hướng ban công đã chọn' : WISHES.find((w) => w.v === d).miss));
+      const miss = f.dropped.map((d) => (d === 'floor' ? FLOORS.find((x) => x.v === this.ans.floor).name : d === 'kua' ? 'hướng hợp tuổi' : d === 'menh' ? 'tầng hợp tuổi' : d === 'dirs' ? 'hướng ban công đã chọn' : WISHES.find((w) => w.v === d).miss));
       kids.push(el('p', 'ez-warn', `Không có căn nào đạt đủ mọi yêu cầu. Các tòa dưới đây gần đúng nhất, chưa đạt: ${miss.join(', ')}.`));
     }
     if (!f.list.length) kids.push(el('p', 'ez-warn', 'Chưa có dữ liệu mặt bằng cho loại căn này. Xin chọn loại căn khác.'));
@@ -325,7 +385,8 @@ export class EasyMode {
     else add(want.has('quiet') ? 'warn' : 'info', `Cách đường lớn khoảng ${round10(m.roadDist)} m`);
     if (m.sunSummerPM >= 2) add('warn', `Buổi chiều mùa hè nắng chiếu vào khoảng ${Math.round(m.sunSummerPM)} tiếng`);
     else if (m.sunSummerPM <= 1) add('ok', 'Buổi chiều mùa hè không bị nắng chiếu vào');
-    if (r.goodFloors?.length) add('ok', `Tầng hợp tuổi: ${r.goodFloors.slice(0, 10).join(', ')}${r.goodFloors.length > 10 ? '…' : ''}`);
+    if (c.digits) add('ok', 'Các tầng ghi ở trên đều hợp tuổi');
+    else if (r.goodFloors?.length) add('ok', `Tầng hợp tuổi: ${r.goodFloors.slice(0, 10).join(', ')}${r.goodFloors.length > 10 ? '…' : ''}`);
     else if (r.goodFloors) add('warn', 'Không có tầng hợp tuổi trong các tầng này');
     return out;
   }
@@ -343,8 +404,14 @@ export class EasyMode {
     li.append(this._head(t, no));
     if (lead) li.append(el('p', 'ez-lead', lead));
     const lo = r.floors[0], hi = r.floors[r.floors.length - 1];
-    const where = el('p', 'ez-where'); where.append(el('b', null, lo === hi ? `Tầng ${lo}` : `Tầng ${lo} đến ${hi}`), ` · ban công hướng ${r.name}`);
+    const where = el('p', 'ez-where'); where.append(el('b', null, lo === hi ? `Tầng ${lo}` : c.digits ? `Tầng ${r.floors.join(', ')}` : `Tầng ${lo} đến ${hi}`), ` · ban công hướng ${r.name}`);
     li.append(where);
+    const near = nearAmenities(this.data.amenities || [], t, true);
+    if (near.length) { // tiện ích gần nhất mỗi nhóm, đường chim bay
+      const p = el('p', 'ez-near'); p.append(el('b', null, 'Gần tòa:'));
+      for (const { a, d } of near) { const sp = el('span', null, `${AMEN[a.c].icon} ${AMEN[a.c].name.toLowerCase()} ${fmtDist(d)}`); sp.title = a.n; p.append(sp); }
+      li.append(p);
+    }
     if (r.units) {
       const by = new Map();
       for (const u of r.units) (by.get(u.type) || by.set(u.type, []).get(u.type)).push(u);
@@ -360,10 +427,10 @@ export class EasyMode {
     for (const x of this._facts(r, c)) { const it = el('li', x.kind); it.append(el('i', null, x.kind === 'ok' ? '✓' : x.kind === 'warn' ? '!' : '•'), el('span', null, x.text)); ul.append(it); }
     li.append(ul);
     const acts = el('div', 'ez-acts');
-    const view = btn('ez-btn primary', `Xem cảnh nhìn từ tầng ${r.bestFloor}`);
+    const view = btn('ez-btn primary', `Xem cảnh nhìn từ tầng ${r.viewFloor}`);
     view.addEventListener('click', (e) => { e.stopPropagation(); this.enterView(r); });
     acts.append(view);
-    if (this.hasPlan(t)) { const plan = btn('ez-btn', 'Sơ đồ tầng'); plan.addEventListener('click', (e) => { e.stopPropagation(); this.openPlan(t, r.bestFloor); }); acts.append(plan); }
+    if (this.hasPlan(t)) { const plan = btn('ez-btn', 'Sơ đồ tầng'); plan.addEventListener('click', (e) => { e.stopPropagation(); this.openPlan(t, r.viewFloor); }); acts.append(plan); }
     const where2 = btn('ez-btn', 'Chỉ trên bản đồ');
     where2.addEventListener('click', (e) => { e.stopPropagation(); this._select(t, true, r.deg); });
     acts.append(where2);
