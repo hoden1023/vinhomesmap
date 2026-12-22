@@ -1,0 +1,119 @@
+{
+ "_comment": "Ảnh mặt bằng tầng của Vinhomes Cổ Loa, cùng định dạng với data/floorplans.json của Ocean Park 1 (xem chú thích ở đó). Dải tầng lấy theo tiêu đề in trên từng bản vẽ; riêng tờ điển hình của Atlantic và Pacific không in số tầng, dải 2–8, 11–27, 30–45 suy ra từ các tầng có bản vẽ riêng và bảng hàng. Cityline chưa có bản vẽ tầng 41 và 43.",
+ "sources": {
+  "ml": {
+   "label": "masteriseland.vn",
+   "base": "https://masteriseland.vn/wp-content/uploads/"
+  },
+  "mh": {
+   "label": "masterisehomes.com",
+   "base": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/"
+  },
+  "vl": {
+   "label": "vinhomesland.vn",
+   "base": "https://vinhomesland.vn/wp-content/uploads/"
+  },
+  "dv": {
+   "label": "duanvinhomecoloa.com",
+   "base": "https://duanvinhomecoloa.com/wp-content/uploads/"
+  }
+ },
+ "groups": {
+  "Masteri Grand Avenue": {
+   "site": "ml:2025/04/mat-bang-tong-the-masteri-grand-avenue.jpg",
+   "page": "https://masteriseland.vn/masteri-grand-avenue/"
+  },
+  "LUMIÈRE Prime Hills": {
+   "site": "ml:2025/10/mat-bang-tong-the-lumiere-prime-hills.jpg",
+   "page": "https://masteriseland.vn/lumiere-prime-hills/"
+  },
+  "LUMIÈRE Essence Peak": {
+   "site": "ml:2026/01/mat-bang-tong-the-lumiere-essence-peak.jpg",
+   "page": "https://masteriseland.vn/lumiere-essence-peak/"
+  },
+  "The Continental": {
+   "site": "vl:2024/11/mat-bang-tong-the-the-continental.jpg",
+   "page": "https://vinhomesland.vn/the-continental/"
+  },
+  "The Cosmopolitan": {
+   "site": "vl:2025/02/mat-bang-tong-the-the-cosmopolitan.jpg",
+   "page": "https://vinhomesland.vn/the-cosmopolitan/"
+  }
+ },
+ "towers": {
+  "S1": {
+   "page": "https://masteriseland.vn/toa-the-sunrise-masteri-grand-avenue/",
+   "plans": [[ "3-12,14-26", "ml:2025/04/mat-bang-tang-3-12-14-26-toa-the-sunrise-masteri-grand-avenue.jpg" ], [ "27", "ml:2025/04/mat-bang-tang-27-toa-the-sunrise-masteri-grand-avenue.jpg" ], [ "28-34", "ml:2025/04/mat-bang-tang-28-34-toa-the-sunrise-masteri-grand-avenue.jpg" ], [ "35-39", "ml:2025/04/mat-bang-tang-35-39-toa-the-sunrise-masteri-grand-avenue.jpg" ], [ "40,42", "ml:2025/04/mat-bang-tang-40-42-toa-the-sunrise-masteri-grand-avenue.jpg" ], [ "41,43", "ml:2025/04/mat-bang-tang-41-43-toa-the-sunrise-masteri-grand-avenue.jpg" ]],
+   "cal": {"s": 0.007282, "rot": -56.5, "x": 0.5528, "y": 0.3342}
+  },
+  "S2": {
+   "page": "https://masteriseland.vn/toa-the-sunset-masteri-grand-avenue/",
+   "plans": [[ "3-12,14-26", "ml:2025/04/mat-bang-tang-3-12-14-26-toa-the-sunset-masteri-grand-avenue.jpg" ], [ "27", "ml:2025/04/mat-bang-tang-27-toa-the-sunset-masteri-grand-avenue.jpg" ], [ "28-34", "ml:2025/04/mat-bang-tang-28-34-toa-the-sunset-masteri-grand-avenue.jpg" ], [ "35-39", "ml:2025/04/mat-bang-tang-35-39-toa-the-sunset-masteri-grand-avenue.jpg" ], [ "40,42", "ml:2025/04/mat-bang-tang-40-42-toa-the-sunset-masteri-grand-avenue.jpg" ], [ "41,43", "ml:2025/04/mat-bang-tang-41-43-toa-the-sunset-masteri-grand-avenue.jpg" ]],
+   "cal": {"s": 0.007232, "rot": -53.5, "x": 0.4473, "y": 0.3269}
+  },
+  "Skyline": {
+   "page": "https://masteriseland.vn/toa-skyline-lumiere-prime-hills/",
+   "plans": [[ "3-12,14", "mh:Group_56_0f028e57c5.png" ], [ "15-26", "mh:Group_57_37e18949c8.png" ], [ "27", "mh:Group_58_26b2f34e20.png" ], [ "28-34", "mh:Group_59_4adf5a22f2.png" ], [ "35-39", "mh:Group_60_ce89fd672b.png" ], [ "40,42", "mh:Group_61_a10b802495.png" ], [ "41,43", "mh:Group_62_45ff5cdc2a.png" ]],
+   "cal": {"s": 0.007806, "rot": -53, "x": 0.3515, "y": 0.2908}
+  },
+  "Cityline": {
+   "page": "https://masteriseland.vn/toa-cityline-lumiere-prime-hills/",
+   "plans": [
+    ["3-12,14", "mh:Group_65_e75df086f7.png", {"s": 0.008516, "rot": -47, "x": 0.6906, "y": 0.3201}],
+    ["15-26", "mh:Group_66_e20c270c49.png"],
+    ["27", "mh:Group_67_f581b553ca.png", {"s": 0.008676, "rot": -47, "x": 0.8096, "y": 0.3257}],
+    ["28-34", "mh:Group_68_92976ca5b1.png", {"s": 0.008464, "rot": -47, "x": 0.7203, "y": 0.3178}],
+    ["35-39", "mh:Group_69_1a2ff1f56f.png", {"s": 0.008276, "rot": -47, "x": 0.6902, "y": 0.3106}],
+    ["40,42", "mh:Group_70_1b92c493da.png", {"s": 0.008276, "rot": -47, "x": 0.6902, "y": 0.3106}]
+   ],
+   "cal": {"s": 0.008526, "rot": -47, "x": 0.6812, "y": 0.3201}
+  },
+  "Peak 1": {
+   "page": "https://masteriseland.vn/toa-peak-1-lumiere-essence-peak/",
+   "plans": [[ "2", "ml:2026/01/mat-bang-tang-2-toa-peak-1-lumiere-essence-peak.jpg" ], [ "3-12", "ml:2026/01/mat-bang-tang-3-12-toa-peak-1-lumiere-essence-peak.jpg" ], [ "14-26", "ml:2026/01/mat-bang-tang-14-26-toa-peak-1-lumiere-essence-peak.jpg" ], [ "27", "ml:2026/01/mat-bang-tang-27-toa-peak-1-lumiere-essence-peak.jpg" ], [ "28-34", "ml:2026/01/mat-bang-tang-28-34-toa-peak-1-lumiere-essence-peak.jpg" ], [ "35,37,39,41", "ml:2026/01/mat-bang-tang-35-37-39-41-lumiere-essence-peak.jpg" ], [ "36,38,40,42", "ml:2026/01/mat-bang-tang-36-38-40-42-toa-peak-1-lumiere-essence-peak.jpg" ], [ "43", "ml:2026/01/mat-bang-tang-43-toa-peak-1-lumiere-essence-peak.jpg" ]],
+   "cal": {"s": 0.008569, "rot": -50, "x": 0.5025, "y": 0.3402}
+  },
+  "Peak 2": {
+   "page": "https://masteriseland.vn/toa-peak-2-lumiere-essence-peak/",
+   "plans": [[ "2", "ml:2026/04/mat-bang-tang-2-toa-peak-2-lumiere-essence-peak.jpg" ], [ "3-12", "ml:2026/04/mat-bang-tang-3-12-toa-peak-2-lumiere-essence-peak.jpg" ], [ "14-26", "ml:2026/04/mat-bang-tang-14-26-toa-peak-2-lumiere-essence-peak.jpg" ], [ "27", "ml:2026/04/mat-bang-tang-27-toa-peak-2-lumiere-essence-peak.jpg" ], [ "28-34", "ml:2026/04/mat-bang-tang-28-34-toa-peak-2-lumiere-essence-peak.jpg" ], [ "35,37,39,41", "ml:2026/04/mat-bang-tang-35-37-39-41-toa-peak-2-lumiere-essence-peak.jpg" ], [ "36,38,40,42", "ml:2026/04/mat-bang-tang-36-38-40-42-toa-peak-2-lumiere-essence-peak.jpg" ], [ "43", "ml:2026/04/mat-bang-tang-43-toa-peak-2-lumiere-essence-peak.jpg" ]],
+   "cal": {"s": 0.008571, "rot": -50.5, "x": 0.4859, "y": 0.3687}
+  },
+  "Atlantic": {
+   "page": "https://vinhomesland.vn/the-continental/",
+   "plans": [
+    ["2-8,11-27,30-45", "dv:2024/11/Mat-bang-toa-Y4-Atlantic-Imperia-Signature-Co-Loa-scaled.jpg"],
+    ["9", "vl:2024/12/mat-bang-tang-9-toa-atlantic-the-continental.jpg", {"s": 0.008785, "rot": -49.5, "x": 0.5129, "y": 0.3625}],
+    ["10", "vl:2024/12/mat-bang-tang-10-toa-atlantic-the-continental.jpg", {"s": 0.009092, "rot": -49.5, "x": 0.5133, "y": 0.3702}],
+    ["28", "vl:2024/12/mat-bang-tang-28-toa-atlantic-the-continental.jpg", {"s": 0.008785, "rot": -49.5, "x": 0.5119, "y": 0.3625}],
+    ["29", "vl:2024/12/mat-bang-tang-29-toa-atlantic-the-continental.jpg", {"s": 0.008826, "rot": -49.5, "x": 0.5114, "y": 0.3616}]
+   ],
+   "cal": {"s": 0.0083, "rot": -49.5, "x": 0.4711, "y": 0.3096}
+  },
+  "Pacific": {
+   "page": "https://vinhomesland.vn/the-continental/",
+   "plans": [
+    ["2-8,11-27,30-45", "dv:2024/11/Mat-bang-toa-Pacific-Y5-The-Continental-Imperia-Signature-Co-Loa-scaled.jpg"],
+    ["9", "vl:2024/12/mat-bang-tang-9-toa-pacific-the-continental.jpg", {"s": 0.008795, "rot": -49, "x": 0.5116, "y": 0.3405}],
+    ["10", "vl:2024/12/mat-bang-tang-10-toa-pacific-the-continental.jpg", {"s": 0.008569, "rot": -49, "x": 0.5032, "y": 0.3449}],
+    ["28", "vl:2024/12/mat-bang-tang-28-toa-pacific-the-continental.jpg", {"s": 0.008789, "rot": -49, "x": 0.5111, "y": 0.3416}],
+    ["29", "vl:2024/12/mat-bang-tang-29-toa-pacific-the-continental.jpg", {"s": 0.008829, "rot": -49, "x": 0.5105, "y": 0.3424}]
+   ],
+   "cal": {"s": 0.007894, "rot": -49, "x": 0.504, "y": 0.2946}
+  },
+  "Mayfair": {
+   "page": "https://vinhomesland.vn/the-cosmopolitan/",
+   "plans": [[ "5-8", "vl:2025/04/mat-bang-tang-5-8-toa-mayfair-the-cosmopolitan.jpg" ], [ "9", "vl:2025/04/mat-bang-tang-9-toa-mayfair-the-cosmopolitan.jpg" ], [ "11-27,30-45", "vl:2025/04/mat-bang-tang-11-27-30-45-toa-mayfair-the-cosmopolitan.jpg" ]],
+   "cal": {"s": 0.009427, "rot": -139, "x": 0.6111, "y": 0.3747}
+  },
+  "Monaco": {
+   "page": "https://vinhomesland.vn/the-cosmopolitan/",
+   "plans": [[ "5-8", "vl:2025/02/mat-bang-tang-5-8-toa-monaco-the-cosmopolitan.jpg" ], [ "9", "vl:2025/03/mat-bang-tang-9-toa-monaco-the-cosmopolitan.jpg" ], [ "11-27,30-45", "vl:2025/03/mat-bang-tang-11-27-30-45-toa-monaco-the-cosmopolitan.jpg" ]],
+   "cal": {"s": 0.009151, "rot": -139.5, "x": 0.5113, "y": 0.3665}
+  },
+  "Madison": {
+   "page": "https://vinhomesland.vn/the-cosmopolitan/",
+   "plans": [[ "5-8", "vl:2025/02/mat-bang-tang-5-8-toa-madison-the-cosmopolitan.jpg" ], [ "9", "vl:2025/03/mat-bang-tang-9-toa-madison-the-cosmopolitan.jpg" ], [ "11-27,30-45", "vl:2025/03/mat-bang-tang-11-27-30-45-toa-madison-the-cosmopolitan.jpg" ]],
+   "cal": {"s": 0.009397, "rot": -139, "x": 0.3794, "y": 0.3716}
+  }
+ }
+}

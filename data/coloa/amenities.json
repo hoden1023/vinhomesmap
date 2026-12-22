@@ -1,0 +1,350 @@
+{
+ "_comment": "Tiện ích trong và sát khu Vinhomes Cổ Loa, cùng định dạng với data/amenities.json (xem chú thích ở đó). Kiểm tra lần cuối: 22/12/2026; chi tiết từng nguồn ở data/raw/coloa-evidence.json. Cố ý không đưa vào vì chưa xác nhận được: Vinmec, phòng khám ghi tên Tâm Anh trên OSM, WinMart+, thương hiệu Brighton College và Vinstar, ga metro.",
+ "items": [
+  {
+   "name": "Trường Vinschool Global Gate",
+   "cat": "school",
+   "lat": 21.09152,
+   "lon": 105.87133,
+   "note": "Tiểu học và trung học, hoạt động từ năm học 2026–2027.",
+   "osmNames": ["Vinschool Global Gate"],
+   "src": ["https://vinschool.edu.vn/en/contact/", "https://www.openstreetmap.org/way/1453522519"]
+  },
+  {
+   "name": "Mầm non Vinschool Global Gate",
+   "cat": "kindergarten",
+   "lat": 21.0913,
+   "lon": 105.8718,
+   "note": "Khai trương 13/8/2026. Vinschool có hai lô đất hai bên đường Ánh Dương, chưa rõ trường mầm non ở lô nào nên vị trí là gần đúng.",
+   "src": ["https://vinschool.edu.vn/en/news_event/opening-of-vinschool-global-gate-kindergarten-co-loa/", "https://vinschool.edu.vn/en/contact/"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "osm": "w1453522520",
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch, chưa công bố chính thức đơn vị vận hành.",
+   "osmNames": ["VinSchool"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-tinh-hoa-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453522520"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "osm": "w1453522521",
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch, chưa công bố chính thức đơn vị vận hành.",
+   "osmNames": ["Brighton College"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-tinh-hoa-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453522521"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "osm": "w1453522522",
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch, chưa công bố chính thức đơn vị vận hành.",
+   "osmNames": ["Brighton College"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-tinh-hoa-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453522522"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "osm": "w1453524270",
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch, chưa công bố chính thức đơn vị vận hành.",
+   "osmNames": ["Trường Vinstar", "Vinstar"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453524270"]
+  },
+  {
+   "name": "Đất quy hoạch trường học",
+   "cat": "school",
+   "osm": "w1453524271",
+   "status": "planned",
+   "note": "Đất trường học theo quy hoạch, chưa công bố chính thức đơn vị vận hành.",
+   "osmNames": ["Trường Vinstar", "Vinstar"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453524271"]
+  },
+  {
+   "name": "Trường THPT Cổ Loa",
+   "cat": "school",
+   "osm": "w554202135",
+   "note": "Trường công lập; công trình mới dùng từ năm học 2026–2027.",
+   "osmNames": ["Trường Trung học phổ thông Cổ Loa"],
+   "src": ["https://hanoimoi.vn/truong-thpt-co-loa-don-nhan-huan-chuong-lao-dong-hang-nhi-1765866.html", "https://www.openstreetmap.org/way/554202135"]
+  },
+  {
+   "name": "Trường THCS Xuân Canh",
+   "cat": "school",
+   "osm": "w1224785761",
+   "note": "Trường công lập, thành lập lại năm 2026 từ THCS Xuân Canh và THCS Đông Hội.",
+   "osmNames": ["Trường Trung học cơ sở Xuân Canh"],
+   "src": ["https://giaoducthudo.giaoducthoidai.vn/xa-dong-anh-ha-noi-thanh-lap-18-co-so-giao-duc-cong-lap-sau-sap-xep-218558.html", "https://donganhdiscovery.vn/dia-diem/thcs-xuan-canh", "https://www.openstreetmap.org/way/1224785761"]
+  },
+  {
+   "name": "Trường THCS Xuân Canh – điểm Hội Phụ",
+   "cat": "school",
+   "osm": "w1222497651",
+   "note": "Trường THCS Đông Hội cũ.",
+   "osmNames": ["Trường Trung học cơ sở Đông Hội"],
+   "src": ["https://donganhdiscovery.vn/dia-diem/thcs-xuan-canh", "https://www.openstreetmap.org/way/1222497651"]
+  },
+  {
+   "name": "Trường Tiểu học Đông Hội – phân hiệu Xuân Canh",
+   "cat": "school",
+   "osm": "w1224785762",
+   "note": "Trường Tiểu học Xuân Canh cũ.",
+   "osmNames": ["Trường Tiểu học Xuân Canh"],
+   "src": ["https://donganhdiscovery.vn/dia-diem/th-dong-hoi", "https://www.openstreetmap.org/way/1224785762"]
+  },
+  {
+   "name": "Trường Mầm non Đông Hội – điểm Tiên Hội",
+   "cat": "kindergarten",
+   "lat": 21.10079,
+   "lon": 105.86223,
+   "note": "Trường công lập, sắp xếp lại năm 2026.",
+   "osmNames": ["Trường Mầm non Đông Hội", "Trường Mầm non Xuân Canh", "Trường mầm non Đông Hội", "Trường mầm non Xuân Canh"],
+   "src": ["https://donganhdiscovery.vn/dia-diem/mn-dong-hoi"]
+  },
+  {
+   "name": "Trường Mầm non Đông Hội – điểm Xuân Canh",
+   "cat": "kindergarten",
+   "lat": 21.08768,
+   "lon": 105.85087,
+   "note": "Trường Mầm non Xuân Canh cũ. Trường công lập, sắp xếp lại năm 2026.",
+   "osmNames": ["Trường Mầm non Đông Hội", "Trường Mầm non Xuân Canh", "Trường mầm non Đông Hội", "Trường mầm non Xuân Canh"],
+   "src": ["https://donganhdiscovery.vn/dia-diem/mn-dong-hoi"]
+  },
+  {
+   "name": "Trường Mầm non Đông Hội – điểm Hội Phụ",
+   "cat": "kindergarten",
+   "lat": 21.08548,
+   "lon": 105.87246,
+   "note": "Trường công lập, sắp xếp lại năm 2026.",
+   "osmNames": ["Trường Mầm non Đông Hội", "Trường Mầm non Xuân Canh", "Trường mầm non Đông Hội", "Trường mầm non Xuân Canh"],
+   "src": ["https://donganhdiscovery.vn/dia-diem/mn-dong-hoi"]
+  },
+  {
+   "name": "Điểm y tế Xuân Canh",
+   "cat": "clinic",
+   "osm": "w1462920000",
+   "note": "Thuộc Trạm y tế xã Đông Anh, khám bảo hiểm y tế.",
+   "osmNames": ["Trạm y tế xã Xuân Canh"],
+   "src": ["https://donganhdiscovery.vn/dia-diem/diem-y-te-xuan-canh", "https://www.openstreetmap.org/way/1462920000"]
+  },
+  {
+   "name": "Điểm y tế Đông Hội",
+   "cat": "clinic",
+   "lat": 21.0848956,
+   "lon": 105.8705619,
+   "note": "Thuộc Trạm y tế xã Đông Anh, khám bảo hiểm y tế. Mở cửa 7:30–17:00.",
+   "src": ["https://donganhdiscovery.vn/dia-diem/diem-y-te-dong-hoi"]
+  },
+  {
+   "name": "Vincom Mega Mall Global Gate",
+   "cat": "mall",
+   "osm": "w1453522518",
+   "status": "planned",
+   "note": "Mới là đất trống (ảnh vệ tinh 28/11/2026); báo chí ghi mục tiêu mở cửa khoảng năm 2028.",
+   "osmNames": ["Vincom Mega Mall"],
+   "src": ["https://nguoiquansat.vn/vincom-retail-vre-len-ke-hoach-mo-3-5-tttm-tai-cac-sieu-du-an-hang-chuc-ty-usd-cua-ong-pham-nhat-vuong-289927.html", "https://duanvinhomes.vn/tin-tuc/phan-khu-cat-tuong-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453522518"]
+  },
+  {
+   "name": "Vincom Collection Bazaar",
+   "cat": "mall",
+   "osm": "w1452393078",
+   "status": "planned",
+   "note": "Phố thương mại cạnh ga Cổ Loa, dự kiến bàn giao từ 10/2027, hiện là đất trống. Vị trí suy ra từ sơ đồ phân khu; OSM còn ghi tên cũ Grand World.",
+   "osmNames": ["Grand World"],
+   "src": ["https://viettimes.vn/ke-ben-trung-tam-trien-lam-top-10-the-gioi-om-tron-ga-duong-sat-toc-do-cao-loi-the-kep-cua-vincom-collection-bazaar-post201049.html", "https://www.openstreetmap.org/way/1452393078"]
+  },
+  {
+   "name": "Phố ẩm thực Global Gourmet",
+   "cat": "mall",
+   "osm": "w1453522523",
+   "status": "construction",
+   "note": "Đã lên các dãy nhà cuối 11/2026, chưa có tin mở cửa.",
+   "osmNames": ["Phố ẩm thực Global Gourmet"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453522523"]
+  },
+  {
+   "name": "Công viên Xứ sở thần tiên",
+   "cat": "park",
+   "osm": "w1453522531",
+   "note": "Công viên chủ đề cổ tích bên hồ trung tâm, đón khách từ 30/4/2025.",
+   "osmNames": ["Công viên xứ sở thần tiên"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453522531"]
+  },
+  {
+   "name": "Công viên Thiên Nga",
+   "cat": "park",
+   "osm": "w1446455181",
+   "note": "Swan Park; có sân tennis, bóng rổ, bóng chuyền.",
+   "osmNames": ["Công Viên Thiên Nga"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-tinh-hoa-vinhomes-global-gate/", "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1446455181"]
+  },
+  {
+   "name": "Công viên Hoa Hồng",
+   "cat": "park",
+   "osm": "w1446455180",
+   "note": "Rose Park; có sân tennis, bóng rổ, bóng chuyền.",
+   "osmNames": ["Công Viên Hoa Hồng"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-tinh-hoa-vinhomes-global-gate/", "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1446455180"]
+  },
+  {
+   "name": "Công viên Ngọc Trai",
+   "cat": "park",
+   "osm": "w1446781469",
+   "note": "Pearl Park; có sân cầu lông, bóng chuyền, bóng rổ.",
+   "osmNames": ["Công Viên Ngọc Trai"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-tinh-hoa-vinhomes-global-gate/", "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1446781469"]
+  },
+  {
+   "name": "Công viên Boutique Park",
+   "cat": "park",
+   "osm": "w1446967923",
+   "osmNames": ["Công Viên Boutique Park"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/", "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1446967923"]
+  },
+  {
+   "name": "Công viên Royal Park",
+   "cat": "park",
+   "osm": "w1453522513",
+   "osmNames": ["Công Viên Royal Park"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/", "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453522513"]
+  },
+  {
+   "name": "Công viên Rainbow Park",
+   "cat": "park",
+   "osm": "w1453524272",
+   "note": "Có sân tennis và bóng chuyền bãi biển.",
+   "osmNames": ["Công Viên Rainbow Park"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/", "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453524272"]
+  },
+  {
+   "name": "Công viên Indochine Park",
+   "cat": "park",
+   "osm": "w1446967948",
+   "note": "Có sân cầu lông, bóng chuyền.",
+   "osmNames": ["Công Viên Indochine Park"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-cat-tuong-vinhomes-global-gate/", "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1446967948"]
+  },
+  {
+   "name": "Công viên Tropical Oasis Park",
+   "cat": "park",
+   "osm": "w1453735878",
+   "note": "Có sân cầu lông, bóng chuyền, bóng rổ.",
+   "osmNames": ["Công Viên Tropical Oasis Park"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-cat-tuong-vinhomes-global-gate/", "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453735878"]
+  },
+  {
+   "name": "Công viên Ven Hồ",
+   "cat": "park",
+   "osm": "w1446967932",
+   "note": "Tên theo OpenStreetMap.",
+   "osmNames": ["Công Viên Ven Hồ"],
+   "src": ["https://www.openstreetmap.org/way/1446967932"]
+  },
+  {
+   "name": "Công viên Ven Hồ",
+   "cat": "park",
+   "osm": "w1458358677",
+   "note": "Tên theo OpenStreetMap.",
+   "osmNames": ["Công Viên Ven Hồ"],
+   "src": ["https://www.openstreetmap.org/way/1458358677"]
+  },
+  {
+   "name": "Công viên Nỏ Thần",
+   "cat": "park",
+   "osm": "w1454600982",
+   "note": "Trong khuôn viên Trung tâm Triển lãm Việt Nam. Tên theo OpenStreetMap.",
+   "osmNames": ["Công viên Nỏ Thần"],
+   "src": ["https://www.openstreetmap.org/way/1454600982"]
+  },
+  {
+   "name": "Bể bơi Thiên Nga",
+   "cat": "pool",
+   "osm": "w1456515542",
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1456515542"]
+  },
+  {
+   "name": "Bể bơi Hoa Hồng",
+   "cat": "pool",
+   "osm": "w1456450438",
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1456450438"]
+  },
+  {
+   "name": "Bể bơi Ngọc Trai",
+   "cat": "pool",
+   "osm": "w1456652590",
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1456652590"]
+  },
+  {
+   "name": "Bể bơi Royal Park",
+   "cat": "pool",
+   "osm": "w1458128916",
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1458128916"]
+  },
+  {
+   "name": "Bể bơi Boutique Park",
+   "cat": "pool",
+   "osm": "w1448012436",
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://vinhomesland.vn/cong-vien-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1448012436"]
+  },
+  {
+   "name": "Bể bơi Indochine Park",
+   "cat": "pool",
+   "lat": 21.0905,
+   "lon": 105.8668,
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://vinhomesland.vn/cong-vien-vinhomes-global-gate/"]
+  },
+  {
+   "name": "Bể bơi Tropical Oasis Park",
+   "cat": "pool",
+   "lat": 21.0924,
+   "lon": 105.8751,
+   "note": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+   "src": ["https://vinhomesland.vn/cong-vien-vinhomes-global-gate/"]
+  },
+  {
+   "name": "Nhà để xe nổi",
+   "cat": "parking",
+   "osm": "w1453522514",
+   "status": "construction",
+   "note": "Đang xây, chưa có tin mở cửa.",
+   "osmNames": ["Bãi đỗ xe máy", "Bãi đỗ xe ô tô", "Nhà để xe"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453522514"]
+  },
+  {
+   "name": "Nhà để xe nổi",
+   "cat": "parking",
+   "osm": "w1453522515",
+   "status": "construction",
+   "note": "Đang xây, chưa có tin mở cửa.",
+   "osmNames": ["Bãi đỗ xe máy", "Bãi đỗ xe ô tô", "Nhà để xe"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453522515"]
+  },
+  {
+   "name": "Nhà để xe nổi",
+   "cat": "parking",
+   "osm": "w1453973737",
+   "status": "construction",
+   "note": "Đang xây, chưa có tin mở cửa.",
+   "osmNames": ["Bãi đỗ xe máy", "Bãi đỗ xe ô tô", "Nhà để xe"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-cat-tuong-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453973737"]
+  },
+  {
+   "name": "Nhà để xe nổi",
+   "cat": "parking",
+   "osm": "w1453973738",
+   "status": "construction",
+   "note": "Đang xây, chưa có tin mở cửa.",
+   "osmNames": ["Bãi đỗ xe máy", "Bãi đỗ xe ô tô", "Nhà để xe"],
+   "src": ["https://duanvinhomes.vn/tin-tuc/phan-khu-cat-tuong-vinhomes-global-gate/", "https://www.openstreetmap.org/way/1453973738"]
+  }
+ ]
+}

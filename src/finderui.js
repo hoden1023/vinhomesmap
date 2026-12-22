@@ -8,8 +8,8 @@ const fmt1 = (n) => n.toLocaleString('vi-VN', { maximumFractionDigits: 1 });
 const MAX_ROWS = 80;
 
 export class Finder {
-  constructor({ data, world, root, onPick, onChange }) {
-    Object.assign(this, { data, world, root, onPick, onChange });
+  constructor({ data, world, root, onPick, onChange, scope = () => null }) { // scope() = khoá khu đang giới hạn tìm kiếm (bản đồ chung), null = mọi khu
+    Object.assign(this, { data, world, root, onPick, onChange, scope });
     this.active = false; this.profiles = null; this.results = []; this.current = null;
     const opts = (o) => Object.entries(o).map(([v, t]) => `<option value="${v}">${t}</option>`).join('');
     const groups = GROUP_ORDER.filter((g) => data.towers.some((t) => searchable(t) && t.group === g));
@@ -26,7 +26,7 @@ export class Finder {
         </div></div>
         <div class="f-field f-inline"><label class="f-lab" for="f-sun">Nắng</label><select id="f-sun">${opts(SUN_OPTS)}</select></div>
         <div class="f-field f-inline"><label class="f-lab" for="f-quiet">Yên tĩnh</label><select id="f-quiet">${opts(QUIET_OPTS)}</select></div>
-        <div class="f-field f-inline"><label class="f-lab" for="f-group">Phân khu</label><select id="f-group"><option value="">Tất cả</option>${groups.map((g) => `<option>${g}</option>`).join('')}</select></div>
+        <div class="f-field f-inline"><label class="f-lab" for="f-group">Phân khu</label><select id="f-group"><option value="">Tất cả</option></select></div>
         <div class="f-field"><span class="f-lab">Phong thủy theo tuổi</span>
           <div class="f-inline"><label>Năm sinh <input id="f-year" type="number" min="1900" max="2100" inputmode="numeric" placeholder="âm lịch" /></label>
           <select id="f-gender" aria-label="Giới tính"><option value="m">Nam</option><option value="f">Nữ</option></select></div>
@@ -42,12 +42,23 @@ export class Finder {
     if (!data.towers.some((t) => t.units)) root.querySelector('#f-types').closest('.f-field').style.display = 'none';
     const $ = (s) => root.querySelector(s);
     this.$ = $;
+    this.groups = groups; this._groupOptions();
     const dirBox = $('#f-dirs');
     COMPASS_SHORT.forEach((s, i) => { const b = el('button', null, s); b.type = 'button'; b.dataset.dir = i; b.title = COMPASS[i]; dirBox.append(b); });
     root.querySelectorAll('.f-chips button').forEach((b) => b.addEventListener('click', () => { b.classList.toggle('on'); this.run(); }));
     root.querySelectorAll('input, select').forEach((i) => i.addEventListener('input', () => this.run()));
     $('#f-clear').addEventListener('click', (e) => { e.preventDefault(); this.clear(); });
   }
+
+  /** Các phân khu chọn được: chỉ của khu đang tìm. */
+  _groupOptions() {
+    const sel = this.$('#f-group'), was = sel.value, area = this.scope();
+    const list = this.groups.filter((g) => !area || this.data.towers.some((t) => t.group === g && t.khu === area));
+    sel.replaceChildren(new Option('Tất cả', ''), ...list.map((g) => new Option(g, g)));
+    sel.value = list.includes(was) ? was : '';
+  }
+  /** Đổi khu tìm kiếm (một khu / cả hai khu). */
+  scopeChanged() { this._groupOptions(); this.run(); }
 
   clear() {
     this.root.querySelectorAll('.f-chips button.on').forEach((b) => b.classList.remove('on'));
@@ -82,7 +93,7 @@ export class Finder {
       dirs: new Set([...this.root.querySelectorAll('#f-dirs button.on')].map((b) => +b.dataset.dir)),
       types: new Set([...this.root.querySelectorAll('#f-types button.on')].map((b) => b.dataset.type)),
       fMin: num('#f-fmin'), fMax: num('#f-fmax'), water: on('water'), green: on('green'), open: on('open'),
-      sun: $('#f-sun').value, quiet: +$('#f-quiet').value, group: $('#f-group').value, kua: k, kuaOnly: $('#f-kua-only').checked,
+      sun: $('#f-sun').value, quiet: +$('#f-quiet').value, group: $('#f-group').value, area: this.scope(), kua: k, kuaOnly: $('#f-kua-only').checked,
       menh: year ? napAm(year) : null, menhOnly: $('#f-menh-only').checked,
     };
   }
@@ -130,7 +141,7 @@ export class Finder {
       li.tabIndex = 0; li.setAttribute('role', 'button');
       const head = el('div', 'fr-head'), dot = el('span', 'dot');
       dot.style.setProperty('--c', GROUP_COLOR[t.group] || '#888');
-      const name = el('strong', null, `${t.code && t.code !== '—' ? t.code + (t.alt ? ` (${t.alt})` : '') : t.name} · mặt ${r.short} ${r.deg}°`);
+      const name = el('strong', null, `${t.code && t.code !== '—' ? t.code + (t.alt ? ` (${t.alt})` : '') + (t.dup ? ` ${this.data.meta.parts.find((p) => p.key === t.khu).short}` : '') : t.name} · mặt ${r.short} ${r.deg}°`);
       // nhiều dải rời nhau (ví dụ khi chỉ lấy tầng hợp tuổi) thì ghi gọn, danh sách tầng nằm ở dòng dưới
       const fl = el('span', 'fr-floors', r.ranges.length > 3 ? `${r.floors.length} tầng trong ${r.floors[0]}–${r.floors[r.floors.length - 1]}` : 'Tầng ' + r.ranges.map(([a, b]) => (a === b ? a : `${a}–${b}`)).join(', '));
       head.append(dot, name, fl);

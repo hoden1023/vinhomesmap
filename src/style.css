@@ -69,7 +69,7 @@ select {
 /* ---------- Danh sách tòa ---------- */
 #sidebar { position: fixed; top: 14px; left: 14px; width: var(--side-w); max-height: calc(100vh - 28px - 150px); display: flex; flex-direction: column; overflow: hidden; }
 #sidebar header { padding: 14px 44px 10px 16px; position: relative; }
-#sidebar h1 { margin: 0; font-size: 17.5px; font-weight: 700; letter-spacing: -0.015em; }
+#sidebar h1 { text-wrap: balance; margin: 0; font-size: 17.5px; font-weight: 700; letter-spacing: -0.015em; }
 #sidebar header p { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
 #sidebar-toggle { position: absolute; top: 13px; right: 10px; }
 .sidebar-body { display: flex; flex-direction: column; min-height: 0; padding: 0 12px 12px; }
@@ -77,9 +77,14 @@ select {
 /* chọn khu đô thị (Ocean Park 1 / Smart City): bấm là tải lại trang với dữ liệu khu đó */
 .area-switch { display: flex; gap: 3px; padding: 3px; margin: 0 16px 10px; background: rgba(31, 41, 51, 0.07); border-radius: 11px; }
 .area-switch:not([hidden]):has(button:nth-child(4)) { display: grid; grid-template-columns: 1fr 1fr; }
+.area-switch:has(button:nth-child(4)) button:last-child:nth-child(odd), .ez-area .two > :last-child:nth-child(odd) { grid-column: 1 / -1; } /* số khu lẻ: nút cuối rộng hết hàng */
 .area-switch[hidden] { display: none; }
 .area-switch button { flex: 1; border: 0; background: none; padding: 7px 4px; border-radius: 8px; font-size: 12.5px; font-weight: 600; color: var(--muted); white-space: nowrap; }
 .area-switch button:hover { color: var(--ink); background: rgba(255, 255, 255, 0.5); }
+.area-switch button.also { background: var(--accent-soft); color: var(--accent-deep, var(--accent)); } /* khu còn lại trên cùng bản đồ, cũng đang được tìm */
+.area-both { display: flex; align-items: center; gap: 7px; margin: -3px 18px 10px; font-size: 12.5px; color: var(--ink); cursor: pointer; }
+.area-both[hidden], #sidebar.collapsed .area-both { display: none; }
+.area-tag { display: block; font-size: 11px; font-weight: 500; line-height: 1.3; color: var(--muted); white-space: nowrap; }
 .area-switch button.on { background: var(--accent); color: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14); }
 .tabs { display: flex; gap: 3px; padding: 3px; margin-bottom: 10px; background: rgba(31, 41, 51, 0.07); border-radius: 11px; }
 .tabs button { flex: 1; border: 0; background: none; padding: 7px 4px; border-radius: 8px; font-size: 12.5px; font-weight: 600; color: var(--muted); white-space: nowrap; }
@@ -666,3 +671,6 @@ body.easy #amen-card { font-size: calc(14px * var(--ez, 1)); }
 }
 .ez-near { display: flex; flex-wrap: wrap; gap: 2px 10px; margin: 6px 0 0; font-size: 0.92em; color: #33414d; }
 .ez-near b { font-weight: 650; }
+.ez-area .ez-chip.also { background: var(--accent-soft); border-color: var(--accent); }
+.ez-both { width: 100%; margin-top: 8px; min-height: 48px; font-size: 0.95em; font-weight: 600; }
+.ez-both.on { background: #fff; color: var(--accent-deep, var(--accent)); border-color: var(--accent); }

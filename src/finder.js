@@ -265,7 +265,7 @@ export function search(data, profiles, c) {
   results.noUnitData = 0; // số tòa bị bỏ qua vì chưa có dữ liệu căn (chỉ khi lọc theo loại căn)
   for (const t of data.towers) {
     const facades = profiles.get(t.id);
-    if (!facades || (c.group && t.group !== c.group)) continue;
+    if (!facades || (c.group && t.group !== c.group) || (c.area && t.khu !== c.area)) continue;
     const f0 = Math.max(2, c.fMin || 2), f1 = Math.min(t.levels, c.fMax || 999);
     if (f0 > f1) continue;
     const us = types ? unitsOf(t) : null;
@@ -304,7 +304,8 @@ export function search(data, profiles, c) {
         // điểm đứng khi "Xem view": căn đúng loại nằm gần điểm lấy số liệu nhất
         const wallOf = (u) => (u.deg === f.deg ? u.wall : u.wall2), d2 = (u) => (wallOf(u)[0] - best.point[0]) ** 2 + (wallOf(u)[1] - best.point[1]) ** 2;
         const near = units.filter((u) => us.has(u, viewFloor)).reduce((a, b) => (d2(b) < d2(a) ? b : a));
-        r.units = units.filter((u) => ok.some((n) => us.has(u, n))); r.standUnit = near; r.stand = wallOf(near);
+        r.units = units.filter((u) => (us.varied ? us.has(u, viewFloor) : ok.some((n) => us.has(u, n)))); // tòa đánh số khác nhau theo tầng: kể các căn ở tầng mở xem
+        r.standUnit = near; r.stand = wallOf(near);
       }
       results.push(r);
     }

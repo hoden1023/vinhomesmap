@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const AREAS = JSON.parse(readFileSync(resolve(ROOT, 'data/areas.json'), 'utf8')).areas;
-const query = (bbox) => `[out:json][timeout:120][bbox:${bbox}];(way["building"];relation["building"];way["building:part"];relation["building:part"];way["highway"];way["natural"];relation["natural"="water"];way["waterway"];way["leisure"];relation["leisure"];way["landuse"];relation["landuse"];node["place"];way["name"~"Vinhomes|Ocean Park|Smart City"];relation["name"~"Vinhomes|Ocean Park|Smart City"];);out body;>;out skel qt;`;
+const query = (bbox, boundary) => `[out:json][timeout:120][bbox:${bbox}];(way(${boundary});way["building"];relation["building"];way["building:part"];relation["building:part"];way["highway"];way["natural"];relation["natural"="water"];way["waterway"];way["leisure"];relation["leisure"];way["landuse"];relation["landuse"];node["place"];way["name"~"Vinhomes|Ocean Park|Smart City"];relation["name"~"Vinhomes|Ocean Park|Smart City"];);out body;>;out skel qt;`;
 // Tiện ích (bệnh viện, trường, siêu thị, công viên…) kèm hình dạng khu đất → data/raw/poi-<khoá khu>.json. Tải riêng: thêm --poi
 const poiQuery = (bbox) => `[out:json][timeout:90][bbox:${bbox}];(nwr["amenity"~"^(hospital|clinic|doctors|school|kindergarten|university|college|marketplace)$"];nwr["shop"~"^(supermarket|mall|convenience|department_store)$"];nwr["leisure"~"^(park|garden|sports_centre|sports_hall|stadium)$"];);out body geom;`;
 const SERVERS = [
@@ -23,7 +23,7 @@ async function fetchArea(key, poi) {
     if (wait) await new Promise((r) => setTimeout(r, wait * 1000));
     try {
       console.log(`[${key}] đang tải ${poi ? 'tiện ích' : 'bản đồ'} từ`, url);
-      const res = await fetch(url, { method: 'POST', body: new URLSearchParams({ data: (poi ? poiQuery : query)(area.bbox) }), headers: { 'User-Agent': 'osm-3d-viewer/0.1' } });
+      const res = await fetch(url, { method: 'POST', body: new URLSearchParams({ data: (poi ? poiQuery : query)(area.bbox, area.boundaryWay) }), headers: { 'User-Agent': 'osm-3d-viewer/0.1' } });
       const text = await res.text();
       // máy chủ bận / quá hạn mức trả về trang HTML thay cho JSON: nêu lý do rồi thử máy chủ khác
       if (text[0] !== '{') throw new Error(`HTTP ${res.status}: ` + text.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 160));

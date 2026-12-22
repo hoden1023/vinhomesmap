@@ -1,0 +1,4800 @@
+{
+ "_comment": "Kết quả tra cứu và kiểm chứng độc lập cho Vinhomes Cổ Loa (22/12/2026): masterise = 3 dự án của Masterise, imperia = 2 dự án của MIK và các tòa khác, zones = phân khu thấp tầng và khu triển lãm, amen = tiện ích. Mỗi mục: kết luận của lượt kiểm chứng, độ tin cậy, số liệu, nguồn.",
+ "masterise": [
+  {
+   "item": "MASTERI GRAND AVENUE - SITE",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "Masteri Grand Avenue",
+    "developer": "Masterise Homes",
+    "towers": "2 apartment towers: S1 The Sunrise, S2 The Sunset",
+    "site_area_m2": "9,760 (STATED by developer); OSM lot 1453850495 re-measured 13,615, so the OSM lot is wider than the stated site",
+    "building_density": "35.3% (STATED on developer page), i.e. about 3,445 m2 for both towers (INFERRED)",
+    "floors_above_ground": "45 (STATED by developer)",
+    "basements": "3 (STATED by developer)",
+    "osm_lot": 1453850495,
+    "lot_centroid": [
+     21.101212,
+     105.856288
+    ],
+    "lot_long_axis_bearing": "145 (re-measured 145.4 / 144.7)",
+    "position": "NE side of Truong Sa boulevard, opposite LUMIERE Prime Hills; S2 at the NW end (TP.1 road), S1 at the SE end",
+    "site_plan": {
+     "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tong-the-masteri-grand-avenue.jpg",
+     "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tong-the-masteri-grand-avenue.jpg",
+     "printed": "TOA S1, TOA S2, unit numbers, north arrow, amenities on Tang 1 and Tang 13",
+     "orientation": "up = SW (north arrow lower-right, airport to the right, city to the left), the reverse of the floor plans (up = NE). Confirmed"
+    },
+    "contractor": "Newtecons",
+    "construction": "both towers topped out, ceremony 16/12/2026 (date printed on the ceremony backdrop in the photo)",
+    "handover": "Q3/2027 (broker)",
+    "units_total": "about 1,640 (STATED in the 17/12/2026 article and by brokers); 1,810 INFERRED from drawings for floors 3-43 (905 per tower)"
+   },
+   "reason": "Reopened the developer page (45 floors, 3 basements, density 35.3%), developer news (9,760 m2), the topping-out article and the site plan. I found no contradicting source.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-grand-avenue/",
+     "says": "2 towers of 45 floors, 3 basements, density 35.3%"
+    },
+    {
+     "url": "https://masterisehomes.com/truyen-thong/tin-tuc-du-an/masterise-homes-chinh-thuc-gioi-thieu-masteri-grand-avenue-tai-phia-bac-ha-noi",
+     "says": "9,760 m2, two 45-floor towers, three basements"
+    },
+    {
+     "url": "https://newtecons.vn/en/ground-breaking-ceremony-of-masteri-grand-avenue-a-lifestyle-elevation-project-at-globalgate-hanoi/",
+     "says": "Newtecons; more than 1,000 apartments; 35 outdoor facilities"
+    },
+    {
+     "url": "https://nguoiquansat.vn/dong-loat-cat-noc-5-toa-thap-45-tang-tai-cua-ngo-thu-do-333942.html",
+     "date": "2026-12-17",
+     "says": "topping-out 16/12/2026; two 45-floor towers, 3 basements, about 1,640 apartments"
+    }
+   ]
+  },
+  {
+   "item": "S1 The Sunrise (Masteri Grand Avenue)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "The Sunrise",
+    "code_printed": "SUNRISE | S1",
+    "floors_above_ground": "45 (STATED)",
+    "basements": 3,
+    "shape": "L with the corner at the E corner of the lot; two arms about 21 m wide",
+    "long_axis_bearing": "NE-side arm 144.9 (60.4 m); SE-side arm 55.3 (55.5 m); re-measured from OSM way 1457221297",
+    "lat_lon": [
+     21.100842,
+     105.856658
+    ],
+    "lat_lon_method": "area centroid of OSM way 1457221297 'Toa Sunrise', recomputed from the live OSM API; the outline overlays the lift-core pit visible on Esri imagery dated 2025-06-01",
+    "footprint": [
+     [
+      21.1011169,
+      105.8564496
+     ],
+     [
+      21.1008279,
+      105.8566657
+     ],
+     [
+      21.1006499,
+      105.8563921
+     ],
+     [
+      21.1004923,
+      105.85651
+     ],
+     [
+      21.1007049,
+      105.8568367
+     ],
+     [
+      21.1007781,
+      105.8569491
+     ],
+     [
+      21.1012246,
+      105.8566152
+     ]
+    ],
+    "footprint_area_m2": 2001,
+    "site_position": "SE end of the lot",
+    "plan_orientation": "drawing up = NE (arrow points upper-left); up bearing about 55 INFERRED",
+    "construction": "topped out, ceremony 16/12/2026 (45 floors)",
+    "handover": "Q3/2027 (broker)",
+    "units": "820 STATED by broker; 905 INFERRED, recounted on drawings for floors 3-43 (529+14+161+115+46+40)",
+    "units_per_floor": {
+     "27": 14,
+     "3-12": 23,
+     "14-26": 23,
+     "28-34": 23,
+     "35-39": 23,
+     "40-42": 23,
+     "41-43": 20
+    },
+    "first_last_apartment_floor": "3 / 45 (broker scheme); drawings found cover 3-43",
+    "floor_scheme": "1-2 shophouse, 3-12 apartments, 13 amenities, 14-26 apartments, 27 apartments + refuge, 28-39 apartments, 40-43 apartments + duplex, 44-45 penthouse (broker). Floor 13 amenities also printed on the site plan",
+    "duplex": "enter on 40 and 42 at CH.02, CH.08, CH.09; upper halves on 41 and 43 have no number",
+    "height": "not found",
+    "numbering": "CH.01 to CH.23, no skipped unit numbers (04, 13, 14 are used). Plain floor numbers; 13 is an amenity floor. Floor 27 renumbered CH.01-CH.14. On 41 and 43, numbers 02, 08, 09 do not appear",
+    "sample_unit_code": "full code not found",
+    "lifts": "10 passenger + 1 service (broker)",
+    "plans": [
+     {
+      "floors": "3-12, 14-26",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-3-12-14-26-toa-the-sunrise-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-3-12-14-26-toa-the-sunrise-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "27",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-27-toa-the-sunrise-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-27-toa-the-sunrise-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "28-34",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-28-34-toa-the-sunrise-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-28-34-toa-the-sunrise-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "35-39",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-35-39-toa-the-sunrise-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-35-39-toa-the-sunrise-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "40, 42",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-40-42-toa-the-sunrise-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-40-42-toa-the-sunrise-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "41, 43",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-41-43-toa-the-sunrise-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-41-43-toa-the-sunrise-masteri-grand-avenue.jpg"
+     }
+    ],
+    "plans_note": "2000x1500, tower and level printed; every URL answered 200. Developer originals (1728 px wide, no floor printed): https://masterisehomes.com/masteri-grand-avenue/wp-content/uploads/2024/11/Level-<range>-scaled.jpg, saved in (tệp tạm) masterise/plans/mga/Level-<range>-scaled.jpg, ranges 3-12-14-26, 27, 28-34, 35-39, 40-42, 41-43. The developer site returned 404 for guessed names 1, 2, 13, 44, 45, 44-45"
+   },
+   "reason": "I opened all six drawings and recounted the units. Name, code, floor ranges, duplexes and floor-27 renumbering all match. The site plan and aerial image confirm position and shape.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-grand-avenue/en/product/",
+     "says": "official floor plan tabs with the same ranges"
+    },
+    {
+     "url": "https://masteriseland.vn/toa-the-sunrise-masteri-grand-avenue/",
+     "says": "floor scheme, 820 units, 23 per floor, 10+1 lifts, Q3/2027"
+    },
+    {
+     "url": "https://api.openstreetmap.org/api/0.6/way/1457221297/full.json",
+     "says": "outline drawn from Esri imagery, no building:levels tag"
+    },
+    {
+     "url": "https://nguoiquansat.vn/dong-loat-cat-noc-5-toa-thap-45-tang-tai-cua-ngo-thu-do-333942.html",
+     "date": "2026-12-17",
+     "says": "topped out, 45 floors"
+    }
+   ]
+  },
+  {
+   "item": "S2 The Sunset (Masteri Grand Avenue)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "The Sunset",
+    "code_printed": "SUNSET | S2",
+    "floors_above_ground": "45 (STATED)",
+    "basements": 3,
+    "shape": "L with the corner at the N corner of the lot, mirror of S1",
+    "long_axis_bearing": "NE-side arm 145.8 (58.8 m); NW-side arm 56.1 (54.4 m); re-measured from OSM way 1457221298",
+    "lat_lon": [
+     21.101661,
+     105.856039
+    ],
+    "lat_lon_method": "area centroid of OSM way 1457221298 'Toa Sunset', recomputed from the live OSM API; overlays the lift-core pit on Esri imagery dated 2025-06-01",
+    "footprint": [
+     [
+      21.1014992,
+      105.855759
+     ],
+     [
+      21.1016744,
+      105.8560374
+     ],
+     [
+      21.1013898,
+      105.8562432
+     ],
+     [
+      21.1014887,
+      105.8564003
+     ],
+     [
+      21.1019287,
+      105.8560821
+     ],
+     [
+      21.1018572,
+      105.8559685
+     ],
+     [
+      21.1016545,
+      105.8556467
+     ]
+    ],
+    "footprint_area_m2": 1880,
+    "footprint_note": "The drawings are an exact mirror of S1 with the same unit areas, so the real footprint should equal S1; the 6% smaller OSM area is tracing error (INFERRED)",
+    "site_position": "NW end of the lot, next to the TP.1 road",
+    "plan_orientation": "drawing up = NE; up bearing about 56 INFERRED",
+    "construction": "topped out, ceremony 16/12/2026 (45 floors)",
+    "handover": "Q3/2027 (broker)",
+    "units": "820 STATED by broker; 905 INFERRED, recounted for floors 3-43",
+    "units_per_floor": {
+     "27": 14,
+     "3-12": 23,
+     "14-26": 23,
+     "28-34": 23,
+     "35-39": 23,
+     "40-42": 23,
+     "41-43": 20
+    },
+    "first_last_apartment_floor": "3 / 45 (broker scheme); drawings found cover 3-43",
+    "floor_scheme": "same as S1: 1-2 shophouse, 13 amenities, 27 part refuge, 40-43 duplex, 44-45 penthouse (broker)",
+    "duplex": "enter on 40 and 42 at CH.05, CH.06, CH.12; upper halves on 41 and 43 have no number",
+    "height": "not found",
+    "numbering": "CH.01 to CH.23, none skipped; floor 27 renumbered CH.01-CH.14; 05, 06, 12 do not appear on 41 and 43",
+    "sample_unit_code": "not found",
+    "lifts": "10 passenger + 1 service (broker)",
+    "plans": [
+     {
+      "floors": "3-12, 14-26",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-3-12-14-26-toa-the-sunset-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-3-12-14-26-toa-the-sunset-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "27",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-27-toa-the-sunset-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-27-toa-the-sunset-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "28-34",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-28-34-toa-the-sunset-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-28-34-toa-the-sunset-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "35-39",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-35-39-toa-the-sunset-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-35-39-toa-the-sunset-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "40, 42",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-40-42-toa-the-sunset-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-40-42-toa-the-sunset-masteri-grand-avenue.jpg"
+     },
+     {
+      "floors": "41, 43",
+      "url": "https://masteriseland.vn/wp-content/uploads/2025/04/mat-bang-tang-41-43-toa-the-sunset-masteri-grand-avenue.jpg",
+      "file": "(tệp tạm) masterise/plans/mga/ml/mat-bang-tang-41-43-toa-the-sunset-masteri-grand-avenue.jpg"
+     }
+    ],
+    "plans_note": "2000x1500, tower and level printed; every URL answered 200. Developer originals: https://masterisehomes.com/masteri-grand-avenue/wp-content/uploads/2024/11/MBT_Level-<range>-scaled.jpg, saved in (tệp tạm) masterise/plans/mga/MBT_Level-<range>-scaled.jpg, ranges 3-12-14-26, 27, 28-34, 35-39, 40-42, 41-43"
+   },
+   "reason": "I opened all six drawings and recounted the units. Every fact holds. Only the OSM footprint size is slightly off.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/masteri-grand-avenue/en/product/",
+     "says": "official floor plan tabs with the same ranges"
+    },
+    {
+     "url": "https://masteriseland.vn/toa-the-sunset-masteri-grand-avenue/",
+     "says": "floor scheme, 820 units, 10+1 lifts, Q3/2027"
+    },
+    {
+     "url": "https://api.openstreetmap.org/api/0.6/way/1457221298/full.json",
+     "says": "outline, no building:levels tag"
+    },
+    {
+     "url": "https://nguoiquansat.vn/dong-loat-cat-noc-5-toa-thap-45-tang-tai-cua-ngo-thu-do-333942.html",
+     "date": "2026-12-17",
+     "says": "topped out, 45 floors"
+    }
+   ]
+  },
+  {
+   "item": "LUMIERE PRIME HILLS - SITE",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "LUMIERE Prime Hills",
+    "developer": "Masterise Homes",
+    "towers": "2 apartment towers (Skyline B1, Cityline A1) + 1 office tower (Z)",
+    "site_area_m2": "13,335.6 STATED (project page and topping-out article; some brokers misprint 13,355.6); OSM lot re-measured 16,199",
+    "basements": "4 (STATED by the topping-out article and brokers)",
+    "osm_lot": 1453522528,
+    "lot_centroid": [
+     21.100028,
+     105.854627
+    ],
+    "site_plan": {
+     "url": "https://masteriseland.vn/wp-content/uploads/2025/10/mat-bang-tong-the-lumiere-prime-hills.jpg",
+     "file": "(tệp tạm) masterise/plans/lph/ml/mat-bang-tong-the-lumiere-prime-hills.jpg",
+     "printed": "TOA SKYLINE, TOA CITYLINE, unit numbers, office lobby (02); NO north arrow. Key map on the official floor plans prints B1, Z, A1 and those plans carry a north arrow",
+     "orientation": "up = NE (INFERRED; the office and its lobby are on the Truong Sa side at the top)"
+    },
+    "position": "SW side of Truong Sa: Skyline NW, Cityline SE, office between them on the Truong Sa side",
+    "units_total": "about 1,800 (STATED in press, quoting distributors)",
+    "contractor": "Newtecons",
+    "construction": "all three towers topped out, ceremony 16/12/2026",
+    "handover": "Q3/2027 (broker tower pages). I found no page giving Q3/2028 for this project; Q3/2028 belongs to Essence Peak"
+   },
+   "reason": "Developer news, the topping-out article, the site plan, the key map and the aerial image agree on tower count, layout and floors.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/truyen-thong/tin-tuc-du-an/masterise-homes-chinh-thuc-ra-mat-lumiere-prime-hills-bieu-tuong-chat-song-tinh-anh-tai-trung-tam-quoc-te-global-gate",
+     "date": "2025-06-27",
+     "says": "two apartment towers and a 45-floor office tower"
+    },
+    {
+     "url": "https://masterisehomes.com/lumiereprimehills/en/tongquanduan",
+     "says": "official plans and floor ranges"
+    },
+    {
+     "url": "https://nguoiquansat.vn/dong-loat-cat-noc-5-toa-thap-45-tang-tai-cua-ngo-thu-do-333942.html",
+     "date": "2026-12-17",
+     "says": "13,335.6 m2, two apartment towers, one office tower, four basements, about 1,800 apartments, topped out"
+    }
+   ]
+  },
+  {
+   "item": "Skyline (LUMIERE Prime Hills)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "Skyline",
+    "code_printed": "SKYLINE | B1",
+    "floors_above_ground": 45,
+    "basements": 4,
+    "shape": "L/T: long bar with one wing toward SE; the bar runs about 5-6 m further SW than the wing",
+    "long_axis_bearing": "52.2 bar; wing 141.9 (OSM way 1457111925)",
+    "lat_lon": [
+     21.100381,
+     105.854227
+    ],
+    "lat_lon_method": "area centroid of OSM way 1457111925 'Toa Skyline'; overlays the core pit on Esri imagery dated 2025-06-01",
+    "footprint_area_m2": "OSM 2,248 is probably too large. INFERRED from the floor plan scaled by printed unit areas: about 2,030",
+    "footprint_dimensions": "OSM: bar 63.9 m, total depth about 52 m. INFERRED from the drawing (scale 0.036 m/px from printed unit areas): bar about 60.7 m, total depth with wing about 50 m. If units must fit the outline, shrink the OSM outline about 5% about its centre",
+    "site_position": "NW end, next to the TP.1 road",
+    "plan_orientation": "drawing up = NE, about 52 (INFERRED from OSM bar)",
+    "construction": "topped out, ceremony 16/12/2026",
+    "handover": "Q3/2027 (broker)",
+    "units": "about 900 STATED by broker; 904 INFERRED, recounted for floors 3-43 (253+276+13+161+115+46+40)",
+    "units_per_floor": {
+     "14": 23,
+     "27": 13,
+     "3-12": 23,
+     "15-26": 23,
+     "28-34": 23,
+     "35-39": 23,
+     "40-42": 23,
+     "41-43": 20
+    },
+    "first_last_apartment_floor": "3 / 45 (broker scheme); drawings cover 3-43",
+    "floor_scheme": "1-2 shophouse, 13 amenities, 27 part refuge, 40-43 duplex, 44-45 penthouse (broker); amenities on 13 also printed on the site plan",
+    "duplex": "enter on 40 and 42 at CH.01, CH.02, CH.20; upper halves on 41 and 43 unnumbered",
+    "height": "not found",
+    "numbering": "CH.01 to CH.23, none skipped (04, 13, 14 used); floor 27 renumbered CH.01-CH.13; plain floor numbers with 13 not sold",
+    "sample_unit_code": "not found",
+    "lifts": "8 passenger + 1 service (broker)",
+    "plans": [
+     {
+      "floors": "3-12, 14",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_56_0f028e57c5.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_56_0f028e57c5.png"
+     },
+     {
+      "floors": "15-26",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_57_37e18949c8.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_57_37e18949c8.png"
+     },
+     {
+      "floors": "27",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_58_26b2f34e20.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_58_26b2f34e20.png"
+     },
+     {
+      "floors": "28-34",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_59_4adf5a22f2.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_59_4adf5a22f2.png"
+     },
+     {
+      "floors": "35-39",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_60_ce89fd672b.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_60_ce89fd672b.png"
+     },
+     {
+      "floors": "40, 42",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_61_a10b802495.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_61_a10b802495.png"
+     },
+     {
+      "floors": "41, 43",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_62_45ff5cdc2a.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_62_45ff5cdc2a.png"
+     }
+    ],
+    "plans_note": "Official transparent PNG, 3534x1916, key map highlights B1, no floor printed; put on white before use. Ranges come from the official page titles and are printed on the labelled 2000x1500 copies in (tệp tạm) masterise/plans/lph/ml/mat-bang-tang-<range>-toa-skyline-lumiere-prime-hills.jpg (masteriseland.vn uploads 2025/07; 15-26 is in 2025/06; all URLs answered 200). The official title '28th & 34th' is a typo: the labelled drawing prints 28 - 34"
+   },
+   "reason": "Name, code, floors, numbering, unit counts and all 7 plans hold up. I corrected the footprint: units total 1,291.5 m2 per floor, only 57% of the OSM outline against 65% in S1, and the drawing scaled by unit areas gives about 2,030 m2.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/lumiereprimehills/en/tongquanduan",
+     "says": "official plan list by floor range"
+    },
+    {
+     "url": "https://masteriseland.vn/toa-skyline-lumiere-prime-hills/",
+     "says": "floor scheme, 8+1 lifts, Q3/2027, labelled plans"
+    },
+    {
+     "url": "https://nguoiquansat.vn/dong-loat-cat-noc-5-toa-thap-45-tang-tai-cua-ngo-thu-do-333942.html",
+     "date": "2026-12-17",
+     "says": "topped out"
+    }
+   ]
+  },
+  {
+   "item": "Cityline (LUMIERE Prime Hills)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "Cityline",
+    "code_printed": "CITYLINE | A1",
+    "floors_above_ground": 45,
+    "basements": 4,
+    "shape": "L/T, mirror of Skyline: long bar with one wing toward NW",
+    "long_axis_bearing": "49.5 bar; wing 319.2 (OSM way 1457111926)",
+    "lat_lon": [
+     21.099525,
+     105.854975
+    ],
+    "lat_lon_method": "area centroid of OSM way 1457111926 'Toa Cityline'; overlays the core pit on Esri imagery dated 2025-06-01",
+    "footprint_area_m2": "OSM 2,367 is probably too large. INFERRED about 2,030 (mirror of Skyline, same unit areas)",
+    "footprint_dimensions": "OSM: bar 65.5 m, total depth about 52 m. INFERRED real: about 60.7 x 50 m overall. If units must fit the outline, shrink the OSM outline about 7% about its centre",
+    "site_position": "SE end of the lot",
+    "plan_orientation": "drawing up = NE, about 50 (INFERRED)",
+    "construction": "topped out, ceremony 16/12/2026",
+    "handover": "Q3/2027 (broker)",
+    "units": "about 900 STATED by broker; about 904 INFERRED (floors 41 and 43 assumed to mirror Skyline)",
+    "units_per_floor": {
+     "14": 23,
+     "27": 13,
+     "3-12": 23,
+     "15-26": 23,
+     "28-34": 23,
+     "35-39": 23,
+     "40-42": 23,
+     "41-43": "20 (INFERRED)"
+    },
+    "first_last_apartment_floor": "3 / 45 (broker scheme); drawings cover 3-40 and 42",
+    "floor_scheme": "same as Skyline: 1-2 shophouse, 13 amenities, 27 part refuge, 40-43 duplex, 44-45 penthouse (broker)",
+    "duplex": "CH.14, CH.15, CH.19 on 40 and 42 (drawing). Reported by the first researcher, not re-read by me: a broker stock grid also lists duplex at 14, 15, 19",
+    "height": "not found",
+    "numbering": "CH.01 to CH.23, none skipped; floor 27 renumbered CH.01-CH.13. On floor 27, 01-05 keep the flats of the typical floor; 06-13 are the typical 16-23",
+    "sample_unit_code": "not found; no tower-floor-unit code in the text of the broker stock page",
+    "lifts": "8 passenger + 1 service (broker)",
+    "plans": [
+     {
+      "floors": "3-12, 14",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_65_e75df086f7.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_65_e75df086f7.png"
+     },
+     {
+      "floors": "15-26",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_66_e20c270c49.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_66_e20c270c49.png"
+     },
+     {
+      "floors": "27",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_67_f581b553ca.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_67_f581b553ca.png"
+     },
+     {
+      "floors": "28-34",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_68_92976ca5b1.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_68_92976ca5b1.png"
+     },
+     {
+      "floors": "35-39",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_69_1a2ff1f56f.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_69_1a2ff1f56f.png"
+     },
+     {
+      "floors": "40, 42",
+      "url": "https://lumiereprimehills-ldp.masterisehomes.com/uploads/Group_70_1b92c493da.png",
+      "file": "(tệp tạm) masterise/plans/lph/Group_70_1b92c493da.png"
+     }
+    ],
+    "plans_note": "Official PNG, about 3500x2080, key map highlights A1, no floor printed. Labelled 2000x1500 copies confirm every range except 40, 42: (tệp tạm) masterise/plans/lph/ml/mat-bang-tang-<range>-toa-cityline-lumiere-prime-hills.jpg (masteriseland.vn uploads 2025/10; all URLs answered 200, but there is no 40-42 or 41-43 file). The 40, 42 image is the only one with duplexes entered at 14, 15, 19, which mirrors Skyline 40, 42. Plan 41, 43 not found: the official page source holds only these 13 floor images for both towers"
+   },
+   "reason": "Name, code, floors, numbering and all 6 plans hold up. The OSM outline is oversized: the drawing mirrors Skyline with the same unit areas, yet OSM gives Cityline 5% more area than Skyline.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/lumiereprimehills/en/tongquanduan",
+     "says": "official plan list and image names"
+    },
+    {
+     "url": "https://masteriseland.vn/toa-cityline-lumiere-prime-hills/",
+     "says": "floor scheme, 8+1 lifts, Q3/2027, labelled plans"
+    },
+    {
+     "url": "https://myoceancity.vn/project/p9/b10623.html",
+     "says": "stock page titled Cityline"
+    },
+    {
+     "url": "https://nguoiquansat.vn/dong-loat-cat-noc-5-toa-thap-45-tang-tai-cua-ngo-thu-do-333942.html",
+     "date": "2026-12-17",
+     "says": "topped out"
+    }
+   ]
+  },
+  {
+   "item": "Office tower (LUMIERE Prime Hills)",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "marketing_name": "no separate name found; site plan legend says 'Sanh toa Van Phong'",
+    "code_printed": "Z (key map on the official floor plans)",
+    "floors_above_ground": "45: STATED by the developer's own launch news ('toa van phong 45 tang'), by the topping-out article (5 towers of 45 floors) and by OSM. My rough count on the December 2026 photo gives about 41 levels (+/-3), so 45 is neither disproved nor proved",
+    "basements": "4 (project)",
+    "shape": "two overlapping, offset rectangles; glass-clad",
+    "long_axis_bearing": "146.2, from OSM way 1457111924; the key map also draws it turned about 5 degrees from the apartment towers",
+    "lat_lon": [
+     21.100143,
+     105.854835
+    ],
+    "lat_lon_method": "area centroid of OSM way 1457111924 'Toa Van Phong'; overlays the core pit on Esri imagery dated 2025-06-01",
+    "footprint": [
+     [
+      21.1002621,
+      105.8545348
+     ],
+     [
+      21.100392,
+      105.8547443
+     ],
+     [
+      21.1003384,
+      105.8547825
+     ],
+     [
+      21.1003936,
+      105.8548716
+     ],
+     [
+      21.1000228,
+      105.8551358
+     ],
+     [
+      21.0998921,
+      105.8549251
+     ],
+     [
+      21.0999522,
+      105.8548823
+     ],
+     [
+      21.0998978,
+      105.8547945
+     ]
+    ],
+    "footprint_area_m2": "OSM 1,933. The key map scaled like the apartment towers gives about 1,540 (about 57 m long, 32 m deep against 37 m in OSM), so the OSM outline is probably too deep (INFERRED, low confidence)",
+    "site_position": "middle of the lot on the Truong Sa (NE) side",
+    "height": "not found. In the photo its storeys are about 1.3 times as tall as the apartment storeys and its top stands slightly above them (INFERRED)",
+    "construction": "topped out, ceremony 16/12/2026; glass facade installed on roughly the lower half in the photo",
+    "units": "none (office)",
+    "plans": []
+   },
+   "reason": "The tower, code, position and stated floors hold up. I added the developer's own 45-floor statement and corrected the footprint. No floor plan was found.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/truyen-thong/tin-tuc-du-an/masterise-homes-chinh-thuc-ra-mat-lumiere-prime-hills-bieu-tuong-chat-song-tinh-anh-tai-trung-tam-quoc-te-global-gate",
+     "date": "2025-06-27",
+     "says": "two apartment towers and a 45-floor office tower"
+    },
+    {
+     "url": "https://nguoiquansat.vn/dong-loat-cat-noc-5-toa-thap-45-tang-tai-cua-ngo-thu-do-333942.html",
+     "date": "2026-12-17",
+     "says": "5 towers of 45 floors, photos, roof beams over 10 m deep"
+    },
+    {
+     "url": "https://thuviennhadat.vn/du-an-bat-dong-san/lumiere-prime-hills-7361.html",
+     "says": "45-floor office tower, 4 basements"
+    }
+   ]
+  },
+  {
+   "item": "LUMIERE ESSENCE PEAK - SITE",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "LUMIERE Essence Peak",
+    "developer": "Masterise Homes",
+    "towers": "Peak I (Y2) and Peak II (Y3)",
+    "site_area_m2": "15,130 STATED by brokers and cafeland (not found in the developer's news); OSM lot re-measured 15,802",
+    "floors_above_ground": "45 (STATED by developer)",
+    "basements": "3 (STATED by brokers and cafeland, not by the developer)",
+    "osm_lot": 1453522529,
+    "lot_centroid": [
+     21.095198,
+     105.858987
+    ],
+    "lot_long_axis_bearing": "139-140 (OSM); 139.3 used",
+    "true_lot_estimate": "INFERRED from the key map scaled to 15,130 m2: 203.3 x 75.6 m with cut corners. The OSM lot is about 13 m too long, running almost to the centre line of the TP 4.2 road at the NW end",
+    "site_plan": {
+     "url": "https://masteriseland.vn/wp-content/uploads/2026/01/mat-bang-tong-the-lumiere-essence-peak.jpg",
+     "file": "(tệp tạm) masterise/plans/lep/mat-bang-tong-the-lumiere-essence-peak.jpg",
+     "printed": "Peak I label, north arrow; Peak II drawn dark and unlabelled on the lake side. Unit posters show the same plan with Peak 1 and Peak 2 labels and 'Dai lo Truong Sa' along the top edge",
+     "orientation": "up = NE (toward Truong Sa), about 49; poster directions agree (CH.02 SW, CH.05A SW-NW, CH.05 NW-NE)"
+    },
+    "position": "Peak I at the NW end, Peak II at the SE end by the 32 ha lake",
+    "units_total": "about 1,440 (broker, 860 + 580); 1,424 INFERRED from drawings for floors 2-43. The 1,640 on cafeland and other sites equals the Masteri Grand Avenue figure and does not fit the drawings",
+    "contractor": "Newtecons (INFERRED: name board on a site crane in the May 2026 photo; no announcement found)",
+    "construction": "May 2026: basement works only (photos viewed). Sept 2026: broker text says standing rebar, scaffolding and concrete above ground, floor count not determinable. Nothing newer found",
+    "handover": "Q3/2028 (broker)"
+   },
+   "reason": "Towers, floors and orientation are confirmed. I corrected three things. Site area and basements come from brokers, not the developer. The OSM lot is too long. The 30/12/2025 developer news calls this the 'eighth mark', not the third Global Gate project; the 'three high-rise projects' statement comes from vnbusiness, 19/12/2026.",
+   "sources": [
+    {
+     "url": "https://masterisehomes.com/truyen-thong/tin-tuc-du-an/masterise-homes-gioi-thieu-lumiere-essence-peak-dau-an-thu-tam-tai-global-gate",
+     "date": "2025-12-30",
+     "says": "2 towers of 45 floors by the 32 ha lake; title says eighth mark"
+    },
+    {
+     "url": "https://cafeland.vn/du-an/lumiere-essence-peak-du-an-can-ho-tai-ha-noi-5228.html",
+     "says": "15,130 m2, 2 towers of 45 floors, 3 basements, about 1,640 apartments; January 2026 building basement"
+    },
+    {
+     "url": "https://duanmasterise.clickhomes.vn/lumiere-essence-peak/tien-do",
+     "date": "2026-09",
+     "says": "May 2026 underground works; Sept 2026 structure rising above ground; Q3/2028"
+    },
+    {
+     "url": "https://vnbusiness.vn/masterise-group-hien-thuc-hoa-tam-nhin-phat-trien-he-sinh-thai-bat-dong-san-toan-dien-tai-global-gate-ha-noi.html",
+     "date": "2026-12-19",
+     "says": "Masterise Group has three high-rise projects at Global Gate: Masteri Grand Avenue, LUMIERE Prime Hills, LUMIERE Essence Peak"
+    }
+   ]
+  },
+  {
+   "item": "Peak I (LUMIERE Essence Peak)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "Peak I / Peak 1",
+    "code_printed": "'Toa Peak I' on drawings; Y2 on sales posters",
+    "floors_above_ground": 45,
+    "basements": 3,
+    "shape": "Y, three wings: two long wings on the Truong Sa side and one stem toward SW",
+    "dimensions": "INFERRED from key map: about 74.0 m along the lot x 51.1 m across",
+    "footprint_area_m2": "about 2,035 (INFERRED from key map)",
+    "long_axis_bearing": "about 139 overall along the lot; wings about 124 and 334, stem about 229 (re-measured: wings 15.3 degrees off the lot axis)",
+    "lat_lon": [
+     21.095608,
+     105.858664
+    ],
+    "lat_lon_method": "INFERRED: outline traced from the printed key map, scaled so its lot equals 15,130 m2 (0.152 m/px), centred between the surrounding OSM roads; area centroid. Error about 5 m. About 7 m from the earlier estimate",
+    "footprint": [
+     [
+      21.0959655,
+      105.8586242
+     ],
+     [
+      21.0959029,
+      105.8586545
+     ],
+     [
+      21.0958916,
+      105.858636
+     ],
+     [
+      21.095856,
+      105.858657
+     ],
+     [
+      21.0958636,
+      105.8586732
+     ],
+     [
+      21.0957414,
+      105.858735
+     ],
+     [
+      21.0957279,
+      105.8587184
+     ],
+     [
+      21.0956373,
+      105.8588014
+     ],
+     [
+      21.0956507,
+      105.8588181
+     ],
+     [
+      21.0955751,
+      105.8589376
+     ],
+     [
+      21.0955594,
+      105.8589249
+     ],
+     [
+      21.0954968,
+      105.8590248
+     ],
+     [
+      21.0954294,
+      105.8589726
+     ],
+     [
+      21.0954624,
+      105.8589192
+     ],
+     [
+      21.0954448,
+      105.8589064
+     ],
+     [
+      21.0954299,
+      105.8589239
+     ],
+     [
+      21.0954188,
+      105.8589147
+     ],
+     [
+      21.0954069,
+      105.8589314
+     ],
+     [
+      21.0953411,
+      105.8588836
+     ],
+     [
+      21.0953996,
+      105.8587876
+     ],
+     [
+      21.0954161,
+      105.8588013
+     ],
+     [
+      21.0954456,
+      105.858757
+     ],
+     [
+      21.0954614,
+      105.8587676
+     ],
+     [
+      21.0954725,
+      105.8587477
+     ],
+     [
+      21.0954567,
+      105.8587371
+     ],
+     [
+      21.0955041,
+      105.8586589
+     ],
+     [
+      21.0954952,
+      105.8586478
+     ],
+     [
+      21.0954806,
+      105.8586612
+     ],
+     [
+      21.0954259,
+      105.8585935
+     ],
+     [
+      21.095402,
+      105.8586154
+     ],
+     [
+      21.0953446,
+      105.8585444
+     ],
+     [
+      21.0954332,
+      105.8584633
+     ],
+     [
+      21.0954726,
+      105.8585121
+     ],
+     [
+      21.095484,
+      105.8585016
+     ],
+     [
+      21.0954446,
+      105.8584528
+     ],
+     [
+      21.0955342,
+      105.8583707
+     ],
+     [
+      21.0955916,
+      105.8584417
+     ],
+     [
+      21.0955676,
+      105.8584637
+     ],
+     [
+      21.0956223,
+      105.8585314
+     ],
+     [
+      21.0956077,
+      105.8585447
+     ],
+     [
+      21.0956166,
+      105.8585558
+     ],
+     [
+      21.0956942,
+      105.8585195
+     ],
+     [
+      21.0957038,
+      105.8585358
+     ],
+     [
+      21.0957239,
+      105.858527
+     ],
+     [
+      21.0957174,
+      105.8585078
+     ],
+     [
+      21.095762,
+      105.8584844
+     ],
+     [
+      21.0957508,
+      105.8584638
+     ],
+     [
+      21.0958476,
+      105.8584176
+     ],
+     [
+      21.095884,
+      105.8584942
+     ],
+     [
+      21.0958657,
+      105.8585052
+     ],
+     [
+      21.0958735,
+      105.8585193
+     ],
+     [
+      21.0958541,
+      105.8585312
+     ],
+     [
+      21.0958615,
+      105.8585516
+     ],
+     [
+      21.0958938,
+      105.8585355
+     ],
+     [
+      21.0959044,
+      105.8585508
+     ],
+     [
+      21.0959247,
+      105.85854
+     ]
+    ],
+    "site_position": "NW end of the lot, centroid 21% along it",
+    "plan_orientation": "drawing up = NE, about 49 (INFERRED)",
+    "construction": "under construction, no floor count published; see SITE item",
+    "handover": "Q3/2028 (broker)",
+    "units": "about 860 STATED by broker; 844 INFERRED, recounted for floors 2-43 (19+210+273+16+147+84+76+19)",
+    "first_last_apartment_floor": "2 / 45 (broker scheme); drawings cover 2-43",
+    "floor_scheme": "1 lobby and shops, 2-12 apartments, 13 amenities, 14-26 apartments, 27 part refuge, 28-34 apartments, 35-43 apartments + duplex, 44-45 penthouse (broker)",
+    "duplex": "enter on 35, 37, 39, 41 at CH.19 and CH.20; upper halves on 36, 38, 40, 42 unnumbered; floor 43 penthouse duplex (PHDL) CH.18 and CH.19",
+    "height": "not found",
+    "numbering": "Tower-floor-unit with plain floor numbers. Unit numbers skip 04, 07, 13, 14, 17 and use 05A, 08A, 12A, 15A, 18A. Print order: 01 02 03 05A 05 06 08A 08 09 10 11 12 12A 15A 15 16 18A 18 19 20 21. Numbers move on floor 2 (no studios, so everything after 08A shifts), on 27, and on 36/38/40/42, where typical CH.21 becomes CH.19",
+    "sample_unit_code": "Y2-09-05, Y2-29-01, Y2-29-03, Y2-29-05A, Y2-30-02 (posters viewed; 102.9, 45.7, 45.0, 79.4, 65.4 m2 all match the plans)",
+    "units_per_floor": {
+     "2": 19,
+     "27": 16,
+     "43": 19,
+     "3-12": 21,
+     "14-26": 21,
+     "28-34": 21,
+     "35-37-39-41": 21,
+     "36-38-40-42": 19
+    },
+    "lifts": "9 + 1 (broker)",
+    "plans": [
+     {
+      "floors": "2",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/01/Mat-bang-layout-can-ho-chung-cu-tang-2-toa-Peak-1-du-an-Masterise-Lumiere-Essence-Peak-tai-Vinhomes-Co-Loa-Dong-Anh-Ha-Noi-scaled.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-2-toa-Peak-1.jpg"
+     },
+     {
+      "floors": "3-12",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/01/Mat-bang-layout-can-ho-chung-cu-tang-3-den-12-toa-Peak-1-du-an-Masterise-Lumiere-Essence-Peak-tai-Vinhomes-Co-Loa-Dong-Anh-Ha-Noi-scaled.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-3-den-12-toa-Peak-1.jpg"
+     },
+     {
+      "floors": "14-26",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/01/Mat-bang-layout-can-ho-chung-cu-tang-14-den-26-toa-Peak-1-du-an-Masterise-Lumiere-Essence-Peak-tai-Vinhomes-Co-Loa-Dong-Anh-Ha-Noi-scaled.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-14-den-26-toa-Peak-1.jpg"
+     },
+     {
+      "floors": "27",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/01/Mat-bang-layout-can-ho-chung-cu-tang-27-toa-Peak-1-du-an-Masterise-Lumiere-Essence-Peak-tai-Vinhomes-Co-Loa-Dong-Anh-Ha-Noi-scaled.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-27-toa-Peak-1.jpg"
+     },
+     {
+      "floors": "28-34",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/01/Mat-bang-layout-can-ho-chung-cu-tang-28-den-34-toa-Peak-1-du-an-Masterise-Lumiere-Essence-Peak-tai-Vinhomes-Co-Loa-Dong-Anh-Ha-Noi-scaled.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-28-den-34-toa-Peak-1.jpg"
+     },
+     {
+      "floors": "35, 37, 39, 41",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/01/Mat-bang-layout-can-ho-chung-cu-tang-35-37-39-41-toa-Peak-1-du-an-Masterise-Lumiere-Essence-Peak-tai-Vinhomes-Co-Loa-Dong-Anh-Ha-Noi-scaled.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-35-37-39-41-toa-Peak-1.jpg"
+     },
+     {
+      "floors": "36, 38, 40, 42",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/01/Mat-bang-layout-can-ho-chung-cu-tang-36-38-40-42-toa-Peak-1-du-an-Masterise-Lumiere-Essence-Peak-tai-Vinhomes-Co-Loa-Dong-Anh-Ha-Noi-scaled.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-36-38-40-42-toa-Peak-1.jpg"
+     },
+     {
+      "floors": "43",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/01/Mat-bang-layout-can-ho-chung-cu-tang-43-toa-Peak-1-du-an-Masterise-Lumiere-Essence-Peak-tai-Vinhomes-Co-Loa-Dong-Anh-Ha-Noi-scaled.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-43-toa-Peak-1.jpg"
+     }
+    ],
+    "plans_note": "2560x1765, tower and floors printed; all 8 URLs are still linked on the nhavin page. 2000x1500 copies from masteriseland.vn are in (tệp tạm) masterise/plans/lep/"
+   },
+   "reason": "All 8 drawings, the floor count, codes, numbering and unit counts hold up on reopening. The position was a 10-15 m estimate; I replaced it with a traced outline and a better centroid.",
+   "sources": [
+    {
+     "url": "https://nhavin.vn/masterise-lumiere-essence-peak/",
+     "says": "plans; Q3/2028"
+    },
+    {
+     "url": "https://myoceancity.vn/project/p9/b11233.html",
+     "says": "unit codes Y2-09-05, Y2-29-01, Y2-29-03, Y2-29-05A, Y2-30-02"
+    },
+    {
+     "url": "https://masteriseland.vn/toa-peak-1-lumiere-essence-peak/",
+     "says": "45 floors, floor scheme, about 860 units, 21 per floor, 9+1 lifts, Q3/2028"
+    }
+   ]
+  },
+  {
+   "item": "Peak II (LUMIERE Essence Peak)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "marketing_name": "Peak II / Peak 2; part of it is sold as 'The Essence Wing'",
+    "code_printed": "'Toa Peak II' on drawings; Y3 on sales posters",
+    "floors_above_ground": 45,
+    "basements": 3,
+    "shape": "Y, reversed from Peak I: stem toward Truong Sa (NE), two long wings on the SW side",
+    "dimensions": "INFERRED from key map: about 75.0 m along the lot x 53.8 m across",
+    "footprint_area_m2": "about 2,050 (INFERRED from key map)",
+    "long_axis_bearing": "about 139 overall along the lot; wings about 303 and 155, stem about 49 (re-measured)",
+    "lat_lon": [
+     21.094767,
+     105.859359
+    ],
+    "lat_lon_method": "INFERRED: outline traced from the printed key map, scaled so its lot equals 15,130 m2, centred between the surrounding OSM roads; area centroid. Error about 5 m. About 9 m from the earlier estimate",
+    "footprint": [
+     [
+      21.0950286,
+      105.8595021
+     ],
+     [
+      21.0949515,
+      105.8595727
+     ],
+     [
+      21.0948959,
+      105.8595039
+     ],
+     [
+      21.0948845,
+      105.8595144
+     ],
+     [
+      21.09494,
+      105.8595832
+     ],
+     [
+      21.094864,
+      105.8596529
+     ],
+     [
+      21.0948084,
+      105.8595841
+     ],
+     [
+      21.0948314,
+      105.8595631
+     ],
+     [
+      21.094817,
+      105.8595454
+     ],
+     [
+      21.0948024,
+      105.8595587
+     ],
+     [
+      21.0947496,
+      105.8594933
+     ],
+     [
+      21.0947735,
+      105.8594713
+     ],
+     [
+      21.0947637,
+      105.8594591
+     ],
+     [
+      21.0945708,
+      105.8595547
+     ],
+     [
+      21.0945822,
+      105.8595868
+     ],
+     [
+      21.0945276,
+      105.8596156
+     ],
+     [
+      21.0945002,
+      105.8595615
+     ],
+     [
+      21.0944849,
+      105.8595717
+     ],
+     [
+      21.0944585,
+      105.8595166
+     ],
+     [
+      21.0945275,
+      105.8594786
+     ],
+     [
+      21.0945215,
+      105.8594667
+     ],
+     [
+      21.0944673,
+      105.8594893
+     ],
+     [
+      21.094442,
+      105.8594333
+     ],
+     [
+      21.0944554,
+      105.859423
+     ],
+     [
+      21.0944312,
+      105.859366
+     ],
+     [
+      21.0944867,
+      105.8593383
+     ],
+     [
+      21.0945069,
+      105.85937
+     ],
+     [
+      21.09463,
+      105.8593093
+     ],
+     [
+      21.0946206,
+      105.8592909
+     ],
+     [
+      21.0946377,
+      105.8592829
+     ],
+     [
+      21.0947388,
+      105.8591903
+     ],
+     [
+      21.0947519,
+      105.8591976
+     ],
+     [
+      21.0948204,
+      105.8590827
+     ],
+     [
+      21.0948077,
+      105.8590692
+     ],
+     [
+      21.0948583,
+      105.8589881
+     ],
+     [
+      21.0949074,
+      105.8590242
+     ],
+     [
+      21.0948976,
+      105.859039
+     ],
+     [
+      21.0949325,
+      105.8590688
+     ],
+     [
+      21.0949007,
+      105.8591192
+     ],
+     [
+      21.0949098,
+      105.8591282
+     ],
+     [
+      21.0949343,
+      105.859098
+     ],
+     [
+      21.0949463,
+      105.8591083
+     ],
+     [
+      21.0949605,
+      105.8590856
+     ],
+     [
+      21.0950307,
+      105.859141
+     ],
+     [
+      21.0949327,
+      105.8593003
+     ],
+     [
+      21.0949114,
+      105.8592851
+     ],
+     [
+      21.094862,
+      105.8593632
+     ],
+     [
+      21.0948746,
+      105.8593787
+     ],
+     [
+      21.0948975,
+      105.8593577
+     ],
+     [
+      21.0949504,
+      105.8594232
+     ],
+     [
+      21.0949379,
+      105.8594346
+     ],
+     [
+      21.0949522,
+      105.8594524
+     ],
+     [
+      21.094973,
+      105.8594333
+     ]
+    ],
+    "site_position": "SE end of the lot, next to the lake, centroid 79% along it",
+    "plan_orientation": "drawing up = NE, about 49 (INFERRED)",
+    "construction": "under construction, no floor count published; see SITE item",
+    "handover": "Q3/2028 (broker)",
+    "units": "about 580 STATED by broker; 580 INFERRED, recounted for floors 2-43 (15+160+182+9+98+56+48+12)",
+    "first_last_apartment_floor": "2 / 45 (broker scheme); drawings cover 2-43",
+    "floor_scheme": "1 lobby and shops, 2-12 apartments, 13 amenities, 14-26 apartments, 27 part refuge, 28-34 apartments, 35-43 duplex floors, 44-45 penthouse (broker)",
+    "essence_wing": "limited collection inside Peak II, 2-6 units per floor, up to 468.2 m2, own lobby and lifts (developer news). That it is the SE wing is INFERRED from the lift units there",
+    "duplex": "enter on 35, 37, 39, 41 at CH-02 and CH-03; upper halves on 36, 38, 40, 42 unnumbered; floor 43 penthouse duplex (PHDL) CH-01 and CH-02",
+    "height": "not found",
+    "numbering": "Tower-floor-unit with plain floor numbers. Unit numbers skip 04, 07, 13, 14 and use 05A, 08A, 12A, 15A. Order: 01 02 03 05A 05 06 08A 08 09 10 11 12 12A 15A 15 16. The same flat gets a different number on 2, 3-12, 14-34, 27, 36/38/40/42 and 43",
+    "sample_unit_code": "Y3-25-03, Y3-41-05 (page text; the Y3-41-05 poster gives 78.6 m2, facing SW, matching CH-05 on the 35-37-39-41 plan)",
+    "units_per_floor": {
+     "2": 15,
+     "27": 9,
+     "43": 12,
+     "3-12": 16,
+     "14-26": 14,
+     "28-34": 14,
+     "35-37-39-41": 14,
+     "36-38-40-42": 12
+    },
+    "lifts": "9 + 1 (broker)",
+    "plans": [
+     {
+      "floors": "2",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/04/Mat-bang-layout-can-ho-tang-2-du-an-Lumiere-Essence-Peak-Masterise-Homes-Co-Loa-Dong-Anh-Ha-Noi.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-2_P2.jpg"
+     },
+     {
+      "floors": "3-12",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/04/Mat-bang-layout-can-ho-tang-3-den-12-du-an-Lumiere-Essence-Peak-Masterise-Homes-Co-Loa-Dong-Anh-Ha-Noi.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-3-den-12_P2.jpg"
+     },
+     {
+      "floors": "14-26",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/04/Mat-bang-layout-can-ho-tang-14-den-26-du-an-Lumiere-Essence-Peak-Masterise-Homes-Co-Loa-Dong-Anh-Ha-Noi.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-14-den-26_P2.jpg"
+     },
+     {
+      "floors": "27",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/04/Mat-bang-layout-can-ho-tang-27-du-an-Lumiere-Essence-Peak-Masterise-Homes-Co-Loa-Dong-Anh-Ha-Noi.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-27_P2.jpg"
+     },
+     {
+      "floors": "28-34",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/04/Mat-bang-layout-can-ho-tang-28-den-34-du-an-Lumiere-Essence-Peak-Masterise-Homes-Co-Loa-Dong-Anh-Ha-Noi.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-28-den-34_P2.jpg"
+     },
+     {
+      "floors": "35, 37, 39, 41",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/04/Mat-bang-layout-can-ho-tang-35-37-39-41-du-an-Lumiere-Essence-Peak-Masterise-Homes-Co-Loa-Dong-Anh-Ha-Noi.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-35-37-39-41_P2.jpg"
+     },
+     {
+      "floors": "36, 38, 40, 42",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/04/Mat-bang-layout-can-ho-tang-36-38-40-42-du-an-Lumiere-Essence-Peak-Masterise-Homes-Co-Loa-Dong-Anh-Ha-Noi.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-36-38-40-42_P2.jpg"
+     },
+     {
+      "floors": "43",
+      "url": "https://nhavin.vn/wp-content/uploads/2026/04/Mat-bang-layout-can-ho-tang-43-du-an-Lumiere-Essence-Peak-Masterise-Homes-Co-Loa-Dong-Anh-Ha-Noi-scaled.jpg",
+      "file": "(tệp tạm) masterise/plans/lep/nhavin/tang-43_P2.jpg"
+     }
+    ],
+    "plans_note": "1920x1324 (floor 43: 2560x1810), tower and floors printed; all 8 URLs are still linked on the nhavin page. 2000x1500 masteriseland.vn copies are in (tệp tạm) masterise/plans/lep/mat-bang-tang-<range>-toa-peak-2-lumiere-essence-peak.jpg. The 13 images in (tệp tạm) masterise/plans/lep/gd/ are Peak II unit-type drawings, not floor plans"
+   },
+   "reason": "All 8 drawings, codes, numbering and unit counts hold up. The estimated position is replaced by a traced outline and a better centroid.",
+   "sources": [
+    {
+     "url": "https://nhavin.vn/masterise-lumiere-essence-peak/",
+     "says": "plans; file names give Y3 = Peak 2"
+    },
+    {
+     "url": "https://myoceancity.vn/project/p9/b11580.html",
+     "says": "unit codes Y3-25-03, Y3-41-05"
+    },
+    {
+     "url": "https://masteriseland.vn/toa-peak-2-lumiere-essence-peak/",
+     "says": "45 floors, floor scheme, about 580 units, 14 per floor, 9+1 lifts, Q3/2028"
+    },
+    {
+     "url": "https://baodautu.vn/the-essence-wing---chat-song-thuong-luu-tinh-tai-giua-global-gate-ha-noi-d651208.html",
+     "date": "2026-07-23",
+     "says": "The Essence Wing is a limited collection in Peak II, 2-6 units per floor; last high-rise project at Global Gate"
+    }
+   ]
+  },
+  {
+   "item": "Lot 1453522530 (between LUMIERE Prime Hills and LUMIERE Essence Peak)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "decision": "exclude from the apartment towers",
+    "osm_lot": 1453522530,
+    "lat_lon": [
+     21.096951,
+     105.85733
+    ],
+    "lat_lon_method": "centroid of the OSM lot",
+    "area_m2": "24,242 (re-measured)",
+    "long_axis_bearing": "about 139",
+    "osm_tags": "construction=apartments, landuse=construction, no name. The apartments tag is contradicted by the estate plan",
+    "estate_plan_label": "TMDV (commercial and services), coloured like the other commercial lots, while the Prime Hills and Essence Peak lots are labelled CAO TANG (high-rise) and the lot between this one and Prime Hills NHA DE XE (car park)",
+    "estate_plan": {
+     "url": "https://market.vinhomes.vn/photo/get/vhsl24Iysp5vLLO2mTD97BD7UZL9KaVt8KoYepdaSLRHQK54o2w6q2iZPqH2jca7Hns8o0IkY6HOOb6kEgsk1mng==/2025x1350/floor-plan.jpg",
+     "file": "(tệp tạm) zones/plans/floor-plan.jpg"
+    },
+    "seen": "May 2026 aerial photo: separate fenced site, broad low foundation or column grid on its NW part, small site buildings toward Essence Peak; no deep tower-core pits and no developer name visible",
+    "masterise_project_found": "none; Masterise Group lists only three high-rise projects here",
+    "plans": []
+   },
+   "reason": "Excluding it is right, and there is now a reason: Vinhomes' own estate plan marks this lot commercial and services, not high-rise. The OSM apartments tag looks wrong.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/photo/get/vhsl24Iysp5vLLO2mTD97BD7UZL9KaVt8KoYepdaSLRHQK54o2w6q2iZPqH2jca7Hns8o0IkY6HOOb6kEgsk1mng==/2025x1350/floor-plan.jpg",
+     "says": "lot labelled TMDV"
+    },
+    {
+     "url": "https://vnbusiness.vn/masterise-group-hien-thuc-hoa-tam-nhin-phat-trien-he-sinh-thai-bat-dong-san-toan-dien-tai-global-gate-ha-noi.html",
+     "date": "2026-12-19",
+     "says": "three Masterise high-rise projects at Global Gate"
+    },
+    {
+     "url": "https://duanmasterise.clickhomes.vn/lumiere-essence-peak/tien-do",
+     "date": "2026-05",
+     "says": "aerial photo showing the neighbouring site"
+    }
+   ]
+  }
+ ],
+ "imperia": [
+  {
+   "item": "The Continental - site (Imperia Signature Co Loa, lot A5, 2 towers)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "developer": "MIK Group",
+    "zone": "Thinh Vuong",
+    "lot": "A5, OSM way 1448012437 (16,423 m2)",
+    "towers": [
+     "Atlantic (Y4), NW side",
+     "Pacific (Y5), SE side by the lake"
+    ],
+    "floors_above_ground": 45,
+    "basements": 3,
+    "status": "STATED: topped out 20/11/2026, both 45-storey towers structurally complete; construction started March 2025; contractor SOL E&C",
+    "units_total": {
+     "MIK_project_page_and_SOL_tender": 1704,
+     "duanvinhomes": 1706,
+     "counted_on_floor_sheets": 1706,
+     "vinhomesland_per_tower": 840
+    },
+    "gfa_m2": 210553,
+    "handover": "Not published by MIK in anything I read. Brokers differ: Q1/2028 (vinhomesland), 'trong 2028' (duanvinhomes, given as developer's expectation), Q3/2027 (thuviennhadat quoting another source)",
+    "imperia_signature_total": "5 towers, 3.27 ha, 1,704 + 2,184 units (MIK)",
+    "height_m": "INFERRED from Sentinel-2 shadow fit of 28 Nov 2026: about 140-148 m for both towers (+/-15 m); no published height found",
+    "plan_orientation": "plan right = SE 139.3 deg, plan up = NE 49.3 deg; printed compass is about 5 deg off",
+    "site_plan_url": "https://vinhomesland.vn/wp-content/uploads/2024/11/mat-bang-tong-the-the-continental.jpg",
+    "site_plan_file": "(tệp tạm) imperia/plans/continental-site.jpg",
+    "site_plan_alt_url": "https://imperia-signature.com/wp-content/uploads/2024/11/Mat-bang-tong-the-The-Continental-du-an-Imperia-Signature-Co-Loa-gom-2-toa-can-ho-Atlantic-va-Pacific-moi-toa-cao-45-tang-noi-cung-3-tang-ham.webp",
+    "site_plan_alt_file": "(tệp tạm) imperia/plans/isig-site.webp",
+    "mik_slide_url": "https://vinhomecoloa.com.vn/wp-content/uploads/2024/11/vi-tri-toa-A5.jpg",
+    "mik_slide_file": "(tệp tạm) imperia/plans/vitria5.jpg",
+    "footprint_rings_file": "(tệp tạm) imperia/rings.json"
+   },
+   "reason": "Reopened the MIK and SOL pages: topping-out date, floor count and both towers match. SOL's aerial photo shows both towers at full height in the stated order and orientation. Opened the site plan and re-measured centres from it: Atlantic within 1 m, Pacific within about 6 m of rings.json. A shadow fit on Sentinel-2 puts the footprints within about 10 m (one pixel).",
+   "sources": [
+    {
+     "url": "https://solenc.vn/tin-tuc/le-cat-noc-du-an-imperia-signature-co-loa-the-continental",
+     "date": "2026-11",
+     "says": "Topping-out ceremony 20/11/2026, both 45-storey towers"
+    },
+    {
+     "url": "https://mikgroup.vn",
+     "date": "2026-11-26",
+     "says": "MIK topping-out article (read as an article page on this site, exact path not kept): ceremony 20/11/2026, two 45-storey towers, started March 2025"
+    },
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2024/11/mat-bang-tong-the-the-continental.jpg",
+     "says": "Site plan, tower order and orientation"
+    }
+   ]
+  },
+  {
+   "item": "Atlantic (Y4), The Continental",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "code": "Y4",
+    "unit_prefix": "A.",
+    "unit_code_examples": [
+     "A.0312",
+     "A.12A08",
+     "A.15A18",
+     "A.2102",
+     "A.4005A",
+     "A.4019"
+    ],
+    "unit_code_format": "prefix + floor + unit number. Floor labels 12A and 15A are used on price lists",
+    "center": [
+     21.096806,
+     105.860177
+    ],
+    "my_remeasured_center_from_site_plan": [
+     21.096804,
+     105.860172
+    ],
+    "shape": "Y",
+    "size_m": "75.4 x 48.8",
+    "area_m2": 1727,
+    "long_axis_deg": "139.3/319.3",
+    "stem_bearing_deg": 49.3,
+    "floors": 45,
+    "basements": 3,
+    "apartment_floors": "2-45 (floor 1 shops; 9, 10, 28 partly amenity; 29 partly refuge)",
+    "units_per_floor": 20,
+    "unit_numbers": [
+     "01",
+     "02",
+     "03",
+     "05",
+     "05A",
+     "06",
+     "08",
+     "08A",
+     "09",
+     "10",
+     "11",
+     "12",
+     "12A",
+     "15",
+     "15A",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20"
+    ],
+    "units_missing": {
+     "9": [
+      "17",
+      "18",
+      "19",
+      "20"
+     ],
+     "28": [
+      "17",
+      "18",
+      "19",
+      "20"
+     ],
+     "29": [
+      "17",
+      "18",
+      "19",
+      "20"
+     ]
+    },
+    "floor_10": "only 5 units, renumbered CH-01, 02, 03, 05A, 05 at the SE wing: 05 = typical 16, 05A = 15, 03 = 15A, 02 = 12A, 01 = 12",
+    "counted_units": 853,
+    "lifts": "7 passenger + 2 service",
+    "typical_floors_INFERRED": "2-8, 11-27, 30-45",
+    "carpet_area_note": "slightly larger on high floors, e.g. 05A is 89.1 m2 on the typical sheet and 90.8 m2 on floors 28+/40",
+    "plans": {
+     "9": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-9-toa-atlantic-the-continental.jpg",
+      "file": "(tệp tạm) imperia/plans/atlantic-t9.jpg"
+     },
+     "10": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-10-toa-atlantic-the-continental.jpg",
+      "file": "(tệp tạm) imperia/plans/atlantic-t10.jpg"
+     },
+     "28": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-28-toa-atlantic-the-continental.jpg",
+      "file": "(tệp tạm) imperia/plans/atlantic-t28.jpg"
+     },
+     "29": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-29-toa-atlantic-the-continental.jpg",
+      "file": "(tệp tạm) imperia/plans/atlantic-t29.jpg"
+     },
+     "typical": {
+      "url": "https://duanvinhomecoloa.com/wp-content/uploads/2024/11/Mat-bang-toa-Y4-Atlantic-Imperia-Signature-Co-Loa-scaled.jpg",
+      "file": "(tệp tạm) imperia/plans/y4-dv.jpg"
+     }
+    },
+    "price_list_url": "https://vinhomecoloa.com.vn/wp-content/uploads/2024/12/bang-hang-Y4.jpg",
+    "price_list_file": "(tệp tạm) imperia/plans/y4-hang.jpg",
+    "price_list_warning": "its floor column is garbled (digits reversed); use only the unit code",
+    "ring": "(tệp tạm) imperia/rings.json (key Atlantic, 48 points)"
+   },
+   "reason": "Opened all 5 sheets: printed tower name, floors and unit numbers match. Scale re-derived from printed built-up areas (about 0.050 m/px) gives the same footprint size. My unit count per tower is 853; the published 840 (vinhomesland) and 1,704 total (MIK) differ slightly.",
+   "sources": [
+    {
+     "url": "https://duanvinhomecoloa.com/wp-content/uploads/2024/11/Mat-bang-toa-Y4-Atlantic-Imperia-Signature-Co-Loa-scaled.jpg",
+     "says": "Typical floor plan, 20 units"
+    },
+    {
+     "url": "https://vinhomecoloa.com.vn/wp-content/uploads/2024/12/bang-hang-Y4.jpg",
+     "says": "Unit codes with prefix A."
+    }
+   ]
+  },
+  {
+   "item": "Pacific (Y5), The Continental",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "code": "Y5",
+    "unit_prefix": "P.",
+    "unit_code_examples": [
+     "P.2102",
+     "P.2108A",
+     "P.2701",
+     "P.3505A",
+     "P.3520"
+    ],
+    "center": [
+     21.096014,
+     105.860934
+    ],
+    "my_remeasured_center_from_site_plan": [
+     21.096053,
+     105.860889
+    ],
+    "center_difference_m": 6.4,
+    "shape": "Y",
+    "size_m": "75.4 x 48.8",
+    "area_m2": 1727,
+    "long_axis_deg": "139.3/319.3",
+    "stem_bearing_deg": 229.3,
+    "floors": 45,
+    "basements": 3,
+    "apartment_floors": "2-45",
+    "units_per_floor": 20,
+    "unit_numbers": "same as Atlantic",
+    "units_missing": "same as Atlantic (9, 28, 29 lack 17-20; floor 10 has 5 renumbered units)",
+    "counted_units": 853,
+    "lifts": "7 passenger + 2 service",
+    "plans": {
+     "9": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-9-toa-pacific-the-continental.jpg",
+      "file": "(tệp tạm) imperia/plans/pacific-t9.jpg"
+     },
+     "10": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-10-toa-pacific-the-continental.jpg",
+      "file": "(tệp tạm) imperia/plans/pacific-t10.jpg"
+     },
+     "28": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-28-toa-pacific-the-continental.jpg",
+      "file": "(tệp tạm) imperia/plans/pacific-t28.jpg"
+     },
+     "29": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2024/12/mat-bang-tang-29-toa-pacific-the-continental.jpg",
+      "file": "(tệp tạm) imperia/plans/pacific-t29.jpg"
+     },
+     "typical": {
+      "url": "https://duanvinhomecoloa.com/wp-content/uploads/2024/11/Mat-bang-toa-Pacific-Y5-The-Continental-Imperia-Signature-Co-Loa-scaled.jpg",
+      "file": "(tệp tạm) imperia/plans/y5-dv.jpg"
+     }
+    },
+    "price_list_url": "https://duanvinhomecoloa.com/wp-content/uploads/2024/11/bang-gia-toa-Y5-scaled.jpg",
+    "price_list_file": "(tệp tạm) imperia/plans/y5-gia.jpg",
+    "ring": "(tệp tạm) imperia/rings.json (key Pacific, 48 points)"
+   },
+   "reason": "Opened all 5 sheets and the price list; names, floors and units match. Position agrees within about 6 m with my own reading of the site plan and within one pixel with the satellite shadow fit.",
+   "sources": [
+    {
+     "url": "https://duanvinhomecoloa.com/wp-content/uploads/2024/11/Mat-bang-toa-Pacific-Y5-The-Continental-Imperia-Signature-Co-Loa-scaled.jpg",
+     "says": "Typical floor plan, 20 units"
+    },
+    {
+     "url": "https://duanvinhomecoloa.com/wp-content/uploads/2024/11/bang-gia-toa-Y5-scaled.jpg",
+     "says": "Unit codes with prefix P."
+    }
+   ]
+  },
+  {
+   "item": "The Cosmopolitan - site (Imperia Signature Co Loa, lot HH-03, 3 towers)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "developer": "MIK Group",
+    "contractor": "Ricons",
+    "zone": "Cat Tuong",
+    "lot": "HH3 / HH-03, OSM way 1448012438",
+    "towers_NE_to_SW": [
+     "Madison (M3)",
+     "Monaco (M2)",
+     "Mayfair (M1, by Truong Sa road)"
+    ],
+    "floors_above_ground": 45,
+    "basements": 3,
+    "gfa_m2": 132000,
+    "units_total": {
+     "MIK": 2184,
+     "cafeland": "M1 693, M2 769, M3 693 (sum 2,155)",
+     "counted_on_floor_sheets": "679 + 753 + 679 = 2,111"
+    },
+    "floors_use": "1-4 commercial/office base with the same outline; 5-9 apartments (9 partly amenity); 10 amenity; 11-27 apartments; 28-29 amenity + refuge; 30-45 apartments",
+    "status": "Under construction. No topping-out announcement found up to December 2026",
+    "progress_CORRECTION_INFERRED": "Sentinel-2 shadow fit: about 100 m (Mayfair), 120 m (Monaco), 100 m (Madison) on 9 Oct 2026, and about 128-132 m, 140-148 m, 128-132 m on 28 Nov 2026 (+/-15 m, may include cranes/formwork). That is roughly floors in the mid-30s to about 40 by end of November",
+    "broker_progress": "'about floor 22 at end Sept 2026' on a broker page is not tied to a named cluster and looks too low for this site",
+    "handover": "Q1/2028 (brokers only)",
+    "storey_height_INFERRED": "about 3.3-3.4 m typical, floors 1 and 4 about 4.3-4.4 m, finished roof about 152-157 m",
+    "plan_orientation": "plan up = SE, right = SW, bottom = NW",
+    "site_plan_url": "https://vinhomesland.vn/wp-content/uploads/2025/02/mat-bang-tong-the-the-cosmopolitan.jpg",
+    "site_plan_file": "(tệp tạm) imperia/plans/cosmo-site.jpg",
+    "satellite_evidence_file": "(tệp tạm) check-imperia/v/cos1128.png"
+   },
+   "reason": "Site plan, tower order, floors, basements and contractor all confirmed. Corrected on progress: by satellite shadows the towers are far above floor 22 but not shown to be topped out. Heights are my inference, not a published figure.",
+   "sources": [
+    {
+     "url": "https://www.ricons.vn/blog/tin-tuc/ricons-chinh-thuc-trung-thau-du-an-dau-tu-xay-dung-khu-do-thi-moi-imperia-signature-co-loa-tai-dong-anh-ha-noi/",
+     "date": "2025-06-19",
+     "says": "Lot HH-03, 3 basements + 45 floors, GFA 132,000 m2"
+    },
+    {
+     "url": "https://www.ricons.vn/du-an/imperia-signature-co-loa/?lang=en",
+     "says": "Under construction"
+    },
+    {
+     "url": "https://nhadautu.vn/the-cosmopolitan-chuan-song-thuong-gia-tu-ty-le-vang-quy-hoach-den-tam-nhin-trieu-do-d95477.html",
+     "says": "Three 45-storey towers, 3 connected basements, sky lounge on floor 29"
+    },
+    {
+     "url": "https://cafeland.vn/du-an/the-cosmopolitan-imperia-signature-co-loa-4535.html",
+     "says": "Unit counts per tower"
+    }
+   ]
+  },
+  {
+   "item": "Mayfair (M1), The Cosmopolitan",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "code": "M1 (L1 in another naming, search summary only)",
+    "center": [
+     21.092424,
+     105.863406
+    ],
+    "my_remeasured_center_from_site_plan": [
+     21.09243,
+     105.863431
+    ],
+    "center_difference_m": 2.7,
+    "shape": "L",
+    "size_m": "46.4 x 58.5",
+    "area_m2": 1586,
+    "long_axis_deg": "139.3/319.3",
+    "short_arm": "NE",
+    "floors": 45,
+    "basements": 3,
+    "first_apartment_floor": 5,
+    "last_apartment_floor": 45,
+    "units_per_floor": 18,
+    "unit_numbers": [
+     "01",
+     "02",
+     "03",
+     "05",
+     "05A",
+     "06",
+     "08",
+     "08A",
+     "09",
+     "10",
+     "11",
+     "12",
+     "12A",
+     "15",
+     "15A",
+     "16",
+     "17",
+     "18"
+    ],
+    "units_missing": {
+     "9": [
+      "01",
+      "02",
+      "03",
+      "05",
+      "05A"
+     ]
+    },
+    "counted_units": 679,
+    "lifts": "6 passenger + 2 service",
+    "plans": {
+     "9": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2025/04/mat-bang-tang-9-toa-mayfair-the-cosmopolitan.jpg",
+      "file": "(tệp tạm) imperia/plans/mayfair-t9.jpg"
+     },
+     "5-8": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2025/04/mat-bang-tang-5-8-toa-mayfair-the-cosmopolitan.jpg",
+      "file": "(tệp tạm) imperia/plans/mayfair-t5-8.jpg"
+     },
+     "11-27,30-45": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2025/04/mat-bang-tang-11-27-30-45-toa-mayfair-the-cosmopolitan.jpg",
+      "file": "(tệp tạm) imperia/plans/mayfair-t11-45.jpg"
+     }
+    },
+    "ring": "(tệp tạm) imperia/rings.json (key Mayfair, 28 points)"
+   },
+   "reason": "All 3 sheets opened: name, floor ranges, 18 units and the 5 missing on floor 9 match. Scale from printed areas (about 0.053 m/px) reproduces the size.",
+   "sources": [
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2025/04/mat-bang-tang-11-27-30-45-toa-mayfair-the-cosmopolitan.jpg",
+     "says": "Typical plan"
+    }
+   ]
+  },
+  {
+   "item": "Monaco (M2), The Cosmopolitan",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "code": "M2 (Y1 in another naming)",
+    "center": [
+     21.092973,
+     105.864179
+    ],
+    "my_remeasured_center_from_site_plan": [
+     21.092986,
+     105.864222
+    ],
+    "center_difference_m": 4.7,
+    "shape": "Y",
+    "size_m": "75.4 x 48.8",
+    "area_m2": 1727,
+    "long_axis_deg": "49.3/229.3",
+    "stem_bearing_deg": 319.3,
+    "floors": 45,
+    "basements": 3,
+    "first_apartment_floor": 5,
+    "last_apartment_floor": 45,
+    "units_per_floor": 20,
+    "unit_numbers": "same 20 numbers as Atlantic, but placed in a different order around the floor; do not copy Atlantic's unit positions",
+    "units_missing": {
+     "9": [
+      "01",
+      "02",
+      "03",
+      "05A",
+      "05",
+      "06",
+      "08A"
+     ]
+    },
+    "counted_units": 753,
+    "lifts": "7 passenger + 2 service",
+    "plans": {
+     "9": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2025/03/mat-bang-tang-9-toa-monaco-the-cosmopolitan.jpg",
+      "file": "(tệp tạm) imperia/plans/monaco-t9.jpg"
+     },
+     "5-8": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2025/02/mat-bang-tang-5-8-toa-monaco-the-cosmopolitan.jpg",
+      "file": "(tệp tạm) imperia/plans/monaco-t5-8.jpg"
+     },
+     "11-27,30-45": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2025/03/mat-bang-tang-11-27-30-45-toa-monaco-the-cosmopolitan.jpg",
+      "file": "(tệp tạm) imperia/plans/monaco-t11-45.jpg"
+     }
+    },
+    "ring": "(tệp tạm) imperia/rings.json (key Monaco, 48 points)"
+   },
+   "reason": "All 3 sheets opened and match: 20 units typical, 13 on floor 9. Position agrees within 5 m with my reading of the site plan.",
+   "sources": [
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2025/03/mat-bang-tang-11-27-30-45-toa-monaco-the-cosmopolitan.jpg",
+     "says": "Typical plan"
+    }
+   ]
+  },
+  {
+   "item": "Madison (M3), The Cosmopolitan",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "code": "M3 (L2 in another naming)",
+    "center": [
+     21.093604,
+     105.864876
+    ],
+    "my_remeasured_center_from_site_plan": [
+     21.093632,
+     105.864929
+    ],
+    "center_difference_m": 6.3,
+    "shape": "L",
+    "size_m": "46.4 x 58.5",
+    "area_m2": 1586,
+    "long_axis_deg": "139.3/319.3",
+    "short_arm": "SW",
+    "floors": 45,
+    "basements": 3,
+    "first_apartment_floor": 5,
+    "last_apartment_floor": 45,
+    "units_per_floor": 18,
+    "unit_numbers": "same as Mayfair",
+    "units_missing": {
+     "9": [
+      "01",
+      "02",
+      "03",
+      "05",
+      "05A"
+     ]
+    },
+    "counted_units": 679,
+    "plans": {
+     "9": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2025/03/mat-bang-tang-9-toa-madison-the-cosmopolitan.jpg",
+      "file": "(tệp tạm) imperia/plans/madison-t9.jpg"
+     },
+     "5-8": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2025/02/mat-bang-tang-5-8-toa-madison-the-cosmopolitan.jpg",
+      "file": "(tệp tạm) imperia/plans/madison-t5-8.jpg"
+     },
+     "11-27,30-45": {
+      "url": "https://vinhomesland.vn/wp-content/uploads/2025/03/mat-bang-tang-11-27-30-45-toa-madison-the-cosmopolitan.jpg",
+      "file": "(tệp tạm) imperia/plans/madison-t11-45.jpg"
+     }
+    },
+    "ring": "(tệp tạm) imperia/rings.json (key Madison, 28 points)"
+   },
+   "reason": "All 3 sheets opened and match; mirrored arrangement relative to Mayfair confirmed on the site plan and in the satellite shadows.",
+   "sources": [
+    {
+     "url": "https://vinhomesland.vn/wp-content/uploads/2025/03/mat-bang-tang-11-27-30-45-toa-madison-the-cosmopolitan.jpg",
+     "says": "Typical plan"
+    }
+   ]
+  },
+  {
+   "item": "Hotel and office complex, lot CDTT.12-HH (OSM way 1453522532, label KHACH SAN)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "developer": "Masterise Group",
+    "contractor": "Newtecons",
+    "lot_center": [
+     21.09116,
+     105.86185
+    ],
+    "site_area_m2": "over 38,600 (stated); OSM lot 38,112",
+    "lot_code": "CDTT.12-HH in the newspaper text; CCDT.12-HH on the banner and Newtecons page",
+    "hotel_floors": 42,
+    "hotel_rooms": "about 450 (groundbreaking article); 494 (Marriott agreement articles)",
+    "office_floors": 24,
+    "office_area_m2": "about 28,600, Grade A",
+    "other_parts": "convention centre and amenities over 15,300 m2; private art museum",
+    "brand": "Conflict: 'Co Loa Marriott' (Marriott Hotels brand, Feb 2026 articles) versus 'JW Marriott Ha Noi Co Loa' (Thanh Nien, 19/12/2026). Vinhomes site says only 'expected to be operated by Marriott'",
+    "status": "Under construction. STATED: groundbreaking 26/3/2026. INFERRED from Sentinel-2: bare earth 23 Nov 2025, two short shadows 9 Oct 2026, two clear tall shadows 28 Nov 2026",
+    "tower_positions_INFERRED": {
+     "slender_taller_shadow_west": [
+      21.0908,
+      105.8607
+     ],
+     "wider_shorter_shadow_NE_near_Truong_Sa": [
+      21.0918,
+      105.8621
+     ],
+     "accuracy": "about 20 m"
+    },
+    "which_is_which_INFERRED": "renderings suggest the hotel is the taller SW/west tower and the office the shorter one on the Truong Sa side",
+    "footprint": "no dimensioned drawing found; draw only as approximate massing, clearly marked",
+    "master_plan_url": "https://duanvinhomecoloa.com/wp-content/uploads/2024/09/TMB-VHGG-scaled.jpg",
+    "master_plan_file": "(tệp tạm) imperia/maps/tmb-dv.jpg",
+    "rendering_files": [
+     "(tệp tạm) check-imperia/img/kc1.jpg",
+     "(tệp tạm) check-imperia/img/kc2.jpg"
+    ],
+    "satellite_evidence_file": "(tệp tạm) check-imperia/v/jw1128.png"
+   },
+   "reason": "The first record lacked storeys, developer and status. A National Assembly newspaper and the contractor both state 42-storey hotel and 24-storey office, started 26/3/2026, and satellite images show two towers rising. That the Marriott-branded hotel is this building is inferred from place and developer.",
+   "sources": [
+    {
+     "url": "https://daibieunhandan.vn/khoi-cong-to-hop-khach-san-va-van-phong-cao-cap-do-masterise-group-phat-trien-tai-dong-anh-ha-noi-10411290.html",
+     "date": "2026-03-26",
+     "says": "Groundbreaking; 42-floor hotel, about 450 rooms; 24-floor Grade A office"
+    },
+    {
+     "url": "https://newtecons.vn/en/newtecons-simultaneously-breaks-ground-on-two-large-scale-projects-in-northern-vietnam/",
+     "date": "2026-03",
+     "says": "42-storey hotel and 24-storey office at plot CCDT.12-HH"
+    },
+    {
+     "url": "https://tuoitre.vn/masterise-group-mo-rong-hop-tac-voi-marriott-international-20260204162108612.htm",
+     "date": "2026-02-04",
+     "says": "Co Loa Marriott"
+    },
+    {
+     "url": "https://vneconomy.vn/masterise-group-mo-rong-hop-tac-voi-marriott-international.htm",
+     "says": "Marriott agreement including Co Loa hotel"
+    },
+    {
+     "url": "https://globalgate.vinhomes.vn/",
+     "says": "5-star hotel and Grade A office complex, expected to be operated by Marriott"
+    }
+   ]
+  },
+  {
+   "item": "Y-shaped tower on lot OSM 1453973744 (Cat Tuong side)",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "position": [
+     21.08797,
+     105.86776
+    ],
+    "lot_area_m2": 8941,
+    "shape": "Y on the master plan, stem toward NE, wings NW-SE",
+    "floors": "45, from one broker page only ('1 toa VP 45 tang' in Cat Tuong); linking it to this lot is INFERRED",
+    "use": "probably office/mixed use, INFERRED; not confirmed",
+    "developer": "not found",
+    "name": "not found",
+    "status": "INFERRED from Sentinel-2: bare earth 23 Nov 2025; whole lot is an active building site by 9 Oct and 28 Nov 2026 with only a low structure (roughly 20-30 m at most)",
+    "master_plan_file": "(tệp tạm) imperia/maps/tmb-dv.jpg",
+    "crop_file": "(tệp tạm) check-imperia/v/ylab.jpg",
+    "satellite_evidence_file": "(tệp tạm) check-imperia/v/yt1128.png",
+    "recommendation": "Do not draw as a confirmed 45-floor tower; show only as planned/approximate if at all"
+   },
+   "reason": "The Y shape on the master plan is confirmed. The earlier 'no sign of construction' is refuted by satellite images from autumn 2026. Storeys rest on one broker, and name and developer were not found.",
+   "sources": [
+    {
+     "url": "https://duanvinhomecoloa.com/wp-content/uploads/2024/09/TMB-VHGG-scaled.jpg",
+     "says": "Master plan shows the Y footprint"
+    },
+    {
+     "url": "https://vinhomes-coloa.vn/mat-bang-tong-the-vinhomes-co-loa.html",
+     "says": "One 45-floor office tower in Cat Tuong"
+    }
+   ]
+  },
+  {
+   "item": "Lot OSM 1453522530 (tagged apartments; plan label TMDV)",
+   "verdict": "exclude",
+   "confidence": "high",
+   "facts": {
+    "center": [
+     21.09694,
+     105.85733
+    ],
+    "area_m2": 24263,
+    "mirror_lot": 1453850494,
+    "finding": "low-rise buildings only; no tall shadow on any image up to 28 Nov 2026",
+    "satellite_evidence_file": "(tệp tạm) check-imperia/v/m.png"
+   },
+   "reason": "Exclusion confirmed: the plan labels it commercial/service, and satellite images from Nov 2025 to Nov 2026 show low rows and roofs, not towers.",
+   "sources": [
+    {
+     "url": "https://duanvinhomecoloa.com/wp-content/uploads/2024/09/TMB-VHGG-scaled.jpg",
+     "says": "Label TMDV"
+    }
+   ]
+  },
+  {
+   "item": "25-floor 'urban public' lots, one per zone",
+   "verdict": "exclude",
+   "confidence": "medium",
+   "facts": {
+    "floors": "25, broker page only",
+    "zones": [
+     "Tinh Hoa",
+     "Thinh Vuong",
+     "Cat Tuong"
+    ],
+    "likely_lots_INFERRED": [
+     1453522530,
+     1453850494,
+     1453973736
+    ],
+    "status": "no tower seen on satellite"
+   },
+   "reason": "The broker page does list them, but no other source or visible construction supports them. Keep out of the map.",
+   "sources": [
+    {
+     "url": "https://vinhomes-coloa.vn/mat-bang-tong-the-vinhomes-co-loa.html",
+     "says": "One 25-floor public lot in each of three zones"
+    }
+   ]
+  },
+  {
+   "item": "LUMIERE Prime Hills office tower (OSM way 1457111924)",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "position": [
+     21.10016,
+     105.8548
+    ],
+    "floors": 45,
+    "developer": "Masterise Homes",
+    "osm_tag": "building=construction, construction=office, name 'Toa Van Phong'",
+    "companions": "Skyline (1457111925) and Cityline (1457111926), 45 floors each on OSM",
+    "handover": "Q3/2028 (broker)"
+   },
+   "reason": "A newspaper article presenting the project states two apartment towers and a 45-storey office tower; OSM agrees. Details belong to the Masterise research.",
+   "sources": [
+    {
+     "url": "https://baodautu.vn/masterise-homes-ra-mat-lumiere-prime-hills---bieu-tuong-chat-song-tinh-anh-tai-global-gate-d314366.html",
+     "says": "Two apartment towers and a 45-storey office tower"
+    }
+   ]
+  },
+  {
+   "item": "High-rise towers sold by Vinhomes itself, and other hotels or towers in the project",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "finding": "No Vinhomes-branded apartment tower found; a broker states that all high-rise parts went to Masterise and MIK from Q1/2025",
+    "only_hotel_office_complex_found": "the Masterise 42/24-floor complex on lot 1453522532",
+    "kim_quy_hall": "56 m high, inaugurated 19/8/2025",
+    "conflicting_claim": "one broker page says Vingroup kept 2 of 13 towers, not sold yet; unsupported elsewhere"
+   },
+   "reason": "The negative finding holds, with the wording corrected for the hotel/office complex now under construction.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn",
+     "date": "2026-10-31",
+     "says": "High-rise parts transferred to Masterise and MIK (exact path not kept)"
+    }
+   ]
+  },
+  {
+   "item": "Eurowindow River Park (outside the project)",
+   "verdict": "exclude",
+   "confidence": "high",
+   "facts": {
+    "floors": {
+     "Park 1": 33,
+     "Park 2": 33,
+     "Park 3": 33,
+     "River": 39,
+     "Park 4": 30
+    },
+    "positions": {
+     "Park 1": [
+      21.07794,
+      105.8751
+     ],
+     "Park 2": [
+      21.07844,
+      105.87486
+     ],
+     "Park 3": [
+      21.07897,
+      105.87466
+     ],
+     "River": [
+      21.07754,
+      105.87538
+     ],
+     "Park 4": [
+      21.07954,
+      105.87443
+     ]
+    },
+    "distance_wall_to_project_boundary_m": {
+     "Park 1": 957,
+     "Park 2": 896,
+     "Park 3": 838,
+     "River": 1011,
+     "Park 4": 783
+    },
+    "status": "handed over"
+   },
+   "reason": "All five are more than 700 m from the project boundary by my own calculation on the OSM data, so exclusion stands. VnExpress confirms 33 floors only for Park 1-3; River and Park 4 floors are from OSM tags in my check (the batdongsan page returned 403).",
+   "sources": [
+    {
+     "url": "https://vnexpress.net/bat-dong-san/du-an/detail/eurowindow-river-park-75",
+     "says": "Park 1-3 are 33 floors; handed over"
+    },
+    {
+     "url": "https://batdongsan.com.vn/du-an-khu-do-thi-moi-dong-anh/eurowindow-river-park-pj2748",
+     "says": "Cited by the first researcher; 403 for me"
+    }
+   ]
+  },
+  {
+   "item": "Other high-rise neighbours (An Quy Hung Riverside, Binh Minh Garden, police housing)",
+   "verdict": "exclude",
+   "confidence": "high",
+   "facts": {
+    "An Quy Hung Riverside": {
+     "osm": 1248729505,
+     "floors": 23,
+     "distance_m": 2171
+    },
+    "Binh Minh Garden": {
+     "osm": 1218848968,
+     "floors": 25,
+     "distance_m": 2567
+    },
+    "police_housing": {
+     "osm": 1470039864,
+     "distance_m": 1290
+    }
+   },
+   "reason": "In the OSM extract, no other building tagged with 9 or more floors, or 30 m or higher, lies within 700 m of the project boundary, apart from the Prime Hills towers. Untagged buildings would not show up in this check.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1248729505",
+     "says": "23 floors"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1218848968",
+     "says": "25 floors"
+    }
+   ]
+  },
+  {
+   "item": "Planning decisions 2551/QD-UBND (18/6/2020) and 2588/QD-UBND (19/6/2020)",
+   "verdict": "unsure",
+   "confidence": "medium",
+   "facts": {
+    "2551": "Confirmed on a legal database: approves the planning TASK (nhiem vu) for the 1/500 plan; 384.87 ha, about 38,100 people",
+    "2588": "cited by cafeland as the 1/500 plan approval; decision text not found by me",
+    "stated_plan_summary_cafeland": "2 apartment buildings of 45 floors, about 4,800 units; 14 mixed-use of 45 floors, about 6,100 units",
+    "per_lot_storeys": "not found"
+   },
+   "reason": "2551 is now verified from a legal database page. 2588 and its per-lot storey table could not be read, so it cannot support any storey count.",
+   "sources": [
+    {
+     "url": "https://luatvietnam.vn/xay-dung/quyet-dinh-2551-qd-ubnd-ha-noi-ve-quy-hoach-trung-tam-hoi-cho-trien-lam-quoc-gia-185460-d2.html",
+     "date": "2020-06-18",
+     "says": "Approves the planning task, 384.87 ha, about 38,100 people"
+    },
+    {
+     "url": "https://cafeland.vn/tin-tuc/tien-do-sieu-du-an-hon-42000-ty-o-phia-bac-ha-noi-139479.html",
+     "says": "Cites decision 2588 and the tower summary"
+    }
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "item": "PROJECT NAME AND ADDRESS",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "commercial_name": "Vinhomes Global Gate",
+    "older_name": "Vinhomes Cổ Loa (STATED on the developer site: 'tên chính thức của dự án Vinhomes Cổ Loa, Đông Anh, Hà Nội')",
+    "name_warning": "Vinhomes Global Gate Hạ Long (Quảng Ninh) is another project; search results mix the two",
+    "address_now": "Đường Trường Sa (Quốc lộ 5 kéo dài), xã Đông Anh, TP. Hà Nội (no district level since 1/7/2025)",
+    "address_old": "xã Xuân Canh, Đông Hội, Mai Lâm, huyện Đông Anh, Hà Nội",
+    "commune_basis": "Nghị quyết 1656/NQ-UBTVQH15 (16/6/2025), clause 114 (xã Đông Anh) and clause 117 (rest of Xuân Canh / Tàm Xá goes to xã Vĩnh Thanh)",
+    "commune_line_caveat": "The far western edge of Tinh Hoa against the xã Vĩnh Thanh line was not determined; OSM reverse geocoding returns only the old Xuân Canh village node there",
+    "area_total_ha": 385,
+    "area_expo_ha": "about 90",
+    "area_urban_ha": 261.46,
+    "population_planned": "about 37,300 (VCCI report on the 261.46 ha urban area)",
+    "legal": [
+     "1/500 plan: Quyết định 2588/QĐ-UBND, 19/6/2020",
+     "Investment decisions 2727 (expo) and 2729 (urban area), 26/6/2020",
+     "Quyết định 1408/QĐ-UBND, 12/3/2025: VEFAC may transfer 75 ha (about 42.7 ha residential + 32.3 ha commercial public land) to Công ty cổ phần Thời đại mới T&T"
+    ]
+   },
+   "reason": "Name reread on the developer site; Resolution 1656 clauses 114 and 117 reread; areas agree across VEFAC documents and the VCCI report. The 75 ha transfer is an addition.",
+   "sources": [
+    {
+     "url": "https://globalgate.vinhomes.vn",
+     "says": "official name of the Vinhomes Cổ Loa project"
+    },
+    {
+     "url": "https://hoatieu.vn/phap-luat/nghi-quyet-1656-nq-ubtvqh15-2025-233530",
+     "date": "2025-06-16",
+     "says": "clauses 114 and 117"
+    },
+    {
+     "url": "https://cafeland.vn/du-an/thinh-vuong-phan-khu-thap-tang-tai-vinhomes-global-gate-ha-noi-5672.html",
+     "date": "2026-07-03"
+    },
+    {
+     "url": "https://www.vcci.com.vn/tin-tuc/ha-noi-cho-phep-chuyen-nhuong-mot-phan-du-an-khu-do-thi-261ha-tai-dong-anh",
+     "says": "261.46 ha, about 37,300 people, 75 ha transferred to Thời đại mới T&T"
+    },
+    {
+     "url": "https://doanhnghiephoinhap.vn/vefac-chuyen-nhuong-75-ha-du-an-cho-tt-98042.html",
+     "says": "Decision 1408; 42.7 ha residential + 32.3 ha public commercial land"
+    }
+   ]
+  },
+  {
+   "item": "SITE PLANS AND MAP REGISTRATION",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "overall_plan_file": "(tệp tạm) zones/plans/floor-plan.jpg",
+    "overall_plan_px": "1909x1350",
+    "overall_plan_url": "https://market.vinhomes.vn/photo/get/vhsl24Iysp5vLLO2mTD97BD7UZL9KaVt8KoYepdaSLRHQK54o2w6q2iZPqH2jca7Hns8o0IkY6HOOb6kEgsk1mng==/2025x1350/floor-plan.jpg",
+    "tinh_hoa_plan_file": "(tệp tạm) zones/plans/gt_mp2.png",
+    "tinh_hoa_plan_px": "2385x1350",
+    "tinh_hoa_plan_url": "https://market.vinhomes.vn/photo/get/vhPOHOSMueWoRx7kdn-gW3AuoeYPW4Ne8fn3QCPu8trHKjmg275U9xmBdqx_poCY7osn14DfBJfDEUHYGaAavsBQ==/2025x1350/masterplan.png",
+    "cat_tuong_plan_files": [
+     "(tệp tạm) zones/plans/gc_masterplan.png",
+     "(tệp tạm) zones/plans/gt_masterplan.png"
+    ],
+    "cat_tuong_plan_url": "https://market.vinhomes.vn/photo/get/vhvyHSHGz4t0_rWnXaIQU5eNHGKEBwr3M0EPNRiWfVxKPwwbYjWqrh-Xi8VLAmfa463JQCaNT7Rkae7p-zurlgIg==/2025x1350/masterplan.png",
+    "thinh_vuong_plan_file": "(tệp tạm) zones/plans/dv_phan-khu-thinh-vuong-vinhomes-global-gate.jpg",
+    "thinh_vuong_plan_note": "1200x750, Vinhomes-branded, copied from duanvinhomes.vn; the official /thinh-vuong page returns 404",
+    "all_plan_urls_file": "(tệp tạm) zones/plans/urls.txt",
+    "registration": "affine fit on 15 OSM lots, RMS 3.2 m, 2.72-2.73 m/px; plan-up bearing 319.4 deg true, plan-right 49.4 deg",
+    "polygons_file": "(tệp tạm) zones/zones_polygons.json (45 polygons)",
+    "overlays": [
+     "(tệp tạm) zones/tiles/esri_zones.jpg",
+     "(tệp tạm) zones/s2/20261128_zones.png"
+    ],
+    "my_check_boundary": "red project line read by eye: north, east and west corners 3-21 m from OSM way 1332178977",
+    "my_check_parks_offset_m": {
+     "Rose": 5,
+     "Swan": 5,
+     "Pearl": 6,
+     "Boutique": 11,
+     "Indochine": 1,
+     "Royal": 2,
+     "Rainbow": 15,
+     "Tropical Oasis": 6,
+     "Xứ Sở Thần Tiên": 28
+    },
+    "red_line_area_ha": "387 by my reading (385 stated)",
+    "osm_boundary_area_ha": 362.9,
+    "osm_boundary_omits": "SE interchange corner (21.0841,105.8701), about 124 m outside; western end / Tứ Liên approach strip, corners (21.0747,105.8556), (21.0745,105.8580), (21.0782,105.8541), 118-224 m outside"
+   },
+   "reason": "Re-measured independently against OSM parks and boundary corners. Registration holds. The OSM project outline is about 22-24 ha smaller than the developer's red line.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/photo/get/vhsl24Iysp5vLLO2mTD97BD7UZL9KaVt8KoYepdaSLRHQK54o2w6q2iZPqH2jca7Hns8o0IkY6HOOb6kEgsk1mng==/2025x1350/floor-plan.jpg",
+     "says": "official overall plan"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1332178977",
+     "says": "OSM boundary 'Global Gate'"
+    }
+   ]
+  },
+  {
+   "item": "PHÂN KHU TINH HOA",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "location": "SW side of Trường Sa, north of the central lake",
+    "units_total": 1752,
+    "units_STATED_by_cafeland": {
+     "townhouses": 1482,
+     "detached": 60,
+     "semi_detached": 124,
+     "triple": 6,
+     "quadruple": 80
+    },
+    "storeys": {
+     "townhouses": "5 (Báo Văn hóa; baodautu: 80 m2 townhouses 5 floors + roof terrace)",
+     "villas": "4 (official sheets A4-SL1A: 74.6/74.4/76.1/62.7 m2, top floor set back; A4-DL4H: 4 floors)"
+    },
+    "style": "Italian neoclassical (zone page); the home page says French",
+    "streets": [
+     "Thiên Nga",
+     "Thiên Nga 1-8",
+     "Hoàng Gia 1-7"
+    ],
+    "parks": {
+     "Swan Park": [
+      21.09779,
+      105.85426
+     ],
+     "Rose Park": [
+      21.09538,
+      105.85647
+     ],
+     "Pearl Park": [
+      21.09158,
+      105.85445
+     ]
+    },
+    "other": "Global Gourmet 3.8 ha: 4 food streets, one 3 ha basement (Báo Văn hóa)",
+    "status": "built: rows roofed 1/6/2025; all rows present 23/11/2025, 28/11/2026 and 8/12/2026",
+    "handover": "from 7/2025 (baodautu advertorial) or 8/2025 (broker)",
+    "polygon": [
+     [
+      21.089046,
+      105.853014
+     ],
+     [
+      21.08939,
+      105.852748
+     ],
+     [
+      21.090734,
+      105.852686
+     ],
+     [
+      21.091807,
+      105.852651
+     ],
+     [
+      21.092335,
+      105.852359
+     ],
+     [
+      21.093238,
+      105.852605
+     ],
+     [
+      21.09514,
+      105.853199
+     ],
+     [
+      21.097191,
+      105.851408
+     ],
+     [
+      21.09845,
+      105.851786
+     ],
+     [
+      21.099386,
+      105.852348
+     ],
+     [
+      21.100689,
+      105.854148
+     ],
+     [
+      21.100832,
+      105.85449
+     ],
+     [
+      21.10068,
+      105.854738
+     ],
+     [
+      21.094804,
+      105.859983
+     ],
+     [
+      21.09461,
+      105.859924
+     ]
+    ],
+    "not_housing": "old Xuân Canh cemetery / village land inside the outline (OSM 497328579)",
+    "osm_buildings_inside": 1800,
+    "osm_levels": "no house has building:levels; ways 1457111924, 1457111925 and 1457111926 (Lumiere Prime Hills) have 45"
+   },
+   "reason": "Outline, units and parks hold. Corrections: the unit split is STATED by cafeland, not inferred, and three buildings inside the outline do carry building:levels=45.",
+   "sources": [
+    {
+     "url": "https://globalgate.vinhomes.vn/phan-khu-tinh-hoa",
+     "says": "developer zone page"
+    },
+    {
+     "url": "https://baovanhoa.vn/kinh-te/giai-ma-suc-nong-cua-phan-khu-tinh-hoa-tai-vinhomes-global-gate-106989.html",
+     "says": "5-floor townhouses, Global Gourmet"
+    },
+    {
+     "url": "https://cafeland.vn/du-an/tinh-hoa-phan-khu-thap-tang-thuoc-vinhomes-global-gate-ha-noi-5668.html",
+     "date": "2026-07-03",
+     "says": "unit split"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-do-vinhomes-global-gate/",
+     "date": "2026-10-25",
+     "says": "progress (broker)"
+    }
+   ]
+  },
+  {
+   "item": "PHÂN KHU THỊNH VƯỢNG",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "location": "NE side of Trường Sa, north of the small lake",
+    "units_total": 847,
+    "units": {
+     "townhouses": 821,
+     "semi_detached": 22,
+     "detached": 4
+    },
+    "townhouse_split_broker": "546 liền kề + 275 shophouse",
+    "storeys": {
+     "townhouses": 5,
+     "villas": 4
+    },
+    "streets": [
+     "Ngôi Sao",
+     "Thời Đại"
+    ],
+    "parks": {
+     "Boutique Park": [
+      21.10081,
+      105.85857
+     ],
+     "Royal Park": [
+      21.0981,
+      105.86039
+     ],
+     "Rainbow Park": [
+      21.09794,
+      105.86215
+     ]
+    },
+    "status": "built: northern rows roofed 1/6/2025, southern rows then partly foundations; all rows present from 23/11/2025",
+    "handover": "Q3/2025 (broker); partial as of 3/2026 (cafeland)",
+    "polygon": [
+     [
+      21.09502,
+      105.860415
+     ],
+     [
+      21.100943,
+      105.855065
+     ],
+     [
+      21.101287,
+      105.855019
+     ],
+     [
+      21.103047,
+      105.857314
+     ],
+     [
+      21.101557,
+      105.858562
+     ],
+     [
+      21.101149,
+      105.860097
+     ],
+     [
+      21.101854,
+      105.861027
+     ],
+     [
+      21.101561,
+      105.861593
+     ],
+     [
+      21.099405,
+      105.86145
+     ],
+     [
+      21.099387,
+      105.862065
+     ],
+     [
+      21.098722,
+      105.862152
+     ],
+     [
+      21.098643,
+      105.862381
+     ],
+     [
+      21.098182,
+      105.862392
+     ],
+     [
+      21.097276,
+      105.863218
+     ]
+    ],
+    "osm_buildings_inside": 861
+   },
+   "reason": "Unit counts and storeys reread on cafeland; my own OSM count fits; rows visible on the November 2026 image. No official zone page could be opened.",
+   "sources": [
+    {
+     "url": "https://cafeland.vn/du-an/thinh-vuong-phan-khu-thap-tang-tai-vinhomes-global-gate-ha-noi-5672.html",
+     "date": "2026-07-03",
+     "says": "units and storeys"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/",
+     "date": "2026-10-27",
+     "says": "546 + 275 split (broker)"
+    }
+   ]
+  },
+  {
+   "item": "PHÂN KHU CÁT TƯỜNG",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "location": "NE side of Trường Sa, south of the small lake, extending east",
+    "dashed_line_also_includes": "Cosmopolitan lot, Vincom Mega Mall, Grand World lots, both Vinschool lots",
+    "units_total": 1548,
+    "units": "townhouses only",
+    "storeys": 5,
+    "sheet_example": "A7-LK1-A01, 4.5 x 11.7 m, floors 51.3/52.7/50.4/50.4/45.9 m2",
+    "style": "Indochine",
+    "quarters": {
+     "Viễn Đông": [
+      21.09123,
+      105.86651
+     ],
+     "Nhật Nguyệt": [
+      21.09038,
+      105.86994
+     ],
+     "Ánh Dương": [
+      21.09198,
+      105.87538
+     ]
+    },
+    "parks": {
+     "The Indochine Park": [
+      21.09053,
+      105.86682
+     ],
+     "Tropical Oasis Park": [
+      21.09256,
+      105.87503
+     ]
+    },
+    "status": "foundations 1/6/2025; rows standing 23/11/2025; all roofed from 10/8/2026",
+    "handover": "finishing in 3/2026 (cafeland); broker says 7-10/2025 into early 2026",
+    "polygon": [
+     [
+      21.086753,
+      105.868026
+     ],
+     [
+      21.092813,
+      105.862503
+     ],
+     [
+      21.095072,
+      105.865247
+     ],
+     [
+      21.094399,
+      105.865861
+     ],
+     [
+      21.09364,
+      105.86606
+     ],
+     [
+      21.093632,
+      105.865602
+     ],
+     [
+      21.093496,
+      105.865433
+     ],
+     [
+      21.090365,
+      105.868286
+     ],
+     [
+      21.09539,
+      105.874311
+     ],
+     [
+      21.095473,
+      105.874568
+     ],
+     [
+      21.0925,
+      105.877277
+     ],
+     [
+      21.092328,
+      105.877234
+     ],
+     [
+      21.08663,
+      105.870187
+     ]
+    ],
+    "not_housing": "block printed 'Xã Đông Hội' is a cemetery / facility, green on images",
+    "osm_buildings_inside": 1553
+   },
+   "reason": "Official house sheet, zone page and cafeland reread; row counts and images agree.",
+   "sources": [
+    {
+     "url": "https://globalgate.vinhomes.vn/cat-tuong",
+     "says": "developer zone page"
+    },
+    {
+     "url": "https://cafeland.vn/du-an/cat-tuong-phan-khu-nha-pho-tai-vinhomes-global-gate-ha-noi-5674.html",
+     "date": "2026-07-04"
+    }
+   ]
+  },
+  {
+   "item": "GRAND WORLD LOTS, NOW SOLD AS VINCOM COLLECTION (GRAND) BAZAAR",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "west_lot_centre": [
+     21.09265,
+     105.8727
+    ],
+    "east_lot_centre": [
+     21.09429,
+     105.8744
+    ],
+    "areas_m2": [
+     44600,
+     49600
+    ],
+    "status": "NOT built on any image through 8/12/2026: bare soil and green ponds",
+    "current_product": "Vincom Collection Bazaar / Grand Bazaar, on sale since early 2026",
+    "rename_basis": "INFERRED: a broker overview image places 10 named zones exactly on the two Grand World lots, beside the Ánh Dương rows and Tropical Oasis Park",
+    "product_facts_STATED": {
+     "storeys": "4-5",
+     "unit_floor_area_m2": "492-630",
+     "square_ha": 1.9,
+     "lake": "hồ Hà Thành 1.65 ha",
+     "basements": 2,
+     "parking": "1,800+ cars, about 2,600 motorbikes",
+     "handover": "from 10/2027"
+    },
+    "groundbreaking_claim": "8/10/2024; Grand World was once planned for 12/2025",
+    "osm": "way 1452393078 is tagged residential; should be commercial, vacant",
+    "draw": "leave empty",
+    "local_image": "(tệp tạm) check-zones/img/gb4.jpg"
+   },
+   "reason": "The lots and their empty state are confirmed; the Grand World name is out of date in 2026 sales material.",
+   "sources": [
+    {
+     "url": "https://globalgate.vinhomes.vn/cat-tuong"
+    },
+    {
+     "url": "https://diendandoanhnghiep.vn/vincom-collection-bazaar-tao-song-moi-cho-thi-truong-bat-dong-san-dong-tien-10175193.html",
+     "says": "product size, basements, handover from 10/2027"
+    },
+    {
+     "url": "https://vietnamfinance.vn/vincom-collection-manh-ghep-thuong-mai-the-he-moi-lan-dau-hien-dien-tai-vinhomes-global-gate-d145400.html"
+    },
+    {
+     "url": "https://dantri.com.vn/bat-dong-san/vincom-collection-manh-ghep-thuong-mai-the-he-moi-tai-vinhomes-global-gate-20260527144907078.htm",
+     "date": "2026-05-27"
+    },
+    {
+     "url": "https://vinhomescoloadonganh.com.vn/tmdv-vincom-grand-bazaar",
+     "says": "broker page"
+    },
+    {
+     "url": "https://vinhomescoloadonganh.com.vn/wp-content/uploads/2026/03/Mo-ban-Vincom-Collection-Grand-Bazaar-Luxury-Bazzar-Vinhomes-Global-Gate-Co-Loa.jpg",
+     "says": "overview image with the 10 zones"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/11/S2B_48QWJ_20261128_0_L2A/TCI.tif",
+     "date": "2026-11-28",
+     "says": "lots bare with ponds"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/"
+    }
+   ]
+  },
+  {
+   "item": "BOUTIQUE GATE SHOPHOUSES (TMDV LOTS) - ADDED",
+   "verdict": "include",
+   "confidence": "medium",
+   "facts": {
+    "launched": "13/5/2025",
+    "sub_areas": [
+     "Đảo Xanh",
+     "Hoàng Hôn",
+     "Sao Phương Tây",
+     "Bình Minh",
+     "Phố Expo",
+     "Phố Xanh"
+    ],
+    "storeys": "5 + 1 attic (tum) (STATED, high confidence)",
+    "unit": "about 490 m2 floor area, 5.5-6 m front, two-sided",
+    "unit_count_STATED": "208 units on Hoàng Hôn + Bình Minh + Phố Expo",
+    "operator": "Vincom Retail",
+    "position_STATED": "Bình Minh and Hoàng Hôn front Trường Sa; Hoàng Hôn looks at the central lake; Phố Expo is opposite the expo; the other three are inside, near parks",
+    "english_names": {
+     "The Star West Boutique": "Sao Phương Tây",
+     "The Skyline West Boutique": "Hoàng Hôn",
+     "The Oasis Boutique": "Đảo Xanh"
+    },
+    "lots": {
+     "Bình Minh": "OSM 1453850494 (21.0982,105.8589), name printed in OSM as 'Shophose Bình Minh'",
+     "Hoàng Hôn": "OSM 1453522530 (21.0967,105.8573), INFERRED",
+     "Đảo Xanh": "OSM 1469115701 The Oasis Boutique (21.0972,105.8548)",
+     "Phố Expo": "Cát Tường lots 1453973736 and/or 1453973739, INFERRED, low",
+     "Sao Phương Tây": "lot not found",
+     "Phố Xanh": "lot not found"
+    },
+    "posters_local": [
+     "(tệp tạm) check-zones/img/hh.jpg",
+     "(tệp tạm) check-zones/img/bm.jpg",
+     "(tệp tạm) check-zones/img/dx.jpg",
+     "(tệp tạm) check-zones/img/spt.jpg"
+    ]
+   },
+   "reason": "Absent from the researcher's list as a product. It refutes the claim that 'Bình Minh' is not found in developer sources. Storeys are stated in several articles; the lot matching is partly inferred.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/blog/6-dong-hang-khai-mo-dong-chay-loi-nhuan-ben-vung-tai-boutique-gate-vinhomes-global-gate",
+     "says": "developer blog"
+    },
+    {
+     "url": "https://baodautu.vn/batdongsan/giai-ma-con-sot-boutique-gate-binh-minh---hoang-hon---sieu-bat-dong-san-mat-duong-truong-sa-d318499.html"
+    },
+    {
+     "url": "https://baodautu.vn/batdongsan/chua-ban-giao-da-co-dong-khach-trieu-nguoi---ly-do-boutique-gate-khien-gioi-dau-tu-soi-suc-d378493.html",
+     "says": "208 units"
+    },
+    {
+     "url": "https://baodautu.vn/batdongsan/thi-truong-tieu-dung-tet-tang-nhiet-tiep-them-suc-nong-cho-boutique-gate-pho-hoang-hon-d486519.html"
+    },
+    {
+     "url": "https://thitruongtaichinhtiente.vn/chinh-thuc-ra-mat-boutique-gate-cua-ngo-vang-don-song-cau-tu-lien-va-trung-tam-hoi-cho-trien-lam-quoc-gia-67638.html"
+    },
+    {
+     "url": "https://thuviennhadat.vn/bat-dong-san/gia-ban-boutique-gate-tai-vinhomes-global-gate-hien-nay-la-bao-nhieu-23843.html",
+     "says": "English names table"
+    }
+   ]
+  },
+  {
+   "item": "LOT STATUS FROM DATED IMAGES",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "high_res": "Esri World Imagery, 1 June 2025, Vantor Vivid Advanced, 0.34 m, accuracy 8.47 m. The Wayback release of 2026-12-17 is byte-identical to the current tile at 6 test points across the site, so no newer Esri picture exists there",
+    "sentinel_dates": [
+     "2025-11-23",
+     "2026-04-12",
+     "2026-08-10",
+     "2026-10-09",
+     "2026-10-14",
+     "2026-11-28 (1.5% cloud)",
+     "2026-12-08 (39% cloud, most housing visible)"
+    ],
+    "unusable": "3, 5, 13 and 18 Dec 2026 are 88-100% cloud",
+    "resolution_caveat": "10 m pixels: fine structures are read by tone only",
+    "status_2026_11_28": {
+     "Vincom Mega Mall (21.0891,105.8684)": "bare / earthworks, no building; water-filled 11/2025 and 4/2026",
+     "TMDV south of Vincom, OSM 1453973739 (21.0871,105.8693)": "partly built, few new rows and a bright roof",
+     "TMDV Trường Sa in Cát Tường, OSM 1453973736 'Cửa Hàng' (21.0914,105.8644)": "north half rows, south half bare",
+     "Global Gourmet, OSM 1453522523 (21.0968,105.8526)": "rows standing, already up by 9/10/2026; bare 11/2025, earthworks 4 and 8/2026",
+     "Brighton College north, 1453522522 (21.0952,105.8539)": "blue temporary roofs, no school",
+     "Brighton College SW, 1453522521 (21.0926,105.8531)": "bare soil",
+     "Vinschool Tinh Hoa, 1453522520 (21.0924,105.8556)": "no clear building",
+     "Vinschool Cát Tường north (21.0916,105.8714)": "built, light roofs since 8/2026; cafeland: body under construction 3/2026",
+     "Vinschool Cát Tường south, 1546868492 (21.0904,105.8727)": "cleared / paved, unclear",
+     "Vinstar north, 1453524270 (21.1002,105.8606)": "blue sheds and soil",
+     "Vinstar south, 1453524271 (21.0987,105.8619)": "light roofs or slab",
+     "TMDV NE, 1453850493 (21.0974,105.8626)": "new light-roofed building",
+     "Bình Minh lot, 1453850494 (21.0982,105.8589)": "new rows",
+     "Hoàng Hôn lot, 1453522530 (21.0967,105.8573)": "under construction, low",
+     "Hotel lot (21.0913,105.8619)": "under construction, two tall shadows",
+     "SW pond lot, 1453975522 (21.0782,105.8588)": "vacant, pond and soil",
+     "Prime Hills, Grand Avenue, Continental, Cosmopolitan": "long tower shadows",
+     "Essence Peak (21.0952,105.8590)": "small dark structures, early stage",
+     "Trường Sa frontage of Tinh Hoa near (21.0985,105.8561)": "blue temporary roofs"
+    },
+    "local_files": [
+     "(tệp tạm) zones/s2/series.png",
+     "(tệp tạm) zones/s2/20261128_zones.png",
+     "(tệp tạm) zones/s2/20261128_north.png",
+     "(tệp tạm) zones/s2/20261128_east.png",
+     "(tệp tạm) zones/s2/wide_20261128.png",
+     "(tệp tạm) zones/s2/20261208.png",
+     "(tệp tạm) check-zones/img/oct.png",
+     "(tệp tạm) check-zones/img/hot.png",
+     "(tệp tạm) check-zones/img/hs.png"
+    ]
+   },
+   "reason": "Viewed the same scenes myself and added 9 and 14 Oct 2026. No lot reading was contradicted; readings are INFERRED from tone and shadow.",
+   "sources": [
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/11/S2B_48QWJ_20261128_0_L2A/TCI.tif",
+     "date": "2026-11-28"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/8/S2B_48QWJ_20260810_0_L2A/TCI.tif",
+     "date": "2026-08-10"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2025/11/S2B_48QWJ_20251123_0_L2A/TCI.tif",
+     "date": "2025-11-23"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/10/S2B_48QWJ_20261009_0_L2A/TCI.tif",
+     "date": "2026-10-09"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/10/S2C_48QWJ_20261014_0_L2A/TCI.tif",
+     "date": "2026-10-14"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/12/S2B_48QWJ_20261208_0_L2A/TCI.tif",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+     "date": "2025-06-01"
+    }
+   ]
+  },
+  {
+   "item": "VEC - NHÀ TRIỂN LÃM KIM QUY (DOME)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Trung tâm Triển lãm Việt Nam (Vietnam Exposition Center, VEC)",
+    "other_names": [
+     "Trung tâm Hội chợ Triển lãm Quốc gia",
+     "The Grand Expo"
+    ],
+    "address": "Đường cầu Tứ Liên, Đông Anh, Hà Nội",
+    "centre": [
+     21.08649,
+     105.86266
+    ],
+    "osm": "way 1474567161, outline 375 x 377 m, 111,000 m2 incl. canopies; no height or roof shape",
+    "height_m": "56 recommended: 56.26 (Dân trí), 56 (VCCI text; VEC gives 56 as maximum ceiling), 57 (VnExpress, contractor)",
+    "diameter_m": "360 STATED; white roof about 370 by my Esri measurement",
+    "central_hall_m": "about 120",
+    "areas_m2": "footprint 104,863 (press); 96,204 in 10 halls (Dân trí says 9 halls); 130,000 and 94,000 also printed",
+    "shape": "shallow circular lens dome, white membrane on a 24,000 t steel grid; raised wedge ridge from centre to entrance; 8 small canopies around",
+    "main_entrance": "SE side, canopy with blue glass and gold (turtle head), facing the round fountain (21.0848,105.8642)",
+    "eave_height_m": "not found; 10-15 INFERRED, low",
+    "timeline": "started 30/8/2024; opened 19/8/2025; first event 28/8-15/9/2025"
+   },
+   "reason": "Height and diameter reread in several sources and diameter re-measured. The aerial photo confirms shape and entrance side.",
+   "sources": [
+    {
+     "url": "https://vec.global/about/news/nha-trien-lam-kim-quy"
+    },
+    {
+     "url": "https://vnexpress.net/300-ngay-than-toc-xay-dung-nha-trien-lam-kim-quy-4933830.html"
+    },
+    {
+     "url": "https://dantri.com.vn/thoi-su/ngam-trung-tam-trien-lam-lon-nhat-dong-nam-a-o-viet-nam-moi-hoan-thanh-20250628000843497.htm",
+     "date": "2025-06-28"
+    },
+    {
+     "url": "https://market.vinhomes.vn/blog/trung-tam-trien-lam-viet-nam-vec"
+    },
+    {
+     "url": "https://vec.global/about"
+    },
+    {
+     "url": "https://www.vcci.com.vn/news/vingroup-khanh-thanh-trung-tam-trien-lam-lon-nhat-dong-nam-a",
+     "says": "24,000 t steel dome, 56 m high"
+    }
+   ]
+  },
+  {
+   "item": "VEC - OTHER BUILDINGS, SQUARES AND PARKING",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "khoi_A": {
+     "centre": [
+      21.08255,
+      105.86016
+     ],
+     "osm": "way 1446455176, 122 x 134 m, footprint 16,252 m2",
+     "exhibition": "two floors, 12,981.8 + 14,179.5 m2 (about 27,161), max ceiling 5 m",
+     "storeys": "5 storeys / 80,000 m2 in the planning-stage report (Mekong ASEAN); VEC describes only two exhibition floors. Probably 5 storeys with 2 used as halls, INFERRED",
+     "height_m": "no published figure. INFERRED about 35 (range 30-40): median shadow heights on 5 Sentinel dates are 37-44, uncalibrated; facade proportions in the VEC aerial photo give about 30. The researcher's 20-25 looks too low",
+     "look": "plain light-grey box, flat pale roof, dark recessed ground floor, coloured banner strips at the corner nearest the dome"
+    },
+    "vinpalace": {
+     "name": "VinPalace Cổ Loa",
+     "centre": [
+      21.08114,
+      105.86149
+     ],
+     "osm": "way 1446455175, about 110 x 156 m, L-shaped",
+     "area_m2": 16800,
+     "rooms": "17 rooms 7,429 m2 + foyer 2,875 m2 (sales kit); VCCI says 12 halls",
+     "ceilings_m": "4.5-7.4",
+     "height_m": "not published; INFERRED about 20 (shadow medians 18-27, uncalibrated)",
+     "planned_as": "Cổ Loa Center, 12,680 m2",
+     "status": "operating",
+     "look": "white roof with a brown sloping edge band"
+    },
+    "squares_m2": {
+     "Đông": 41069,
+     "Tây": 43252,
+     "Nam": 45704,
+     "Bắc": 44491,
+     "total": 174516
+    },
+    "squares_other_figures": "Báo Văn hóa prints Bắc 46,199, Nam 45,704, Tây 43,251, Đông 41,531",
+    "squares_position": "VEC map (up = NW, lake at top): Tây upper left, Bắc upper right, Nam lower left, Đông lower right",
+    "parking": "P1 between lake and Sân Bắc; P5/P6 on the SE side; 5 extra areas incl. Depot and along hồ Trung Tâm; up to 10,000 spaces",
+    "gate": "Cổng Hoa Sen, SE of the fountain",
+    "depots": {
+     "Vinbus Cổ Loa": [
+      21.0887,
+      105.8594
+     ],
+     "Xanh SM": [
+      21.0893,
+      105.8589
+     ]
+    },
+    "not_here": "Nhà hát Sóng Xanh is in Cần Giờ",
+    "temporary": "white halls south of the dome on 28/11/2026: do not model",
+    "local_files": [
+     "(tệp tạm) zones/plans/vec_pano.jpg",
+     "(tệp tạm) check-zones/img/kha.png"
+    ]
+   },
+   "reason": "Positions and areas hold. Khối A storeys and height corrected; both heights are my own shadow estimates from 10 m pixels, not published values.",
+   "sources": [
+    {
+     "url": "https://vec.global/about/news/ban-do-vec",
+     "date": "2026-09-26"
+    },
+    {
+     "url": "https://static.vec.global/public/VEC_so_do_tong_the_vec_83b06e8b00.jpg",
+     "says": "VEC overall map"
+    },
+    {
+     "url": "https://static.vec.global/public/VEC_Master_Sales_Kit_Event_VIE_c88d721ffb.pdf",
+     "says": "rooms, ceilings, areas"
+    },
+    {
+     "url": "https://vec.global/about/news/gui-xe-tai-vec",
+     "says": "parking"
+    },
+    {
+     "url": "https://mekongasean.vn/can-canh-trung-tam-hoi-cho-trien-lam-quoc-gia-se-hoan-thanh-giua-nam-2025-34637.html",
+     "says": "5 storeys, 80,000 m2"
+    },
+    {
+     "url": "https://baovanhoa.vn/doi-song/kham-pha-diem-to-chuc-trien-lam-thanh-tuu-dat-nuoc-dip-80-nam-quoc-khanh-161260.html",
+     "says": "other square areas"
+    },
+    {
+     "url": "https://www.vcci.com.vn/news/vingroup-khanh-thanh-trung-tam-trien-lam-lon-nhat-dong-nam-a",
+     "says": "VinPalace 16,800 m2, 12 halls"
+    }
+   ]
+  },
+  {
+   "item": "LAKES AND PARKS",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "big_lake": {
+     "use_name": "Hồ Trung Tâm (VEC map and parking page); Vinhomes: hồ điều hoà trung tâm",
+     "centre": [
+      21.0908,
+      105.8576
+     ],
+     "osm": "way 1446455177, named 'Hồ Kim Quy' (not found in a developer source)",
+     "size": "21.1 ha, about 909 x 248 m bounding box; 32 ha advertised",
+     "other_name": "cafeland: Hồ Thiên Nga 32ha"
+    },
+    "small_lake": {
+     "centre": [
+      21.0946,
+      105.8626
+     ],
+     "osm": "relation 21642851, named 'Hồ Trung Tâm' (probably misplaced); outer way 1455715279",
+     "size": "3.1 ha water, 236 x 211 m",
+     "island": "cemetery 'Nghĩa trang thôn Trung Thôn', way 1455715280, 1.8 ha",
+     "official_name": "not found"
+    },
+    "canal_basins": {
+     "osm": [
+      "1446967921",
+      "1446967922"
+     ],
+     "osm_name": "Hồ Cảnh Quan",
+     "official": "kênh đào nội khu",
+     "size": "156 x 35 m (0.54 ha) and 256 x 35 m (0.88 ha)"
+    },
+    "theme_park": {
+     "name": "Công viên Xứ Sở Thần Tiên (caption: Winderland)",
+     "position": [
+      21.0928,
+      105.8586
+     ],
+     "osm": "way 1453522531, centre 21.09304,105.85873, 1.5 ha",
+     "advertised_ha": 5.6,
+     "opening": "broker says 30/4/2025; baodautu before 13/5/2025 said almost 100% complete; opening not independently confirmed"
+    },
+    "park_names": "OSM Thiên Nga / Hoa Hồng / Ngọc Trai translate Swan / Rose / Pearl; the Tinh Hoa plan itself prints 'Bể bơi Hoa Hồng' and 'Bể bơi Ngọc Trai'",
+    "unverified_park": "way 1454600982 Công viên Nỏ Thần (21.0882,105.8648), name not found elsewhere",
+    "planned_not_built": "hồ Hà Thành 1.65 ha inside Vincom Collection Bazaar"
+   },
+   "reason": "Shapes and sizes re-measured from OSM. The researcher's naming conflict between the two lakes holds: VEC uses Hồ Trung Tâm for the big lake.",
+   "sources": [
+    {
+     "url": "https://static.vec.global/public/VEC_so_do_tong_the_vec_83b06e8b00.jpg"
+    },
+    {
+     "url": "https://vec.global/about/news/gui-xe-tai-vec",
+     "says": "hồ Trung Tâm (Vinhomes Global Gate)"
+    },
+    {
+     "url": "https://globalgate.vinhomes.vn"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1446455177"
+    },
+    {
+     "url": "https://www.openstreetmap.org/relation/21642851"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/"
+    }
+   ]
+  },
+  {
+   "item": "HOTEL AND OFFICE COMPLEX (LOT HH)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "brand": "Khách sạn Cổ Loa Marriott (Marriott Hotels brand). 'JW Marriott' (OSM, VEC about page) is contradicted by the signing announcement; the JW Marriott of that deal is in Cần Giờ",
+    "lot_code": "CĐTT.12-HH (Newtecons writes CCĐT.12-HH)",
+    "centre": [
+     21.09134,
+     105.86189
+    ],
+    "osm": "way 1453522532",
+    "site_m2": "about 38,600 stated; 38,665 from plan; 38,155 in OSM",
+    "hotel_storeys": 42,
+    "hotel_rooms": "about 450 (groundbreaking) or 494 (Marriott signing)",
+    "office_storeys": 24,
+    "office_floor_area_m2": "about 28,600",
+    "other_parts": "conference centre 15,300 m2 (Marriott text: 3,000 m2 conference space); private art museum",
+    "investor": "Masterise Group",
+    "contractor": "Newtecons",
+    "groundbreaking": "26/3/2026",
+    "status": "under construction: bare 11/2025, foundation-like 8/2026, shadows growing on 9 and 14/10/2026, two separate long shadows on 28/11/2026",
+    "height_from_shadow_m": "INFERRED, low: about 134 for the western tower and 81 for the eastern on 28/11/2026; ends read by eye on 10 m pixels, and this is fast for a March 2026 start",
+    "which_tower": "western = hotel, eastern = office: INFERRED from shadow length only",
+    "completion_date": "not found"
+   },
+   "reason": "Storeys were missing or wrong; now STATED by a newspaper and the contractor. Brand corrected. Height and tower positions are inferred only.",
+   "sources": [
+    {
+     "url": "https://daibieunhandan.vn/khoi-cong-to-hop-khach-san-va-van-phong-cao-cap-do-masterise-group-phat-trien-tai-dong-anh-ha-noi-10411290.html",
+     "date": "2026-03-26",
+     "says": "42-storey hotel, 24-storey office"
+    },
+    {
+     "url": "https://daibieunhandan.vn/marriott-international-cung-masterise-group-ky-ket-hop-tac-quan-ly-da-du-an-danh-dau-buoc-phat-trien-chien-luoc-tai-viet-nam-10405852.html",
+     "says": "Cổ Loa Marriott, 494 rooms"
+    },
+    {
+     "url": "https://newtecons.vn/en/newtecons-simultaneously-breaks-ground-on-two-large-scale-projects-in-northern-vietnam/"
+    },
+    {
+     "url": "https://vec.global/about",
+     "says": "calls it JW Marriott"
+    },
+    {
+     "url": "https://globalgate.vinhomes.vn"
+    },
+    {
+     "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/Q/WJ/2026/11/S2B_48QWJ_20261128_0_L2A/TCI.tif",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "item": "CẦU TỨ LIÊN",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "status": "under construction since 19/5/2025",
+    "main_bridge": "cable-stayed, about 1,000 m, main span 500 m, deck 43 m, pylons about 185 m",
+    "lengths": "main bridge about 1 km + approaches about 4.5 km = 5.15 km as stated (this total INCLUDES approaches); connecting road about 6 km; whole project 11.5 km",
+    "dong_anh_approach_width_m": 60,
+    "progress": "bored piles to finish end 2026; pylons in 2027; steel girders Q2/2027",
+    "opening": "technical target before 11/2027 (APEC); connecting-road contract 5/2027 with extension requested; the older Q2/2027 opening is out of date",
+    "connecting_road": "to Hà Nội-Thái Nguyên expressway, started 16/1/2026",
+    "osm": "construction ways carry opening_date 2027-05-19 (out of date); way 1444119157 has opening year 2007 (typo)",
+    "draw": "not as an existing bridge"
+   },
+   "reason": "Reread in Hà Nội mới and CafeF; span, status and dates hold. Length breakdown and schedule added.",
+   "sources": [
+    {
+     "url": "https://hanoimoi.vn/toan-canh-cau-tu-lien-sau-gan-1-5-nam-thi-cong-1762835.html",
+     "date": "2026-10-26"
+    },
+    {
+     "url": "https://cafef.vn/sieu-cau-vuot-song-hong-gan-20000-ty-do-lien-danh-vingroup-cua-ty-phu-pham-nhat-vuong-xay-dung-vua-co-dien-bien-moi-18826121512204274.chn",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "item": "METRO AND CỔ LOA HIGH-SPEED RAIL STATION",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "metro_started": "lines 1, 2, 8, 10 and 14 broke ground 22/6/2026; EPC contract 22/10/2026 (Vinhomes-SGC consortium); target 2030",
+    "line_10": "last station S10.31 Cổ Loa, position not found; length printed as 38.7, 38.99 or 43 km",
+    "line_4": "60 km, 54 stations, investment 2036-2045; small Depot Cổ Loa 8.6 ha",
+    "later_plans": "line 5 extension Văn Cao-Cổ Loa and line 2A extension to Cổ Loa, 2036-2065",
+    "plan_station_symbols": {
+     "by Tinh Hoa": [
+      21.09892,
+      105.8565
+     ],
+     "by Cát Tường": [
+      21.08898,
+      105.86564
+     ]
+    },
+    "plan_symbols_note": "unnamed on the 2024 plan; do not draw as existing",
+    "rail_station": {
+     "name": "Ga Cổ Loa (Hà Nội-Quảng Ninh high-speed line)",
+     "location": "near the expo centre, xã Đông Anh",
+     "area_ha": "35.58 + train yard 6.12",
+     "osm": "way 1499498156, 36.0 ha, operator Vinspeed, opening 2028, centre (21.0962,105.8789)",
+     "groundbreaking": "April 2026 (12/4/2026 planned per an advertorial)",
+     "operation": "2028",
+     "site_28_11_2026": "fields mostly untouched"
+    }
+   },
+   "reason": "Metro is no longer only a plan: five lines have started. No station near the project exists yet.",
+   "sources": [
+    {
+     "url": "https://thanhnien.vn/mang-luoi-metro-cua-ha-noi-se-thanh-hinh-ra-sao-18526111814112934.htm"
+    },
+    {
+     "url": "https://vtcnews.vn/so-do-5-tuyen-metro-moi-o-ha-noi-do-vinhomes-vinspeed-lam-tong-thau-epc-ar1024955.html",
+     "date": "2026-06-22"
+    },
+    {
+     "url": "https://tctd.vn/quy-hoach-22-nha-ga-metro-ha-noi-lay-y-kien-nguoi-dan-ve-dat-dai-boi-thuong-va-tai-dinh-cu-a10662.html"
+    },
+    {
+     "url": "https://dantri.com.vn/bat-dong-san/he-lo-quy-mo-5-nha-ga-tren-tuyen-duong-sat-56-ty-usd-qua-ha-noi-20260903092301107.htm",
+     "date": "2026-09-03",
+     "says": "Ga Cổ Loa 35.58 ha"
+    },
+    {
+     "url": "https://danviet.vn/hinh-hai-ga-co-loa-tren-tuyen-duong-sat-toc-do-cao-ha-noi--quang-ninh-tai-trien-lam-quy-hoach-ha-noi-100-nam-d1440785.html"
+    }
+   ]
+  },
+  {
+   "item": "OSM NAME AND TAG CHECK",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "correct": [
+     "zone outlines: relation 19952084, ways 1453522511 and 1453522517",
+     "Vincom Mega Mall",
+     "Vinschool Tinh Hoa",
+     "Brighton College (2 lots)",
+     "Vinstar (2 lots)",
+     "Global Gourmet",
+     "car parks",
+     "Royal, Rainbow, Boutique, Indochine and Tropical Oasis parks",
+     "Bình Minh",
+     "The Oasis Boutique (= Đảo Xanh)"
+    ],
+    "mistakes": {
+     "21642851": "'Hồ Trung Tâm' probably misplaced",
+     "1332178977": "'Global Gate'; full name Vinhomes Global Gate, outline smaller than the developer's red line",
+     "1444119157": "opening year 2007 is a typo",
+     "1446455177": "'Hồ Kim Quy'; VEC calls it Hồ Trung Tâm",
+     "1452393078": "tagged residential; commercial, vacant, now Vincom Collection Bazaar",
+     "1453522530": "tagged apartments; commercial shophouses, INFERRED Hoàng Hôn",
+     "1453522532": "'JW Marriott' should be Cổ Loa Marriott",
+     "1453850493": "tagged industrial; the plan shows TMDV",
+     "1453850494": "'Shophose Bình Minh' should be 'Shophouse Bình Minh'",
+     "1453975522": "tagged residential; the plan shows TMDV + pond",
+     "1474895359": "'Bệnh viện Tâm Anh' is a 349 m2 clinic, not a hospital"
+    },
+    "missing_in_osm": [
+     "Vinschool Cát Tường north lot (21.0916,105.8714)",
+     "name on Vinschool Cát Tường south lot 1546868492"
+    ],
+    "unverified": [
+     "Văn Phòng 1453973744 (plan prints CAO TẦNG, 8,951 m2)",
+     "Công viên Nỏ Thần 1454600982"
+    ]
+   },
+   "reason": "Each name compared with the official plans and 2025-2026 articles. The researcher's doubt about 'Bình Minh' is refuted; the other mistakes hold.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1453850494"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453522532"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1452393078"
+    },
+    {
+     "url": "https://market.vinhomes.vn/photo/get/vhsl24Iysp5vLLO2mTD97BD7UZL9KaVt8KoYepdaSLRHQK54o2w6q2iZPqH2jca7Hns8o0IkY6HOOb6kEgsk1mng==/2025x1350/floor-plan.jpg",
+     "says": "lot labels"
+    },
+    {
+     "url": "https://baodautu.vn/batdongsan/giai-ma-con-sot-boutique-gate-binh-minh---hoang-hon---sieu-bat-dong-san-mat-duong-truong-sa-d318499.html",
+     "says": "Bình Minh and Hoàng Hôn are real street names"
+    }
+   ]
+  },
+  {
+   "item": "SCHOOL OPERATORS - ADDED",
+   "verdict": "unsure",
+   "confidence": "low",
+   "facts": {
+    "names_on_2024_plan": [
+     "Vinschool",
+     "Vinstar",
+     "Brighton College"
+    ],
+    "caveat": "a broker (Oct 2026) says operators are unconfirmed and that VEFAC transferred some school lots in Q3/2026; I searched and found no source confirming that transfer",
+    "brighton": "my search found no source announcing a Brighton College campus here; the known Hanoi campus is in Vinhomes Ocean Park",
+    "hospital": "no source found for a Vinmec hospital here",
+    "use": "label as planned schools"
+   },
+   "reason": "The names come only from the 2024 plan. Only one Vinschool lot shows a building.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/",
+     "says": "broker page"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-do-vinhomes-global-gate/",
+     "date": "2026-10-25",
+     "says": "broker page"
+    }
+   ]
+  }
+ ],
+ "amen": [
+  {
+   "item": "Mầm non Vinschool Global Gate",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Vinschool Global Gate Kindergarten – Co Loa",
+    "cat": "kindergarten",
+    "status": "open",
+    "opened": "2026-08-13 (STATED as the planned opening day, notice of 12/08/2026)",
+    "address": "Đường Ánh Dương, Khu 47 – Cát Tường, Vinhomes Global Gate, xã Đông Anh",
+    "osm": "w1453522519 (shared campus) or w1546868492 (second lot); not settled",
+    "candidate_lots": [
+     {
+      "osm": "w1453522519",
+      "lat": 21.09152,
+      "lon": 105.87133,
+      "note": "2.6 ha, tagged school"
+     },
+     {
+      "osm": "w1546868492",
+      "lat": 21.09039,
+      "lon": 105.87259,
+      "note": "about 1.0 ha, unnamed landuse=construction on 03/08/2026, just south across Ánh Dương street"
+     }
+    ],
+    "correction": "The earlier result put the kindergarten on w1453522519 only. The labelled Cát Tường plan prints 'TRƯỜNG VINSCHOOL' on TWO lots, one each side of Ánh Dương street. No source says which holds the kindergarten.",
+    "recommendation": "One combined Vinschool pin on w1453522519 is safe. Do not claim an exact kindergarten building.",
+    "plan_url": "https://duanvinhomes.vn/assets/img/bai-viet/phan-khu-cat-tuong-vinhomes-global-gate.webp",
+    "plan_local": "(tệp tạm) check-amen/img/i_ct.jpg",
+    "note_vi": "Khai trương 13/8/2026, nhận trẻ từ 12 tháng đến 5 tuổi, trên đường Ánh Dương, phân khu Cát Tường.",
+    "osmNames": [
+     "Vinschool Global Gate"
+    ]
+   },
+   "reason": "The opening notice, contact page and 2027–2028 kindergarten form were reopened and agree. Only the lot is corrected: the plan has two Vinschool lots.",
+   "sources": [
+    {
+     "url": "https://vinschool.edu.vn/en/news_event/opening-of-vinschool-global-gate-kindergarten-co-loa/",
+     "says": "On August 13 the kindergarten will officially open; ages from 12 months; Anh Duong Street, Area 47 – Cat Tuong",
+     "date": "2026-08-12"
+    },
+    {
+     "url": "https://vinschool.edu.vn/en/contact/",
+     "says": "Lists VINSCHOOL GLOBAL GATE KINDERGARTEN, Anh Duong Street",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://tuyensinh-kg.vinschool.edu.vn/",
+     "says": "Campus choice includes Vinschool Global Gate (Xã Đông Anh)",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-cat-tuong-vinhomes-global-gate/",
+     "says": "Two school lots carry the name Vinschool on the Cát Tường plan",
+     "date": "2026-10-27"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1546868492",
+     "says": "landuse=construction, no name",
+     "date": "2026-08-03"
+    }
+   ]
+  },
+  {
+   "item": "Trường Tiểu học và Trung học Vinschool Global Gate",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Trường Tiểu học và Trung học Vinschool Global Gate (contact page lists a Primary School and a Secondary School)",
+    "cat": "school",
+    "status": "open",
+    "opened": "8/2026",
+    "osm": "w1453522519",
+    "lat": 21.09152,
+    "lon": 105.87133,
+    "address": "Đường Ánh Dương, Vinhomes Global Gate, xã Đông Anh",
+    "note_vi": "Tiểu học và trung học, hoạt động từ năm học 2026–2027.",
+    "osmNames": [
+     "Vinschool Global Gate"
+    ],
+    "satellite": "Sentinel-2: buildings unfinished on 23/11/2025 and 12/04/2026, complete white roofs on 10/08/2026 and 28/11/2026",
+    "satellite_local": "(tệp tạm) check-amen/img/s0.png (row 3)",
+    "not_found": "A report of the first school day itself; a page stating whether upper-secondary (THPT) classes run in the first year"
+   },
+   "reason": "Vinschool's own pages, CafeF and the furniture supplier agree, and satellite images show the lot finished by August 2026. duanvinhomes.vn's 'not confirmed as Vinschool' is outweighed by Vinschool itself. Coordinates changed to the area centroid (about 30 m shift).",
+   "sources": [
+    {
+     "url": "https://vinschool.edu.vn/en/news_event/vinschool-global-gate-open-day-2026-the-vinschool-learning-journey-in-the-ai-era-from-primary-foundations-to-secondary-breakthroughs-2/",
+     "says": "Officially opening in August 2026",
+     "date": "2026-02-27"
+    },
+    {
+     "url": "https://vinschool.edu.vn/news_event/tham-quan-truong-doi-thoai-cung-ban-giam-hieu-vinschool-global-gate/",
+     "says": "School tour 18/7/2026 at Trường Tiểu học và Trung học Vinschool Global Gate, Đông Anh",
+     "date": "2026-07-11"
+    },
+    {
+     "url": "https://vinschool.edu.vn/en/contact/",
+     "says": "Lists Global Gate Primary and Secondary Schools, Anh Duong Street",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://cafef.vn/1-he-thong-trong-vingroup-cua-ty-phu-pham-nhat-vuong-co-doanh-thu-tang-gan-30-lan-sau-10-nam-thu-ve-hang-nghin-ty-nhung-tuyen-bo-hoat-dong-khong-vi-loi-nhuan-188260822213727937.chn",
+     "says": "In 2026 the system put the Vinschool Global Gate cluster into operation",
+     "date": "2026-08-23"
+    },
+    {
+     "url": "https://flexius.vn/project/flexius-noi-that-vinschool-global-gate/",
+     "says": "Opened August 2026; kindergarten, primary and secondary cluster",
+     "date": "2026-09"
+    }
+   ]
+  },
+  {
+   "item": "School lot in Tinh Hoa labelled 'VinSchool' on OSM (w1453522520)",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "cat": "school",
+    "status": "planned",
+    "osm": "w1453522520",
+    "lat": 21.09235,
+    "lon": 105.85559,
+    "area_m2": 8809,
+    "satellite": "Vegetated until 10/08/2026; cleared bare earth on 28/11/2026; no building",
+    "satellite_local": "(tệp tạm) check-amen/img/s0.png (row 4)",
+    "note_vi": "Đất trường học theo quy hoạch, chưa công bố đơn vị vận hành.",
+    "recommendation": "Show as 'Đất quy hoạch trường học' without the Vinschool brand"
+   },
+   "reason": "No operator announcement was found and the satellite shows no building, so 'planned' holds.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1453522520",
+     "says": "construction=school, name VinSchool",
+     "date": "2025-12-05"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/mat-bang-vinhomes-global-gate/",
+     "says": "Vinschool and Brighton College on the Tinh Hoa plan are planning items, operation not confirmed",
+     "date": "2026-10-27"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/",
+     "says": "VEFAC transferred some schools to partners in Q3/2026; brand must be re-confirmed per school",
+     "date": "2026-10-26"
+    }
+   ]
+  },
+  {
+   "item": "Brighton College lots in Tinh Hoa (w1453522521, w1453522522)",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "cat": "school",
+    "brand_confirmed": false,
+    "lots": [
+     {
+      "osm": "w1453522521",
+      "lat": 21.09241,
+      "lon": 105.85317,
+      "area_m2": 32281,
+      "status": "planned",
+      "satellite": "Bare cleared earth on 28/11/2026, no building"
+     },
+     {
+      "osm": "w1453522522",
+      "lat": 21.09528,
+      "lon": 105.85402,
+      "area_m2": 19131,
+      "status": "construction (INFERRED from satellite)",
+      "satellite": "Empty on 23/11/2025; a structure from 12/04/2026; two large blue roofs or covers on 28/11/2026. This could also be temporary site sheds."
+     }
+    ],
+    "satellite_local": "(tệp tạm) check-amen/img/s1.png (rows 1–2)",
+    "opening": "not found",
+    "note_vi": "Đất trường học theo quy hoạch; Brighton College mới chỉ có trên sơ đồ dự án, chưa có thông báo chính thức.",
+    "recommendation": "Show as school land without the brand"
+   },
+   "reason": "The brand is still unconfirmed: the Brighton College Vietnam home page has no mention and a search found only other campuses. The two lots differ: something has been built on w1453522522 since spring 2026.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1453522521",
+     "says": "construction=school, name Brighton College",
+     "date": "2025-12-05"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453522522",
+     "says": "construction=school, name Brighton College",
+     "date": "2025-12-13"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-tinh-hoa-vinhomes-global-gate/",
+     "says": "Brighton College Vietnam is only a name on the plan, not proof of a built or enrolling school",
+     "date": "2026-10-27"
+    },
+    {
+     "url": "https://brightoncollege.edu.vn/",
+     "says": "No mention of Global Gate, Đông Anh or Cổ Loa on the home page",
+     "date": "read 2026-12-22"
+    }
+   ]
+  },
+  {
+   "item": "Trường Vinstar lots in Thịnh Vượng (w1453524270, w1453524271)",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "cat": "school",
+    "status": "planned",
+    "osm": [
+     "w1453524270",
+     "w1453524271"
+    ],
+    "lat_lon": [
+     [
+      21.10028,
+      105.86062
+     ],
+     [
+      21.09872,
+      105.86173
+     ]
+    ],
+    "area_m2": [
+     27065,
+     12943
+    ],
+    "correction": "The name is not only from OSM and broker text: the labelled 'Tổng mặt bằng phân khu Thịnh Vượng' drawing, with the Vinhomes Global Gate logo, prints 'TRƯỜNG VINSTAR' on both lots. I saw it on a broker site, not on vinhomes.vn.",
+    "plan_url": "https://duanvinhomes.vn/assets/img/bai-viet/phan-khu-thinh-vuong-vinhomes-global-gate.webp",
+    "plan_local": "(tệp tạm) check-amen/img/i_tv.jpg",
+    "satellite": "w1453524270 has carried the same large blue roofs since 23/11/2025, probably temporary site sheds (INFERRED). w1453524271 shows pale low structures.",
+    "satellite_local": "(tệp tạm) check-amen/img/s1.png (rows 3–4)",
+    "opening": "not found",
+    "note_vi": "Đất trường học, sơ đồ phân khu ghi 'Trường Vinstar'; chưa công bố đơn vị vận hành.",
+    "recommendation": "Label 'Đất quy hoạch trường học'; if the name is used, say it comes from the plan"
+   },
+   "reason": "The plan prints the name, but no school organisation called Vinstar or opening date was found.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/",
+     "says": "The plan labels the school land 'trường Vinstar'; this is planning only",
+     "date": "2026-10-27"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453524270",
+     "says": "construction=school, name Trường Vinstar",
+     "date": "2025-12-12"
+    },
+    {
+     "url": "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/",
+     "says": "Rainbow Park is beside the Vinstar school",
+     "date": "2024-11-09"
+    }
+   ]
+  },
+  {
+   "item": "Trường THPT Cổ Loa",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "cat": "school",
+    "status": "open",
+    "opened": "founded 1966; new buildings in use from school year 2026–2027",
+    "osm": "w554202135",
+    "lat": 21.09688,
+    "lon": 105.86849,
+    "distance_to_boundary_m": 75,
+    "note_vi": "Trường THPT công lập; công trình mới 23.178 m² dùng từ năm học 2026–2027.",
+    "osmNames": [
+     "Trường Trung học phổ thông Cổ Loa"
+    ],
+    "caveat": "OSM still tags construction (27/10/2026). Satellite on 28/11/2026 shows new buildings with bare earth around them, so part of the site may be unfinished.",
+    "satellite_local": "(tệp tạm) check-amen/img/s3.png (row 4)"
+   },
+   "reason": "Hà Nội Mới text reopened and matches. My own distance is 75 m.",
+   "sources": [
+    {
+     "url": "https://hanoimoi.vn/truong-thpt-co-loa-don-nhan-huan-chuong-lao-dong-hang-nhi-1765866.html",
+     "says": "New 23,178 m² school, national standard level 2, in use from 2026–2027; founded 1966",
+     "date": "2026-11-14"
+    },
+    {
+     "url": "http://hoikhuyenhochanoi.edu.vn/news/Tin-Tuc/DONG-ANH-SAU-SAP-XEP-CAC-TRUONG-DA-SAN-SANG-CHO-NAM-HOC-MOI-5887/",
+     "says": "Rebuilding on about 2.3 ha; AB classroom block targeted for 100% completion",
+     "date": "before the 2026–2027 school year; date not shown"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/554202135",
+     "says": "construction=school",
+     "date": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "item": "Trường THCS Xuân Canh",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "cat": "school",
+    "status": "open",
+    "osm": "w1224785761",
+    "lat": 21.09184,
+    "lon": 105.85175,
+    "distance_to_boundary_m": 14,
+    "note_vi": "Trường THCS công lập, thành lập lại năm 2026 từ THCS Xuân Canh (cũ) và THCS Đông Hội.",
+    "osmNames": [
+     "Trường Trung học cơ sở Xuân Canh"
+    ]
+   },
+   "reason": "The commune's reorganisation is reported by several papers, and the Đông Anh portal lists this site (Địa điểm 2, thôn Hùng Sơn).",
+   "sources": [
+    {
+     "url": "https://giaoducthudo.giaoducthoidai.vn/xa-dong-anh-ha-noi-thanh-lap-18-co-so-giao-duc-cong-lap-sau-sap-xep-218558.html",
+     "says": "Newly established THCS Việt Hùng and THCS Xuân Canh",
+     "date": "2026-07-29"
+    },
+    {
+     "url": "https://donganhdiscovery.vn/dia-diem/thcs-xuan-canh",
+     "says": "Site 2: Trường THCS Xuân Canh (Cũ), thôn Hùng Sơn",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1224785761",
+     "says": "Position and name",
+     "date": "2025-11-20"
+    }
+   ]
+  },
+  {
+   "item": "Trường THCS Xuân Canh – former THCS Đông Hội site",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "cat": "school",
+    "status": "open",
+    "osm": "w1222497651",
+    "lat": 21.08367,
+    "lon": 105.87131,
+    "distance_to_boundary_m": 189,
+    "note_vi": "Trường THCS Đông Hội cũ (thôn Hội Phụ), nay là một điểm trường của Trường THCS Xuân Canh.",
+    "osmNames": [
+     "Trường Trung học cơ sở Đông Hội"
+    ],
+    "inferred": "Classes continue here: Hà Nội Mới says the reorganisation does not change where pupils study"
+   },
+   "reason": "Raised to high. The portal's footer names UBND xã Đông Anh as governing body and lists this as Site 1, and Hà Nội Mới says study locations are unchanged.",
+   "sources": [
+    {
+     "url": "https://donganhdiscovery.vn/dia-diem/thcs-xuan-canh",
+     "says": "Site 1: Trường THCS Đông Hội, thôn Hội Phụ, 31 classes, 1,112 pupils",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://hanoimoi.vn/dong-anh-thanh-lap-18-co-so-giao-duc-cong-lap-sau-sap-xep-1214262.html",
+     "says": "18 schools formed by merging; study locations unchanged, one main site plus branches",
+     "date": "2026-07-29"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1222497651",
+     "says": "Position",
+     "date": "2025-11-20"
+    }
+   ]
+  },
+  {
+   "item": "Trường Tiểu học Đông Hội – phân hiệu Xuân Canh (former Trường Tiểu học Xuân Canh)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "cat": "school",
+    "status": "open",
+    "osm": "w1224785762",
+    "lat": 21.09135,
+    "lon": 105.85107,
+    "distance_to_boundary_m": 75,
+    "note_vi": "Trường Tiểu học Xuân Canh cũ, nay là phân hiệu của Trường Tiểu học Đông Hội.",
+    "osmNames": [
+     "Trường Tiểu học Xuân Canh"
+    ]
+   },
+   "reason": "Raised to high. The Đông Anh portal names Trường Tiểu học Xuân Canh, thôn Xuân Canh, as site 2 of the merged school (17 classes, 10,324 m²; the OSM polygon is 9,574 m²).",
+   "sources": [
+    {
+     "url": "https://donganhdiscovery.vn/dia-diem/th-dong-hoi",
+     "says": "Merged school = Tiểu học Đông Hội (cũ) in thôn Đông Trù + Tiểu học Xuân Canh in thôn Xuân Canh",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "http://hoikhuyenhochanoi.edu.vn/news/Tin-Tuc/DONG-ANH-SAU-SAP-XEP-CAC-TRUONG-DA-SAN-SANG-CHO-NAM-HOC-MOI-5887/",
+     "says": "Main site thôn Đông Trù, branch in thôn Xuân Canh",
+     "date": "before the 2026–2027 school year; date not shown"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1224785762",
+     "says": "Position and old name",
+     "date": "2025-10-27"
+    }
+   ]
+  },
+  {
+   "item": "Trường Mầm non Đông Hội (sites Tiên Hội, Hội Phụ and the former Mầm non Xuân Canh)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "cat": "kindergarten",
+    "status": "open (merged school listed by the commune portal; opening of each point INFERRED)",
+    "current_name": "Trường Mầm non Đông Hội, formed in 2026 from Mầm non Đông Hội (cũ) + Mầm non Xuân Canh",
+    "sites": [
+     {
+      "name": "Đông Hội – điểm Tiên Hội (portal site 1)",
+      "osm": "w1222497642",
+      "lat": 21.10079,
+      "lon": 105.86223,
+      "portal_lat_lon": [
+       21.10075,
+       105.86252
+      ],
+      "distance_to_boundary_m": 34
+     },
+     {
+      "name": "former Mầm non Xuân Canh (portal site 2)",
+      "osm": "w1121941107",
+      "lat": 21.08768,
+      "lon": 105.85087,
+      "portal_lat_lon": [
+       21.0877,
+       105.85088
+      ],
+      "distance_to_boundary_m": 101
+     },
+     {
+      "name": "Đông Hội – điểm Hội Phụ",
+      "osm": "w1222497646",
+      "lat": 21.08548,
+      "lon": 105.87246,
+      "distance_to_boundary_m": 150,
+      "note": "on OSM only; not shown separately on the portal"
+     }
+    ],
+    "six_public_kindergartens": [
+     "Phúc Lộc",
+     "Cổ Loa",
+     "Mai Lâm",
+     "Việt Hùng",
+     "Uy Nỗ",
+     "Đông Hội"
+    ],
+    "note_vi": "Trường mầm non công lập; năm 2026 Mầm non Xuân Canh sáp nhập vào Mầm non Đông Hội.",
+    "osmNames": [
+     "Trường Mầm non Xuân Canh",
+     "Trường Mầm non Đông Hội (điểm Tiên Hội)",
+     "Trường Mầm non Đông Hội (điểm Hội Phụ)"
+    ]
+   },
+   "reason": "This closes the earlier gap. The Đông Anh portal gives the merged school, both old schools and map points that match the OSM lots. Dân Việt says 6 kindergartens but prints only 5 names; the missing one, Đông Hội, is on the portal.",
+   "sources": [
+    {
+     "url": "https://donganhdiscovery.vn/dia-diem/mn-dong-hoi",
+     "says": "Mầm non Đông Hội = Đông Hội (cũ) 28 classes + Xuân Canh 20 classes",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://donganhdiscovery.vn/sitemap.xml",
+     "says": "Six merged kindergarten pages: phuc-loc, co-loa, mai-lam, viet-hung, uy-no, dong-hoi",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://danviet.vn/sap-xep-truong-hoc-ha-noi-nam-2026-co-noi-giam-manh-tu-35-truong-xuong-con-18-lo-dien-cac-hieu-truong-d1451562.html",
+     "says": "Kindergartens cut from 13 to 6; names Mai Lâm, Uy Lỗ, Việt Hùng, Cổ Loa, Phúc Lộc",
+     "date": "2026-08-15"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1121941107",
+     "says": "Trường Mầm non Xuân Canh",
+     "date": "2025-10-27"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1222497642",
+     "says": "Trường Mầm non Đông Hội (điểm Tiên Hội)",
+     "date": "2025-12-19"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1222497646",
+     "says": "Trường Mầm non Đông Hội (điểm Hội Phụ)",
+     "date": "2025-10-24"
+    }
+   ]
+  },
+  {
+   "item": "Điểm y tế Xuân Canh (Trạm y tế xã Đông Anh)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "cat": "clinic",
+    "status": "open",
+    "osm": "w1462920000",
+    "lat": 21.09336,
+    "lon": 105.85219,
+    "portal_lat_lon": [
+     21.0933251,
+     105.8522205
+    ],
+    "distance_to_boundary_m": 11,
+    "hours": "not read on this page",
+    "note_vi": "Điểm y tế công lập thuộc Trạm y tế xã Đông Anh, khám BHYT; thôn Xuân Canh.",
+    "osmNames": [
+     "Trạm y tế xã Xuân Canh"
+    ],
+    "warning": "OSM tags it amenity=hospital; it is a commune health point, not a hospital"
+   },
+   "reason": "Raised to high: the Đông Anh portal has its own page for this health point, with coordinates about 5 m from the OSM centroid.",
+   "sources": [
+    {
+     "url": "https://donganhdiscovery.vn/dia-diem/diem-y-te-xuan-canh",
+     "says": "Health point under Trạm Y tế xã Đông Anh, thôn Xuân Canh, 3,106.9 m²",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://www.blogbhxh.com/hanoi-kcb-2026-tram-y-te-1349",
+     "says": "01-F20 Điểm y tế Xuân Canh, under Trạm y tế xã Đông Anh",
+     "date": "2026 list, read 2026-12-22"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1462920000",
+     "says": "Trạm y tế xã Xuân Canh",
+     "date": "2025-12-30"
+    }
+   ]
+  },
+  {
+   "item": "Điểm y tế Đông Hội (Trạm y tế xã Đông Anh) – ADDED",
+   "verdict": "include",
+   "confidence": "medium",
+   "facts": {
+    "cat": "clinic",
+    "status": "open",
+    "osm": "none found",
+    "lat": 21.0848956,
+    "lon": 105.8705619,
+    "distance_to_boundary_m": 88,
+    "address": "Thôn Hội Phụ, xã Đông Anh",
+    "hours": "07:30–17:00 (shown for first aid and insurance visits)",
+    "note_vi": "Điểm y tế công lập thuộc Trạm y tế xã Đông Anh, thôn Hội Phụ, khám BHYT."
+   },
+   "reason": "The earlier list had no map position for it. The Đông Anh portal gives an address and coordinates; the point itself was not checked on imagery.",
+   "sources": [
+    {
+     "url": "https://donganhdiscovery.vn/dia-diem/diem-y-te-dong-hoi",
+     "says": "Thôn Hội Phụ, 3,793 m², under Trạm Y tế xã Đông Anh; coordinates 21.0848956, 105.8705619",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://www.blogbhxh.com/hanoi-kcb-2026-tram-y-te-1349",
+     "says": "01-F24 Điểm y tế Đông Hội",
+     "date": "2026 list, read 2026-12-22"
+    }
+   ]
+  },
+  {
+   "item": "'Bệnh viện Tâm Anh' clinic on OSM (w1474895359)",
+   "verdict": "exclude",
+   "confidence": "medium",
+   "facts": {
+    "osm": "w1474895359",
+    "lat": 21.09465,
+    "lon": 105.85703,
+    "area_m2": 348,
+    "status": "unknown"
+   },
+   "reason": "Confirmed exclusion. OSM is the only source; Tâm Anh's home and contact pages do not mention Đông Anh, Cổ Loa or Global Gate, and an extended search found nothing.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1474895359",
+     "says": "amenity=clinic, name Bệnh viện Tâm Anh",
+     "date": "2026-05-30"
+    },
+    {
+     "url": "https://tamanhhospital.vn/lien-he/",
+     "says": "No Đông Anh location",
+     "date": "read 2026-12-22"
+    }
+   ]
+  },
+  {
+   "item": "Vinmec at Global Gate",
+   "verdict": "exclude",
+   "confidence": "medium",
+   "facts": {
+    "status": "not found",
+    "older_claim": "TheLeader's promotional article said Vinmec would follow the mall"
+   },
+   "reason": "Confirmed exclusion. Vinmec's facility page has no mention of it, and duanvinhomes.vn repeats that there is no basis for it.",
+   "sources": [
+    {
+     "url": "https://www.vinmec.com/vie/co-so-y-te/",
+     "says": "No Global Gate or Đông Anh facility",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/",
+     "says": "No basis for a Vinmec hospital in the project",
+     "date": "2026-10-26"
+    },
+    {
+     "url": "https://theleader.vn/cuoc-song-dang-mo-uoc-cua-cong-dong-expo-citizen-tai-vinhomes-global-gate-d39152.html",
+     "says": "Mall planned for April 2026, to be followed by Vinschool and Vinmec",
+     "date": "2025; exact date not read"
+    }
+   ]
+  },
+  {
+   "item": "Vincom Mega Mall (Global Gate)",
+   "verdict": "corrected",
+   "confidence": "high",
+   "facts": {
+    "cat": "mall",
+    "status": "planned – ground broken 2024 but no building on the lot",
+    "ground_breaking": "2024-10-08 (stated by duanvinhomes.vn)",
+    "opening": "2028 target: 3–5 new malls in townships such as Global Gate Cổ Loa (STATED by Người Quan Sát from a VNDirect report). The old 30/4/2026 target has passed.",
+    "not_in_2026_2027_plan": "Vincom Retail's April 2026 shareholder meeting named only Vincom Plaza Đan Phượng for 2026. The 2027 mall named is in the former Long An.",
+    "osm": "w1453522518",
+    "lat": 21.08904,
+    "lon": 105.86821,
+    "area_m2": 37715,
+    "plan": "The Cát Tường plan prints 'VINCOM MEGA MALL' on this lot",
+    "plan_url": "https://duanvinhomes.vn/assets/img/bai-viet/phan-khu-cat-tuong-vinhomes-global-gate.webp",
+    "plan_local": "(tệp tạm) check-amen/img/i_ct.jpg",
+    "satellite": "Water-filled lot on 23/11/2025 and partly on 12/04/2026; bare earth on 10/08/2026 and 28/11/2026; no structure visible at 10 m resolution",
+    "satellite_local": "(tệp tạm) check-amen/img/s0.png (row 1)",
+    "note_vi": "Mới san nền, chưa lên công trình (ảnh vệ tinh 28/11/2026); dự kiến mở khoảng năm 2028.",
+    "osmNames": [
+     "Vincom Mega Mall"
+    ]
+   },
+   "reason": "The earlier 'under construction, no new date' overstated progress and missed the 2028 plan. Draw no building in the 3D model, or a faint one.",
+   "sources": [
+    {
+     "url": "https://nguoiquansat.vn/vincom-retail-vre-len-ke-hoach-mo-3-5-tttm-tai-cac-sieu-du-an-hang-chuc-ty-usd-cua-ong-pham-nhat-vuong-289927.html",
+     "says": "By 2028, 3–5 new malls in townships such as Green Paradise, Global Gate Cổ Loa and Global Gate Hạ Long",
+     "date": "2026; exact date not read"
+    },
+    {
+     "url": "https://dantri.com.vn/bat-dong-san/he-lo-ke-hoach-mo-moi-trung-tam-thuong-mai-cua-vincom-20260423113626138.htm",
+     "says": "2026: Vincom Plaza Đan Phượng; 2027: 1–2 malls; 2028 breakthrough year",
+     "date": "2026-04-23"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/",
+     "says": "Ground broken 8/10/2024; was due 30/4/2026; opening not confirmed",
+     "date": "2026-10-26"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453522518",
+     "says": "construction=commercial",
+     "date": "2026-08-27"
+    }
+   ]
+  },
+  {
+   "item": "Grand World (Cổ Loa) lot, w1452393078",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "cat": "mall",
+    "status": "planned – no building on the lot",
+    "ground_breaking": "2024-10-08 (stated by duanvinhomes.vn)",
+    "opening": "not found",
+    "osm": "w1452393078",
+    "lat": 21.09338,
+    "lon": 105.87356,
+    "area_m2": 116564,
+    "plan": "The Cát Tường plan labels these two blocks only 'TMDV' (commercial land), not Grand World",
+    "plan_url": "https://duanvinhomes.vn/assets/img/bai-viet/phan-khu-cat-tuong-vinhomes-global-gate.webp",
+    "satellite": "Ponds and bare earth on all four dates from 23/11/2025 to 28/11/2026",
+    "satellite_local": "(tệp tạm) check-amen/img/s0.png (row 2)",
+    "inferred": "The 2026 product 'Vincom Collection Bazaar' probably sits on this lot; see that item",
+    "note_vi": "Đất thương mại, chưa lên công trình (ảnh vệ tinh 28/11/2026). OSM ghi tên Grand World.",
+    "osmNames": [
+     "Grand World"
+    ]
+   },
+   "reason": "OSM and the ground-breaking news suggested active building, but the satellite shows an empty lot two years later.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/",
+     "says": "Ground broken 8/10/2024; was due 12/2025; no confirmation that it opened",
+     "date": "2026-10-26"
+    },
+    {
+     "url": "https://batdongsanindex.com/tien-do-xay-dung-vinhomes-co-loa-tai-dong-anh/",
+     "says": "Little work yet on Grand World",
+     "date": "2026-02-27"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1452393078",
+     "says": "construction=residential, name Grand World",
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "item": "Vincom Collection Bazaar (also sold as Vincom Grand Bazaar)",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "cat": "mall",
+    "status": "planned",
+    "handover": "from 10/2027 (STATED)",
+    "osm": "w1452393078 (INFERRED)",
+    "lat": 21.09338,
+    "lon": 105.87356,
+    "location_basis": "STATED: next to Ga Cổ Loa (Viettimes, Diễn đàn Doanh nghiệp) and in the Ánh Dương sub-zone (broker page). INFERRED: the only large commercial lots beside both the station and Ánh Dương street are the two TMDV blocks OSM calls Grand World.",
+    "features": "'hồ Hà Thành' about 1.65 ha; two basements for over 1,800 cars and nearly 2,600 motorbikes (VnExpress)",
+    "conflict": "Bazaar square is 1.9 ha in VnExpress but 1,950 m² in VietNamNet",
+    "note_vi": "Phố thương mại cạnh ga Cổ Loa, dự kiến bàn giao từ 10/2027; vị trí suy từ sơ đồ phân khu.",
+    "recommendation": "Use one pin for this lot, not separate pins for Grand World and Bazaar"
+   },
+   "reason": "The earlier result could not place it. New sources put it beside the station in Ánh Dương, which points to one lot.",
+   "sources": [
+    {
+     "url": "https://viettimes.vn/ke-ben-trung-tam-trien-lam-top-10-the-gioi-om-tron-ga-duong-sat-toc-do-cao-loi-the-kep-cua-vincom-collection-bazaar-post201049.html",
+     "says": "Ga Cổ Loa is right next to the Bazaar",
+     "date": "2026-05-29"
+    },
+    {
+     "url": "https://diendandoanhnghiep.vn/loi-the-tuyet-doi-ve-ket-noi-giao-thuong-cua-vincom-collection-bazaar-tai-dong-bac-thu-do-10178481.html",
+     "says": "The Bazaar adjoins ga Cổ Loa",
+     "date": "2026; exact date not read"
+    },
+    {
+     "url": "https://vinhomescoloadonganh.com.vn/tmdv-vincom-grand-bazaar",
+     "says": "In the Ánh Dương sub-zone, beside Ga Cổ Loa (broker page)",
+     "date": "2026-03-21"
+    },
+    {
+     "url": "https://vnexpress.net/pho-thuong-mai-so-huu-quang-truong-hon-1-9-ha-tai-vinhomes-global-gate-5055459.html",
+     "says": "Handover expected from 10/2027; square over 1.9 ha; lake about 1.65 ha",
+     "date": "2026-03-27"
+    },
+    {
+     "url": "https://vietnamnet.vn/cau-tu-lien-don-tin-hieu-moi-kich-hoat-vincom-collection-bazaar-2503243.html",
+     "says": "Handover from 10/2027; square over 1,950 m²",
+     "date": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "item": "Phố ẩm thực Global Gourmet",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "cat": "mall",
+    "status": "construction",
+    "opening": "not found",
+    "osm": "w1453522523",
+    "lat": 21.09679,
+    "lon": 105.85266,
+    "area_m2": 44624,
+    "satellite": "Bare earth on 12/04/2026, works on 10/08/2026, rows of buildings on 28/11/2026",
+    "satellite_local": "(tệp tạm) check-amen/img/s2.png (row 1)",
+    "note_vi": "Khu phố ẩm thực 3,8 ha ở phân khu Tinh Hoa, đang xây (đã lên các dãy nhà cuối 11/2026); chưa có tin mở cửa.",
+    "osmNames": [
+     "Phố ẩm thực Global Gourmet"
+    ]
+   },
+   "reason": "The satellite series independently supports active construction. No opening report was found.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/",
+     "says": "3.8 ha in Tinh Hoa with 4 food streets",
+     "date": "2026-10-26"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453522523",
+     "says": "construction=commercial",
+     "date": "2026-05-24"
+    }
+   ]
+  },
+  {
+   "item": "WinMart+ (83 ngõ 384 đường Đông Hội) and WinMart+ (Quốc lộ 3)",
+   "verdict": "confirmed",
+   "confidence": "low",
+   "facts": {
+    "cat": "supermarket or minimart",
+    "status": "unknown",
+    "osm": [
+     "n6944128985",
+     "n12553297664"
+    ],
+    "lat_lon": [
+     [
+      21.07927,
+      105.86809
+     ],
+     [
+      21.10287,
+      105.86506
+     ]
+    ],
+    "distance_to_boundary_m": [
+     404,
+     390
+    ]
+   },
+   "reason": "Still OSM-only nodes from early 2025; I found no official store page either. Keep as unsure and not counted as nearest.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/node/6944128985",
+     "says": "WinMart+, 83 Ngõ 384 Đường Đông Hội",
+     "date": "2025-01-25"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/12553297664",
+     "says": "WinMart+, Quốc lộ 3",
+     "date": "2025-02-03"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Xứ sở thần tiên (Wonderland)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "cat": "park",
+    "status": "open",
+    "opened": "early access 15/3/2025; opened 30/4/2025 per project news sites",
+    "osm": "w1453522531",
+    "lat": 21.09299,
+    "lon": 105.85875,
+    "note_vi": "Công viên chủ đề cổ tích bên hồ trung tâm, đón khách từ 30/4/2025.",
+    "osmNames": [
+     "Công viên xứ sở thần tiên"
+    ],
+    "also_called": "VinWonders Global Gate on the Đông Anh portal",
+    "area_note": "Advertised as 5.6 ha; the OSM polygon is 1.49 ha"
+   },
+   "reason": "VietNamNet and two project sites agree. The Đông Anh portal also lists it, with a point about 45 m from the OSM centroid.",
+   "sources": [
+    {
+     "url": "https://vietnamnet.vn/nha-dau-tu-chay-nuoc-rut-voi-cac-san-pham-cuoi-cung-tai-vinhomes-global-gate-2385342.html",
+     "says": "Finished early; more than 1,000 guests on 15/3/2025",
+     "date": "2025-03-28"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/",
+     "says": "Opened to visitors from 30/4/2025, 5.6 ha",
+     "date": "2026-10-26"
+    },
+    {
+     "url": "https://donganhdiscovery.vn/dia-diem/cong-vien-xu-so-than-tien-vinwonders-global-gate-co-loa-dong-anh-ha-noi-OQovb",
+     "says": "Listed at 21.093251, 105.859099",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453522531",
+     "says": "leisure=park",
+     "date": "2026-01-05"
+    }
+   ]
+  },
+  {
+   "item": "Hồ Kim Quy (central lake) and Hồ Trung Tâm on OSM",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "cat": "park (lake)",
+    "status": "open",
+    "osm": [
+     "w1446455177 (Hồ Kim Quy, 21.1 ha measured)",
+     "r21642851 (Hồ Trung Tâm)"
+    ],
+    "lat_lon": [
+     [
+      21.09065,
+      105.85756
+     ],
+     [
+      21.09462,
+      105.86237
+     ]
+    ],
+    "correction": "The Hồ Kim Quy point moved to the area centroid; the earlier point was about 110 m to the north-east",
+    "name_note": "Press and Masterise call the 32 ha lake 'hồ trung tâm'; vinhomesland.vn uses 'hồ Thiên Nga'; a Vinhomes render prints 'Millenium Park'. 'Hồ Kim Quy' comes from OSM only.",
+    "note_vi": "Hồ cảnh quan trung tâm (quảng cáo 32 ha), hoạt động từ 30/4/2025. Tên theo OpenStreetMap."
+   },
+   "reason": "The lake is visible in all satellite dates, and a project news site gives the 30/4/2025 date.",
+   "sources": [
+    {
+     "url": "https://batdongsanindex.com/tien-do-xay-dung-vinhomes-co-loa-tai-dong-anh/",
+     "says": "Central lake and Wonderland park in use from 30/4/2025",
+     "date": "2026-02-27"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1446455177",
+     "says": "Hồ Kim Quy",
+     "date": "2025-12-13"
+    },
+    {
+     "url": "https://www.openstreetmap.org/relation/21642851",
+     "says": "Hồ Trung Tâm",
+     "date": "2026-10-13"
+    }
+   ]
+  },
+  {
+   "item": "Neighbourhood parks of Tinh Hoa: Swan Park, Rose Park, Pearl Park",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "cat": "park",
+    "status": "open (built; opening notice not found)",
+    "parks": [
+     {
+      "name": "Công viên Thiên Nga (Swan Park)",
+      "osm": "w1446455181",
+      "lat": 21.09783,
+      "lon": 105.85426,
+      "area_m2": 9988,
+      "sport": "tennis, basketball, volleyball"
+     },
+     {
+      "name": "Công viên Hoa Hồng (Rose Park)",
+      "osm": "w1446455180",
+      "lat": 21.09539,
+      "lon": 105.85652,
+      "area_m2": 10086,
+      "sport": "tennis, basketball, volleyball"
+     },
+     {
+      "name": "Công viên Ngọc Trai (Pearl Park)",
+      "osm": "w1446781469",
+      "lat": 21.0916,
+      "lon": 105.8545,
+      "area_m2": 6158,
+      "sport": "badminton, volleyball, basketball (project site)"
+     }
+    ],
+    "opening": "not found",
+    "photo_url": "https://duanvinhomes.vn/assets/img/bai-viet/tien-ich-vinhomes-global-gate-3.webp",
+    "photo_local": "(tệp tạm) check-amen/img/ti3.jpg (aerial captioned 9/2025: finished park with pool, courts and playground; which park is not stated)"
+   },
+   "reason": "Pool water shows in Swan and Rose on 23/11/2025 and in all three parks on 10/08 and 28/11/2026. duanvinhomes.vn says the inner playgrounds and pools formed with the 2025 handovers.",
+   "sources": [
+    {
+     "url": "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/",
+     "says": "Describes the three Tinh Hoa parks, pools and sports courts",
+     "date": "2024-11-09"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/",
+     "says": "Inner playgrounds and pools formed together with the handovers from mid-2025",
+     "date": "2026-10-26"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1446455181",
+     "says": "Công Viên Thiên Nga",
+     "date": "2026-01-21"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1446455180",
+     "says": "Công Viên Hoa Hồng",
+     "date": "2026-01-05"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1446781469",
+     "says": "Công Viên Ngọc Trai",
+     "date": "2026-01-05"
+    }
+   ]
+  },
+  {
+   "item": "Neighbourhood parks of Thịnh Vượng: Boutique Park, Royal Park, Rainbow Park",
+   "verdict": "confirmed",
+   "confidence": "medium",
+   "facts": {
+    "cat": "park",
+    "status": "open (INFERRED: built by 8/2026 on satellite; opening not stated)",
+    "parks": [
+     {
+      "name": "Công viên Boutique Park",
+      "osm": "w1446967923",
+      "lat": 21.10077,
+      "lon": 105.85857,
+      "area_m2": 8740
+     },
+     {
+      "name": "Công viên Royal Park",
+      "osm": "w1453522513",
+      "lat": 21.09809,
+      "lon": 105.86041,
+      "area_m2": 9365
+     },
+     {
+      "name": "Công viên Rainbow Park",
+      "osm": "w1453524272",
+      "lat": 21.09788,
+      "lon": 105.86206,
+      "area_m2": 6729,
+      "sport": "plan legend: 2 tennis courts, 1 beach volleyball court, basketball practice; OSM also has pickleball"
+     }
+    ],
+    "plan_url": "https://duanvinhomes.vn/assets/img/bai-viet/phan-khu-thinh-vuong-vinhomes-global-gate.webp",
+    "plan_local": "(tệp tạm) check-amen/img/i_tv.jpg",
+    "opening": "not found"
+   },
+   "reason": "The labelled plan prints all three names at the OSM positions. Pool water shows in Boutique and Royal on 10/08 and 28/11/2026.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-thinh-vuong-vinhomes-global-gate/",
+     "says": "Three inner parks: Boutique, Royal, Rainbow",
+     "date": "2026-10-27"
+    },
+    {
+     "url": "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/",
+     "says": "Describes the three Thịnh Vượng parks",
+     "date": "2024-11-09"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1446967923",
+     "says": "Công Viên Boutique Park",
+     "date": "2026-01-21"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453522513",
+     "says": "Công Viên Royal Park",
+     "date": "2025-12-21"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453524272",
+     "says": "Công Viên Rainbow Park",
+     "date": "2025-12-12"
+    }
+   ]
+  },
+  {
+   "item": "Parks of Cát Tường: Indochine Park, Tropical Oasis Park",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "cat": "park",
+    "status": "built by 8/2026 (satellite); open INFERRED, no notice found",
+    "parks": [
+     {
+      "name": "Công viên Indochine Park (plan: 'The Indo Park'; Vinhomes Market: 'Indochina Park')",
+      "osm": "w1446967948",
+      "lat": 21.09053,
+      "lon": 105.86682,
+      "area_m2": 4890,
+      "sport": "1 badminton, 1 volleyball court (plan legend)"
+     },
+     {
+      "name": "Công viên Tropical Oasis Park",
+      "osm": "w1453735878",
+      "lat": 21.09252,
+      "lon": 105.875,
+      "area_m2": 12437,
+      "sport": "badminton, volleyball, basketball practice (plan legend)"
+     }
+    ],
+    "satellite": "Pool water visible in both on 10/08/2026 and 28/11/2026; Tropical was still earth on 23/11/2025",
+    "satellite_local": "(tệp tạm) check-amen/img/s3.png (rows 2–3)",
+    "plan_url": "https://duanvinhomes.vn/assets/img/bai-viet/phan-khu-cat-tuong-vinhomes-global-gate.webp",
+    "plan_local": "(tệp tạm) check-amen/img/i_ct.jpg",
+    "opening": "not found"
+   },
+   "reason": "The earlier 'status unknown' relied on June 2025 imagery. Newer satellite dates show both parks laid out with pools, and the labelled plan confirms both.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-cat-tuong-vinhomes-global-gate/",
+     "says": "Two inner parks, The Indo Park and Tropical Oasis Park",
+     "date": "2026-10-27"
+    },
+    {
+     "url": "https://market.vinhomes.vn/du-an/vinhomes-global-gate",
+     "says": "Amenity list includes Swan, Boutique, Indochina and Wonderland parks",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1446967948",
+     "says": "Công Viên The Indochine Park",
+     "date": "2025-11-25"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453735878",
+     "says": "Công Viên Tropical Oasis Park",
+     "date": "2026-08-27"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Ven Hồ (two lakeside parks) – ADDED",
+   "verdict": "include",
+   "confidence": "medium",
+   "facts": {
+    "cat": "park",
+    "status": "unknown (mapped on OSM as existing; opening not found)",
+    "parks": [
+     {
+      "osm": "w1446967932",
+      "lat": 21.09561,
+      "lon": 105.86178,
+      "area_m2": 18005
+     },
+     {
+      "osm": "w1458358677",
+      "lat": 21.09671,
+      "lon": 105.86311,
+      "area_m2": 4810
+     }
+    ],
+    "note_vi": "Công viên ven hồ phía đông đường Trường Sa. Tên theo OpenStreetMap.",
+    "osmNames": [
+     "Công Viên Ven Hồ"
+    ]
+   },
+   "reason": "Missing from the earlier list. The developer's Thịnh Vượng site plan shows green strips around the eastern lake at this position. The name is from OSM only.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1446967932",
+     "says": "leisure=park, Công Viên Ven Hồ",
+     "date": "2026-08-27"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1458358677",
+     "says": "leisure=park, Công Viên Ven Hồ",
+     "date": "2025-12-13"
+    }
+   ]
+  },
+  {
+   "item": "Công viên Nỏ Thần",
+   "verdict": "confirmed",
+   "confidence": "low",
+   "facts": {
+    "cat": "park",
+    "status": "unknown (INFERRED open, from OSM only)",
+    "osm": "w1454600982",
+    "lat": 21.08821,
+    "lon": 105.86478,
+    "area_m2": 6909,
+    "note_vi": "Tên theo OpenStreetMap. Trong khuôn viên Trung tâm Triển lãm Việt Nam.",
+    "osmNames": [
+     "Công viên Nỏ Thần"
+    ]
+   },
+   "reason": "I found no second source for the name. It lies in the VEC grounds. Confidence lowered.",
+   "sources": [
+    {
+     "url": "https://www.openstreetmap.org/way/1454600982",
+     "says": "leisure=park, Công viên Nỏ Thần",
+     "date": "2025-12-12"
+    }
+   ]
+  },
+  {
+   "item": "Outdoor pools in the neighbourhood parks",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "cat": "pool",
+    "status": "built; current operation and hours not found",
+    "pools": [
+     {
+      "name": "Bể bơi Thiên Nga",
+      "osm": "w1456515542",
+      "lat": 21.09778,
+      "lon": 105.85431
+     },
+     {
+      "name": "Bể bơi Hoa Hồng",
+      "osm": "w1456450438",
+      "lat": 21.09521,
+      "lon": 105.85671
+     },
+     {
+      "name": "Bể bơi Ngọc Trai",
+      "osm": "w1456652590",
+      "lat": 21.0917,
+      "lon": 105.85459
+     },
+     {
+      "name": "Bể bơi Royal Park",
+      "osm": "w1458128916",
+      "lat": 21.09827,
+      "lon": 105.8606
+     },
+     {
+      "name": "Bể bơi Boutique Park",
+      "osm": "w1448012436",
+      "lat": 21.10061,
+      "lon": 105.85831
+     },
+     {
+      "name": "Bể bơi Indochine Park",
+      "osm": "not mapped",
+      "lat": 21.0905,
+      "lon": 105.8668,
+      "accuracy_m": "about 10 (blue pixels on Sentinel-2)"
+     },
+     {
+      "name": "Bể bơi Tropical Oasis Park",
+      "osm": "not mapped",
+      "lat": 21.0924,
+      "lon": 105.8751,
+      "accuracy_m": "about 10 (blue pixels on Sentinel-2)"
+     }
+    ],
+    "tropical_pool_size": "plan legend: adult pool about 510 m² and children's pool about 120 m² (small print)",
+    "note_vi": "Bể ngoài trời trong công viên của phân khu; chưa tìm thấy giờ mở cửa.",
+    "none_at": "Rainbow Park"
+   },
+   "reason": "Two pools added. The same satellite method places the five OSM pools within a few metres of their mapped positions, so the two new points are reasonable.",
+   "sources": [
+    {
+     "url": "https://vinhomesland.vn/cong-vien-vinhomes-global-gate/",
+     "says": "Names the pools park by park; Rainbow Park has no outdoor pool",
+     "date": "2024-11-09"
+    },
+    {
+     "url": "https://duanvinhomes.vn/assets/img/bai-viet/phan-khu-cat-tuong-vinhomes-global-gate.webp",
+     "says": "Plan legend lists adult and children's pools in both Cát Tường parks",
+     "date": "in article of 2026-10-27"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1456515542",
+     "says": "leisure=swimming_pool",
+     "date": "2025-12-06"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1456450438",
+     "says": "leisure=swimming_pool",
+     "date": "2026-01-06"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1456652590",
+     "says": "leisure=swimming_pool",
+     "date": "2025-12-07"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1458128916",
+     "says": "leisure=swimming_pool",
+     "date": "2025-12-12"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1448012436",
+     "says": "leisure=swimming_pool",
+     "date": "2026-05-24"
+    }
+   ]
+  },
+  {
+   "item": "Trung tâm Triển lãm Việt Nam (VEC)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "official_name": "Trung tâm Triển lãm Việt Nam – Vietnam Exposition Center (also Trung tâm Hội chợ Triển lãm Quốc gia, The Grand Expo)",
+    "cat": "no matching category in amenities.json; needs a new one or a plain label",
+    "status": "open",
+    "opened": "2025-08-19",
+    "osm": {
+     "main hall": "w1474567161",
+     "hall A": "w1446455176",
+     "whole site": "w1453848895"
+    },
+    "lat": 21.08649,
+    "lon": 105.86266,
+    "hall_A_lat_lon": [
+     21.08255,
+     105.86016
+    ],
+    "site_area_ha": 87.5,
+    "main_hall": "about 130,000 m² floor area, 56 m high (duanvinhomes.vn)",
+    "note_vi": "Khánh thành 19/8/2025. Trong khuôn viên có VinPalace Cổ Loa (w1446455175, 21.08114, 105.8615).",
+    "osmNames": [
+     "Trung tâm Triển lãm Việt Nam",
+     "Nhà Triển lãm khối A"
+    ]
+   },
+   "reason": "The official site was reopened: Đông Anh address, scale up to 90 ha, events on 09–10/01/2027 and later.",
+   "sources": [
+    {
+     "url": "https://vec.global/",
+     "says": "Address Đường cầu Tứ Liên, Đông Anh; next event 09–10/01/2027; up to 90 ha",
+     "date": "read 2026-12-22"
+    },
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/tien-ich-vinhomes-global-gate/",
+     "says": "Inaugurated 19/8/2025; VinPalace Cổ Loa 16,800 m²; main hall 56 m high",
+     "date": "2026-10-26"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1474567161",
+     "says": "amenity=exhibition_centre",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "item": "Nhà để xe nổi (four parking-building lots)",
+   "verdict": "corrected",
+   "confidence": "medium",
+   "facts": {
+    "cat": "parking",
+    "status": "construction",
+    "opening": "not found",
+    "lots": [
+     {
+      "osm": "w1453522514",
+      "lat": 21.09987,
+      "lon": 105.85738,
+      "osm_name_en": "Motorcycle Parking",
+      "edited": "2026-08-27",
+      "plan_label": "NHÀ ĐỂ XE (Thịnh Vượng plan)"
+     },
+     {
+      "osm": "w1453522515",
+      "lat": 21.09863,
+      "lon": 105.8558,
+      "osm_name_en": "Motorcycle Parking",
+      "edited": "2026-06-30",
+      "plan_label": "not checked: no labelled Tinh Hoa plan opened"
+     },
+     {
+      "osm": "w1453973737",
+      "lat": 21.0898,
+      "lon": 105.86587,
+      "osm_name_en": "Car Parking",
+      "edited": "2026-08-27",
+      "plan_label": "NHÀ ĐỂ XE (Cát Tường plan)"
+     },
+     {
+      "osm": "w1453973738",
+      "lat": 21.08858,
+      "lon": 105.867,
+      "osm_name_en": "Car Parking",
+      "edited": "2026-08-27",
+      "plan_label": "NHÀ ĐỂ XE (Cát Tường plan)"
+     }
+    ],
+    "plan_urls": [
+     "https://duanvinhomes.vn/assets/img/bai-viet/phan-khu-thinh-vuong-vinhomes-global-gate.webp",
+     "https://duanvinhomes.vn/assets/img/bai-viet/phan-khu-cat-tuong-vinhomes-global-gate.webp"
+    ],
+    "satellite": "Structures or large covers on all four lots on 28/11/2026",
+    "satellite_local": "(tệp tạm) check-amen/img/s2.png (rows 2–4) and s3.png (row 1)",
+    "note_vi": "Nhà để xe đang xây, theo sơ đồ phân khu và OpenStreetMap.",
+    "not_found": "Number of floors, places, operator"
+   },
+   "reason": "Stronger than before: the labelled plans print 'NHÀ ĐỂ XE' on three of the four lots, so only w1453522515 rests on OSM alone.",
+   "sources": [
+    {
+     "url": "https://duanvinhomes.vn/tin-tuc/phan-khu-cat-tuong-vinhomes-global-gate/",
+     "says": "Parking buildings along the Trường Sa axis on the plan",
+     "date": "2026-10-27"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453522514",
+     "says": "construction, Nhà để xe",
+     "date": "2026-08-27"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1453973737",
+     "says": "construction, Nhà để xe / Car Parking",
+     "date": "2026-08-27"
+    }
+   ]
+  },
+  {
+   "item": "VEC open-air car parks",
+   "verdict": "exclude",
+   "confidence": "medium",
+   "facts": {
+    "osm": [
+     "w1446455170",
+     "w1446781454",
+     "w1455718140",
+     "w1455718142",
+     "w1446455169"
+    ],
+    "note": "Surface parking, not buildings; P1, P5, P6 for cars. duanvinhomes.vn states over 18 ha for about 10,000 vehicles."
+   },
+   "reason": "Confirmed exclusion: the project's 'parking' category is for multi-storey parking buildings.",
+   "sources": [
+    {
+     "url": "https://market.vinhomes.vn/blog/cach-di-chuyen-den-trung-tam-trien-lam-viet-nam-vec",
+     "says": "Cars use P1, P5, P6; motorbikes use the lot opposite the VinBus depot via Gate 3",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "item": "VinBus routes 43 and E10, Depot VinBus Cổ Loa",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "cat": "no matching category (bus)",
+    "status": "open",
+    "route_43_opened": "2025-06-05",
+    "route_43_hours": "5:00–21:00 daily at opening",
+    "depot": {
+     "osm": "w1517298258",
+     "lat": 21.08867,
+     "lon": 105.85944,
+     "name_source": "OSM"
+    },
+    "stops_on_Truong_Sa": [
+     "n12887824217 (21.09216,105.86317)",
+     "n12887824218 (21.09802,105.85774)",
+     "n12887824221 (21.09781,105.85722)",
+     "n12887824222 (21.0922,105.8624)"
+    ],
+    "note_vi": "Tuyến 43 Kim Mã – Đông Anh và E10 Ocean Park – Nội Bài dừng ở Trung tâm Triển lãm Việt Nam.",
+    "warning": "Routes ending in TC are extra buses for big events, not regular lines"
+   },
+   "reason": "Both pages reopened and match; the Vinhomes Market guide is dated 13/11/2026.",
+   "sources": [
+    {
+     "url": "https://hanoimoi.vn/vinbus-khai-truong-tuyen-buyt-dien-so-43-kim-ma-trung-tam-trien-lam-quoc-gia-dong-anh-704546.html",
+     "says": "Route 43 opened; runs along Trường Sa and serves Vinhomes Global Gate",
+     "date": "2025-06-05"
+    },
+    {
+     "url": "https://market.vinhomes.vn/blog/cach-di-chuyen-den-trung-tam-trien-lam-viet-nam-vec",
+     "says": "Routes 43 and E10 stop at VEC; Depot VinBus by the gate",
+     "date": "2026-11-13"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1517298258",
+     "says": "Depot Vinbus Cổ Loa",
+     "date": "2026-05-20"
+    }
+   ]
+  },
+  {
+   "item": "Ga Cổ Loa (Hà Nội – Quảng Ninh high-speed railway)",
+   "verdict": "confirmed",
+   "confidence": "high",
+   "facts": {
+    "cat": "no matching category (rail station)",
+    "status": "construction (line under construction; progress of the station itself not found)",
+    "ground_breaking": "2026-04-12",
+    "opening": "2028 expected",
+    "osm": "w1499498156",
+    "lat": 21.09653,
+    "lon": 105.87896,
+    "area_ha": "35.58 stated for the station area; the OSM polygon measures 35.95",
+    "train_yard_ha": "6.12 (stated, separate)",
+    "distance_to_boundary_m": "adjoins the northeast edge (about 1)",
+    "older_version": "An earlier report (11/2025) gave 1.26 ha north of the Trường Sa junction",
+    "note_vi": "Ga đầu tuyến đường sắt tốc độ cao Hà Nội – Quảng Ninh, khởi công 12/4/2026, dự kiến 2028.",
+    "osmNames": [
+     "Ga Cổ Loa"
+    ],
+    "warning": "The polygon is the whole station area, not a building. The station building's position is not published in what I read."
+   },
+   "reason": "A new check supports the OSM site: Dân trí's stated 35.58 ha is within about 1% of the OSM polygon.",
+   "sources": [
+    {
+     "url": "https://dantri.com.vn/bat-dong-san/chi-tiet-5-nha-ga-tren-tuyen-duong-sat-56-ty-usd-qua-ha-noi-20260906014658538.htm",
+     "says": "Ga Cổ Loa in the VEC area, xã Đông Anh, about 35.58 ha; train yard about 6.12 ha",
+     "date": "2026-09-06"
+    },
+    {
+     "url": "https://hanoimoi.vn/khoi-cong-du-an-tuyen-duong-sat-toc-do-cao-ha-noi-quang-ninh-744511.html",
+     "says": "Line starts at ga Cổ Loa (VEC, Vinhomes Global Gate); operation in 2028",
+     "date": "2026-04-12"
+    },
+    {
+     "url": "https://dantri.com.vn/bat-dong-san/cap-nhat-tien-do-du-an-duong-sat-toc-do-cao-ha-noi-quang-ninh-20261221102918846.htm",
+     "says": "5 stations including Cổ Loa; works and land clearance under way; 2028",
+     "date": "2026-12-21"
+    },
+    {
+     "url": "https://cafef.vn/chi-tiet-ban-do-va-vi-tri-4-nha-ga-quan-trong-cua-tuyen-duong-sat-ha-noi-quang-ninh-do-vinspeed-trien-khai-188251103084830739.chn",
+     "says": "Earlier design: about 1.26 ha, planned link to metro line 4",
+     "date": "2025-11-03"
+    },
+    {
+     "url": "https://www.openstreetmap.org/way/1499498156",
+     "says": "construction=train_station, opening 2028",
+     "date": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "item": "Metro line 10 station 'Global Gate'",
+   "verdict": "confirmed",
+   "confidence": "low",
+   "facts": {
+    "cat": "no matching category (metro)",
+    "status": "line under construction; station name and position unconfirmed",
+    "ground_breaking": "2026-06-22 (whole line)",
+    "osm": "n14369630279",
+    "lat": 21.09459,
+    "lon": 105.87553,
+    "contradiction": "The developer's zone plans draw two station-like boxes marked 'G' on the Trường Sa axis (one between TP1 and TP4.1, one between TP4.3 and TP4.4), not at the OSM point. Reading them as metro stations is INFERRED; the line is not named.",
+    "plan_local": [
+     "(tệp tạm) imperia/maps/cat-tuong.png",
+     "(tệp tạm) imperia/maps/thinh-vuong.png"
+    ],
+    "recommendation": "Do not pin"
+   },
+   "reason": "The unsure conclusion holds and is reinforced: the only point is an OSM marker that asks not to be deleted because it marks the station and route.",
+   "sources": [
+    {
+     "url": "https://vnexpress.net/ha-noi-khoi-cong-5-tuyen-metro-hon-1-3-trieu-ty-dong-5088352.html",
+     "says": "Five lines started, including line 10 linking Đông Anh, Võ Chí Công and Times City",
+     "date": "2026-06-22"
+    },
+    {
+     "url": "https://cafebiz.vn/toan-canh-khu-vuc-tuyen-metro-hon-200000-ty-dong-se-di-qua-hang-loat-dai-do-thi-nhu-vinhomes-global-gate-starlake-tay-ho-tay-times-city-huong-loi-176260701112247065.chn",
+     "says": "Cổ Loa is the starting point of line 10",
+     "date": "2026-07-01"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/14369630279",
+     "says": "construction station Global Gate; note says it marks station position and route direction",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "item": "Eurowindow River Park (WinMart, kindergarten, pool)",
+   "verdict": "exclude",
+   "confidence": "high",
+   "facts": {
+    "distance_to_boundary_m": "about 800–990 (towers Park 4, Park 2, Park 1), from the earlier result; not re-measured",
+    "winmart": "OSM node 12473015244 'WinMart, Hầm B1, Eurowindow River Park' at 21.07803, 105.87476; WinMart+ node 12473015243 at Park 2. This is probably the WinMart Đông Hội opened on 9/12/2022 (INFERRED)."
+   },
+   "reason": "Confirmed exclusion as beyond the 500 m limit. The WinMart can now be tied to the B1 level through OSM.",
+   "sources": [
+    {
+     "url": "https://bnews.vn/wincommerce-khai-truong-sieu-thi-winmart-dau-tien-tai-huyen-dong-anh-ha-noi/271631.html",
+     "says": "WinMart opened 9/12/2022 in xã Đông Hội",
+     "date": "2022-12-12"
+    },
+    {
+     "url": "https://www.openstreetmap.org/node/12473015244",
+     "says": "WinMart, basement B1, Eurowindow River Park",
+     "date": "2025-01-04"
+    }
+   ]
+  }
+ ]
+}

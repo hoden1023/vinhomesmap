@@ -1,4 +1,4 @@
-// Nút ⓘ ở góc trên bên phải của trang chính: liên hệ, đặt quảng cáo và mã QR ủng hộ.
+// Nút ⓘ ở góc trên bên phải của trang chính: liên hệ và mã QR ủng hộ.
 // Muốn đổi email, tài khoản hay ảnh QR thì chỉ cần sửa OWNER (ảnh nằm trong public/about/).
 const OWNER = {
   email: 'tuananhnguyen.bka@gmail.com',
@@ -15,7 +15,7 @@ const HTML = `
     <p>Bản đồ 3D giúp xem trước cảnh nhìn từ từng tầng, từng căn hộ. Đây là trang cá nhân, không phải trang chính thức của Vinhomes; số liệu chỉ để tham khảo.</p>
     <section>
       <h3>Liên hệ</h3>
-      <p>Bạn muốn liên hệ, góp ý hoặc đặt quảng cáo? Hãy gửi email tới <a href="${mailto(`Liên hệ từ ${SITE}`)}" title="Bấm để gửi email">${OWNER.email}</a></p>
+      <p>Bạn muốn liên hệ hoặc góp ý? Hãy gửi email tới <a href="${mailto(`Liên hệ từ ${SITE}`)}" title="Bấm để gửi email">${OWNER.email}</a></p>
     </section>
     <section>
       <h3>Ủng hộ trang</h3>

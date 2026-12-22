@@ -95,22 +95,25 @@ export function buildWorld(data, scene) {
     scene.add(m);
   }
 
-  // ranh giới khu đô thị
-  const bRing = toRing(data.boundary);
-  const bPts = bRing.concat([bRing[0]]).map((p) => new THREE.Vector3(p[0], 0.5, -p[1]));
-  const boundary = new THREE.Line(new THREE.BufferGeometry().setFromPoints(bPts), new THREE.LineDashedMaterial({ color: '#0b7285', dashSize: 18, gapSize: 12, depthTest: false, depthWrite: false }));
-  boundary.computeLineDistances(); boundary.renderOrder = 9;
-  scene.add(boundary);
-  world.boundary = boundary;
+  // ranh giới khu đô thị (bản đồ chung của hai khu sát nhau có hai đường)
+  world.boundary = new THREE.Group();
+  for (const flat of data.boundaries || [data.boundary]) {
+    const ring = toRing(flat), pts = ring.concat([ring[0]]).map((p) => new THREE.Vector3(p[0], 0.5, -p[1]));
+    const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({ color: '#0b7285', dashSize: 18, gapSize: 12, depthTest: false, depthWrite: false }));
+    line.computeLineDistances(); line.renderOrder = 9;
+    world.boundary.add(line);
+  }
+  scene.add(world.boundary);
 
   // ---------- Nhà thấp tầng (gộp một lưới) ----------
   const lowB = new MeshBuilder();
   const WALL_IN = ['#efe8da', '#f3eee4', '#e9e1d2', '#f5f1ea'], ROOF_IN = ['#b5694c', '#a85f48', '#6f7985', '#c07a5a', '#8b8f96'];
   const WALL_OUT = ['#e6dfd0', '#ddd6c8', '#ece6da', '#d9d4ca', '#e2d8c4'], ROOF_OUT = ['#b8705a', '#a9aaad', '#c3b59b', '#8fa3b5', '#a8644e', '#bdbdbd'];
-  data.low.forEach(([flat, h, minH, inOcp], i) => {
+  const WHITE = ['#e6eaec'], WHITE_ROOF = ['#f3f5f6']; // công trình lớn mái trắng (nhà triển lãm)
+  data.low.forEach(([flat, h, minH, inOcp, white], i) => {
     const ring = toRing(flat);
     const r1 = hash01(i), r2 = hash01(i + 0.5);
-    const walls = inOcp ? WALL_IN : WALL_OUT, roofs = inOcp ? ROOF_IN : ROOF_OUT;
+    const walls = white ? WHITE : inOcp ? WALL_IN : WALL_OUT, roofs = white ? WHITE_ROOF : inOcp ? ROOF_IN : ROOF_OUT;
     lowB.addWalls(ring, minH, h, walls[Math.floor(r1 * walls.length)]);
     lowB.addPolygon(ring, null, h, roofs[Math.floor(r2 * roofs.length)]);
   });

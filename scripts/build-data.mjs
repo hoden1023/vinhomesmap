@@ -5,9 +5,10 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fillRows } from './fill-rows.mjs';
+import { mergeAreas } from './merge-areas.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const AREAS = JSON.parse(readFileSync(resolve(ROOT, 'data/areas.json'), 'utf8')).areas;
+const { areas: AREAS, merged: MERGED = {} } = JSON.parse(readFileSync(resolve(ROOT, 'data/areas.json'), 'utf8'));
 const readJson = (path, fallback) => (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : fallback);
 const APT = { floorH: 3.3, groundH: 4.5, roofH: 3.5 }; // chung cư: tầng điển hình / tầng 1 / tum mái
 
@@ -18,9 +19,20 @@ for (const key of keys) {
   console.log(`\n===== ${key}: ${AREAS[key].title} =====`);
   buildArea(key, AREAS[key]);
 }
+// bản đồ chung của các khu sát nhau: ghép lại mỗi khi một khu thành phần vừa dựng
+const mergedOf = {}; // khoá khu → khoá bản đồ chung
+for (const [key, m] of Object.entries(MERGED)) {
+  const files = m.parts.map((k) => resolve(ROOT, `public/data/${k}.json`));
+  if (!files.every(existsSync)) { console.warn(`[${key}] chưa đủ dữ liệu của ${m.parts.join(', ')} nên chưa ghép được`); continue; }
+  for (const k of m.parts) mergedOf[k] = key;
+  if (!m.parts.some((k) => keys.includes(k)) && existsSync(resolve(ROOT, `public/data/${key}.json`))) continue;
+  const out = mergeAreas(key, m, m.parts.map((k, i) => ({ key: k, area: AREAS[k], data: JSON.parse(readFileSync(files[i], 'utf8')) })));
+  writeFileSync(resolve(ROOT, `public/data/${key}.json`), JSON.stringify(out));
+  console.log(`\n===== ${key}: ${m.title} (ghép ${m.parts.join(' + ')}) =====\ntowers ${out.towers.length} (trong khu: ${out.towers.filter((t) => t.inOCP).length}), thấp tầng ${out.low.length}, vùng ${out.areas.length}, đường ${out.roads.length}, kênh ${out.streams.length}, cây ${out.trees.length / 2}, nhãn ${out.labels.length}, tiện ích ${out.amenities.length}, ${(JSON.stringify(out).length / 1024).toFixed(0)} KB`);
+}
 // danh mục khu cho nút chuyển khu trên trang: chỉ gồm những khu đã dựng xong
 const built = Object.entries(AREAS).filter(([k]) => existsSync(resolve(ROOT, `public/data/${k}.json`)));
-writeFileSync(resolve(ROOT, 'public/data/areas.json'), JSON.stringify(built.map(([key, a]) => ({ key, name: a.title, short: a.short, place: a.place }))));
+writeFileSync(resolve(ROOT, 'public/data/areas.json'), JSON.stringify(built.map(([key, a]) => ({ key, name: a.title, short: a.short, place: a.place, ...(mergedOf[key] ? { file: mergedOf[key] } : {}) }))));
 console.log('\n→ public/data/areas.json:', built.map(([k]) => k).join(', '));
 
 function buildArea(KEY, AREA) {
@@ -259,7 +271,7 @@ for (const b of outlines) {
   const cls = classify(t.name || null, within, t.building);
   if (fix?.ring) {
     // OSM vẽ gộp cả khối đế: khối đế thành công trình thấp, tòa dùng đường viền riêng của phần tháp
-    low.push([flat(b.outer), PODIUM_H, 0, within ? 1 : 0]);
+    if (fix.podium !== false) low.push([flat(b.outer), PODIUM_H, 0, within ? 1 : 0]);
     b.outer = cleanRing(fix.ring.map(([lat, lon]) => proj(lat, lon))); b.c = centroid(b.outer); b.bbox = bboxOf(b.outer);
   }
   const name = fix?.name || cls.name || null;
@@ -317,7 +329,15 @@ for (const b of outlines) {
     for (const p of b.parts) low.push([flat(p.outer), r1(lowHeight({ ...p.tags, building: t.building }, p.id, p.c)), r1(num(p.tags.min_height) ?? 0), within ? 1 : 0]);
     continue;
   }
-  low.push([flat(b.outer), r1(lowHeight(t, b.id, b.c)), 0, within ? 1 : 0]);
+  if (fix?.dome) { // mái vòm: xếp nhiều lớp thu nhỏ dần về tâm theo chỏm cầu
+    const { h, eave, steps = 20 } = fix.dome;
+    for (let i = 0; i <= steps; i++) {
+      const y = i / steps, k = i === steps ? 0.12 : Math.sqrt(1 - y * y), top = eave + (h - eave) * (i === steps ? 1 : (i + 1) / (steps + 1));
+      low.push([flat(b.outer.map(([px, py]) => [r1(b.c[0] + (px - b.c[0]) * k), r1(b.c[1] + (py - b.c[1]) * k)])), r1(top), i ? r1(eave + (h - eave) * (i / (steps + 1))) : 0, within ? 1 : 0, 1]);
+    }
+    continue;
+  }
+  low.push([flat(b.outer), r1(fix?.height ?? lowHeight(t, b.id, b.c)), 0, within ? 1 : 0, ...(fix?.height ? [1] : [])]); // số 1 cuối = mái trắng
 }
 for (const p of parts.filter((p) => p.orphan)) low.push([flat(p.outer), r1(lowHeight(p.tags, p.id, p.c)), r1(num(p.tags.min_height) ?? 0), inOCP(p.c) ? 1 : 0]);
 
@@ -349,7 +369,7 @@ for (const pj of EXTRA.projects) {
     extraRings.push({ ring, bbox: bboxOf(ring) });
     towers.push({
       id: 'x-' + (pj.group + '-' + tw.code).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-'),
-      name: tw.name, code: tw.code, ...(tw.alt && { alt: tw.alt }), group: pj.group, kind: 'construction',
+      name: tw.name, code: tw.code, ...(tw.alt && { alt: tw.alt }), ...(tw.aka && { aka: tw.aka }), ...(tw.prefix && { prefix: tw.prefix }), ...(tw.floor15A && { floor15A: tw.floor15A }), group: pj.group, kind: 'construction',
       inOCP: true, levels: tw.levels, levelsSource: tw.source, levelsRef: pj.levelsRef, levelsRange: null, levelsNote: tw.note || null, osmLevels: null,
       height: r1(height), heightSource: 'computed', floorH, floorHSource: gov?.floorH ? gov.floorHSource : 'default', floorHRef: srcRef(gov?.floorHRef), floorHNote: gov?.floorHNote || null,
       clearH: gov?.clearH ?? null, basements: gov?.basements ?? null, groundH, roofH: APT.roofH,
@@ -430,7 +450,7 @@ for (const t of towers) {
   if (fp.cal) t.planCal = fp.cal;
   t.plansPage = fp.page || null;
   const un = UNITS[t.code];
-  if (un) t.units = { sheet: un.sheet, list: un.units, ...(un.floors ? { floors: un.floors } : {}), ...(un.missing ? { missing: un.missing } : {}) }; // floors: các tầng cùng bố trí căn khi tòa có nhiều tờ cho từng dải tầng
+  if (un) t.units = { sheet: un.sheet, list: un.units, ...(un.floors ? { floors: un.floors } : {}), ...(un.missing ? { missing: un.missing } : {}), ...(un.more ? { more: un.more.map(({ units, ...m }) => ({ ...m, ...(units ? { list: units } : {}) })) } : {}) }; // floors: các tầng cùng bố trí căn khi tòa có nhiều tờ cho từng dải tầng
   nPlans++;
 }
 const groupPlans = {};
@@ -476,7 +496,7 @@ for (const p of collectPolygons((t) => AREA_CLASS(t) != null)) {
   const a = Math.abs(ringArea(p.outer));
   if (a < 8) continue;
   areas.push({ c: cls, r: flat(p.outer), h: p.holes.map(flat), a: Math.round(a) });
-  const name = p.tags.name;
+  const name = AREA.labelNames?.[p.id] ?? p.tags.name; // labelNames: sửa nhãn OSM đặt sai chỗ (chuỗi rỗng = không hiện)
   if (!name || seenLabel.has(name)) continue;
   const c = centroid(p.outer);
   if (cls === 'water' && a > 8000) { labels.push({ t: 'water', name, p: [r1(c[0]), r1(c[1])], a: Math.round(a) }); seenLabel.add(name); }

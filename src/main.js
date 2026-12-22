@@ -11,8 +11,9 @@ import { ZoomView } from './zoomview.js';
 import { initPlanImages, setPlanSrc, planFallback, planSavedDate } from './planimg.js';
 import { Finder } from './finderui.js';
 import { EasyMode } from './easy.js';
-import { parseUnitCode, unitCodeText, plainType, unitHint } from './unitcode.js';
+import { parseUnitCode, unitCodeText, plainType, unitHint, strip } from './unitcode.js';
 import { unitsOf, midFloor } from './units.js';
+import { AreaScope } from './areas.js';
 import { initAbout } from './about.js';
 import { AMEN, amenTitle, amenDist, nearAmenities, fmtDist, walkMin, toLatLon } from './amenities.js';
 import { floorElevation, compassName, facadeDirections, COMPASS, COMPASS_SHORT } from './geo.js';
@@ -42,24 +43,30 @@ async function init() {
   const areas = await fetch('./data/areas.json', { cache: 'no-cache' }).then((r) => r.json()).then((l) => (Array.isArray(l) ? l : []), () => []);
   let areaKey = wantedArea();
   if (!areas.some((a) => a.key === areaKey)) areaKey = DEFAULT_AREA;
-  const res = await fetch(`./data/${areaKey}.json`, { cache: 'no-cache' }); // luôn hỏi lại máy chủ: dữ liệu dựng lại là thấy ngay, chưa đổi thì vẫn dùng bản đã lưu
+  const res = await fetch(`./data/${areas.find((a) => a.key === areaKey)?.file || areaKey}.json`, { cache: 'no-cache' }); // luôn hỏi lại máy chủ: dữ liệu dựng lại là thấy ngay, chưa đổi thì vẫn dùng bản đã lưu
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const data = await res.json();
   initPlanImages(data.meta);
   setGroups(data.meta.groups);
   setSunSite(data.meta.center);
-  if (data.meta.home) { HOME.pos.fromArray(data.meta.home.pos); HOME.target.fromArray(data.meta.home.target); }
+  // hai khu sát nhau (Ocean Park 2, 3) dùng chung một bản đồ: mỗi khu vẫn một nút, một địa chỉ, một góc nhìn mở đầu
+  const scope = new AreaScope(data, areaKey);
+  const setHome = (h) => { if (h) { HOME.pos.fromArray(h.pos); HOME.target.fromArray(h.target); } };
+  setHome(scope.part()?.home || data.meta.home);
   const hasUnits = data.towers.some((t) => t.units); // khu chưa có dữ liệu căn thì ẩn phần lọc loại căn / tìm theo mã căn
   // địa chỉ luôn mang ?khu=… để tải lại, bấm Quay lại hay gửi link đi vẫn đúng khu (khu đã nhớ của người nhận không ghi đè)
-  const areaQuery = areas.length > 1 ? '?khu=' + areaKey : '';
-  if (areaQuery && new URLSearchParams(location.search).get('khu') !== areaKey) {
-    const q = new URLSearchParams(location.search); q.set('khu', areaKey);
-    history.replaceState(null, '', location.pathname + '?' + q.toString().replace(/=(?=&|$)/g, '') + location.hash);
-  }
+  const areaQuery = (key = scope.focus) => (areas.length > 1 ? '?khu=' + key : '');
+  /** Phần ?… của địa chỉ hiện tại, với khu là `key`. */
+  const searchWith = (key) => { if (areas.length < 2) return location.search; const q = new URLSearchParams(location.search); q.set('khu', key); return '?' + q.toString().replace(/=(?=&|$)/g, ''); };
+  if (new URLSearchParams(location.search).get('khu') !== areaKey) history.replaceState(null, '', location.pathname + searchWith(areaKey) + location.hash);
+  // Link ghi khu của tòa, và x, y theo gốc toạ độ riêng của khu đó: link cũ (lúc mỗi khu còn một bản đồ) và link mới là một.
+  const linkArea = (t) => t?.khu || scope.focus;
+  const originOf = (key) => scope.part(key)?.origin || [0, 0];
   /** Chuyển sang khu khác: nhớ lựa chọn rồi tải lại trang với dữ liệu khu đó (giữ ?de-dung / ?nang-cao nếu link đang ép chế độ). */
   const switchArea = (key) => {
-    if (key === areaKey) return;
+    if (key === areaKey && !scope.parts) return;
     try { localStorage.setItem(AREA_KEY, key); } catch { /* không lưu được thì thôi */ }
+    if (scope.has(key)) { focusArea(key); return; } // khu nằm ngay trên bản đồ này: bay tới, không tải lại
     const q = new URLSearchParams(location.search), keep = ['de-dung', 'nang-cao'].filter((k) => q.has(k));
     keep.unshift('khu=' + key);
     $('#loading').textContent = 'Đang tải khu ' + (areas.find((a) => a.key === key)?.short || key) + '…';
@@ -67,27 +74,40 @@ async function init() {
     location.assign(location.pathname + (keep.length ? '?' + keep.join('&') : ''));
   };
   addEventListener('pageshow', (ev) => { if (ev.persisted) $('#loading').classList.add('done'); }); // bấm Quay lại: trang lấy từ bộ nhớ, bỏ màn “Đang tải khu…”
-  document.title = `${data.meta.name} – Bản đồ 3D & view theo tầng | Tìm nhà Vinhomes`;
+  const areaTitle = () => { document.title = `${scope.part()?.name || data.meta.name} – Bản đồ 3D & view theo tầng | Tìm nhà Vinhomes`; };
+  areaTitle();
   // mỗi khu là một trang riêng với Google; các tham số khác (chế độ xem, tòa, tầng) không tạo trang mới. Khớp với public/sitemap.xml
-  $('meta[name=description]').content = `Bản đồ 3D ${data.meta.name} (${data.meta.place}): xem trước cảnh nhìn từ từng tầng, từng căn hộ, mặt bằng tầng, lọc theo hướng và số phòng ngủ.`;
+  $('meta[name=description]').content = `Bản đồ 3D ${scope.part()?.name || data.meta.name} (${data.meta.place}): xem trước cảnh nhìn từ từng tầng, từng căn hộ, mặt bằng tầng, lọc theo hướng và số phòng ngủ.`;
   document.head.append(Object.assign(document.createElement('link'), { rel: 'canonical', href: `https://timnhavinhomes.com/${areaKey === DEFAULT_AREA ? '' : `?khu=${areaKey}`}` }));
   $('#area-title').textContent = data.meta.name;
   $('#area-place').textContent = `Bản đồ 3D · ${data.meta.place}`;
   $('#ez-area').textContent = data.meta.name;
+  const areaBtns = new Map();
   if (areas.length > 1) {
     const box = $('#area-switch');
     for (const a of areas) {
       const b = document.createElement('button');
       b.type = 'button'; b.textContent = a.short; b.title = `${a.name} (${a.place})`;
-      b.classList.toggle('on', a.key === areaKey); b.setAttribute('aria-pressed', a.key === areaKey);
       b.addEventListener('click', () => switchArea(a.key));
+      areaBtns.set(a.key, b);
       box.append(b);
     }
     box.hidden = false;
   }
-  if (hasUnits) {
-    $('#search').placeholder = `Tìm tòa hoặc mã căn: ${data.meta.unitExample}…`;
-    $('#search').title = `Gõ tên tòa để lọc danh sách, hoặc mã căn (tòa + tầng + số căn, ví dụ ${data.meta.unitExample}) để xem view từ đúng căn đó`;
+  /** Nút khu đang xem sáng đậm; khu còn lại trên cùng bản đồ sáng nhạt khi đang tìm ở cả hai khu. */
+  const paintAreaBtns = () => { for (const [k, b] of areaBtns) { b.classList.toggle('on', k === scope.focus); b.classList.toggle('also', k !== scope.focus && scope.has(k) && scope.both); b.setAttribute('aria-pressed', k === scope.focus); } };
+  const searchHint = () => {
+    if (!hasUnits) return;
+    const ex = scope.searchData.meta.unitExample;
+    $('#search').placeholder = `Tìm tòa hoặc mã căn: ${ex}…`;
+    $('#search').title = `Gõ tên tòa để lọc danh sách, hoặc mã căn (tòa + tầng + số căn, ví dụ ${ex}) để xem view từ đúng căn đó`;
+  };
+  paintAreaBtns(); searchHint();
+  if (scope.parts) {
+    $('#area-both').hidden = false;
+    $('#area-both span').textContent = `Tìm ở cả ${data.meta.short}`;
+    $('#tg-both').checked = scope.both;
+    $('#tg-both').addEventListener('change', (e) => setBothAreas(e.target.checked));
   }
   { // dòng ghi nguồn: chỉ nêu những nguồn khu này thật sự dùng
     const inside = data.towers.filter(searchable), published = inside.filter((t) => t.levelsSource === 'official' || t.levelsSource === 'web').length;
@@ -186,6 +206,8 @@ async function init() {
     const sum = document.createElement('summary');
     const dot = document.createElement('span'); dot.className = 'dot'; dot.style.setProperty('--c', GROUP_COLOR[g]);
     const nm = document.createElement('span'); nm.textContent = g;
+    const area = list[0].info.khu;
+    if (area) { const tg = document.createElement('small'); tg.className = 'area-tag'; tg.textContent = scope.part(area).short; nm.append(tg); det.dataset.area = area; }
     const ct = document.createElement('span'); ct.className = 'count'; ct.textContent = `${list.length} tòa`;
     sum.append(dot, nm, ct);
     const grid = document.createElement('div');
@@ -196,7 +218,7 @@ async function init() {
       b.textContent = e.info.code && e.info.code !== '—' ? e.info.code : e.info.name;
       const s = document.createElement('small'); s.textContent = e.info.alt || `${e.info.levels} tầng`; if (e.info.alt) b.title = `${e.info.name} · ${e.info.levels} tầng`;
       b.append(s);
-      b.dataset.q = `${e.info.name} ${e.info.code} ${g}`.toLowerCase();
+      b.dataset.q = strip(`${e.info.name} ${e.info.code} ${g}`); if (e.info.khu) b.dataset.area = e.info.khu;
       b.addEventListener('click', () => select(e, { fly: true }));
       grid.append(b);
       listButtons.set(e, b);
@@ -207,14 +229,17 @@ async function init() {
   // Gõ mã căn (ZR2.1409, "zr2 14 09"…) vào ô tìm: hiện nút xem view căn đó ngay trên danh sách, Enter cũng mở.
   // Mã gõ chưa đúng thì hiện lời giải thích và các gợi ý bấm được (unitcode.js).
   let unitHit = null;
+  const findUnit = (text) => parseUnitCode(data, text, scope);
   const openUnitHit = () => { $('#search').value = unitHit.code; showUnit(unitHit); };
   const pickUnitHint = (sg) => { const inp = $('#search'); inp.value = sg.text; inp.dispatchEvent(new Event('input')); if (sg.full && unitHit?.ok) openUnitHit(); else inp.focus(); };
   $('#search').addEventListener('keydown', (e) => { if (e.key === 'Enter' && unitHit?.ok) openUnitHit(); });
   $('#search').addEventListener('input', (ev) => {
-    let q = ev.target.value.trim().toLowerCase();
-    unitHit = q && hasUnits ? parseUnitCode(data, q) : null;
+    const typed = ev.target.value.trim().toLowerCase();
+    let { area: inArea, text: q } = scope.split(typed); // "ocp3 s1": chỉ các tòa S1 của Ocean Park 3
+    inArea ||= scope.only;
+    unitHit = typed && hasUnits ? findUnit(typed) : null;
     // ô này trước hết để lọc tên tòa: chỉ coi là mã căn khi đọc được, hoặc khi đã gõ tới phần số tầng / số căn
-    const box = $('#unit-hit'), asCode = unitHit && (unitHit.ok || (unitHit.tower ? !unitHit.towerOnly : !unitHit.partial && /\d{3}/.test(q)));
+    const box = $('#unit-hit'), asCode = unitHit && (unitHit.ok || (unitHit.ask ? !unitHit.partial : unitHit.tower ? !unitHit.towerOnly : !unitHit.partial && /\d{3}/.test(q)));
     box.hidden = !asCode;
     if (asCode) {
       const kids = unitHint(unitHit, pickUnitHint);
@@ -222,15 +247,22 @@ async function init() {
       box.replaceChildren(...kids);
     }
     // danh sách bên dưới chỉ còn tòa của mã căn
-    const only = unitHit?.tower && (!unitHit.towerOnly || unitHit.byAlt) ? listButtons.get(world.byId.get(unitHit.tower.id)) : null;
+    const hitT = unitHit?.tower;
+    // tòa trùng mã ở hai khu, hoặc thuộc khu đang không tìm: chỉ đúng tòa đọc được, không lọc theo chữ của mã
+    const exact = hitT && ((hitT.dup && q !== hitT.code.toLowerCase()) || (inArea && hitT.khu && hitT.khu !== inArea));
+    const found = unitHit?.towers || (hitT && (!unitHit.towerOnly || unitHit.byAlt || exact) ? [hitT] : null);
+    const only = found && new Set(found.map((t) => listButtons.get(world.byId.get(t.id))));
     if (unitHit?.tower && !only) q = unitHit.tower.code.toLowerCase();
+    q = strip(q); let shown = 0;
     for (const det of listEl.children) {
       let any = false;
-      for (const b of det.querySelectorAll('button')) { const ok = only ? b === only : !q || b.dataset.q.includes(q); b.hidden = !ok; any ||= ok; }
+      for (const b of det.querySelectorAll('button')) { const ok = only ? only.has(b) : (!inArea || !b.dataset.area || b.dataset.area === inArea) && (!q || b.dataset.q.includes(q)); b.hidden = !ok; any ||= ok; shown += ok; }
       det.hidden = !any;
       if (q && any) det.open = true;
     }
+    if (!shown && box.hidden && unitHit && !unitHit.ok && unitHit.msg) { box.replaceChildren(...unitHint(unitHit, pickUnitHint)); box.hidden = false; } // danh sách trống thì nói vì sao
   });
+  if (scope.only) $('#search').dispatchEvent(new Event('input'));
   const narrow = window.matchMedia('(max-width: 760px)');
   if (narrow.matches) $('#sidebar').classList.add('collapsed');
   $('#sidebar-toggle').addEventListener('click', () => $('#sidebar').classList.toggle('collapsed'));
@@ -239,7 +271,7 @@ async function init() {
   const finder = new Finder({
     data, world, root: $('#pane-find'),
     onChange: () => { lastLabel = 0; },
-    onPick: showResult,
+    onPick: showResult, scope: () => scope.only,
   });
   /** Chọn tòa và tầng của một kết quả tìm kiếm; view = vào xem cảnh ngay tại điểm đứng của kết quả. */
   function showResult(r, view) {
@@ -282,6 +314,7 @@ async function init() {
     if (!keepFloor) floor = midFloor(t);
     floor = Math.min(floor, t.levels);
     renderInfo();
+    if (t.khu && scope.both) scope.setFocus(t.khu); // đang tìm ở cả hai khu: nút khu sáng theo tòa đang chọn
     if (fly) flyToTower(t);
     if (narrow.matches) $('#sidebar').classList.add('collapsed'); // màn hình hẹp: nhường chỗ cho bảng thông tin
     syncHash();
@@ -292,7 +325,7 @@ async function init() {
     $('#info').hidden = false;
     $('#info-dot').style.setProperty('--c', GROUP_COLOR[t.group]);
     $('#info-name').textContent = t.name;
-    $('#info-group').textContent = (t.area2 ? `Thuộc ${t.area2}, sát bên` : t.group + (t.inOCP ? '' : ` · ngoài ${data.meta.short}`)) + (t.planned ? ` · ${t.planned === true ? 'chưa mở bán' : t.planned}` : t.underConstruction ? (t.footprintSource === 'plan' ? ' · đang xây' : ' · đang xây (theo OSM)') : '');
+    $('#info-group').textContent = (t.area2 ? `Thuộc ${t.area2}, sát bên` : t.group + (t.khu ? ` · ${scope.part(t.khu).short}` : '') + (t.inOCP ? '' : ` · ngoài ${data.meta.short}`)) + (t.planned ? ` · ${t.planned === true ? 'chưa mở bán' : t.planned}` : t.underConstruction ? (t.footprintSource === 'plan' ? ' · đang xây' : ' · đang xây (theo OSM)') : '');
     const SRC = { official: 'kênh của chủ đầu tư', web: 'trang dự án / môi giới', estimate: 'ước tính', osm: 'OpenStreetMap', default: 'mặc định', computed: 'tính từ số tầng' };
     const link = (ref) => { if (!ref) return null; const a = document.createElement('a'); a.href = ref.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = ref.label; return a; };
     // ba con số chính ở đầu bảng; nguồn và cách tính nằm trong bảng chi tiết bên dưới
@@ -522,20 +555,18 @@ async function init() {
     root: $('#easy'), mapUi: $('#ez-map'), data, world,
     getProfiles: (onProgress) => finder.ensureProfiles(onProgress),
     viewResult: (r) => showResult(r, true),
-    findUnit: (text) => parseUnitCode(data, text), viewUnit: (hit) => showUnit(hit),
-    hasUnits, areas: { list: areas, current: areaKey, go: switchArea },
+    findUnit, viewUnit: (hit) => showUnit(hit),
+    hasUnits, scope, areas: { list: areas, go: switchArea, setBoth: setBothAreas },
     openPlan, hasPlan: (t) => towerPlans(t).length > 0,
     map: {
       zoom(f) { // lại gần / ra xa điểm đang ngắm
         const off = camera.position.clone().sub(controls.target);
-        off.setLength(THREE.MathUtils.clamp(off.length() * f, controls.minDistance * 2, 6500));
+        off.setLength(THREE.MathUtils.clamp(off.length() * f, controls.minDistance * 2, Math.max(6500, Math.min(off.length(), MAX_FAR))));
         flyTo(controls.target.clone().add(off), controls.target.clone(), 380);
       },
       rotate(deg) { rotateTo(cameraHeading() + deg, 520); },
-      home() { // khung che bớt bản đồ nên lùi ra xa đủ để phần còn thấy vẫn chứa trọn khu
-        select(null);
-        flyTo(HOME.target.clone().add(HOME.pos.clone().sub(HOME.target).multiplyScalar(insetScale())), HOME.target, 900);
-      },
+      home(area = false) { select(null); flyHome(area ? HOME : overview(), 900); }, // area: góc nhìn của khu đang chọn; không thì toàn cảnh
+
       focus(t, side = null) { select(world.byId.get(t.id)); flyToTower(t, { side, far: 1 + (insetScale(25) - 1) * 0.6 }); },
       clear() { if (selected) select(null); },
       refresh() { lastLabel = 0; },
@@ -546,7 +577,7 @@ async function init() {
       if (on && mode2d) to3d({ tilt: true });
       if (!booting) { // người dùng tự bấm chuyển: nhớ lại, và bỏ ?de-dung / ?nang-cao / #tower=… cũ để tải lại không bị ép ngược
         try { localStorage.setItem(MODE_KEY, on ? 'easy' : 'advanced'); } catch { /* không lưu được thì thôi */ }
-        history.replaceState(null, '', location.pathname + areaQuery);
+        history.replaceState(null, '', location.pathname + areaQuery());
       }
       if (!on) { if (finder.active) finder.run(); else world.setFilter(null); syncHash(); }
       lastLabel = 0; shadowsDirty = true;
@@ -601,6 +632,42 @@ async function init() {
     off.normalize().multiplyScalar(dist * 0.85);
     flyTo(target.clone().add(off).setY(t.height * 0.45 + dist * 0.6), target);
   }
+  /** Góc nhìn toàn cảnh: đang tìm ở cả hai khu thì lùi ra thấy cả hai. */
+  const bothHome = scope.parts && { pos: new THREE.Vector3().fromArray(data.meta.home.pos), target: new THREE.Vector3().fromArray(data.meta.home.target) };
+  const MAX_FAR = 8900; // gần giới hạn lùi của controls
+  const overview = () => (bothHome && scope.both ? bothHome : HOME);
+  function flyHome(h, ms) { // khung che bớt bản đồ (chế độ dễ dùng) nên lùi ra xa đủ để phần còn thấy vẫn chứa trọn khu
+    const off = h.pos.clone().sub(h.target).multiplyScalar(easy?.active || h === bothHome ? insetScale() : 1);
+    flyTo(h.target.clone().add(off.clampLength(0, MAX_FAR)), h.target, ms);
+  }
+  /** Bay tới một khu trên bản đồ chung (bấm nút khu). */
+  function focusArea(key) {
+    if (fv.active) exitFloorView();
+    select(null);
+    scope.setFocus(key); // → scope.onChange đổi HOME, nút, tiêu đề, địa chỉ
+    easy.areaPicked();
+    if (mode2d) anim = { two: { t0: controls2.target.clone(), t1: HOME.target.clone().setY(0), z0: cam2.zoom, z1: SPAN0 / 2400 }, start: performance.now(), ms: 900 };
+    else flyHome(HOME, 900);
+    const first = !easy.active && [...listEl.children].find((d) => d.dataset.area === key && !d.hidden);
+    if (first) listEl.scrollTop += first.getBoundingClientRect().top - listEl.getBoundingClientRect().top;
+  }
+  /** Tìm ở cả hai khu / chỉ ở khu đang chọn; bản đồ lùi ra hoặc tiến vào theo. */
+  function setBothAreas(on) {
+    if (on === scope.both) return;
+    if (fv.active) exitFloorView();
+    select(null);
+    scope.setBoth(on);
+    if (!mode2d) flyHome(overview(), 900);
+  }
+  scope.onChange(({ moved, search }) => {
+    if (moved) { setHome(scope.part().home); areaTitle(); }
+    if (moved && easy?.active) history.replaceState(null, '', location.pathname + searchWith(scope.focus) + location.hash);
+    paintAreaBtns();
+    $('#tg-both').checked = scope.both;
+    if (search) { searchHint(); $('#search').dispatchEvent(new Event('input')); finder.scopeChanged(); }
+    easy?.scopeChanged(search);
+    syncHash();
+  });
   // ---------- La bàn ----------
   const compass = $('#compass'), compassText = $('#compass-text');
   let lastHeading = null;
@@ -626,7 +693,7 @@ async function init() {
   }
   compass.addEventListener('click', () => { if (fv.active) fv.setYaw(0); else rotateTo(0); });
 
-  $('#reset-view').addEventListener('click', () => { if (fv.active) exitFloorView(); if (mode2d) to3d({ tilt: false }); flyTo(HOME.pos, HOME.target, 1100); });
+  $('#reset-view').addEventListener('click', () => { if (fv.active) exitFloorView(); if (mode2d) to3d({ tilt: false }); flyHome(overview(), 1100); });
 
   // ---------- Chuyển 3D ↔ nhìn từ trên xuống (2D) ----------
   const tiltDir = new THREE.Vector3().subVectors(HOME.pos, HOME.target).normalize(); // hướng đặt camera 3D khi rời 2D
@@ -767,7 +834,8 @@ async function init() {
   function viewParams() {
     const p = new URLSearchParams(), t = fv.tower;
     p.set('tower', t.code !== '—' && !t.area2 ? t.code : t.id); p.set('floor', fv.floor); p.set('dir', Math.round(fv.yaw));
-    p.set('x', fv.pos[0].toFixed(1)); p.set('y', fv.pos[1].toFixed(1));
+    const o = originOf(linkArea(t));
+    p.set('x', (fv.pos[0] - o[0]).toFixed(1)); p.set('y', (fv.pos[1] - o[1]).toFixed(1));
     if (Math.round(fv.pitch) !== -6) p.set('pitch', Math.round(fv.pitch));
     if (Math.round(fv.fov) !== 65) p.set('zoom', Math.round(fv.fov));
     if (fvUnit) p.set('unit', fvUnit.unit.code);
@@ -775,7 +843,7 @@ async function init() {
   }
   let shareTimer = 0;
   async function shareView() {
-    const url = location.origin + location.pathname + areaQuery + '#' + viewParams().toString(), b = $('#fv-share');
+    const url = location.origin + location.pathname + areaQuery(linkArea(fv.tower)) + '#' + viewParams().toString(), b = $('#fv-share');
     // điện thoại: mở bảng chia sẻ của máy (Zalo, Messenger…); máy tính: chép link vào bộ nhớ tạm
     if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
       try { await navigator.share({ title: `${fv.tower.name} · tầng ${fv.floor}`, text: `Cảnh nhìn từ ${fv.tower.name}, tầng ${fv.floor}, hướng ${compassName(fv.yaw)}`, url }); return; }
@@ -917,14 +985,15 @@ async function init() {
       if (fv.active) p = viewParams();
       else if (selected) { p.set('tower', selected.info.code !== '—' && !selected.info.area2 ? selected.info.code : selected.info.id); p.set('floor', floor); }
       if (mode2d) p.set('view', '2d');
-      history.replaceState(null, '', p.size ? '#' + p.toString() : location.pathname + location.search);
+      history.replaceState(null, '', location.pathname + searchWith(linkArea(fv.active ? fv.tower : selected?.info)) + (p.size ? '#' + p.toString() : ''));
     }, 250);
   }
   function applyHash() {
     const p = new URLSearchParams(location.hash.slice(1));
-    const key = p.get('tower'), want2d = p.get('view') === '2d';
+    const key = p.get('tower'), want2d = p.get('view') === '2d', khu = new URLSearchParams(location.search).get('khu');
     const same = key ? world.towers.filter((e) => e.info.code === key || e.info.alt === key || e.info.id === key || e.info.name === key) : [];
-    const entry = same.find((e) => e.info.inOCP) || same[0] || null; // tòa của khu sát bên có thể trùng mã
+    // hai khu trên cùng bản đồ có tòa trùng mã (S1): lấy tòa của khu ghi trong link
+    const entry = same.find((e) => e.info.khu && e.info.khu === khu) || same.find((e) => e.info.inOCP) || same[0] || null;
     if (!want2d && mode2d) to3d({ tilt: !entry });
     if (entry) {
       select(entry, { fly: false });
@@ -939,14 +1008,17 @@ async function init() {
       const dir = parseFloat(p.get('dir')) || 0, x = parseFloat(p.get('x')), y = parseFloat(p.get('y'));
       enterFloorView(dir);
       if (Number.isFinite(x) && Number.isFinite(y)) { // link từ nút Chia sẻ: đứng đúng chỗ, nhìn đúng góc của người gửi
-        fv.standAt(x, y);
+        const o = originOf(khu);
+        fv.standAt(x + o[0], y + o[1]);
         const pitch = parseFloat(p.get('pitch')), zoom = parseFloat(p.get('zoom'));
         if (Number.isFinite(pitch)) fv.pitch = THREE.MathUtils.clamp(pitch, -88, 70);
         if (Number.isFinite(zoom)) fv.fov = THREE.MathUtils.clamp(zoom, 18, 95);
         fv.setYaw(dir);
-        const u = p.has('unit') && unitsOf(entry.info)?.units.find((x) => x.code === p.get('unit'));
+        const u = p.has('unit') && unitsOf(entry.info)?.find(p.get('unit'), fv.floor);
         if (u) { fvUnit = { unit: u, pos: [...fv.pos] }; updateFvHud(); }
       }
+      // chế độ dễ dùng không tự ghi lại địa chỉ: chọn tòa có thể vừa đổi ?khu, nên ghi lại x, y theo gốc của khu đó để tải lại vẫn đúng chỗ
+      if (easy?.active && scope.parts) history.replaceState(null, '', location.pathname + searchWith(linkArea(fv.tower)) + '#' + viewParams().toString());
     }
   }
 
@@ -960,7 +1032,7 @@ async function init() {
   try { savedMode = localStorage.getItem(MODE_KEY); } catch { /* không đọc được thì coi như lần đầu */ }
   const hashKind = () => { const p = new URLSearchParams(location.hash.slice(1)); return p.has('tower') && p.has('dir') ? 'view' : p.has('tower') || p.has('view') ? 'map' : ''; };
   /** Chế độ dễ dùng: mở cảnh nhìn trong link (nếu link hỏng thì ở lại bản đồ). */
-  const easyViewFromHash = () => { if (fv.active) exitFloorView(); easy.beginView(); applyHash(); if (!fv.active) easy.onViewExit(); };
+  const easyViewFromHash = () => { const h = location.hash; if (fv.active) { exitFloorView(); history.replaceState(null, '', location.pathname + location.search + h); } easy.beginView(); applyHash(); if (!fv.active) easy.onViewExit(); };
   const wantEasy = query.has('de-dung') || (!query.has('nang-cao') && hashKind() !== 'map' && savedMode !== 'advanced');
   if (!wantEasy) applyHash();
   window.addEventListener('hashchange', () => {
@@ -995,6 +1067,7 @@ async function init() {
     const view = cam();
     sky.dome.visible = view === camera; // nhìn thẳng xuống thì không thấy trời
     sky.dome.position.copy(view.position);
+    { const far = fv.active ? 0 : camera.position.distanceTo(controls.target); scene.fog.near = Math.max(2500, far * 1.1); scene.fog.far = Math.max(13000, far * 3); } // đứng xa để thấy cả hai khu thì đẩy sương ra xa theo
     if (sky.setFocus(fv.active ? camera.position : ctl().target)) shadowsDirty = true;
     if (shadowsDirty) { renderer.shadowMap.needsUpdate = true; shadowsDirty = false; }
     updateCompass();
@@ -1005,5 +1078,5 @@ async function init() {
   requestAnimationFrame(frame);
 
   // tiện cho việc gỡ lỗi trong console
-  window.__ocp = { finder, easy, data, world, camera, controls, cam2, controls2, to2d, to3d, is2d: () => mode2d, fv, picker, select, enterFloorView, exitFloorView, scene, renderer, sky };
+  window.__ocp = { scope, focusArea, setBothAreas, overview, HOME, applyHash, findUnit, viewParams, finder, easy, data, world, camera, controls, cam2, controls2, to2d, to3d, is2d: () => mode2d, fv, picker, select, enterFloorView, exitFloorView, scene, renderer, sky };
 }

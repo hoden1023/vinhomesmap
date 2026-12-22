@@ -1,5 +1,5 @@
 {
- "_comment": "Các khu vực của bản đồ. Mỗi khu có hệ toạ độ mét cục bộ riêng quanh `center`, một tệp dữ liệu thô `raw` và một tệp dựng sẵn public/data/<khoá>.json. scripts/fetch-osm.mjs và scripts/build-data.mjs nhận khoá khu làm tham số (không ghi = mọi khu). `boundaryWay`: way landuse=residential trên OSM bao quanh dự án. `dataDir`: thư mục chứa overrides.json, extra-towers.json, floorplans.json, units.json của khu (tệp nào thiếu coi như rỗng). `groups`: phân khu theo thứ tự hiển thị; `match` là biểu thức chính quy thử trên tên OSM của tòa, `kind` thử trên loại công trình; `code` / `label` (dùng $1, $2 của `match`) đặt lại mã và tên tòa. `matchInsideOnly`: chỉ xếp phân khu cho tòa nằm trong ranh giới dự án. `skipGroupZones`: bỏ nhãn vùng OSM trùng tên phân khu (phân khu đã có nhãn theo cụm tòa). `outside`: quy tắc chỉ áp cho tòa nằm ngoài ranh giới (dự án lân cận có tên). `zones`: tên phân khu thấp tầng đặt tay khi OSM chưa vẽ ranh giới; `places`: nhãn địa điểm (phố thương mại, quảng trường) đặt tay; `buildings`: nhà nhận dạng từ ảnh vệ tinh, bù cho chỗ OSM chưa vẽ (scripts/fetch-buildings.mjs). `neighbors`: các khu sát bên, tòa cao tầng của khu đó hiện ở nhóm “Lân cận” để view nhìn thấy nhau. `clear`: lô đất trống hoặc đang xây (mã way OSM hoặc danh sách đỉnh [vĩ độ, kinh độ]), không đặt nhà lấy từ ảnh vệ tinh vào đó; `fillRows`: thêm dãy nhà liền kề minh họa dọc các phố nội khu chưa có nhà trong dữ liệu (scripts/fill-rows.mjs).",
+ "_comment": "Các khu vực của bản đồ. Mỗi khu có hệ toạ độ mét cục bộ riêng quanh `center`, một tệp dữ liệu thô `raw` và một tệp dựng sẵn public/data/<khoá>.json. scripts/fetch-osm.mjs và scripts/build-data.mjs nhận khoá khu làm tham số (không ghi = mọi khu). `boundaryWay`: way landuse=residential trên OSM bao quanh dự án. `dataDir`: thư mục chứa overrides.json, extra-towers.json, floorplans.json, units.json của khu (tệp nào thiếu coi như rỗng). `groups`: phân khu theo thứ tự hiển thị; `match` là biểu thức chính quy thử trên tên OSM của tòa, `kind` thử trên loại công trình; `code` / `label` (dùng $1, $2 của `match`) đặt lại mã và tên tòa. `matchInsideOnly`: chỉ xếp phân khu cho tòa nằm trong ranh giới dự án. `skipGroupZones`: bỏ nhãn vùng OSM trùng tên phân khu (phân khu đã có nhãn theo cụm tòa). `outside`: quy tắc chỉ áp cho tòa nằm ngoài ranh giới (dự án lân cận có tên). `zones`: tên phân khu thấp tầng đặt tay khi OSM chưa vẽ ranh giới; `places`: nhãn địa điểm (phố thương mại, quảng trường) đặt tay; `buildings`: nhà nhận dạng từ ảnh vệ tinh, bù cho chỗ OSM chưa vẽ (scripts/fetch-buildings.mjs). `neighbors`: các khu sát bên, tòa cao tầng của khu đó hiện ở nhóm “Lân cận” để view nhìn thấy nhau. `clear`: lô đất trống hoặc đang xây (mã way OSM hoặc danh sách đỉnh [vĩ độ, kinh độ]), không đặt nhà lấy từ ảnh vệ tinh vào đó; `fillRows`: thêm dãy nhà liền kề minh họa dọc các phố nội khu chưa có nhà trong dữ liệu (scripts/fill-rows.mjs). `labelNames`: đổi tên nhãn hồ, công viên mà OSM ghi sai chỗ (mã OSM → tên, để trống = không hiện nhãn). `merged`: các khu sát nhau dùng chung một bản đồ (scripts/merge-areas.mjs ghép các tệp đã dựng của từng khu thành public/data/<khoá>.json); trên trang vẫn mỗi khu một nút, `tag` là tên tắt đứng trước mã căn khi hai khu trùng mã tòa.",
  "areas": {
   "ocp1": {
    "title": "Vinhomes Ocean Park 1",
@@ -242,7 +242,8 @@
    },
    "neighbors": [
     "ocp3"
-   ]
+   ],
+   "tag": "OP2"
   },
   "ocp3": {
    "title": "Vinhomes Ocean Park 3",
@@ -491,7 +492,8 @@
      "lat": 20.95352,
      "lon": 105.97461
     }
-   ]
+   ],
+   "tag": "OP3"
   },
   "smartcity": {
    "title": "Vinhomes Smart City",
@@ -618,6 +620,118 @@
     }
    ],
    "skipGroupZones": true
+  },
+  "coloa": {
+   "title": "Vinhomes Cổ Loa",
+   "place": "Đông Anh, Hà Nội",
+   "bbox": "21.066,105.838,21.112,105.892",
+   "center": {
+    "lat": 21.091,
+    "lon": 105.862
+   },
+   "boundaryWay": 1332178977,
+   "raw": "data/raw/osm-coloa.json",
+   "dataDir": "data/coloa",
+   "short": "Cổ Loa",
+   "otherInside": "Khác trong Cổ Loa",
+   "zoneSuffix": " Vinhomes Global Gate",
+   "matchInsideOnly": true,
+   "home": {
+    "pos": [
+     -1530,
+     760,
+     150
+    ],
+    "target": [
+     -610,
+     0,
+     -640
+    ]
+   },
+   "groups": [
+    {
+     "name": "Masteri Grand Avenue",
+     "color": "#c4703f"
+    },
+    {
+     "name": "LUMIÈRE Prime Hills",
+     "color": "#3f8f7a"
+    },
+    {
+     "name": "LUMIÈRE Essence Peak",
+     "color": "#5a9e4b"
+    },
+    {
+     "name": "The Continental",
+     "color": "#3b7fb8"
+    },
+    {
+     "name": "The Cosmopolitan",
+     "color": "#9a5bb0"
+    },
+    {
+     "name": "Khác trong Cổ Loa",
+     "color": "#7d8790"
+    },
+    {
+     "name": "Lân cận",
+     "color": "#8d9299"
+    }
+   ],
+   "buildings": {
+    "file": "data/raw/buildings-coloa.json",
+    "bbox": "21.074,105.850,21.104,105.880"
+   },
+   "unitExample": "S1.1205",
+   "clear": [
+    1452393078,
+    1453522518,
+    1453522521,
+    1453522520,
+    1453522532,
+    1453973744,
+    1453975522
+   ],
+   "places": [
+    {
+     "name": "Khách sạn và văn phòng (đang xây)",
+     "lat": 21.09134,
+     "lon": 105.86189
+    },
+    {
+     "name": "Ga Cổ Loa (đường sắt tốc độ cao, đang xây)",
+     "lat": 21.0962,
+     "lon": 105.8789
+    }
+   ],
+   "labelNames": {
+    "w1446455177": "Hồ trung tâm",
+    "r21642851": ""
+   }
+  }
+ },
+ "merged": {
+  "ocp23": {
+   "parts": [
+    "ocp2",
+    "ocp3"
+   ],
+   "title": "Vinhomes Ocean Park 2 và 3",
+   "short": "Ocean Park 2 và 3",
+   "place": "Văn Giang, Hưng Yên",
+   "unitExample": "N1.1409",
+   "home": {
+    "pos": [
+     -120,
+     1650,
+     1650
+    ],
+    "target": [
+     -430,
+     0,
+     -660
+    ]
+   }
   }
  }
 }
