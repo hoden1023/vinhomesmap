@@ -143,7 +143,7 @@ export function buildWorld(data, scene) {
     mesh.userData.tower = t;
     towerGroup.add(mesh);
 
-    const label = makeLabel(t.code && t.code !== '—' ? t.code : t.name, 'tower');
+    const label = makeLabel(t.code && t.code !== '—' ? t.code : t.name, 'tower', t.alt); // alt = mã kỹ thuật của tòa, vd S3 còn gọi là C3Z1
     label.element.style.setProperty('--c', GROUP_COLOR[t.group] || '#888');
     label.position.set(t.c[0], t.height + 6, -t.c[1]);
     label.userData = { type: 'tower', tower: t, pinned: !!data.amenities?.some((a) => a.n === t.name) }; // pinned: đã có ghim tiện ích cùng tên

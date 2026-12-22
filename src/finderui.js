@@ -130,7 +130,7 @@ export class Finder {
       li.tabIndex = 0; li.setAttribute('role', 'button');
       const head = el('div', 'fr-head'), dot = el('span', 'dot');
       dot.style.setProperty('--c', GROUP_COLOR[t.group] || '#888');
-      const name = el('strong', null, `${t.code && t.code !== '—' ? t.code : t.name} · mặt ${r.short} ${r.deg}°`);
+      const name = el('strong', null, `${t.code && t.code !== '—' ? t.code + (t.alt ? ` (${t.alt})` : '') : t.name} · mặt ${r.short} ${r.deg}°`);
       // nhiều dải rời nhau (ví dụ khi chỉ lấy tầng hợp tuổi) thì ghi gọn, danh sách tầng nằm ở dòng dưới
       const fl = el('span', 'fr-floors', r.ranges.length > 3 ? `${r.floors.length} tầng trong ${r.floors[0]}–${r.floors[r.floors.length - 1]}` : 'Tầng ' + r.ranges.map(([a, b]) => (a === b ? a : `${a}–${b}`)).join(', '));
       head.append(dot, name, fl);

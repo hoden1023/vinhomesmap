@@ -1,7 +1,7 @@
 {
   "name": "Tìm nhà Vinhomes – Bản đồ 3D",
   "short_name": "Tìm nhà",
-  "description": "Bản đồ 3D Vinhomes Ocean Park 1 và Smart City, xem trước cảnh nhìn từ từng tầng, từng căn hộ.",
+  "description": "Bản đồ 3D Vinhomes Ocean Park 1, Ocean Park 2 và Smart City, xem trước cảnh nhìn từ từng tầng, từng căn hộ.",
   "lang": "vi",
   "start_url": "./",
   "display": "minimal-ui",

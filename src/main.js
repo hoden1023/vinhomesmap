@@ -92,7 +92,10 @@ async function init() {
   { // dòng ghi nguồn: chỉ nêu những nguồn khu này thật sự dùng
     const inside = data.towers.filter(searchable), published = inside.filter((t) => t.levelsSource === 'official' || t.levelsSource === 'web').length;
     $('#attrib-more').textContent = ` · số tầng theo ${published > inside.length / 2 ? 'thông tin công bố' : published ? 'OpenStreetMap và thông tin công bố' : 'OpenStreetMap'}`
-      + (inside.some((t) => t.footprintSource === 'plan') ? ' · tòa chưa có trên OSM dựng theo mặt bằng dự án' : '');
+      + (inside.some((t) => t.footprintSource === 'plan') ? (data.meta.satHouses ? ' · tòa mới theo mặt bằng dự án' : ' · tòa chưa có trên OSM dựng theo mặt bằng dự án') : '');
+    if (data.meta.satHouses) { // giấy phép CC BY yêu cầu ghi nguồn, nên hiện cả trên điện thoại
+      const a = $('#attrib-sat'); a.hidden = false; a.title = 'Một phần nhà thấp tầng nhận dạng từ ảnh vệ tinh (Google Open Buildings, CC BY 4.0); chiều cao ước lượng';
+    }
   }
 
   // ---------- Renderer / camera ----------
@@ -190,7 +193,7 @@ async function init() {
     for (const e of list) {
       const b = document.createElement('button');
       b.textContent = e.info.code && e.info.code !== '—' ? e.info.code : e.info.name;
-      const s = document.createElement('small'); s.textContent = `${e.info.levels} tầng`;
+      const s = document.createElement('small'); s.textContent = e.info.alt || `${e.info.levels} tầng`; if (e.info.alt) b.title = `${e.info.name} · ${e.info.levels} tầng`;
       b.append(s);
       b.dataset.q = `${e.info.name} ${e.info.code} ${g}`.toLowerCase();
       b.addEventListener('click', () => select(e, { fly: true }));
@@ -217,10 +220,12 @@ async function init() {
       if (unitHit.ok) { const b = document.createElement('button'); b.className = 'primary'; b.type = 'button'; b.textContent = `Xem view căn ${unitHit.code}`; b.addEventListener('click', openUnitHit); kids.unshift(b); }
       box.replaceChildren(...kids);
     }
-    if (unitHit?.tower) q = unitHit.tower.code.toLowerCase(); // danh sách bên dưới chỉ còn tòa của mã căn
+    // danh sách bên dưới chỉ còn tòa của mã căn
+    const only = unitHit?.tower && (!unitHit.towerOnly || unitHit.byAlt) ? listButtons.get(world.byId.get(unitHit.tower.id)) : null;
+    if (unitHit?.tower && !only) q = unitHit.tower.code.toLowerCase();
     for (const det of listEl.children) {
       let any = false;
-      for (const b of det.querySelectorAll('button')) { const ok = !q || b.dataset.q.includes(q); b.hidden = !ok; any ||= ok; }
+      for (const b of det.querySelectorAll('button')) { const ok = only ? b === only : !q || b.dataset.q.includes(q); b.hidden = !ok; any ||= ok; }
       det.hidden = !any;
       if (q && any) det.open = true;
     }
@@ -917,7 +922,7 @@ async function init() {
   function applyHash() {
     const p = new URLSearchParams(location.hash.slice(1));
     const key = p.get('tower'), want2d = p.get('view') === '2d';
-    const entry = key ? world.towers.find((e) => e.info.code === key || e.info.id === key || e.info.name === key) : null;
+    const entry = key ? world.towers.find((e) => e.info.code === key || e.info.alt === key || e.info.id === key || e.info.name === key) : null;
     if (!want2d && mode2d) to3d({ tilt: !entry });
     if (entry) {
       select(entry, { fly: false });

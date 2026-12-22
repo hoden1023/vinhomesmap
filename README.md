@@ -1,6 +1,6 @@
-# Vinhomes Ocean Park 1 & Smart City – bản đồ 3D & view theo tầng
+# Vinhomes Ocean Park 1, Ocean Park 2 & Smart City – bản đồ 3D & view theo tầng
 
-Trang web dựng 3D các khu chung cư Vinhomes Ocean Park 1 (Gia Lâm) và Vinhomes Smart City (Nam Từ Liêm, Hà Nội) từ dữ liệu OpenStreetMap và cho xem thử view từ từng tầng của mỗi tòa.
+Trang web dựng 3D các khu chung cư Vinhomes Ocean Park 1 (Gia Lâm, Hà Nội), Vinhomes Smart City (Nam Từ Liêm, Hà Nội) và Vinhomes Ocean Park 2 (Văn Giang, Hưng Yên) từ dữ liệu OpenStreetMap và cho xem thử view từ từng tầng của mỗi tòa.
 
 ```bash
 npm install
@@ -16,9 +16,10 @@ Mỗi khu là một bản đồ riêng (hệ toạ độ mét riêng quanh tâm 
 |---|---|---|---|---|
 | `ocp1` | Vinhomes Ocean Park 1 | `data/raw/osm.json` | `data/*.json` | `public/data/ocp1.json` |
 | `smartcity` | Vinhomes Smart City | `data/raw/osm-smartcity.json` | `data/smartcity/*.json` | `public/data/smartcity.json` |
+| `ocp2` | Vinhomes Ocean Park 2 | `data/raw/osm-ocp2.json` | `data/ocp2/*.json` | `public/data/ocp2.json` |
 
-- **Chuyển khu**: hai nút *Ocean Park 1 / Smart City* ở đầu khung (cả hai chế độ). Bấm là tải lại trang với dữ liệu khu kia; trình duyệt nhớ khu đã chọn (`localStorage ocp1.area`).
-- **Link**: địa chỉ luôn mang khu đang xem (`?khu=ocp1`, `?khu=smartcity`, ví dụ `?khu=smartcity#tower=GS1&floor=23`) nên bấm Quay lại hay gửi link đi vẫn đúng khu. Link không ghi khu mà có `#tower=…` là link Ocean Park 1 kiểu cũ nên luôn mở Ocean Park 1, kể cả khi lần trước đang xem Smart City.
+- **Chuyển khu**: các nút *Ocean Park 1 / Smart City / Ocean Park 2* ở đầu khung (cả hai chế độ). Bấm là tải lại trang với dữ liệu khu đó; trình duyệt nhớ khu đã chọn (`localStorage ocp1.area`).
+- **Link**: địa chỉ luôn mang khu đang xem (`?khu=ocp1`, `?khu=smartcity`, `?khu=ocp2`, ví dụ `?khu=smartcity#tower=GS1&floor=23`) nên bấm Quay lại hay gửi link đi vẫn đúng khu. Link không ghi khu mà có `#tower=…` là link Ocean Park 1 kiểu cũ nên luôn mở Ocean Park 1, kể cả khi lần trước đang xem Smart City.
 - **Smart City hiện có**: 49 tòa chung cư trong 13 phân khu (Sapphire 1–4, The Miami – tên cũ The Grand Sapphire, The Sakura, The Victoria, The Tonkin, The Canopy Residences, Imperia Smart City, Imperia The Sola Park, Masteri West Heights, Lumière Evergreen), mặt bằng tòa lấy từ OSM, xem view theo tầng, tìm theo hướng / tầng / tầm nhìn / nắng / yên tĩnh / phong thủy.
 - **Số tầng Smart City**: 18 tòa lấy theo báo chí / trang dự án / bản vẽ ([data/smartcity/overrides.json](data/smartcity/overrides.json): The Victoria, The Miami, The Sola Park, The Canopy, West C, SA1), 31 tòa còn lại theo OpenStreetMap; trong đó Sapphire 1, 3, 4, S2.01–S2.03, SA2, SA3, SA5 khớp với tầng cao nhất ghi trong chú giải mặt bằng. Chưa tìm được chiều cao tầng công bố nên dùng mặc định 3,3 m. Lumi Hà Nội (9 tòa của chủ đầu tư khác ở góc tây bắc) được xếp là dự án lân cận, không đưa vào tìm kiếm.
 - **Mặt bằng tầng Smart City**: đủ 49/49 tòa, 95 ảnh (83 ảnh mặt bằng tầng + 12 tổng mặt bằng phân khu) từ vinhomesland.vn, masteriseland.vn và chungcudep.net, đã tải về `public/plans/` và căn sẵn với hình tòa. Hướng Bắc đọc từ mũi tên trên từng bản vẽ rồi đối chiếu với hình tòa OSM; các tòa gần như đối xứng (xoay nửa vòng trông như nhau) được đối chiếu thêm với số căn ghi trên tổng mặt bằng phân khu.
@@ -28,16 +29,25 @@ Mỗi khu là một bản đồ riêng (hệ toạ độ mét riêng quanh tâm 
   - *Loại căn suy từ chú giải màu hoặc số phòng vẽ* (bản vẽ không ghi chữ trên từng căn): S1.05, GS5, I1–I5, G1–G6, V1–V3. Ở S1.02, các căn 01, 08, 11 được in là “1 BR / 1 BR+1” nhưng chỉ rộng 28–32 m² và vẽ một phòng, nên ghi là Studio như các tòa cùng mẫu.
   - *Diện tích* là thông thủy; riêng I1–I5 bản vẽ chỉ in một con số, không ghi rõ thông thủy hay tim tường. West C căn 08 không có diện tích vì chữ bị cắt trên ảnh; TK2 căn 07–09 đọc từ dòng chữ bị cắt một phần, khớp với các căn đối xứng ở TK1.
   - *S1.02, S2.03, S2.05, G5, G6*: hình tòa trên OSM dày hơn bản vẽ khoảng 15–25%, nên ảnh mặt bằng được căn theo chiều dài tòa; mép trước và sau của tòa lệch vài mét so với bản vẽ.
+- **Ocean Park 2 hiện có** (Vinhomes Ocean Park 2 – The Empire, Hưng Yên): 33 tòa của 5 dự án – Lumière SpringBay (4), Masteri Trinity Square (9), Masteri Grand Coast (7), Lumière Ocean Crest (4), The Parkland giai đoạn 1 (9). **Tất cả còn đang xây hoặc hoàn thiện** (kiểm tra 22/12/2026), mới SpringBay đã cất nóc.
+  - *Số tầng*: 27 tầng (The Parkland 35), 2 hầm, theo trang dự án / môi giới và bản vẽ ([data/ocp2/overrides.json](data/ocp2/overrides.json), [data/ocp2/extra-towers.json](data/ocp2/extra-towers.json)). Chưa dự án nào công bố chiều cao tầng nên dùng mặc định 3,3 m.
+  - *Vị trí*: SpringBay lấy hình tòa từ OSM. Trinity Square có trên OSM nhưng OSM vẽ gộp khối đế, nên phần tháp dùng hình dò từ mặt bằng tổng thể (`ring` trong overrides.json), đường viền OSM thành khối đế cao ước tính 9 m. 20 tòa còn lại chưa có trên OSM: dò trên ảnh mặt bằng tổng thể rồi khớp vào bản vẽ quy hoạch 1/500 đã duyệt (Quyết định 1440/QĐ-UBND ngày 18/10/2025), sai số cỡ 5–15 m.
+  - *Tên*: các tòa của Masterise có hai mã: tên bán hàng (S3, Fira, Z1) và mã kỹ thuật dùng trong bảng hàng (C3Z1, C4Z1, C5Z1); trang hiện cả hai và tìm được theo cả hai (trường `alt`). Trinity Square: C1L1 = N1, C1L2 = N2, C1Z1 = N3; C2Z1 = C1, C2Z2 = C2, C2Z3 = C3; C3L1 = S1, C3L2 = S2, C3Z1 = S3 (in trên tổng mặt bằng). Chú ý tòa C1–C3 trùng chữ đầu với mã kỹ thuật: C3Z1 là tòa S3, không phải tòa C3. Tiền tố C4 (SpringBay) lấy từ bảng hàng, C5 (Grand Coast) in trên bản vẽ. Hai tòa Ocean Crest chưa công bố tên được gọi tạm là “OC Nam”, “OC Tây”.
+  - *Mặt bằng tầng*: 30/33 tòa, 116 ảnh; 598 căn trong [data/ocp2/units.json](data/ocp2/units.json), mỗi tòa một lượt đọc và một lượt kiểm tra độc lập. Chưa có: M2, OC Nam, OC Tây; tầng 26 Feliz; tầng 27 của SpringBay, N1–N3, Grand Coast và Ocean Crest. Z3 tầng 5–7 có bố trí riêng nên chỉ có ảnh.
+  - *Hướng*: mũi tên Bắc in trên bản vẽ lệch 1–11° so với hình tòa trên bản đồ; đang theo hình tòa. Với các tòa gần đối xứng (C1–C3, S3, N3, Z1–Z3, P1–P5, M1, M3), chiều nào là Bắc dựa vào mũi tên trên bản vẽ.
+  - *Nhà thấp tầng*: OSM mới vẽ khoảng 400 nhà trong ranh giới, nên bù thêm khoảng 3.600 nhà nhận dạng từ ảnh vệ tinh (Google Open Buildings v3, CC BY 4.0, và Microsoft; tệp `data/raw/buildings-ocp2.json`, tải bằng `scripts/fetch-buildings.mjs`). Lúc dựng bỏ nhà trùng OSM, nhà quanh chân tòa dưới 75 m (công trường), nhà nhận dạng kém chắc chắn. Chiều cao là ước lượng, nhà mới xây có thể chưa có.
+  - *Chưa dựng*: 23 tòa giai đoạn sau của The Parkland, nên view quanh đó thực tế sẽ kín hơn mô hình.
+  - Chứng cứ từng mục (tòa, tiến độ, tiện ích): `data/raw/ocp2-evidence.json`.
 - **Thêm khu mới**: thêm một mục vào `data/areas.json`, chạy `node scripts/fetch-osm.mjs <khoá>` rồi `npm run data`. Trang tự có thêm nút chuyển khu (danh mục ở `public/data/areas.json` do bước dựng ghi ra).
 
 ## Dữ liệu
 
-Các lệnh dưới đây chạy cho mọi khu; thêm khoá khu để chỉ chạy một khu (`node scripts/fetch-osm.mjs smartcity`, `node scripts/build-data.mjs ocp1`). Phần mô tả tệp số liệu là của Ocean Park 1; Smart City dùng các tệp cùng tên trong `data/smartcity/` (tệp nào chưa có coi như rỗng).
+Các lệnh dưới đây chạy cho mọi khu; thêm khoá khu để chỉ chạy một khu (`node scripts/fetch-osm.mjs smartcity`, `node scripts/build-data.mjs ocp1`). Phần mô tả tệp số liệu là của Ocean Park 1; Smart City và Ocean Park 2 dùng các tệp cùng tên trong `data/smartcity/`, `data/ocp2/` (tệp nào chưa có coi như rỗng).
 
 - `npm run data:fetch` – tải lại OSM (Overpass) vào tệp thô của từng khu rồi dựng lại `public/data/<khoá>.json`. Máy chủ Overpass công cộng hay báo bận; lệnh tự thử lại 3 lượt trên 3 máy chủ.
 - `npm run data` – chỉ dựng lại từ dữ liệu thô sẵn có.
 - `data/overrides.json` – số liệu công bố của từng tòa (số tầng, nguồn, chiều cao tầng theo phân khu), được ưu tiên hơn OSM. Sửa ở đây khi có số liệu chính xác hơn.
-- `data/floorplans.json` – link ảnh mặt bằng tầng công bố của từng tòa (theo tầng hoặc mặt bằng điển hình) và tổng mặt bằng phân khu. Ảnh được **tải về `public/plans/`** (234 ảnh của cả hai khu, khoảng 109 MB) nên trang không phụ thuộc trang nguồn còn giữ ảnh hay không; link gốc chỉ còn dùng để ghi nguồn và cho nút *Mở ảnh gốc*. Nếu bản lưu của một ảnh bị thiếu, trang tự thử lại ảnh ở trang nguồn.
+- `data/floorplans.json` – link ảnh mặt bằng tầng công bố của từng tòa (theo tầng hoặc mặt bằng điển hình) và tổng mặt bằng phân khu. Ảnh được **tải về `public/plans/`** (350 ảnh của cả ba khu, khoảng 153 MB) nên trang không phụ thuộc trang nguồn còn giữ ảnh hay không; link gốc chỉ còn dùng để ghi nguồn và cho nút *Mở ảnh gốc*. Nếu bản lưu của một ảnh bị thiếu, trang tự thử lại ảnh ở trang nguồn.
 - `npm run plans` – tải những ảnh mặt bằng chưa có (ví dụ sau khi thêm ảnh vào `data/floorplans.json`) rồi dựng lại dữ liệu; `npm run plans:check` so bản lưu với sha256 trong `data/plans-manifest.json`; `node scripts/fetch-plans.mjs --force` tải lại tất cả – ảnh nào trang nguồn đã **đổi nội dung** thì bản cũ được giữ nguyên, bản mới lưu cạnh đó với đuôi `.new` để tự so sánh (thông số căn ảnh và `data/units.json` đang khớp với bản cũ).
 - `data/extra-towers.json` – các tòa đang xây / sắp xây chưa có trên OSM (Masteri Lakeside, LUMIÈRE Orient Pearl, The Senique Hanoi). Mặt bằng dò theo pixel trên ảnh mặt bằng tổng thể của dự án, mỗi dự án có một phép neo (`plan`) vào góc lô đất trên OSM; vị trí chỉ xấp xỉ (sai số cỡ 10–15 m). Khi OSM vẽ các tòa này thì xoá khỏi tệp để tránh trùng.
 - `tools/trace.html` – trang phụ trợ khi chạy `npm run dev` (`/tools/trace.html?lat=…&lon=…&z=19`): ảnh vệ tinh kèm lưới mét cục bộ và đường bao các tòa, dùng để kiểm tra vị trí mặt bằng.
@@ -53,7 +63,7 @@ Link cảnh nhìn: `#tower=S1.05&floor=18&dir=135&x=…&y=…` (tòa, tầng, h�
 
 ## Tiện ích (bệnh viện, trường học, siêu thị, công viên, nhà để xe)
 
-- Danh sách soạn tay, mỗi khu một tệp: `data/amenities.json` (Ocean Park 1) và `data/smartcity/amenities.json`. Cách ghi từng mục nằm ở `_comment` đầu tệp; mỗi mục có `src` là nguồn. Sửa xong chạy `npm run data`.
+- Danh sách soạn tay, mỗi khu một tệp: `data/amenities.json` (Ocean Park 1), `data/smartcity/amenities.json` và `data/ocp2/amenities.json`. Cách ghi từng mục nằm ở `_comment` đầu tệp; mỗi mục có `src` là nguồn. Sửa xong chạy `npm run data`.
 - Hình khu đất lấy từ OSM, lưu ở `data/raw/poi-<khu>.json`; tải lại riêng phần này bằng `node scripts/fetch-osm.mjs --poi`. Danh sách cửa hàng AEON MaxValu lưu ở `data/raw/aeon-maxvalu.txt`.
 - Bản đồ: ghim màu theo loại, bấm để xem thẻ; bật / tắt bằng ô "Tiện ích" (nâng cao, máy tính) hoặc nút "Ẩn tiện ích" (dễ dùng, điện thoại), trình duyệt nhớ lựa chọn (`ocp1.amen`). Siêu thị nhỏ và bể bơi chỉ hiện khi phóng gần. Công viên chưa có tên trên OSM không ghim sẵn, chỉ dùng để tính công viên gần nhất.
 - Bảng tòa liệt kê chỗ đang mở gần nhất của mỗi loại, thẻ ở chế độ dễ dùng có dòng "Gần tòa". Chỗ đang xây, dự kiến hoặc chưa rõ đã mở chưa thì có ghim mờ nhưng không tính là gần nhất.
@@ -141,7 +151,7 @@ Trong chế độ xem view, nút **Sơ đồ tầng · chọn căn** (phím `M`)
 
 Mỗi ảnh mặt bằng vẽ một kiểu (tỉ lệ, góc xoay, lề) nên cần thông số "căn" `{ s, rot, x, y }` để khớp với đường viền tòa:
 
-- **Cả 64 tòa có ảnh mặt bằng đã căn sẵn** (15 tòa Sapphire 2 lấy ảnh từ vinhomesland.vn, các tòa khác từ vinhomeoceanpark.com.vn và masteriseland.vn). Palma 1, Palma 2 và Masteri Lakeside L3 có hình tòa dò lại ngay trên ảnh mặt bằng tầng (`plan` riêng + `fitsFloorplan` trong `data/extra-towers.json`, thông số tính tự động khi chạy `scripts/build-data.mjs`); 61 tòa còn lại có `"cal"` ghi trong `data/floorplans.json`, căn bằng công cụ `tools/plancal.html`.
+- **Cả 64 tòa có ảnh mặt bằng của Ocean Park 1 đã căn sẵn** (15 tòa Sapphire 2 lấy ảnh từ vinhomesland.vn, các tòa khác từ vinhomeoceanpark.com.vn và masteriseland.vn). Palma 1, Palma 2 và Masteri Lakeside L3 có hình tòa dò lại ngay trên ảnh mặt bằng tầng (`plan` riêng + `fitsFloorplan` trong `data/extra-towers.json`, thông số tính tự động khi chạy `scripts/build-data.mjs`); 61 tòa còn lại có `"cal"` ghi trong `data/floorplans.json`, căn bằng công cụ `tools/plancal.html`.
 - **Độ chính xác**: đủ để bấm đúng căn / đúng mặt tòa, không phải bản đo. Vài tòa đường viền OSM đơn giản hơn bản vẽ nên lệch vài mét ở đầu hồi: S1.07, LD1, LD2, PR6. Hai tòa cần lưu ý về hướng: LD3 (hình khớp nhưng la bàn in trên ảnh chỉ ngược 180°, đang tin theo hình) và BE4 (hình chữ S đối xứng, ảnh không có la bàn, lấy hướng theo BE2/BE3).
 - **Chỉnh lại**: bấm **Căn chỉnh** trong sơ đồ, kéo / cuộn / xoay cho đường viền trùng hình tòa rồi **Lưu** – thông số lưu trong `localStorage` của trình duyệt và được ưu tiên hơn thông số có sẵn. Nút **Chép thông số** cho ra JSON để đưa vào `data/floorplans.json` (thay `"cal": {...}` ở cấp tòa, hoặc làm phần tử thứ ba của từng dòng trong `plans` nếu chỉ một tờ khác đi).
 - **Dữ liệu căn** (dev): `http://localhost:5173/tools/unitmark.html?t=ZR3` hiện ảnh mặt bằng kèm lưới ‰ và các căn trong `data/units.json` (chấm = vị trí căn, nhãn = mã · loại · diện tích · mặt tòa suy ra); thêm `&z=2&ox=300&oy=100` để phóng to một vùng. Sửa `data/units.json` xong chạy lại `node scripts/build-data.mjs`.

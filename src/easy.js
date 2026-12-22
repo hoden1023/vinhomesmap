@@ -44,7 +44,7 @@ const sectorOf = (deg) => Math.round(deg / 45) % 8;
 
 /** '2PN+1' → '2 phòng ngủ + 1 phòng nhỏ'. */
 const plainType = (type) => type.replace(/(\d)PN/, '$1 phòng ngủ').replace('+1', ' + 1 phòng nhỏ');
-const towerTitle = (t) => (t.code && t.code !== '—' ? `Tòa ${t.code}` : t.name);
+const towerTitle = (t) => (t.code && t.code !== '—' ? `Tòa ${t.code}${t.alt ? ` (${t.alt})` : ''}` : t.name);
 
 export class EasyMode {
   /**
@@ -156,7 +156,7 @@ export class EasyMode {
     };
     const a = () => this.ans;
     if (this.areas.list.length > 1) { // chọn khu đô thị: bấm khu khác là tải bản đồ khu đó
-      const g = el('div', 'ez-group ez-area'), row = el('div', 'ez-chips two');
+      const g = el('div', 'ez-group ez-area'), row = el('div', `ez-chips ${this.areas.list.length === 3 ? 'three' : 'two'}`);
       for (const ar of this.areas.list) {
         const b = btn('ez-chip' + (ar.key === this.areas.current ? ' on' : ''), ar.short);
         b.title = `${ar.name} (${ar.place})`; b.setAttribute('aria-pressed', ar.key === this.areas.current);
@@ -275,7 +275,8 @@ export class EasyMode {
     this.shown = PAGE; this.selId = null; this.extra = null;
     if (this.active && !this.viewing) this.map.clear();
     this.found = this.profiles ? this._search() : null;
-    if (this.found) this.found.list = this._perTower(this.found.res);
+    // tòa chưa mở bán xếp cuối: vẫn xem được nhưng chưa mua được
+    if (this.found) this.found.list = this._perTower(this.found.res).sort((p, q) => !!p.tower.planned - !!q.tower.planned);
     this._render();
     this._paint();
   }

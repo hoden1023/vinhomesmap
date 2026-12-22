@@ -1,0 +1,216 @@
+{
+ "_comment": "Số liệu công bố của các tòa Vinhomes Ocean Park 2 đã có hình trên OpenStreetMap (phần lớn chưa có tên trên OSM). Khoá `byId` = mã way trên OSM; tên tòa được nhận ra bằng cách đối chiếu mặt bằng tổng thể của dự án, bản vẽ quy hoạch 1/500 (Quyết định 1440/QĐ-UBND ngày 18/10/2025) và ảnh vệ tinh. `ring` ([[lat, lon], …]) thay cho đường viền OSM khi OSM vẽ gộp cả khối đế. Số tầng và ngày bàn giao lấy từ trang dự án / môi giới (source 'web'), đã đối chiếu ít nhất hai nguồn ngày 22/12/2026. Chưa dự án nào công bố chiều cao tính bằng mét hay chiều cao tầng nên dùng mặc định 3,3 m.",
+ "sources": {
+  "vl-amor": {
+   "label": "Vinhomesland – tòa Amor, Lumière SpringBay",
+   "url": "https://vinhomesland.vn/toa-amor-lumiere-springbay/"
+  },
+  "vl-fira": {
+   "label": "Vinhomesland – tòa Fira, Lumière SpringBay",
+   "url": "https://vinhomesland.vn/toa-fira-lumiere-springbay/"
+  },
+  "vl-feliz": {
+   "label": "Vinhomesland – tòa Feliz, Lumière SpringBay",
+   "url": "https://vinhomesland.vn/toa-feliz-lumiere-springbay/"
+  },
+  "vl-vida": {
+   "label": "Vinhomesland – tòa Vida, Lumière SpringBay",
+   "url": "https://vinhomesland.vn/toa-vida-lumiere-springbay/"
+  },
+  "vl-s1": {
+   "label": "Vinhomesland – tòa S1, Masteri Trinity Square",
+   "url": "https://vinhomesland.vn/toa-s1-masteri-trinity-square/"
+  },
+  "vl-s2": {
+   "label": "Vinhomesland – tòa S2, Masteri Trinity Square",
+   "url": "https://vinhomesland.vn/toa-s2-masteri-trinity-square/"
+  },
+  "vl-s3": {
+   "label": "Vinhomesland – tòa S3, Masteri Trinity Square",
+   "url": "https://vinhomesland.vn/toa-s3-masteri-trinity-square/"
+  },
+  "vl-c1": {
+   "label": "Vinhomesland – tòa C1, Masteri Trinity Square",
+   "url": "https://vinhomesland.vn/toa-c1-masteri-trinity-square/"
+  },
+  "vl-c2": {
+   "label": "Vinhomesland – tòa C2, Masteri Trinity Square",
+   "url": "https://vinhomesland.vn/toa-c2-masteri-trinity-square/"
+  },
+  "vl-c3": {
+   "label": "Vinhomesland – tòa C3, Masteri Trinity Square",
+   "url": "https://vinhomesland.vn/toa-c3-masteri-trinity-square/"
+  },
+  "vl-n1": {
+   "label": "Vinhomesland – tòa N1, Masteri Trinity Square",
+   "url": "https://vinhomesland.vn/toa-n1-masteri-trinity-square/"
+  },
+  "vl-n2": {
+   "label": "Vinhomesland – tòa N2, Masteri Trinity Square",
+   "url": "https://vinhomesland.vn/toa-n2-masteri-trinity-square/"
+  },
+  "vl-n3": {
+   "label": "Vinhomesland – tòa N3, Masteri Trinity Square",
+   "url": "https://vinhomesland.vn/toa-n3-masteri-trinity-square/"
+  }
+ },
+ "byId": {
+  "w1456397261": {
+   "code": "Amor",
+   "alt": "C4L1",
+   "name": "Lumière SpringBay Amor (C4L1)",
+   "group": "Lumière SpringBay",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-amor",
+   "note": "Tên trên bản vẽ: L1 – Amor. Tầng 1 cửa hàng, tầng 2 tiện ích, tầng 3–26 căn hộ, tầng 27 penthouse. Đã cất nóc 2/10/2025, đang hoàn thiện; dự kiến bàn giao quý I/2027 (theo thông tin bán hàng)."
+  },
+  "w1456397262": {
+   "code": "Fira",
+   "alt": "C4Z1",
+   "name": "Lumière SpringBay Fira (C4Z1)",
+   "group": "Lumière SpringBay",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-fira",
+   "note": "Tên trên bản vẽ: Z1 – Fira. Tầng 1 cửa hàng, tầng 2–3 tiện ích, tầng 4–26 căn hộ, tầng 27 penthouse. Đã cất nóc 2/10/2025, đang hoàn thiện; dự kiến bàn giao quý I/2027 (theo thông tin bán hàng)."
+  },
+  "w1456397263": {
+   "code": "Feliz",
+   "alt": "C4Z2",
+   "name": "Lumière SpringBay Feliz (C4Z2)",
+   "group": "Lumière SpringBay",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-feliz",
+   "note": "Tên trên bản vẽ: Z2 – Feliz. Tầng 1 cửa hàng, tầng 2 tiện ích, tầng 3–26 căn hộ, tầng 27 penthouse. Đã cất nóc 2/10/2025, đang hoàn thiện; dự kiến bàn giao quý I/2027 (theo thông tin bán hàng)."
+  },
+  "w1456397264": {
+   "code": "Vida",
+   "alt": "C4L2",
+   "name": "Lumière SpringBay Vida (C4L2)",
+   "group": "Lumière SpringBay",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-vida",
+   "note": "Tên trên bản vẽ: L2 – Vida. Tầng 1 cửa hàng, tầng 2 tiện ích, tầng 3–26 căn hộ, tầng 27 penthouse. Đã cất nóc 2/10/2025, đang hoàn thiện; dự kiến bàn giao quý I/2027 (theo thông tin bán hàng)."
+  },
+  "w1456818548": {
+   "code": "S1",
+   "alt": "C3L1",
+   "name": "Masteri Trinity Square S1 (C3L1)",
+   "group": "Masteri Trinity Square",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-s1",
+   "note": "Phân khu Southern Square: tầng 1–2 cửa hàng và tiện ích, tầng 3–26 căn hộ, tầng 27 penthouse. Đang xây dựng, chưa có tin cất nóc được xác nhận; dự kiến bàn giao quý I/2027 (theo thông tin bán hàng). Đường viền trên OpenStreetMap rộng hơn phần tháp (gồm cả khối đế), nên hình tháp được dò theo mặt bằng tổng thể của dự án.",
+   "ring": [[ 20.943523, 105.97249 ], [ 20.943955, 105.972539 ], [ 20.944173, 105.973038 ], [ 20.943984, 105.973149 ], [ 20.943808, 105.972759 ], [ 20.943519, 105.972684 ]]
+  },
+  "w1456818546": {
+   "code": "S2",
+   "alt": "C3L2",
+   "name": "Masteri Trinity Square S2 (C3L2)",
+   "group": "Masteri Trinity Square",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-s2",
+   "note": "Phân khu Southern Square: tầng 1–2 cửa hàng và tiện ích, tầng 3–26 căn hộ, tầng 27 penthouse. Đang xây dựng, chưa có tin cất nóc được xác nhận; dự kiến bàn giao quý I/2027 (theo thông tin bán hàng). Đường viền trên OpenStreetMap rộng hơn phần tháp (gồm cả khối đế), nên hình tháp được dò theo mặt bằng tổng thể của dự án.",
+   "ring": [[ 20.942347, 105.97307 ], [ 20.942095, 105.973458 ], [ 20.942308, 105.973948 ], [ 20.942521, 105.973871 ], [ 20.942351, 105.973478 ], [ 20.942489, 105.973193 ]]
+  },
+  "w1456818547": {
+   "code": "S3",
+   "alt": "C3Z1",
+   "name": "Masteri Trinity Square S3 (C3Z1)",
+   "group": "Masteri Trinity Square",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-s3",
+   "note": "Phân khu Southern Square: tầng 1–2 cửa hàng và tiện ích, tầng 3 tiện ích, tầng 4–26 căn hộ, tầng 27 penthouse. Đang xây dựng, chưa có tin cất nóc được xác nhận; dự kiến bàn giao quý I/2027 (theo thông tin bán hàng). Đường viền trên OpenStreetMap rộng hơn phần tháp (gồm cả khối đế), nên hình tháp được dò theo mặt bằng tổng thể của dự án.",
+   "ring": [[ 20.942544, 105.972682 ], [ 20.942925, 105.972494 ], [ 20.942961, 105.972574 ], [ 20.943199, 105.972457 ], [ 20.943282, 105.972647 ], [ 20.942897, 105.972837 ], [ 20.942862, 105.972756 ], [ 20.942626, 105.972873 ]]
+  },
+  "w1456414851": {
+   "code": "C1",
+   "alt": "C2Z1",
+   "name": "Masteri Trinity Square C1 (C2Z1)",
+   "group": "Masteri Trinity Square",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-c1",
+   "note": "Phân khu Central Square: tầng 1–2 cửa hàng và tiện ích, tầng 3–26 căn hộ, tầng 27 penthouse. Đang xây dựng, chưa có tin cất nóc được xác nhận; dự kiến bàn giao quý II/2027 (theo thông tin bán hàng). Đường viền trên OpenStreetMap rộng hơn phần tháp (gồm cả khối đế), nên hình tháp được dò theo mặt bằng tổng thể của dự án.",
+   "ring": [[ 20.945548, 105.971209 ], [ 20.945927, 105.971022 ], [ 20.946005, 105.971201 ], [ 20.945761, 105.971321 ], [ 20.945793, 105.971393 ], [ 20.945441, 105.971567 ], [ 20.945367, 105.971397 ], [ 20.945583, 105.97129 ]]
+  },
+  "w1456414853": {
+   "code": "C2",
+   "alt": "C2Z2",
+   "name": "Masteri Trinity Square C2 (C2Z2)",
+   "group": "Masteri Trinity Square",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-c2",
+   "note": "Phân khu Central Square: tầng 1–2 cửa hàng và tiện ích, tầng 3 tiện ích, tầng 4–26 căn hộ, tầng 27 penthouse. Đang xây dựng, chưa có tin cất nóc được xác nhận; dự kiến bàn giao quý II/2027 (theo thông tin bán hàng). Đường viền trên OpenStreetMap rộng hơn phần tháp (gồm cả khối đế), nên hình tháp được dò theo mặt bằng tổng thể của dự án.",
+   "ring": [[ 20.945221, 105.972205 ], [ 20.945582, 105.972027 ], [ 20.945663, 105.972214 ], [ 20.945444, 105.972323 ], [ 20.945476, 105.972398 ], [ 20.9451, 105.972583 ], [ 20.94502, 105.972399 ], [ 20.945255, 105.972282 ]]
+  },
+  "w1456414852": {
+   "code": "C3",
+   "alt": "C2Z3",
+   "name": "Masteri Trinity Square C3 (C2Z3)",
+   "group": "Masteri Trinity Square",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-c3",
+   "note": "Phân khu Central Square: tầng 1–2 sảnh và tiện ích, tầng 3–26 căn hộ, tầng 27 penthouse. Đang xây dựng, chưa có tin cất nóc được xác nhận; dự kiến bàn giao quý II/2027 (theo thông tin bán hàng). Đường viền trên OpenStreetMap rộng hơn phần tháp (gồm cả khối đế), nên hình tháp được dò theo mặt bằng tổng thể của dự án.",
+   "ring": [[ 20.944029, 105.971959 ], [ 20.944405, 105.971773 ], [ 20.94444, 105.971854 ], [ 20.944663, 105.971745 ], [ 20.944737, 105.971915 ], [ 20.944382, 105.97209 ], [ 20.944352, 105.972021 ], [ 20.944108, 105.972141 ]]
+  },
+  "w1456414850": {
+   "code": "N1",
+   "alt": "C1L1",
+   "name": "Masteri Trinity Square N1 (C1L1)",
+   "group": "Masteri Trinity Square",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-n1",
+   "note": "Phân khu Northern Square: tầng 1–2 cửa hàng và tiện ích, tầng 3–26 căn hộ, tầng 27 penthouse. Đang xây dựng, chưa có tin cất nóc được xác nhận; dự kiến bàn giao quý III/2027 (theo thông tin bán hàng). Đường viền trên OpenStreetMap rộng hơn phần tháp (gồm cả khối đế), nên hình tháp được dò theo mặt bằng tổng thể của dự án.",
+   "ring": [[ 20.947666, 105.970444 ], [ 20.948154, 105.970483 ], [ 20.948371, 105.970982 ], [ 20.948174, 105.971097 ], [ 20.948001, 105.970699 ], [ 20.947669, 105.9706 ]]
+  },
+  "w1456414848": {
+   "code": "N2",
+   "alt": "C1L2",
+   "name": "Masteri Trinity Square N2 (C1L2)",
+   "group": "Masteri Trinity Square",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-n2",
+   "note": "Phân khu Northern Square: tầng 1–2 cửa hàng và tiện ích, tầng 3–26 căn hộ, tầng 27 penthouse. Đang xây dựng, chưa có tin cất nóc được xác nhận; dự kiến bàn giao quý III/2027 (theo thông tin bán hàng). Đường viền trên OpenStreetMap rộng hơn phần tháp (gồm cả khối đế), nên hình tháp được dò theo mặt bằng tổng thể của dự án.",
+   "ring": [[ 20.946645, 105.970948 ], [ 20.946386, 105.971356 ], [ 20.946603, 105.971855 ], [ 20.946809, 105.971778 ], [ 20.946645, 105.971379 ], [ 20.946778, 105.97104 ]]
+  },
+  "w1456414849": {
+   "code": "N3",
+   "alt": "C1Z1",
+   "name": "Masteri Trinity Square N3 (C1Z1)",
+   "group": "Masteri Trinity Square",
+   "levels": 27,
+   "source": "web",
+   "ref": "vl-n3",
+   "note": "Phân khu Northern Square: tầng 1–2 cửa hàng và tiện ích, tầng 3 tiện ích, tầng 4–26 căn hộ, tầng 27 penthouse. Đang xây dựng, chưa có tin cất nóc được xác nhận; dự kiến bàn giao quý III/2027 (theo thông tin bán hàng). Đường viền trên OpenStreetMap rộng hơn phần tháp (gồm cả khối đế), nên hình tháp được dò theo mặt bằng tổng thể của dự án.",
+   "ring": [[ 20.947036, 105.970485 ], [ 20.947407, 105.970302 ], [ 20.947483, 105.970475 ], [ 20.947247, 105.970591 ], [ 20.947282, 105.970672 ], [ 20.946889, 105.970866 ], [ 20.94681, 105.970684 ], [ 20.947068, 105.970557 ]]
+  }
+ },
+ "towers": {},
+ "groups": {
+  "Lumière SpringBay": {
+   "basements": 2
+  },
+  "Masteri Trinity Square": {
+   "basements": 2
+  },
+  "Masteri Grand Coast": {
+   "basements": 2
+  },
+  "Lumière Ocean Crest": {
+   "basements": 2
+  },
+  "The Parkland": {
+   "basements": 2
+  }
+ }
+}

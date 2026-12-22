@@ -1,0 +1,267 @@
+{
+ "_comment": "Ảnh mặt bằng tầng của Vinhomes Ocean Park 2, cùng định dạng với data/floorplans.json của Ocean Park 1 (xem chú thích ở đó). Dải tầng lấy theo tiêu đề in trên từng bản vẽ. Chưa có bản vẽ: tầng 26 tòa Feliz, tầng 27 của Lumière SpringBay, Northern Square, Masteri Grand Coast và Lumière Ocean Crest, tòa M2 và hai tòa Ocean Crest chưa mở bán.",
+ "sources": {
+  "voc": {
+   "label": "vinhomeoceanpark.com.vn",
+   "base": "https://vinhomeoceanpark.com.vn/wp-content/uploads/"
+  },
+  "vl": {
+   "label": "vinhomesland.vn",
+   "base": "https://vinhomesland.vn/wp-content/uploads/"
+  },
+  "mv": {
+   "label": "masterisevietnam.com",
+   "base": "https://masterisevietnam.com/wp-content/uploads/"
+  },
+  "nv": {
+   "label": "nhavin.vn",
+   "base": "https://nhavin.vn/wp-content/uploads/"
+  },
+  "mhn": {
+   "label": "masterise-homes.net.vn",
+   "base": "https://api.masterise-homes.net.vn/storage/media/"
+  }
+ },
+ "groups": {
+  "Lumière SpringBay": {
+   "site": "vl:2025/03/mat-bang-tong-the-lumiere-springbay.jpg",
+   "page": "https://vinhomesland.vn/lumiere-springbay/"
+  },
+  "Masteri Trinity Square": {
+   "site": "nv:2025/10/Tong-mat-bang-dien-hinh-du-an-can-ho-chung-cu-Masteri-Trinity-Square-Vinhomes-Ocean-Park-2-Ocean-City-Hung-Yen-scaled.jpg",
+   "page": "https://vinhomesland.vn/masteri-trinity-square/"
+  },
+  "Masteri Grand Coast": {
+   "site": "vl:2026/04/mat-bang-tong-the-masteri-grand-coast.jpg",
+   "page": "https://vinhomesland.vn/masteri-grand-coast/"
+  },
+  "Lumière Ocean Crest": {
+   "site": "vl:2026/07/mat-bang-tong-the-lumiere-ocean-crest.jpg",
+   "page": "https://vinhomesland.vn/lumiere-ocean-crest/"
+  },
+  "The Parkland": {
+   "site": "vl:2026/06/mat-bang-giai-doan-1-imperia-ocean-city-the-parkland.jpg",
+   "page": "https://vinhomesland.vn/imperia-ocean-city-the-parkland/"
+  }
+ },
+ "towers": {
+  "Amor": {
+   "page": "https://vinhomesland.vn/toa-amor-lumiere-springbay/",
+   "plans": [[ "3-20", "mv:2024/10/mat-bang-amor-l1-tang-3-20-lumiere-springbay.jpg" ], [ "21,23,25", "mv:2024/10/mat-bang-amor-l1-tang-21-23-25-lumiere-springbay.jpg" ], [ "22,24,26", "mv:2024/10/mat-bang-amor-l1-lumiere-springbay.jpg" ]],
+   "cal": {"s": 0.006441, "rot": 52, "x": 0.4778, "y": 0.3398}
+  },
+  "Fira": {
+   "page": "https://vinhomesland.vn/toa-fira-lumiere-springbay/",
+   "plans": [[ "4-25", "mv:2024/10/mat-bang-fira-z1-tang-4-25-lumiere-springbay.jpg" ], [ "26", "mv:2024/10/mat-bang-fira-z1-lumiere-springbay.jpg" ]],
+   "cal": {"s": 0.00875, "rot": 25, "x": 0.5042, "y": 0.3446}
+  },
+  "Feliz": {
+   "page": "https://vinhomesland.vn/toa-feliz-lumiere-springbay/",
+   "plans": [[ "3-24", "voc:2024/08/mat-bang-toa-feliz-tang-3-24-lumiere-springbay.jpg" ], [ "25", "voc:2024/08/mat-bang-toa-feliz-tang-25-lumiere-springbay.jpg" ]],
+   "cal": {"s": 0.008754, "rot": 23, "x": 0.4922, "y": 0.3512}
+  },
+  "Vida": {
+   "page": "https://vinhomesland.vn/toa-vida-lumiere-springbay/",
+   "plans": [[ "3-20", "voc:2024/08/mat-bang-toa-vida-tang-3-20-lumiere-springbay.jpg" ], [ "21,23,25", "voc:2024/08/mat-bang-toa-vida-tang-21-23-25-lumiere-springbay.jpg" ], [ "22,24,26", "voc:2024/08/mat-bang-toa-vida-tang-22-24-26-lumiere-springbay.jpg" ]],
+   "cal": {"s": 0.006344, "rot": -7, "x": 0.5164, "y": 0.3091}
+  },
+  "S1": {
+   "page": "https://vinhomesland.vn/toa-s1-masteri-trinity-square/",
+   "plans": [[ "3-24", "mhn:s1-3-1784736116.webp" ], [ "25", "mhn:s1-4-1784736116.webp" ], [ "26", "mhn:s1-5-1784736116.webp" ], [ "27", "mhn:s1-6-1784736115.webp" ]],
+   "cal": {"s": 0.006079, "rot": 117, "x": 0.5151, "y": 0.3327}
+  },
+  "S2": {
+   "page": "https://vinhomesland.vn/toa-s2-masteri-trinity-square/",
+   "plans": [[ "3-24", "voc:2025/03/mat-bang-toa-s2-tang-3-24-phan-khu-southern-square-masteri-trinity-square.jpg" ], [ "25", "mhn:s2-page-0004-1784736818.webp" ], [ "26", "mhn:s2-page-0005-1784736818.webp" ], [ "27", "mhn:s2-page-0006-1784736818.webp" ]],
+   "cal": {"s": 0.005767, "rot": 112, "x": 0.4906, "y": 0.3451}
+  },
+  "S3": {
+   "page": "https://vinhomesland.vn/toa-s3-masteri-trinity-square/",
+   "plans": [[ "4-24", "voc:2025/03/mat-bang-toa-s3-tang-4-24-phan-khu-southern-square-masteri-trinity-square.jpg" ], [ "25", "mhn:s3-page-0004-1784737141.webp" ], [ "26", "mhn:s3-page-0005-1784737141.webp" ], [ "27", "mhn:s3-page-0006-1784737141.webp" ]],
+   "cal": {"s": 0.006294, "rot": 115, "x": 0.5004, "y": 0.3405}
+  },
+  "C1": {
+   "page": "https://vinhomesland.vn/toa-c1-masteri-trinity-square/",
+   "plans": [
+    ["3-24", "mhn:toa-c1-c2z1-hinh-anh-2-1784719970.webp"],
+    ["25", "mhn:toa-c1-c2z1-hinh-anh-3-1784719970.webp", {"s": 0.008325, "rot": 115, "x": 0.4962, "y": 0.3179}],
+    ["26", "mhn:toa-c1-c2z1-hinh-anh-4-1784719969.webp", {"s": 0.008325, "rot": 115, "x": 0.4962, "y": 0.3164}],
+    ["27", "mhn:toa-c1-c2z1-hinh-anh-5-1784719969.webp", {"s": 0.008325, "rot": 115, "x": 0.4952, "y": 0.2496}]
+   ],
+   "cal": {"s": 0.008325, "rot": 115, "x": 0.5015, "y": 0.3164}
+  },
+  "C2": {
+   "page": "https://vinhomesland.vn/toa-c2-masteri-trinity-square/",
+   "plans": [
+    ["4-24", "mhn:toa-c2-c2z2-3-1784720116.webp"],
+    ["25", "mhn:toa-c2-c2z2-4-1784720115.webp", {"s": 0.008493, "rot": 115, "x": 0.5096, "y": 0.303}],
+    ["26", "mhn:toa-c2-c2z2-5-1784720115.webp", {"s": 0.008502, "rot": 115, "x": 0.5091, "y": 0.303}],
+    ["27", "mhn:toa-c2-c2z2-6-1784720115.webp", {"s": 0.008519, "rot": 115, "x": 0.5091, "y": 0.303}]
+   ],
+   "cal": {"s": 0.008426, "rot": 115, "x": 0.5144, "y": 0.303}
+  },
+  "C3": {
+   "page": "https://vinhomesland.vn/toa-c3-masteri-trinity-square/",
+   "plans": [
+    ["3-24", "mhn:toa-c3-c2z3-3-1784720212.webp"],
+    ["25", "mhn:toa-c3-c2z3-4-1784720213.webp"],
+    ["26", "mhn:toa-c3-c2z3-5-1784720212.webp", {"s": 0.008459, "rot": 116, "x": 0.511, "y": 0.305}],
+    ["27", "mhn:toa-c3-c2z3-6-1784720212.webp", {"s": 0.008467, "rot": 116, "x": 0.5095, "y": 0.23}]
+   ],
+   "cal": {"s": 0.008459, "rot": 116, "x": 0.5105, "y": 0.3065}
+  },
+  "N1": {
+   "page": "https://vinhomesland.vn/toa-n1-masteri-trinity-square/",
+   "plans": [
+    ["3-5", "mhn:t3-5-1784724396.webp"],
+    ["6-20", "mhn:t6-20-1784724396.webp"],
+    ["21,23,25", "mhn:t212325-1784724396.webp", {"s": 0.006022, "rot": 117, "x": 0.4937, "y": 0.3202}],
+    ["22,24,26", "mhn:t222426-1784724396.webp", {"s": 0.00598, "rot": 117, "x": 0.492, "y": 0.3192}]
+   ],
+   "cal": {"s": 0.006022, "rot": 117, "x": 0.4947, "y": 0.3245}
+  },
+  "N2": {
+   "page": "https://vinhomesland.vn/toa-n2-masteri-trinity-square/",
+   "plans": [
+    ["3-5", "mhn:3-1784724826.webp", {"s": 0.005984, "rot": 113, "x": 0.5456, "y": 0.3307}],
+    ["6-20", "mhn:4-1784724826.webp"],
+    ["21,23,25", "mhn:5-1784724826.webp", {"s": 0.006038, "rot": 113, "x": 0.5506, "y": 0.3312}],
+    ["22,24,26", "mhn:6-1784724826.webp", {"s": 0.005996, "rot": 113, "x": 0.5503, "y": 0.3169}]
+   ],
+   "cal": {"s": 0.005996, "rot": 113, "x": 0.5455, "y": 0.3259}
+  },
+  "N3": {
+   "page": "https://vinhomesland.vn/toa-n3-masteri-trinity-square/",
+   "plans": [
+    ["4-5", "mhn:3-1784733815.webp"],
+    ["6-22", "mhn:4-1784733816.webp"],
+    ["23,25", "mhn:5-1784733815.webp", {"s": 0.00802, "rot": 113, "x": 0.5057, "y": 0.3063}],
+    ["24,26", "mhn:6-1784733815.webp", {"s": 0.008028, "rot": 113, "x": 0.5062, "y": 0.3058}]
+   ],
+   "cal": {"s": 0.00802, "rot": 113, "x": 0.51, "y": 0.302}
+  },
+  "L1": {
+   "page": "https://vinhomesland.vn/toa-l1-masteri-grand-coast/",
+   "plans": [[ "3-7", "vl:2026/01/mat-bang-tang-3-7-toa-l1-masteri-grand-coast.jpg" ], [ "8-22", "vl:2026/01/mat-bang-tang-8-22-toa-l1-masteri-grand-coast.jpg" ], [ "23,25", "vl:2026/01/mat-bang-tang-23-25-toa-l1-masteri-grand-coast.jpg" ], [ "24,26", "vl:2026/01/mat-bang-tang-24-26-toa-l1-masteri-grand-coast.jpg" ]],
+   "cal": {"s": 0.007163, "rot": -65, "x": 0.4876, "y": 0.3393}
+  },
+  "L2": {
+   "page": "https://vinhomesland.vn/toa-l2-masteri-grand-coast/",
+   "plans": [[ "3-7", "vl:2026/01/mat-bang-tang-3-7-toa-l2-masteri-grand-coast.jpg" ], [ "8-22", "vl:2026/01/mat-bang-tang-8-22-toa-l2-masteri-grand-coast.jpg" ], [ "23,25", "vl:2026/01/mat-bang-tang-23-25-toa-l2-masteri-grand-coast.jpg" ], [ "24,26", "vl:2026/01/mat-bang-tang-24-26-toa-l2-masteri-grand-coast.jpg" ]],
+   "cal": {"s": 0.00747, "rot": -65, "x": 0.5083, "y": 0.3394}
+  },
+  "L3": {
+   "page": "https://vinhomesland.vn/toa-l3-masteri-grand-coast/",
+   "plans": [[ "3-7", "vl:2026/03/mat-bang-tang-3-7-toa-l3-masteri-grand-coast.jpg" ], [ "8-22", "vl:2026/03/mat-bang-tang-8-22-toa-l3-masteri-grand-coast.jpg" ], [ "23,25", "vl:2026/03/mat-bang-tang-23-25-toa-l3-masteri-grand-coast.jpg" ], [ "24,26", "vl:2026/03/mat-bang-tang-24-26-toa-l3-masteri-grand-coast.jpg" ]],
+   "cal": {"s": 0.006701, "rot": -66, "x": 0.4873, "y": 0.3432}
+  },
+  "L4": {
+   "page": "https://vinhomesland.vn/toa-l4-masteri-grand-coast/",
+   "plans": [[ "3-7", "vl:2026/04/mat-bang-tang-3-7-toa-l4-masteri-grand-coast.jpg" ], [ "8-22", "vl:2026/04/mat-bang-tang-8-22-toa-l4-masteri-grand-coast.jpg" ], [ "23,25", "vl:2026/04/mat-bang-tang-23-25-toa-l4-masteri-grand-coast.jpg" ], [ "24,26", "vl:2026/04/mat-bang-tang-24-26-toa-l4-masteri-grand-coast.jpg" ]],
+   "cal": {"s": 0.007426, "rot": -65, "x": 0.5024, "y": 0.3558}
+  },
+  "Z1": {
+   "page": "https://vinhomesland.vn/toa-z1-masteri-grand-coast/",
+   "plans": [[ "4", "vl:2026/07/mat-bang-tang-4-toa-z1-masteri-grand-coast.jpg" ], [ "5-22", "vl:2026/07/mat-bang-tang-5-22-toa-z1-masteri-grand-coast.jpg" ], [ "23,25", "vl:2026/07/mat-bang-tang-23-25-toa-z1-masteri-grand-coast.jpg" ], [ "24,26", "vl:2026/07/mat-bang-tang-24-26-toa-z1-masteri-grand-coast.jpg" ]],
+   "cal": {"s": 0.006652, "rot": -65, "x": 0.4996, "y": 0.346}
+  },
+  "Z2": {
+   "page": "https://vinhomesland.vn/toa-z2-masteri-grand-coast/",
+   "plans": [[ "4", "vl:2026/04/mat-bang-tang-4-toa-z2-masteri-grand-coast.jpg" ], [ "5-22", "vl:2026/04/mat-bang-tang-5-22-toa-z2-masteri-grand-coast.jpg" ], [ "23,25", "vl:2026/04/mat-bang-tang-23-25-toa-z2-masteri-grand-coast.jpg" ], [ "24,26", "vl:2026/04/mat-bang-tang-24-26-toa-z2-masteri-grand-coast.jpg" ]],
+   "cal": {"s": 0.006058, "rot": -65, "x": 0.4995, "y": 0.3459}
+  },
+  "Z3": {
+   "page": "https://vinhomesland.vn/toa-z3-masteri-grand-coast/",
+   "plans": [[ "4", "vl:2026/03/mat-bang-tang-4-toa-z3-masteri-grand-coast.jpg" ], [ "5-7", "vl:2026/03/mat-bang-tang-5-7-toa-z3-masteri-grand-coast.jpg" ], [ "8-22", "vl:2026/03/mat-bang-tang-8-22-toa-z3-masteri-grand-coast.jpg" ], [ "23,25", "vl:2026/03/mat-bang-tang-23-25-toa-z3-masteri-grand-coast.jpg" ], [ "24,26", "vl:2026/03/mat-bang-tang-24-26-toa-z3-masteri-grand-coast.jpg" ]],
+   "cal": {"s": 0.006653, "rot": -65, "x": 0.5058, "y": 0.3449}
+  },
+  "Rise 1": {
+   "page": "https://vinhomesland.vn/toa-the-rise-1-lumiere-ocean-crest/",
+   "plans": [
+    ["3", "mv:2026/07/mat-bang-tang-3-toa-the-rise-1-lumiere-ocean-crest.jpg", {"s": 0.006229, "rot": 22, "x": 0.6286, "y": 0.382}],
+    ["4-6", "mv:2026/07/mat-bang-tang-4-6-toa-the-rise-1-lumiere-ocean-crest.jpg", {"s": 0.006299, "rot": 22, "x": 0.6289, "y": 0.3849}],
+    ["7-22", "mv:2026/07/mat-bang-tang-7-22-toa-the-rise-1-lumiere-ocean-crest.jpg"],
+    ["23,25", "mv:2026/07/mat-bang-tang-23-25-toa-the-rise-1-lumiere-ocean-crest.jpg"],
+    ["24,26", "mv:2026/07/mat-bang-tang-24-26-toa-the-rise-1-lumiere-ocean-crest.jpg", {"s": 0.006292, "rot": 22, "x": 0.6304, "y": 0.3834}]
+   ],
+   "cal": {"s": 0.006324, "rot": 22, "x": 0.6305, "y": 0.3859}
+  },
+  "Rise 2": {
+   "page": "https://vinhomesland.vn/toa-the-rise-2-lumiere-ocean-crest/",
+   "plans": [
+    ["4", "mv:2026/07/mat-bang-tang-4-the-rise-2-lumiere-ocean-crest.jpg"],
+    ["5-7", "mv:2026/07/mat-bang-tang-5-7-the-rise-2-lumiere-ocean-crest.jpg", {"s": 0.008213, "rot": 24, "x": 0.4704, "y": 0.3104}],
+    ["8-22", "mv:2026/07/mat-bang-tang-8-22-the-rise-2-lumiere-ocean-crest.jpg"],
+    ["23,25", "mv:2026/07/mat-bang-tang-23-25-the-rise-2-lumiere-ocean-crest.jpg"],
+    ["24,26", "mv:2026/07/mat-bang-tang-24-26-the-rise-2-lumiere-ocean-crest.jpg", {"s": 0.008221, "rot": 24, "x": 0.4714, "y": 0.3114}]
+   ],
+   "cal": {"s": 0.008213, "rot": 24, "x": 0.4729, "y": 0.3104}
+  },
+  "P1": {
+   "page": "https://vinhomesland.vn/toa-p1-imperia-ocean-city-the-parkland/",
+   "plans": [[ "2-35", "vl:2025/12/mat-bang-toa-p1-imperia-ocean-city-the-parkland.jpg" ]],
+   "cal": {"s": 0.010081, "rot": 12, "x": 0.5063, "y": 0.3972}
+  },
+  "P2": {
+   "page": "https://vinhomesland.vn/toa-p2-imperia-ocean-city-the-parkland/",
+   "plans": [[ "2-35", "vl:2025/12/mat-bang-toa-p2-imperia-ocean-city-the-parkland.jpg" ]],
+   "cal": {"s": 0.010561, "rot": -79, "x": 0.5077, "y": 0.3944}
+  },
+  "P3": {
+   "page": "https://vinhomesland.vn/toa-p3-imperia-ocean-city-the-parkland/",
+   "plans": [[ "2-35", "vl:2025/12/mat-bang-toa-p3-imperia-ocean-city-the-parkland.jpg" ]],
+   "cal": {"s": 0.010422, "rot": -79, "x": 0.4878, "y": 0.4051}
+  },
+  "P5": {
+   "page": "https://vinhomesland.vn/toa-p5-imperia-ocean-city-the-parkland/",
+   "plans": [[ "2-35", "vl:2025/12/mat-bang-toa-p5-imperia-ocean-city-the-parkland.jpg" ]],
+   "cal": {"s": 0.010016, "rot": 19, "x": 0.485, "y": 0.4028}
+  },
+  "P6": {
+   "page": "https://vinhomesland.vn/toa-p6-imperia-ocean-city-the-parkland/",
+   "plans": [
+    ["2", "vl:2026/02/mat-bang-tang-2-toa-p6-imperia-ocean-city-the-parkland.jpg", {"s": 0.008406, "rot": 19, "x": 0.4903, "y": 0.397}],
+    ["3-27", "vl:2026/02/mat-bang-tang-3-27-toa-p6-imperia-ocean-city-the-parkland.jpg"],
+    ["28", "vl:2026/02/mat-bang-tang-28-toa-p6-imperia-ocean-city-the-parkland.jpg"],
+    ["29,31", "vl:2026/02/mat-bang-tang-29-31-toa-p6-imperia-ocean-city-the-parkland.jpg"],
+    ["30", "vl:2026/02/mat-bang-tang-30-toa-p6-imperia-ocean-city-the-parkland.jpg"],
+    ["32", "vl:2026/02/mat-bang-tang-32-toa-p6-imperia-ocean-city-the-parkland.jpg"],
+    ["33", "vl:2026/02/mat-bang-tang-33-toa-p6-imperia-ocean-city-the-parkland.jpg"],
+    ["34", "vl:2026/02/mat-bang-tang-34-toa-p6-imperia-ocean-city-the-parkland.jpg"],
+    ["35", "vl:2026/02/mat-bang-tang-35-toa-p6-imperia-ocean-city-the-parkland.jpg"]
+   ],
+   "cal": {"s": 0.009361, "rot": 19, "x": 0.4893, "y": 0.3955}
+  },
+  "P8": {
+   "page": "https://vinhomesland.vn/toa-p8-imperia-ocean-city-the-parkland/",
+   "plans": [
+    ["3", "vl:2026/02/mat-bang-tang-3-toa-p8-imperia-ocean-city-the-parkland.jpg", {"s": 0.0086, "rot": 19, "x": 0.5082, "y": 0.4238}],
+    ["4-27", "vl:2026/02/mat-bang-tang-4-27-toa-p8-imperia-ocean-city-the-parkland.jpg"],
+    ["28", "vl:2026/02/mat-bang-tang-28-toa-p8-imperia-ocean-city-the-parkland.jpg"],
+    ["29,31", "vl:2026/02/mat-bang-tang-29-31-toa-p8-imperia-ocean-city-the-parkland.jpg"],
+    ["30", "vl:2026/02/mat-bang-tang-30-toa-p8-imperia-ocean-city-the-parkland.jpg"],
+    ["32", "vl:2026/02/mat-bang-tang-32-toa-p8-imperia-ocean-city-the-parkland.jpg"],
+    ["33", "vl:2026/02/mat-bang-tang-33-toa-p8-imperia-ocean-city-the-parkland.jpg"],
+    ["34", "vl:2026/02/mat-bang-tang-34-toa-p8-imperia-ocean-city-the-parkland.jpg"],
+    ["35", "vl:2026/02/mat-bang-tang-35-toa-p8-imperia-ocean-city-the-parkland.jpg"]
+   ],
+   "cal": {"s": 0.009577, "rot": 19, "x": 0.5107, "y": 0.4252}
+  },
+  "M1": {
+   "page": "https://vinhomesland.vn/toa-m1-imperia-ocean-city-the-parkland/",
+   "plans": [
+    ["2", "vl:2026/04/mat-bang-tang-2-toa-m1-imperia-ocean-city-the-parkland.jpg", {"s": 0.008755, "rot": 139, "x": 0.5026, "y": 0.3917}],
+    ["3-35", "vl:2026/04/mat-bang-tang-3-35-toa-m1-imperia-ocean-city-the-parkland.jpg"]
+   ],
+   "cal": {"s": 0.009465, "rot": 139, "x": 0.4987, "y": 0.407}
+  },
+  "M3": {
+   "page": "https://vinhomesland.vn/toa-m3-imperia-ocean-city-the-parkland/",
+   "plans": [
+    ["2", "vl:2026/06/mat-bang-tang-2-toa-m3-imperia-ocean-city-the-parkland.jpg", {"s": 0.008664, "rot": -73, "x": 0.5047, "y": 0.4022}],
+    ["3-35", "vl:2026/06/mat-bang-tang-3-35-toa-m3-imperia-ocean-city-the-parkland.jpg"]
+   ],
+   "cal": {"s": 0.009397, "rot": -73, "x": 0.501, "y": 0.407}
+  }
+ }
+}

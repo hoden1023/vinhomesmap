@@ -209,10 +209,12 @@ const LOW_DEFAULT = { house: 10, terrace: 13, detached: 10, school: 13, universi
 const UNNAMED = { hospital: 'Bệnh viện', office: 'Tòa văn phòng', hotel: 'Khách sạn', parking: 'Nhà để xe', commercial: 'Tòa thương mại', retail: 'Trung tâm thương mại' };
 const towers = [];
 const low = []; // [flatRing, height, minHeight, kind]
+const PODIUM_H = 9; // khối đế 2 tầng cửa hàng, chiều cao ước tính
 const isTowerCandidate = (b, levels, height) => {
   const k = b.tags.building;
   if (k === 'apartments' || k === 'office') return true;
   if (k === 'construction' && b.tags.name) return true;
+  if (OV.byId?.[b.id]?.code) return true; // tòa đang xây chưa có tên trên OSM, đã nhận ra và đặt mã trong overrides.json
   if ((levels ?? 0) >= 9 || (height ?? 0) >= 30) return true;
   if (b.parts.some((p) => (num(p.tags['building:levels']) ?? 0) >= 9 || (num(p.tags.height) ?? 0) >= 30)) return true;
   return false;
@@ -237,15 +239,20 @@ for (const b of outlines) {
   const fix = OV.byId?.[b.id]; // sửa riêng cho công trình không có mã tòa
   const within = !fix?.outside && inOCP(b.c);
   const cls = classify(t.name || null, within, t.building);
+  if (fix?.ring) {
+    // OSM vẽ gộp cả khối đế: khối đế thành công trình thấp, tòa dùng đường viền riêng của phần tháp
+    low.push([flat(b.outer), PODIUM_H, 0, within ? 1 : 0]);
+    b.outer = cleanRing(fix.ring.map(([lat, lon]) => proj(lat, lon))); b.c = centroid(b.outer); b.bbox = bboxOf(b.outer);
+  }
   const name = fix?.name || cls.name || null;
   const area = Math.abs(ringArea(b.outer));
   if (isTowerCandidate(b, levels, height) && area > 120) {
     let source = levels ? 'osm' : null;
     const osmLevels = levels;
-    const group = cls.group, code = cls.code || '—';
+    const group = fix?.group || cls.group, code = fix?.code || cls.code || '—';
     // số liệu công bố (data/overrides.json) được ưu tiên hơn OSM
-    const ov = fix || (within ? OV.towers[code] : null);
-    const gov = within ? OV.groups[group] : null;
+    const ov = fix || (within ? OV.towers?.[code] : null);
+    const gov = within ? OV.groups?.[group] : null;
     if (ov?.levels) { levels = ov.levels; source = ov.source; }
     let pieces;
     let floorH = gov?.floorH ?? APT.floorH, groundH = APT.groundH;
@@ -274,7 +281,7 @@ for (const b of outlines) {
     }
     const lon = b.c[0] / M_LON + CENTER.lon, lat = b.c[1] / M_LAT + CENTER.lat;
     towers.push({
-      id: b.id, name: name || `${UNNAMED[t.building] || 'Chung cư'} (chưa có tên trên OSM)`, code, group, kind: t.building,
+      id: b.id, name: name || `${UNNAMED[t.building] || 'Chung cư'} (chưa có tên trên OSM)`, code, ...(fix?.alt && { alt: fix.alt }), group, kind: t.building,
       inOCP: within, levels, levelsSource: source, levelsRef: srcRef(ov?.ref), levelsRange: ov?.range || null, levelsNote: ov?.note || null,
       osmLevels: osmLevels && osmLevels !== levels ? osmLevels : null,
       height: r1(height), heightSource, floorH, floorHSource, floorHRef: srcRef(gov?.floorHRef), floorHNote: gov?.floorHNote || null,
@@ -317,7 +324,7 @@ for (const proj of EXTRA.projects) {
     extraRings.push({ ring, bbox: bboxOf(ring) });
     towers.push({
       id: 'x-' + (proj.group + '-' + tw.code).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-'),
-      name: tw.name, code: tw.code, group: proj.group, kind: 'construction',
+      name: tw.name, code: tw.code, ...(tw.alt && { alt: tw.alt }), group: proj.group, kind: 'construction',
       inOCP: true, levels: tw.levels, levelsSource: tw.source, levelsRef: proj.levelsRef, levelsRange: null, levelsNote: tw.note || null, osmLevels: null,
       height: r1(height), heightSource: 'computed', floorH, floorHSource: gov?.floorH ? gov.floorHSource : 'default', floorHRef: srcRef(gov?.floorHRef), floorHNote: gov?.floorHNote || null,
       clearH: gov?.clearH ?? null, basements: gov?.basements ?? null, groundH, roofH: APT.roofH,
@@ -345,6 +352,29 @@ const inExtra = (flatRing) => {
   return extraRings.some((e) => p[0] >= e.bbox[0] && p[0] <= e.bbox[2] && p[1] >= e.bbox[1] && p[1] <= e.bbox[3] && pointInRing(p, e.ring));
 };
 for (let i = low.length - 1; i >= 0; i--) if (inExtra(low[i][0])) low.splice(i, 1);
+
+// ---- Nhà nhận dạng từ ảnh vệ tinh, bù cho chỗ OSM chưa vẽ (AREA.buildings, scripts/fetch-buildings.mjs) ----
+let satHouses = 0;
+if (AREA.buildings) {
+  const CELL = 60, grid = new Map(), key = (x, y) => `${Math.floor(x / CELL)},${Math.floor(y / CELL)}`;
+  const put = (o) => { for (let x = Math.floor(o.bbox[0] / CELL); x <= Math.floor(o.bbox[2] / CELL); x++) for (let y = Math.floor(o.bbox[1] / CELL); y <= Math.floor(o.bbox[3] / CELL); y++) { const k = `${x},${y}`; if (!grid.has(k)) grid.set(k, []); grid.get(k).push(o); } };
+  for (const b of [...allB.map((b) => ({ ring: b.outer, bbox: b.bbox })), ...low.map((l) => { const ring = []; for (let i = 0; i < l[0].length; i += 2) ring.push([l[0][i], l[0][i + 1]]); return { ring, bbox: bboxOf(ring) }; })]) put(b);
+  const nearTower = (p) => towers.some((t) => t.inOCP && Math.hypot(p[0] - t.c[0], p[1] - t.c[1]) < 75); // công trường và khối đế quanh tòa
+  const water = [...ways.values()].filter((w) => w.tags?.natural === 'water').map((w) => { const ring = cleanRing(wayPts(w)); return { ring, bbox: bboxOf(ring) }; });
+  const hit = (p, o) => p[0] >= o.bbox[0] && p[0] <= o.bbox[2] && p[1] >= o.bbox[1] && p[1] <= o.bbox[3] && pointInRing(p, o.ring);
+  for (const [, conf, pts] of JSON.parse(readFileSync(resolve(ROOT, AREA.buildings.file), 'utf8')).items) {
+    const ring = cleanRing(pts.map(([lat, lon]) => proj(lat, lon)));
+    if (ring.length < 3 || conf < 0.7 && conf > 0) continue;
+    const c = centroid(ring), area = Math.abs(ringArea(ring)), bbox = bboxOf(ring);
+    if (area < 25 || nearTower(c) || water.some((w) => hit(c, w))) continue;
+    const probes = [c, ...ring], near = new Set();
+    for (const p of probes) for (const o of grid.get(key(p[0], p[1])) || []) near.add(o);
+    if ([...near].some((o) => probes.some((p) => hit(p, o)) || o.ring.some((p) => hit(p, { ring, bbox })))) continue;
+    const inside = inOCP(c), id = Math.round(c[0] * 7 + c[1] * 131);
+    low.push([flat(ring.map(([x, y]) => [r1(x), r1(y)])), r1((inside && area >= 40 ? 13 : 7) * (0.85 + 0.3 * hash01(`g${id}`))), 0, inside ? 1 : 0]);
+    put({ ring, bbox }); satHouses++;
+  }
+}
 
 // ---- Mặt bằng tầng công bố (data/floorplans.json) ----
 let nPlans = 0;
@@ -408,6 +438,9 @@ for (const p of collectPolygons((t) => AREA_CLASS(t) != null)) {
   else if (cls === 'residential' && inOCP(c) && p.id !== 'w' + OCP_WAY_ID && !(AREA.skipGroupZones && groupNames.has(name))) { labels.push({ t: 'zone', name: (name.endsWith(AREA.zoneSuffix) ? name.slice(0, -AREA.zoneSuffix.length) : name), p: [r1(c[0]), r1(c[1])], a: Math.round(a) }); seenLabel.add(name); }
   else if (cls === 'park' && a > 6000 && inOCP(c)) { labels.push({ t: 'park', name, p: [r1(c[0]), r1(c[1])], a: Math.round(a) }); seenLabel.add(name); }
 }
+// tên các phân khu thấp tầng (areas.json → zones), khi OSM chưa vẽ ranh giới từng phân khu
+for (const z of AREA.zones || []) labels.push({ t: 'zone', name: z.name, p: proj(z.lat, z.lon), a: 200000 });
+for (const z of AREA.places || []) labels.push({ t: 'poi', name: z.name, p: proj(z.lat, z.lon), a: 5000 });
 // công trình thấp tầng có tên trong Ocean Park (TTTM, trường học…)
 for (const b of outlines) {
   const n = b.tags.name;
@@ -554,7 +587,7 @@ const out = {
     center: CENTER, mPerDegLat: M_LAT, mPerDegLon: M_LON,
     apt: APT,
     osmTimestamp: osm.osm3s?.timestamp_osm_base,
-    attribution: '© OpenStreetMap contributors (ODbL)',
+    attribution: '© OpenStreetMap contributors (ODbL)', ...(satHouses ? { satHouses } : {}),
     built: new Date().toISOString(),
   },
   boundary: flat(ocpRing),

@@ -1,5 +1,5 @@
 {
- "_comment": "Các khu vực của bản đồ. Mỗi khu có hệ toạ độ mét cục bộ riêng quanh `center`, một tệp dữ liệu thô `raw` và một tệp dựng sẵn public/data/<khoá>.json. scripts/fetch-osm.mjs và scripts/build-data.mjs nhận khoá khu làm tham số (không ghi = mọi khu). `boundaryWay`: way landuse=residential trên OSM bao quanh dự án. `dataDir`: thư mục chứa overrides.json, extra-towers.json, floorplans.json, units.json của khu (tệp nào thiếu coi như rỗng). `groups`: phân khu theo thứ tự hiển thị; `match` là biểu thức chính quy thử trên tên OSM của tòa, `kind` thử trên loại công trình; `code` / `label` (dùng $1, $2 của `match`) đặt lại mã và tên tòa. `matchInsideOnly`: chỉ xếp phân khu cho tòa nằm trong ranh giới dự án. `skipGroupZones`: bỏ nhãn vùng OSM trùng tên phân khu (phân khu đã có nhãn theo cụm tòa). `outside`: quy tắc chỉ áp cho tòa nằm ngoài ranh giới (dự án lân cận có tên).",
+ "_comment": "Các khu vực của bản đồ. Mỗi khu có hệ toạ độ mét cục bộ riêng quanh `center`, một tệp dữ liệu thô `raw` và một tệp dựng sẵn public/data/<khoá>.json. scripts/fetch-osm.mjs và scripts/build-data.mjs nhận khoá khu làm tham số (không ghi = mọi khu). `boundaryWay`: way landuse=residential trên OSM bao quanh dự án. `dataDir`: thư mục chứa overrides.json, extra-towers.json, floorplans.json, units.json của khu (tệp nào thiếu coi như rỗng). `groups`: phân khu theo thứ tự hiển thị; `match` là biểu thức chính quy thử trên tên OSM của tòa, `kind` thử trên loại công trình; `code` / `label` (dùng $1, $2 của `match`) đặt lại mã và tên tòa. `matchInsideOnly`: chỉ xếp phân khu cho tòa nằm trong ranh giới dự án. `skipGroupZones`: bỏ nhãn vùng OSM trùng tên phân khu (phân khu đã có nhãn theo cụm tòa). `outside`: quy tắc chỉ áp cho tòa nằm ngoài ranh giới (dự án lân cận có tên). `zones`: tên phân khu thấp tầng đặt tay khi OSM chưa vẽ ranh giới; `places`: nhãn địa điểm (phố thương mại, quảng trường) đặt tay; `buildings`: nhà nhận dạng từ ảnh vệ tinh, bù cho chỗ OSM chưa vẽ (scripts/fetch-buildings.mjs).",
  "areas": {
   "ocp1": {
    "title": "Vinhomes Ocean Park 1",
@@ -238,6 +238,134 @@
     }
    ],
    "skipGroupZones": true
+  },
+  "ocp2": {
+   "title": "Vinhomes Ocean Park 2",
+   "place": "Văn Giang, Hưng Yên",
+   "bbox": "20.922,105.950,20.970,106.006",
+   "center": {
+    "lat": 20.944,
+    "lon": 105.978
+   },
+   "boundaryWay": 1145184206,
+   "raw": "data/raw/osm-ocp2.json",
+   "dataDir": "data/ocp2",
+   "short": "Ocean Park 2",
+   "unitExample": "N1.1409",
+   "otherInside": "Khác trong Ocean Park 2",
+   "zoneSuffix": " Vinhomes Ocean Park 2",
+   "matchInsideOnly": true,
+   "home": {
+    "pos": [
+     -650,
+     780,
+     1250
+    ],
+    "target": [
+     -20,
+     0,
+     -60
+    ]
+   },
+   "groups": [
+    {
+     "name": "Lumière SpringBay",
+     "color": "#1f9aa8"
+    },
+    {
+     "name": "Masteri Trinity Square",
+     "color": "#e08a3c"
+    },
+    {
+     "name": "Masteri Grand Coast",
+     "color": "#3f7fbf"
+    },
+    {
+     "name": "Lumière Ocean Crest",
+     "color": "#8a63b8"
+    },
+    {
+     "name": "The Parkland",
+     "color": "#4f9a5f"
+    },
+    {
+     "name": "Khác trong Ocean Park 2",
+     "color": "#7d8790"
+    },
+    {
+     "name": "Lân cận",
+     "color": "#8d9299"
+    }
+   ],
+   "skipGroupZones": true,
+   "zones": [
+    {
+     "name": "San Hô",
+     "lat": 20.94846,
+     "lon": 105.98094
+    },
+    {
+     "name": "Cọ Xanh",
+     "lat": 20.94594,
+     "lon": 105.96831
+    },
+    {
+     "name": "Sao Biển",
+     "lat": 20.94698,
+     "lon": 105.97367
+    },
+    {
+     "name": "Chà Là",
+     "lat": 20.93853,
+     "lon": 105.98468
+    },
+    {
+     "name": "Đảo Dừa",
+     "lat": 20.93833,
+     "lon": 105.97319
+    },
+    {
+     "name": "Hải Âu",
+     "lat": 20.94122,
+     "lon": 105.97047
+    },
+    {
+     "name": "Kinh Đô Ánh Sáng",
+     "lat": 20.94673,
+     "lon": 105.97705
+    },
+    {
+     "name": "Ngọc Trai",
+     "lat": 20.94292,
+     "lon": 105.98634
+    }
+   ],
+   "places": [
+    {
+     "name": "K-Town",
+     "lat": 20.95224,
+     "lon": 105.97795
+    },
+    {
+     "name": "Little Hong Kong",
+     "lat": 20.94867,
+     "lon": 105.98112
+    },
+    {
+     "name": "Làng Sake",
+     "lat": 20.94329,
+     "lon": 105.98201
+    },
+    {
+     "name": "Quảng trường Kinh Đô Ánh Sáng",
+     "lat": 20.94533,
+     "lon": 105.97822
+    }
+   ],
+   "buildings": {
+    "file": "data/raw/buildings-ocp2.json",
+    "bbox": "20.930,105.963,20.956,105.993"
+   }
   }
  }
 }

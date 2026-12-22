@@ -15,6 +15,8 @@ const MAX_SUGG = 6, MAX_GROUP = 30;
 
 /** '2PN+1' → '2 phòng ngủ + 1 phòng nhỏ'. */
 export const plainType = (type) => type.replace(/(\d)PN/, '$1 phòng ngủ').replace('+1', ' + 1 phòng nhỏ');
+/** 'S3 (C3Z1)': tên tòa kèm mã kỹ thuật (mã in trên hợp đồng, bảng hàng) nếu tòa có hai mã. */
+const towerText = (t) => t.code + (t.alt ? ` (${t.alt})` : '');
 /** Mã căn đầy đủ để hiển thị: tòa ZR2, tầng 14, căn 09 → 'ZR2.1409'. */
 export const unitCodeText = (tower, floor, unit) => `${tower.code}${/[.\s]/.test(tower.code) ? '-' : '.'}${pad2(floor)}${unit.code ?? unit}`; // S2.17-1215A
 
@@ -35,7 +37,7 @@ function index(data) {
   const addGroup = (key, t) => { if (key.length < 4) return; const l = groups.get(key) || groups.set(key, []).get(key); if (!l.includes(t)) l.push(t); };
   for (const t of data.towers) {
     if (!t.inOCP || !t.code || t.code === '—' || !unitsOf(t)) continue;
-    add(norm(t.code), t); codes.push([norm(t.code), t]); // ZR2, S217 (S2.17), PALMA1
+    add(norm(t.code), t); codes.push([norm(t.code), t]); if (t.alt) { add(norm(t.alt), t); codes.push([norm(t.alt), t]); } // ZR2, S217 (S2.17), PALMA1
     add(norm(t.name), t, true);
     const trade = t.name.match(/\(([^)]+)\)$/); // tên thương mại: "Lumière Evergreen A1 (The Aqua)" → "The Aqua", "Aqua"
     if (trade) { add(norm(trade[1]), t, true); add(norm(trade[1].replace(/^The /, '')), t, true); }
@@ -46,6 +48,8 @@ function index(data) {
     for (const w of new Set([norm(brand), norm(brand.replace(/^The /, ''))])) if (/^[A-Z]+$/.test(w)) { addGroup(w, t); if (m) add(w + m[1], t, true); }
     if (m && t.group) { add(last + m[1], t, true); add(norm(t.group) + m[1], t, true); }
     const word = t.code.match(/^([A-Za-z]{4,}) [A-Z]$/); if (word) addGroup(norm(word[1]), t); // "West" → West A, West B…
+    if (new RegExp(`\\bThe ${t.code}$`).test(t.name)) add(norm(`The ${t.code}`), t, true); // "The Rise 1"
+    if (words.length === 3 && !/^the$/i.test(words[0])) addGroup(norm(words.slice(1).join(' ')), t); // "Masteri Grand Coast" → "Grand Coast"
     if (t.group) { addGroup(norm(t.group), t); const first = norm(words[/^the$/i.test(words[0]) ? 1 : 0] || ''); for (const w of new Set([last, first])) if (/^[A-Z]+$/.test(w)) addGroup(w, t); } // "Zurich" → ZR1, ZR2, ZR3; "Masteri", "Canopy"
   }
   for (const [c] of codes) strict.delete(c);
@@ -71,12 +75,12 @@ const samples = (t, us, n = 3) => { const f = sampleFloor(t, us); return us.unit
 /** Đọc phần đuôi (tầng + căn) cho một tòa đã biết. */
 function readRest(t, rest) {
   const us = unitsOf(t), fail = (f) => ({ ok: false, tower: t, sugg: [], ...f });
-  if (!rest) return fail({ partial: true, towerOnly: true, msg: `Đã nhận ra tòa ${t.code}. Xin gõ thêm số tầng và số căn, ví dụ:`, sugg: samples(t, us) });
+  if (!rest) return fail({ partial: true, towerOnly: true, msg: `Đã nhận ra tòa ${towerText(t)}. Xin gõ thêm số tầng và số căn, ví dụ:`, sugg: samples(t, us) });
   const floorOnly = rest.match(/^(\d{1,2})(A?)$/);
   if (floorOnly) {
     const floor = +floorOnly[1] + (floorOnly[2] ? 1 : 0);
-    if (floor >= 1 && floor <= t.levels) return fail({ partial: true, msg: `Tòa ${t.code}, tầng ${floor}. Chọn số căn:`, sugg: unitChips(t, us, floor) });
-    return fail({ msg: `Tòa ${t.code} có ${t.levels} tầng, không có tầng ${floorOnly[1]}${floorOnly[2]}. Ví dụ mã đúng:`, sugg: samples(t, us) });
+    if (floor >= 1 && floor <= t.levels) return fail({ partial: true, msg: `Tòa ${towerText(t)}, tầng ${floor}. Chọn số căn:`, sugg: unitChips(t, us, floor) });
+    return fail({ msg: `Tòa ${towerText(t)} có ${t.levels} tầng, không có tầng ${floorOnly[1]}${floorOnly[2]}. Ví dụ mã đúng:`, sugg: samples(t, us) });
   }
   const sp = splits(rest);
   const valid = sp.map((s) => ({ ...s, u: us.units.find((u) => u.code === s.unit) })).filter((s) => s.u && us.has(s.u, s.floor) && s.floor >= 1 && s.floor <= t.levels)
@@ -89,13 +93,13 @@ function readRest(t, rest) {
     };
   }
   const inRange = sp.find((s) => s.floor >= 1 && s.floor <= t.levels);
-  if (inRange && us.units.some((u) => u.code === inRange.unit)) return fail({ msg: `Theo bản vẽ, tầng ${inRange.floor} của tòa ${t.code} không có căn ${inRange.unit} (chỗ này không phải căn hộ). Các căn ở tầng ${inRange.floor}:`, sugg: unitChips(t, us, inRange.floor) });
-  if (inRange) return fail({ msg: `Tòa ${t.code} không có căn số ${inRange.unit}. Các căn ở tầng ${inRange.floor}:`, sugg: unitChips(t, us, inRange.floor) });
+  if (inRange && us.units.some((u) => u.code === inRange.unit)) return fail({ msg: `Theo bản vẽ, tầng ${inRange.floor} của tòa ${towerText(t)} không có căn ${inRange.unit} (chỗ này không phải căn hộ). Các căn ở tầng ${inRange.floor}:`, sugg: unitChips(t, us, inRange.floor) });
+  if (inRange) return fail({ msg: `Tòa ${towerText(t)} không có căn số ${inRange.unit}. Các căn ở tầng ${inRange.floor}:`, sugg: unitChips(t, us, inRange.floor) });
   if (sp.length) {
     const u = us.units.find((x) => x.code === sp[0].unit);
-    return fail({ msg: `Tòa ${t.code} có ${t.levels} tầng, không có tầng ${sp[0].floorText}.` + (u ? ' Căn này ở tầng cao nhất:' : ' Ví dụ mã đúng:'), sugg: u ? [{ label: unitCodeText(t, t.levels, u), text: unitCodeText(t, t.levels, u), full: true }] : samples(t, us) });
+    return fail({ msg: `Tòa ${towerText(t)} có ${t.levels} tầng, không có tầng ${sp[0].floorText}.` + (u ? ' Căn này ở tầng cao nhất:' : ' Ví dụ mã đúng:'), sugg: u ? [{ label: unitCodeText(t, t.levels, u), text: unitCodeText(t, t.levels, u), full: true }] : samples(t, us) });
   }
-  return fail({ partial: rest.length < 3, msg: `Chưa đọc được số tầng và số căn sau tên tòa ${t.code}. Ví dụ mã đúng:`, sugg: samples(t, us) });
+  return fail({ partial: rest.length < 3, msg: `Chưa đọc được số tầng và số căn sau tên tòa ${towerText(t)}. Ví dụ mã đúng:`, sugg: samples(t, us) });
 }
 
 /**
@@ -109,10 +113,14 @@ export function parseUnitCode(data, text) {
   const ends = new Set(); let pos = 0; for (const w of tk) ends.add(pos += w.length); // các chỗ người dùng ngắt chữ
   if (!q) return { ok: false, partial: true, msg: '', sugg: [] };
   // 1) tên tòa khớp hẳn
+  // Trinity Square có tòa tên C1, C2, C3, trùng với chữ đầu của mã kỹ thuật (C3Z1 = tòa S3, không phải tòa C3):
+  // sau C1–C3 mà là chữ L hay Z thì người dùng đang gõ mã kỹ thuật.
+  const isAlt = ix.codes.some(([c]) => /^[A-Z]\d[A-Z]/.test(c) && c.slice(0, 3) === q.slice(0, 3));
   let fail = null;
   for (const [alias, t, strictEnd] of ix.alias) {
-    if (!q.startsWith(alias) || (strictEnd && !ends.has(alias.length))) continue;
+    if (!q.startsWith(alias) || (strictEnd && !ends.has(alias.length)) || (isAlt && alias.length < 3)) continue;
     const r = readRest(t, q.slice(alias.length));
+    if (t.alt && alias === norm(t.alt)) r.byAlt = true;
     if (r.ok) return r;
     fail ||= r;
   }
@@ -122,7 +130,7 @@ export function parseUnitCode(data, text) {
     const out = [];
     for (const t of towers) {
       const hit = rests.map((rest) => readRest(t, rest)).find((r) => r.ok);
-      out.push(hit ? { label: hit.code, text: hit.code, full: true } : { label: `Tòa ${t.code}`, text: `${t.code}.`, full: false });
+      out.push(hit ? { label: hit.code, text: hit.code, full: true } : { label: `Tòa ${towerText(t)}`, text: `${t.code}.`, full: false });
     }
     return out.sort((a, b) => b.full - a.full).slice(0, max);
   };
@@ -141,13 +149,17 @@ export function parseUnitCode(data, text) {
     const towers = [...new Set(ix.groups.filter(([key]) => key.startsWith(q)).flatMap(([, ts]) => ts))];
     if (towers.length) return { ok: false, partial: true, msg: `Có ${towers.length} tòa tên gần giống. Chọn đúng tòa:`, sugg: forTowers(towers, [], MAX_GROUP) };
   }
+  // tòa có trên bản đồ nhưng chưa có mặt bằng: nói rõ, đừng báo là không có tòa đó
+  const bare = data.towers.filter((t) => t.inOCP && t.code && t.code !== '—' && !unitsOf(t)).map((t) => [norm(t.code), t]).filter(([c]) => c && q.startsWith(c) && !/^\d{5,}|^[A-Z]/.test(q.slice(c.length))).sort((a, b) => b[0].length - a[0].length)[0];
+  if (bare) return { ok: false, partial: false, msg: `Tòa ${bare[1].code} có trên bản đồ nhưng chưa có mặt bằng, nên chưa tìm theo mã căn được. Bạn vẫn bấm vào tòa để xem cảnh theo tầng.`, sugg: [] };
   // 3) gõ nhầm tên tòa ("ZR5.1409", "S2.7 1409"): gợi ý các tòa có mã gần giống nhất
   const lcp = (a, b) => { let i = 0; while (i < a.length && i < b.length && a[i] === b[i]) i++; return i; };
   const best = Math.max(0, ...ix.codes.map(([c]) => lcp(q, c)));
   const letters = (x) => x.match(/^[A-Z]*/)[0];
-  const near = best >= 1 ? ix.codes.filter(([c]) => lcp(q, c) === best && letters(c) === letters(q)).map(([, t]) => t) : [];
+  const near = best >= 1 ? [...new Set(ix.codes.filter(([c]) => lcp(q, c) === best && letters(c) === letters(q)).map(([, t]) => t))] : [];
   if (near.length) {
     const rests = [0, 1, 2, 3].map((k) => q.slice(best + k)).filter(Boolean);
+    if (isAlt && q.length <= 3) return { ok: false, partial: true, msg: 'Chọn đúng tòa:', sugg: forTowers(near, []) }; // đang gõ dở "C3Z"
     return { ok: false, partial: q.length <= 2, msg: `Chưa có tòa nào tên như trong “${text.trim()}”. Có phải bạn muốn tìm:`, sugg: forTowers(near, rests) };
   }
   return { ok: false, partial: q.length < 3, msg: `Chưa nhận ra tên tòa trong “${text.trim()}” ở ${data.meta.short}. ${unitExample(data)}`, sugg: [] };

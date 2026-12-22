@@ -1,0 +1,234 @@
+{
+ "_comment": "Các tòa đang xây trong Ocean Park 2 chưa có hình trên OpenStreetMap, cùng định dạng với data/extra-towers.json (xem chú thích ở đó). `ring` tính bằng 1/1000 bề ngang ảnh mặt bằng tổng thể; `plan` khớp ảnh vào tâm các tòa trên bản vẽ quy hoạch 1/500 đã duyệt (Quyết định 1440/QĐ-UBND ngày 18/10/2025), bản vẽ này lại được khớp vào 9 tòa Masteri Trinity Square có trên OSM (lệch 1,4–3,9 m).",
+ "projects": [
+  {
+   "_comment": "Dò theo ảnh data/raw/ocp2-grand-coast-tong-mat-bang.webp; khớp vào 7 tâm tòa trên bản vẽ quy hoạch 1/500, lệch 0,6–3,3 m.",
+   "group": "Masteri Grand Coast",
+   "planRef": {
+    "label": "duanmasterise.clickhomes.vn – mặt bằng tổng thể Masteri Grand Coast",
+    "url": "https://duanmasterise.clickhomes.vn/masteri-grand-coast"
+   },
+   "levelsRef": {
+    "label": "masterisehomes.com – Masteri Grand Coast",
+    "url": "https://masterisehomes.com/masteri-grand-coast"
+   },
+   "plan": {
+    "origin": [727.8, 1018.8],
+    "px0": [0, 0],
+    "scale": 0.6461,
+    "bearing": 155.27
+   },
+   "towers": [
+    {
+     "code": "L1",
+     "alt": "C5L1",
+     "name": "Masteri Grand Coast L1 (C5L1)",
+     "levels": 27,
+     "source": "official",
+     "ring": [[ 78.19, 64.84 ], [ 158.69, 64.84 ], [ 161.85, 68.0 ], [ 162.71, 95.31 ], [ 159.41, 99.05 ], [ 96.88, 99.05 ], [ 86.09, 106.81 ], [ 65.97, 140.59 ], [ 61.66, 142.46 ], [ 35.92, 127.66 ], [ 36.5, 123.34 ], [ 60.22, 80.94 ], [ 66.69, 72.31 ]],
+     "note": "Phân khu The Wave. Đang xây (khởi công 27/3/2026); dự kiến bàn giao quý III/2028 (theo thông tin bán hàng). Trên OpenStreetMap lô đất này đang ghi nhầm tên Lumière SpringBay."
+    },
+    {
+     "code": "Z1",
+     "alt": "C5Z1",
+     "name": "Masteri Grand Coast Z1 (C5Z1)",
+     "levels": 27,
+     "source": "official",
+     "ring": [[ 200.09, 124.92 ], [ 230.85, 124.92 ], [ 230.85, 169.49 ], [ 245.22, 169.49 ], [ 245.22, 235.9 ], [ 214.46, 235.9 ], [ 214.46, 193.06 ], [ 200.09, 193.06 ]],
+     "note": "Phân khu The Wave. Đang xây (khởi công 27/3/2026); dự kiến bàn giao quý III/2028 (theo thông tin bán hàng). Trên OpenStreetMap lô đất này đang ghi nhầm tên Lumière SpringBay."
+    },
+    {
+     "code": "L2",
+     "alt": "C5L2",
+     "name": "Masteri Grand Coast L2 (C5L2)",
+     "levels": 27,
+     "source": "official",
+     "ring": [[ 287.19, 67.5 ], [ 290.47, 65.62 ], [ 366.41, 65.62 ], [ 371.56, 70.78 ], [ 379.06, 73.12 ], [ 383.75, 82.03 ], [ 407.38, 120.94 ], [ 406.72, 125.62 ], [ 384.69, 139.69 ], [ 380.0, 139.69 ], [ 360.31, 107.34 ], [ 359.84, 102.19 ], [ 349.06, 98.44 ], [ 288.12, 98.25 ], [ 286.06, 95.62 ], [ 286.06, 83.44 ]],
+     "note": "Phân khu The Wave. Đang xây (khởi công 27/3/2026); dự kiến bàn giao quý III/2028 (theo thông tin bán hàng). Trên OpenStreetMap lô đất này đang ghi nhầm tên Lumière SpringBay."
+    },
+    {
+     "code": "Z2",
+     "alt": "C5Z2",
+     "name": "Masteri Grand Coast Z2 (C5Z2)",
+     "levels": 27,
+     "source": "official",
+     "ring": [[ 489.06, 116.66 ], [ 522.33, 116.66 ], [ 522.33, 165.49 ], [ 538.47, 165.49 ], [ 538.47, 238.92 ], [ 504.81, 238.92 ], [ 504.81, 191.67 ], [ 489.06, 191.67 ]],
+     "note": "Phân khu The Sand. Đang xây (khởi công 27/3/2026); dự kiến bàn giao quý I/2028 (theo thông tin bán hàng). Trên OpenStreetMap lô đất này đang ghi nhầm tên Lumière SpringBay."
+    },
+    {
+     "code": "L3",
+     "alt": "C5L3",
+     "name": "Masteri Grand Coast L3 (C5L3)",
+     "levels": 27,
+     "source": "official",
+     "ring": [[ 667.03, 64.69 ], [ 751.69, 64.69 ], [ 755.62, 68.62 ], [ 756.61, 98.16 ], [ 753.66, 101.5 ], [ 684.75, 101.5 ], [ 676.88, 109.97 ], [ 654.23, 146.39 ], [ 647.34, 146.98 ], [ 621.75, 132.61 ], [ 622.14, 126.7 ], [ 649.31, 81.42 ], [ 655.22, 73.55 ]],
+     "note": "Phân khu The Sand. Đang xây (khởi công 27/3/2026); dự kiến bàn giao quý I/2028 (theo thông tin bán hàng). Trên OpenStreetMap lô đất này đang ghi nhầm tên Lumière SpringBay."
+    },
+    {
+     "code": "Z3",
+     "alt": "C5Z3",
+     "name": "Masteri Grand Coast Z3 (C5Z3)",
+     "levels": 27,
+     "source": "official",
+     "ring": [[ 770.9, 125 ], [ 802.5, 125 ], [ 802.5, 192.5 ], [ 788.5, 192.5 ], [ 788.5, 235 ], [ 757.5, 235 ], [ 757.5, 169 ], [ 771, 169 ]],
+     "note": "Phân khu The Sand. Đang xây (khởi công 27/3/2026); dự kiến bàn giao quý I/2028 (theo thông tin bán hàng). Trên OpenStreetMap lô đất này đang ghi nhầm tên Lumière SpringBay."
+    },
+    {
+     "code": "L4",
+     "alt": "C5L4",
+     "name": "Masteri Grand Coast L4 (C5L4)",
+     "levels": 27,
+     "source": "official",
+     "ring": [[ 831.27, 70.19 ], [ 833.89, 67.47 ], [ 910.42, 67.47 ], [ 916.23, 72.61 ], [ 923.02, 75.03 ], [ 928.34, 83.75 ], [ 951.79, 125.41 ], [ 950.62, 129.28 ], [ 939.97, 134.61 ], [ 928.34, 141.88 ], [ 924.95, 141.88 ], [ 904.12, 109.42 ], [ 903.64, 104.09 ], [ 894.44, 100.22 ], [ 833.41, 100.41 ], [ 830.02, 97.8 ], [ 830.02, 85.69 ]],
+     "note": "Phân khu The Sand. Đang xây (khởi công 27/3/2026); dự kiến bàn giao quý I/2028 (theo thông tin bán hàng). Trên OpenStreetMap lô đất này đang ghi nhầm tên Lumière SpringBay."
+    }
+   ]
+  },
+  {
+   "_comment": "Khớp vào 4 tâm tòa trên bản vẽ quy hoạch 1/500, lệch 0,6–4,5 m.",
+   "group": "Lumière Ocean Crest",
+   "planRef": {
+    "label": "vinhomesland.vn – mặt bằng tổng thể Lumière Ocean Crest",
+    "url": "https://vinhomesland.vn/lumiere-ocean-crest/"
+   },
+   "levelsRef": {
+    "label": "masterisehomes.com – Lumière Ocean Crest",
+    "url": "https://masterisehomes.com/lumiere-ocean-crest"
+   },
+   "plan": {
+    "origin": [459.7, 303.4],
+    "px0": [0, 0],
+    "scale": 0.447,
+    "bearing": 66.67
+   },
+   "towers": [
+    {
+     "code": "Rise 1",
+     "name": "Lumière Ocean Crest The Rise 1",
+     "levels": 27,
+     "source": "official",
+     "ring": [[ 766.62, 229.12 ], [ 770.0, 223.05 ], [ 818.38, 226.88 ], [ 821.3, 232.5 ], [ 821.3, 342.75 ], [ 810.5, 363.0 ], [ 729.5, 409.12 ], [ 722.75, 406.88 ], [ 705.2, 363.0 ], [ 708.12, 357.38 ], [ 762.12, 328.12 ], [ 765.5, 322.5 ]],
+     "note": "Đang làm móng và hầm (7/2026); dự kiến bàn giao quý I/2028."
+    },
+    {
+     "code": "Rise 2",
+     "name": "Lumière Ocean Crest The Rise 2",
+     "levels": 27,
+     "source": "official",
+     "ring": [[ 519.12, 482.25 ], [ 524.75, 478.2 ], [ 608.0, 477.75 ], [ 624.88, 468.75 ], [ 655.25, 421.05 ], [ 660.88, 420.38 ], [ 701.38, 440.62 ], [ 702.95, 446.25 ], [ 662.0, 513.75 ], [ 635.0, 533.55 ], [ 525.88, 533.55 ], [ 520.25, 527.25 ]],
+     "note": "Đang làm móng và hầm (7/2026); dự kiến bàn giao quý I/2028."
+    },
+    {
+     "code": "OC Nam",
+     "name": "Lumière Ocean Crest – tòa phía Nam",
+     "levels": 27,
+     "source": "official",
+     "planned": true,
+     "ring": [[ 298.12, 439.5 ], [ 342.75, 419.31 ], [ 349.12, 422.5 ], [ 381.0, 475.62 ], [ 395.88, 479.45 ], [ 476.62, 479.88 ], [ 479.18, 484.12 ], [ 478.75, 530.88 ], [ 474.5, 534.06 ], [ 374.62, 534.06 ], [ 347.0, 524.5 ], [ 330.0, 501.12 ]],
+     "note": "Chủ đầu tư chưa công bố tên tòa này; “tòa phía Nam” chỉ là cách gọi trên bản đồ. Đang làm móng và hầm (7/2026); dự kiến bàn giao quý I/2028."
+    },
+    {
+     "code": "OC Tây",
+     "name": "Lumière Ocean Crest – tòa phía Tây",
+     "levels": 27,
+     "source": "official",
+     "planned": true,
+     "ring": [[ 182.31, 230.19 ], [ 233.31, 226.57 ], [ 234.38, 321.56 ], [ 290.05, 358.75 ], [ 269.44, 408.05 ], [ 200.38, 368.31 ], [ 183.38, 339.62 ]],
+     "note": "Chủ đầu tư chưa công bố tên tòa này; “tòa phía Tây” chỉ là cách gọi trên bản đồ. Đang làm móng và hầm (7/2026); dự kiến bàn giao quý I/2028."
+    }
+   ]
+  },
+  {
+   "_comment": "Khớp vào 9 tâm tòa trên bản vẽ quy hoạch 1/500, lệch 0,7–5,6 m.",
+   "group": "The Parkland",
+   "planRef": {
+    "label": "vinhomesland.vn – mặt bằng giai đoạn 1 The Parkland",
+    "url": "https://vinhomesland.vn/imperia-ocean-city-the-parkland/"
+   },
+   "levelsRef": {
+    "label": "vinhomesland.vn – Imperia Ocean City The Parkland",
+    "url": "https://vinhomesland.vn/imperia-ocean-city-the-parkland/"
+   },
+   "plan": {
+    "origin": [-80.5, -335.6],
+    "px0": [0, 0],
+    "scale": 0.4843,
+    "bearing": 66.72
+   },
+   "towers": [
+    {
+     "code": "P1",
+     "name": "The Parkland P1",
+     "levels": 35,
+     "source": "web",
+     "ring": [[ 521.58, 171.89 ], [ 676.06, 205.25 ], [ 666.08, 251.57 ], [ 520.94, 221.82 ], [ 524.12, 196.75 ], [ 516.69, 195.26 ]],
+     "note": "Phân khu Spring Garden, giai đoạn 1 của The Parkland. Đang xây (động thổ 12/1/2026); ngày bàn giao các nguồn ghi khác nhau, từ quý II/2028 đến quý II/2029. 23 tòa giai đoạn sau chưa được dựng trên bản đồ."
+    },
+    {
+     "code": "P2",
+     "name": "The Parkland P2",
+     "levels": 35,
+     "source": "web",
+     "ring": [[ 670.33, 269.43 ], [ 691.58, 273.89 ], [ 694.12, 265.81 ], [ 716.44, 270.7 ], [ 682.44, 425.19 ], [ 662.25, 420.94 ], [ 663.31, 418.18 ], [ 638.88, 415.2 ]],
+     "note": "Phân khu Spring Garden, giai đoạn 1 của The Parkland. Đang xây (động thổ 12/1/2026); ngày bàn giao các nguồn ghi khác nhau, từ quý II/2028 đến quý II/2029. 23 tòa giai đoạn sau chưa được dựng trên bản đồ."
+    },
+    {
+     "code": "P3",
+     "name": "The Parkland P3",
+     "levels": 35,
+     "source": "web",
+     "ring": [[ 481.62, 263.69 ], [ 526.89, 273.89 ], [ 495.01, 419.45 ], [ 472.06, 415.62 ], [ 471.0, 423.7 ], [ 448.69, 418.18 ]],
+     "note": "Phân khu Spring Garden, giai đoạn 1 của The Parkland. Đang xây (động thổ 12/1/2026); ngày bàn giao các nguồn ghi khác nhau, từ quý II/2028 đến quý II/2029. 23 tòa giai đoạn sau chưa được dựng trên bản đồ."
+    },
+    {
+     "code": "P5",
+     "name": "The Parkland P5",
+     "levels": 35,
+     "source": "web",
+     "ring": [[ 470.57, 462.38 ], [ 621.88, 473.0 ], [ 620.39, 495.31 ], [ 629.31, 495.95 ], [ 627.61, 519.75 ], [ 467.18, 511.25 ]],
+     "note": "Phân khu Spring Garden, giai đoạn 1 của The Parkland. Đang xây (động thổ 12/1/2026); ngày bàn giao các nguồn ghi khác nhau, từ quý II/2028 đến quý II/2029. 23 tòa giai đoạn sau chưa được dựng trên bản đồ."
+    },
+    {
+     "code": "P6",
+     "name": "The Parkland P6",
+     "levels": 35,
+     "source": "web",
+     "ring": [[ 178.38, 563.27 ], [ 316.84, 573.73 ], [ 313.75, 622.65 ], [ 220.65, 616.0 ], [ 218.75, 638.56 ], [ 137.29, 633.1 ], [ 139.9, 587.02 ], [ 177.19, 588.69 ]],
+     "note": "Phân khu Forest Garden, giai đoạn 1 của The Parkland. Đang xây (động thổ 12/1/2026); ngày bàn giao các nguồn ghi khác nhau, từ quý II/2028 đến quý II/2029. 23 tòa giai đoạn sau chưa được dựng trên bản đồ. Từ tầng 28 trở lên tòa giật cấp nhỏ dần; mô hình vẽ thẳng đến nóc."
+    },
+    {
+     "code": "P8",
+     "name": "The Parkland P8",
+     "levels": 35,
+     "source": "web",
+     "ring": [[ 225.16, 722.88 ], [ 304.73, 728.81 ], [ 301.88, 774.41 ], [ 267.44, 771.56 ], [ 265.77, 796.03 ], [ 127.31, 786.52 ], [ 130.88, 738.31 ], [ 223.98, 744.73 ]],
+     "note": "Phân khu Forest Garden, giai đoạn 1 của The Parkland. Đang xây (động thổ 12/1/2026); ngày bàn giao các nguồn ghi khác nhau, từ quý II/2028 đến quý II/2029. 23 tòa giai đoạn sau chưa được dựng trên bản đồ. Từ tầng 28 trở lên tòa giật cấp nhỏ dần; mô hình vẽ thẳng đến nóc."
+    },
+    {
+     "code": "M1",
+     "name": "The Parkland M1",
+     "levels": 35,
+     "source": "web",
+     "ring": [[ 734.25, 637.62 ], [ 811.88, 799.62 ], [ 792.3, 808.62 ], [ 790.5, 806.38 ], [ 771.83, 814.92 ], [ 697.12, 659.0 ], [ 716.25, 651.12 ], [ 715.12, 646.62 ]],
+     "note": "Phân khu Prime Garden, giai đoạn 1 của The Parkland. Đang xây (động thổ 12/1/2026); ngày bàn giao các nguồn ghi khác nhau, từ quý II/2028 đến quý II/2029. 23 tòa giai đoạn sau chưa được dựng trên bản đồ."
+    },
+    {
+     "code": "M2",
+     "name": "The Parkland M2",
+     "levels": 35,
+     "source": "web",
+     "ring": [[ 507.45, 750.58 ], [ 638.62, 761.38 ], [ 636.38, 785.0 ], [ 671.25, 787.7 ], [ 666.75, 830.0 ], [ 591.83, 823.7 ], [ 593.62, 800.75 ], [ 504.07, 792.88 ]],
+     "note": "Phân khu Prime Garden, giai đoạn 1 của The Parkland. Đang xây (động thổ 12/1/2026); ngày bàn giao các nguồn ghi khác nhau, từ quý II/2028 đến quý II/2029. 23 tòa giai đoạn sau chưa được dựng trên bản đồ. Chưa có trang riêng cho tòa này: 35 tầng là theo bản vẽ quy hoạch."
+    },
+    {
+     "code": "M3",
+     "name": "The Parkland M3",
+     "levels": 35,
+     "source": "web",
+     "ring": [[ 428.46, 586.79 ], [ 449.84, 589.16 ], [ 450.31, 592.73 ], [ 471.21, 595.1 ], [ 452.69, 766.81 ], [ 431.31, 764.44 ], [ 430.12, 767.52 ], [ 409.23, 765.15 ]],
+     "note": "Phân khu Prime Garden, giai đoạn 1 của The Parkland. Đang xây (động thổ 12/1/2026); ngày bàn giao các nguồn ghi khác nhau, từ quý II/2028 đến quý II/2029. 23 tòa giai đoạn sau chưa được dựng trên bản đồ."
+    }
+   ]
+  }
+ ]
+}
