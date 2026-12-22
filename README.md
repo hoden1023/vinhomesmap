@@ -2,7 +2,7 @@
 
 **🌐 Xem trang: [timnhavinhomes.com](https://timnhavinhomes.com)**
 
-[![Bản đồ 3D timnhavinhomes.com](public/share.jpg)](https://timnhavinhomes.com)
+[![Bản đồ 3D timnhavinhomes.com](public/share-2.jpg)](https://timnhavinhomes.com)
 
 Mở thẳng từng khu: [Ocean Park 1](https://timnhavinhomes.com/?khu=ocp1) · [Ocean Park 2](https://timnhavinhomes.com/?khu=ocp2) · [Ocean Park 3](https://timnhavinhomes.com/?khu=ocp3) · [Smart City](https://timnhavinhomes.com/?khu=smartcity) · [Cổ Loa](https://timnhavinhomes.com/?khu=coloa)
 
@@ -166,7 +166,7 @@ Nút ⓘ ở góc trên bên phải của trang chính (cả hai chế độ; �
 ## Biểu tượng, thẻ chia sẻ và Google
 
 - Biểu tượng: `public/favicon.svg` là bản gốc; `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` xuất từ đó.
-- Ảnh hiện khi gửi link qua Zalo, Facebook: `public/share.jpg` (1200 × 630). Tiêu đề, mô tả nằm ở đầu `index.html`. Các mạng này lưu lại bản cũ khá lâu; đổi ảnh thì nên đổi cả tên tệp.
+- Ảnh hiện khi gửi link qua Zalo, Facebook: `public/share-2.jpg` (1200 × 630), chụp từ trang dev `tools/share.html` bằng Chrome không giao diện (`--headless=new --window-size=1200,630 --force-device-scale-factor=2 --virtual-time-budget=20000 --screenshot=…`) rồi thu về 1200 × 630. `share.jpg` là ảnh cũ, giữ lại cho các link đã gửi trước đây. Tiêu đề, mô tả nằm ở đầu `index.html`. Các mạng này lưu lại bản cũ khá lâu; đổi ảnh thì nên đổi cả tên tệp.
 - `public/robots.txt`, `public/sitemap.xml`: thêm khu mới thì thêm một dòng `?khu=…` vào sitemap.
 
 ## Tìm view theo mã căn

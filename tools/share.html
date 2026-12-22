@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- Ảnh bìa khi gửi link (public/share-*.jpg, 1200 × 630). Mở trang này trên máy chủ dev rồi chụp đúng khung hình; cách chụp ghi trong README, mục "Biểu tượng, thẻ chia sẻ và Google".
+     ?khu= khu làm nền, ?cam=x,y,z,tx,ty,tz góc máy, ?h= giờ nắng -->
+<html lang="vi"><head><meta charset="utf-8"><title>Ảnh bìa chia sẻ (công cụ dev)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: #0d3440; font-family: Inter, "SF Pro Display", "Segoe UI", system-ui, sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
+  iframe { position: absolute; inset: 0; width: 1200px; height: 630px; border: 0; }
+  .shade { position: absolute; inset: 0; background: linear-gradient(90deg, #0c2f3a 0%, #0c2f3a 34%, rgba(12, 47, 58, .82) 45%, rgba(12, 47, 58, .28) 60%, rgba(12, 47, 58, 0) 72%); }
+  .txt { position: absolute; left: 56px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; }
+  svg { width: 84px; height: 84px; border-radius: 18px; box-shadow: 0 0 0 2px rgba(255, 255, 255, .22); }
+  h1 { font-size: 60px; line-height: 1.08; letter-spacing: -.025em; margin: 30px 0 16px; font-weight: 750; white-space: nowrap; }
+  p { font-size: 31px; line-height: 1.35; color: #e3eef1; }
+  ul { list-style: none; padding: 0; margin: 30px 0 0; display: flex; flex-wrap: wrap; gap: 10px; width: 520px; }
+  li { font-size: 22px; font-weight: 600; padding: 7px 15px; border-radius: 99px; background: rgba(255, 255, 255, .13); color: #fff; white-space: nowrap; }
+  .src { position: absolute; right: 12px; bottom: 10px; font-size: 13px; color: #33414b; background: rgba(255, 255, 255, .78); padding: 3px 9px; border-radius: 99px; }
+</style></head><body>
+<iframe id="map"></iframe><div class="shade"></div>
+<div class="txt">
+  <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0b7285"/><path fill="#fff" d="M8 4h16v24H8z"/><path fill="#0b7285" d="M10 8h4v4h-4zM10 14h4v4h-4zM18 14h4v4h-4zM10 20h4v4h-4zM18 20h4v4h-4z"/><path fill="#f59f00" d="M18 8h4v4h-4z"/></svg>
+  <h1>Tìm nhà Vinhomes</h1>
+  <p>Xem trước cảnh nhìn từ từng tầng,<br>từng căn hộ trên bản đồ 3D</p>
+  <ul><li>Ocean Park 1</li><li>Ocean Park 2</li><li>Ocean Park 3</li><li>Smart City</li><li>Cổ Loa</li></ul>
+</div>
+<div class="src">Dữ liệu bản đồ © OpenStreetMap contributors</div>
+<script type="module">
+  const q = new URLSearchParams(location.search), f = document.querySelector('#map');
+  const cam = (q.get('cam') || '-1080,600,860,-510,0,-150').split(',').map(Number);
+  f.src = `/?khu=${q.get('khu') || 'ocp1'}&nang-cao`;
+  const wait = setInterval(() => {
+    const w = f.contentWindow, o = w?.__ocp; if (!o) return;
+    clearInterval(wait);
+    if (o.data.meta.satHouses) document.querySelector('.src').textContent += ', Google Open Buildings';
+    const st = w.document.createElement('style'); st.textContent = 'body > *:not(#scene){display:none!important}'; w.document.head.append(st);
+    const t = w.document.querySelector('#time-range'); t.value = q.get('h') || 9; t.dispatchEvent(new w.Event('input'));
+    o.camera.position.set(...cam.slice(0, 3)); o.controls.target.set(...cam.slice(3)); o.controls.update();
+    setTimeout(() => { document.title = 'xong'; }, 1500);
+  }, 200);
+</script></body></html>
